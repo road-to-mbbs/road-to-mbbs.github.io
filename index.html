@@ -260,6 +260,10 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 .tier.t1{background:rgba(134,227,174,.16);border-color:rgba(134,227,174,.7);color:#c9f7dc}
 .chip.pro,.lk{color:#140f03;text-shadow:none}
 .btn.gold::after,.chip.pro::after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent)}
+.sbn{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line2);border-left:4px solid var(--ac);border-radius:16px;padding:11px 4px 11px 12px;margin:0 0 12px;font-weight:600;line-height:1.45;color:var(--fg)}
+.sbn a{color:var(--gold2);font-weight:800;white-space:nowrap}.sbn-i{font-size:18px;line-height:1.3}.sbn .grow{flex:1;min-width:0}
+.sbn-good{border-left-color:var(--ac2)}.sbn-sale{border-left-color:var(--gold)}.sbn-warn{border-left-color:var(--red)}
+.sbn-x{border:0;background:transparent;color:var(--mute);font:inherit;font-size:15px;min-width:40px;min-height:40px;margin:-9px 0 -9px auto;cursor:pointer;flex:none}
 </style>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
    progress and pass in the link: #move=<base64url of the saved JSON>. It runs before the app, synchronously, so the app
@@ -4219,8 +4223,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":607,"p_work":518,"p_rot":60,"p_fluid":48,"p_wave":838,"p_thermo":8,"p_estat":299,"p_curr":842,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":240,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":862,"l_prob":1903,"c_thermo":1615,"c_elec":21,"e_punct":1104,"e_vocab":105,"e_tense":1281,"e_prep":78,"e_agree":1313,"e_correct":741,"l_deduct":1482,"l_crit":42,"b_inher":1512,"b_evo":32,"b_mol":1402,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":257,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18291; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":587,"p_work":525,"p_rot":60,"p_fluid":48,"p_wave":835,"p_thermo":8,"p_estat":297,"p_curr":841,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":238,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":854,"l_prob":1883,"c_thermo":1581,"c_elec":21,"e_punct":1061,"e_vocab":105,"e_tense":1243,"e_prep":78,"e_agree":1309,"e_correct":749,"l_deduct":1486,"l_crit":42,"b_inher":1548,"b_evo":32,"b_mol":1462,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18238; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -4305,7 +4309,7 @@ function track(ev, note) {
 
 /* ---------- access: Free, the free Pro day, a pass ---------- */
 // the live pack can switch the free day off for every app (pay.trialHours 0); a day already running ends with it
-const TRIAL_H = () => { const h = (CFG.pay || {}).trialHours; return h != null ? Math.max(0, Math.min(+h || 0, 72)) : (EXAM.trialHours == null ? 24 : EXAM.trialHours); };
+const TRIAL_H = () => { const o = ((CFG.sites || {})[EXAM.key] || {}).trialHours, h = o != null ? o : (CFG.pay || {}).trialHours; return h != null ? Math.max(0, Math.min(+h || 0, 72)) : (EXAM.trialHours == null ? 24 : EXAM.trialHours); };
 // never longer than the pack allows from its start (an hour by default), whatever the phone stored
 const trialLeft = () => TRIAL_H() && S.trial && S.trial.until > Date.now() ? Math.max(0, Math.min(S.trial.until, (S.trial.at || 0) + TRIAL_H() * 3600e3) - Date.now()) : 0;
 const trialWord = () => TRIAL_H() >= 24 ? 'day' : TRIAL_H() === 1 ? 'hour' : TRIAL_H() + ' hours';
@@ -5852,6 +5856,36 @@ ACT.passRestore5 = () => {
   r.html = '<div class="card tap" data-go="backup5"><div class="row sp"><div><b>💾 Backup & restore</b><small class="mute" style="display:block">Keep your progress when you change phones · restore your pass</small></div><span class="chev">›</span></div></div>' + r.html;
   return r;
 }; }
+
+/* The owner's controls from the Mohafiz studio (12.46.0): the live pack's config.sites[EXAM.key] =
+   { banner: {t, u, tone: info|good|sale|warn, until: YYYY-MM-DD, id}, trialHours }. trialHours is read in TRIAL_H
+   (engine.js); the banner sits on top of Home until its last day (Pakistan time). A student can close it; a new one
+   shows again. */
+const SITE_TONES = { info: '📣', good: '✅', sale: '🎁', warn: '⚠️' };
+const siteCfg = () => ((CFG.sites || {})[EXAM.key]) || {};
+function siteBanner() {
+  const b = siteCfg().banner;
+  if (!b || !b.t) return null;
+  const pk = new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
+  if (b.until && String(b.until) < pk) return null;
+  const id = String(b.id || b.t);
+  return S.bannerX === id ? null : Object.assign({}, b, { id });
+}
+function bannerHtml() {
+  const b = siteBanner(); if (!b) return '';
+  const tone = SITE_TONES[b.tone] ? b.tone : 'info', link = b.u && /^https:\/\//.test(b.u);
+  return '<div class="sbn sbn-' + tone + '" role="status"><span class="sbn-i" aria-hidden="true">' + SITE_TONES[tone] + '</span><div class="grow">' + esc(b.t) +
+    (link ? ' <a href="' + esc(b.u) + '" target="_blank" rel="noopener">Open ›</a>' : '') + '</div><button class="sbn-x" data-act="bannerClose" aria-label="Close">✕</button></div>';
+}
+ACT.bannerClose = () => { const b = siteBanner(); if (b) { S.bannerX = b.id; save(); track('banner_close'); } render(); };
+const _homeS = V.home;
+V.home = p => { const r = _homeS(p); if (r && r.html) { const h = bannerHtml(); if (h) r.html = h + r.html; } return r; };
+// the pack arrives after the first draw: show a new banner at once when Home is open and nothing else is
+const _loadCfgS = loadCfg;
+loadCfg = function () {
+  const had = siteBanner() && siteBanner().id;
+  return _loadCfgS.apply(this, arguments).then(v => { const b = siteBanner(); if (S.onboard && b && b.id !== had && cur()[0] === 'home' && !$id('modal')) render(); return v; });
+};
 
 /* Start the app (after engine.js and v3.js are loaded), then load the real past papers in the background. */
 boot();
