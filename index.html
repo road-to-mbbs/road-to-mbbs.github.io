@@ -264,6 +264,28 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 .sbn a{color:var(--gold2);font-weight:800;white-space:nowrap}.sbn-i{font-size:18px;line-height:1.3}.sbn .grow{flex:1;min-width:0}
 .sbn-good{border-left-color:var(--ac2)}.sbn-sale{border-left-color:var(--gold)}.sbn-warn{border-left-color:var(--red)}
 .sbn-x{border:0;background:transparent;color:var(--mute);font:inherit;font-size:15px;min-width:40px;min-height:40px;margin:-9px 0 -9px auto;cursor:pointer;flex:none}
+/* 5.1: live numbers and reviews (live.js) */
+#live6:empty,#revs6:empty{display:none}
+.live6{display:flex;gap:6px;margin:0 0 12px;overflow-x:auto;scrollbar-width:none}.live6::-webkit-scrollbar{display:none}
+.live6>div{flex:1 0 auto;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:14px;padding:8px 10px;text-align:center;min-width:74px}
+.live6 b{display:flex;align-items:center;justify-content:center;gap:6px;font-size:1.05rem;font-weight:800}
+.live6 small{white-space:nowrap;font-size:.7rem}
+.pulse6{width:8px;height:8px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 0 rgba(63,191,116,.6);animation:pulse6 1.8s infinite;flex:none}
+@keyframes pulse6{70%{box-shadow:0 0 0 8px rgba(63,191,116,0)}100%{box-shadow:0 0 0 0 rgba(63,191,116,0)}}
+@media (prefers-reduced-motion:reduce){.pulse6{animation:none}}
+.rvh6{margin:6px 2px 10px}.rvh6 h3{margin:0}
+.hs6{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;margin:0 -16px 14px;padding:0 16px 4px;scrollbar-width:none}.hs6::-webkit-scrollbar{display:none}
+.rv6{flex:none;width:78%;max-width:300px;scroll-snap-align:start;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:14px}
+.rv6.card{width:auto;max-width:none}
+.rv6 p{margin:6px 0 8px;line-height:1.5;color:var(--fg2);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.rv6.card p{display:block;-webkit-line-clamp:unset}
+.st6{color:var(--gold);letter-spacing:2px}.st6 i{font-style:normal;color:var(--line2)}
+.rvbig6{font-size:2.4rem;font-weight:800;color:var(--gold);line-height:1.1}
+.rvrow6{display:flex;justify-content:center;gap:6px;margin:12px 0 14px}
+.rvs6{background:none;border:0;font-size:2.3rem;line-height:1;color:var(--line2);cursor:pointer;padding:4px;transition:transform .15s var(--ease),color .15s}
+.rvs6.on{color:var(--gold)}.rvs6:active{transform:scale(.88)}
+.rvg6{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rvok6{display:flex;gap:8px;align-items:flex-start;font-weight:500;font-size:.86rem;color:var(--fg2);margin:12px 0}.rvok6 input{margin-top:3px;flex:none;accent-color:var(--gold)}
 </style>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
    progress and pass in the link: #move=<base64url of the saved JSON>. It runs before the app, synchronously, so the app
@@ -4223,8 +4245,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":587,"p_work":525,"p_rot":60,"p_fluid":48,"p_wave":835,"p_thermo":8,"p_estat":297,"p_curr":841,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":238,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":854,"l_prob":1883,"c_thermo":1581,"c_elec":21,"e_punct":1061,"e_vocab":105,"e_tense":1243,"e_prep":78,"e_agree":1309,"e_correct":749,"l_deduct":1486,"l_crit":42,"b_inher":1548,"b_evo":32,"b_mol":1462,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18238; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":598,"p_work":526,"p_rot":60,"p_fluid":48,"p_wave":859,"p_thermo":8,"p_estat":302,"p_curr":842,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":241,"c_gas":248,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":842,"l_prob":1874,"c_thermo":1642,"c_elec":21,"e_punct":1024,"e_vocab":105,"e_tense":1268,"e_prep":78,"e_agree":1318,"e_correct":757,"l_deduct":1475,"l_crit":42,"b_inher":1546,"b_evo":32,"b_mol":1398,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":258,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18249; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -5886,6 +5908,167 @@ loadCfg = function () {
   const had = siteBanner() && siteBanner().id;
   return _loadCfgS.apply(this, arguments).then(v => { const b = siteBanner(); if (S.onboard && b && b.id !== had && cur()[0] === 'home' && !$id('modal')) render(); return v; });
 };
+
+/* 5.1 (Mohafiz studio 12.48.0): live numbers and reviews, like Road to Sarkari Naukri 3.1 and Road to Kakul 3.15.
+   - The app says hello to the backend when it opens and every 5 minutes while it is on screen (/hello: app EXAM.key,
+     the phone's id, its tier, whether it is installed). /live?app= answers with real numbers only: phones studying now
+     (last 15 minutes), this week, live passes and the review average. Nothing shows below LIVE6_MIN phones a week.
+   - Reviews: after real use the app asks once (3 active days and 60 answers, or a test at 60% and 40 answers, or 3 days
+     into a pass and 20 answers), at most 3 times, 20 days apart. 4-5 stars may show in the app if the student ticks
+     the box; 1-3 stars go privately to the team. Only what the owner (or the studio's clean-text rule) lets through is
+     public, and the average counts every review, good or bad. */
+const LIVE6_MIN = 10;
+const ls6 = {
+  get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+};
+let LIVE6 = ls6.get(EXAM.key + '_live_v1'), REVS6 = ls6.get(EXAM.key + '_revs_v1');
+
+/* ---------- hello and the live numbers ---------- */
+let hello6At = 0, live6At = 0;
+function hello6() {
+  if (!apiOn() || !S.dev || !S.onboard || document.hidden || Date.now() - hello6At < 4.5 * 60e3) return;
+  hello6At = Date.now();
+  apiCall('/hello', { app: EXAM.key, dev: S.dev, tier: payActive() ? tierNow() : 0, inst: installedMB() ? 1 : 0 }).catch(() => { });
+}
+function live6Load(force) {
+  if (!apiOn() || (!force && Date.now() - live6At < 4 * 60e3)) return Promise.resolve();
+  live6At = Date.now();
+  const get = (p, k, set) => apiCall(p).then(o => { if (o && o.ok) { set(o); ls6.set(k, o); } }).catch(() => { });
+  return Promise.all([get('/live?app=' + EXAM.key, EXAM.key + '_live_v1', o => { LIVE6 = o; }), get('/reviews?app=' + EXAM.key, EXAM.key + '_revs_v1', o => { REVS6 = o; })])
+    .then(live6Patch);
+}
+// redraw only the live parts of Home (no flicker, no lost scroll, no closed sheet)
+function live6Patch() {
+  if (cur()[0] !== 'home') return;
+  [['#live6', live6Html], ['#revs6', revs6Html]].forEach(([sel, f]) => {
+    const el = document.querySelector('main ' + sel); if (!el) return;
+    const t = document.createElement('div'); t.innerHTML = f(); const n = t.firstElementChild;
+    if (n && n.outerHTML !== el.outerHTML) el.replaceWith(n);
+  });
+}
+function live6Html() {
+  const L = LIVE6; if (!L || !L.ok || (L.week || 0) < LIVE6_MIN) return '<div id="live6"></div>';
+  const rv = L.reviews || {}, parts = [];
+  if (L.now >= 2) parts.push('<div><b><i class="pulse6"></i>' + fmt(L.now) + '</b><small>studying now</small></div>');
+  parts.push('<div><b>' + fmt(L.week) + '</b><small>this week</small></div>');
+  if (L.passes >= 3) parts.push('<div><b>' + fmt(L.passes) + '</b><small>with a pass</small></div>');
+  else if (L.joined_week >= 5) parts.push('<div><b>' + fmt(L.joined_week) + '</b><small>joined this week</small></div>');
+  if (rv.n >= 3) parts.push('<div class="tap" data-go="reviews6"><b>★ ' + Number(rv.avg).toFixed(1) + '</b><small>' + rv.n + ' reviews</small></div>');
+  return '<div id="live6" class="live6" role="status">' + parts.join('') + '</div>';
+}
+
+/* ---------- reviews ---------- */
+const stars6 = n => '<span class="st6" aria-label="' + n + ' stars">' + '★★★★★'.slice(0, n) + '<i>' + '★★★★★'.slice(n) + '</i></span>';
+function rev6Card(x, wide) {
+  const who = [x.name, x.city].filter(Boolean).map(esc).join(' · ');
+  return '<div class="rv6' + (wide ? ' card' : '') + '">' + stars6(x.stars) + '<p dir="auto">' + esc(x.text) + '</p><small>' + (who || 'A student') + '</small></div>';
+}
+const revs6 = () => ((REVS6 && REVS6.items) || []).filter(x => x && x.text);
+function revs6Html() {
+  const items = revs6(), R = REVS6 || {};
+  if (!items.length) return '<div id="revs6"></div>';
+  return '<div id="revs6"><div class="row sp rvh6"><h3>What students say</h3><button class="btn sm ghost" data-go="reviews6">' +
+    (R.n >= 3 ? '★ ' + Number(R.avg).toFixed(1) + ' · all ' + R.n : 'All') + '</button></div><div class="hs6">' + items.slice(0, 8).map(x => rev6Card(x)).join('') + '</div></div>';
+}
+V.reviews6 = () => {
+  const R = REVS6 || {}, items = revs6(), mine = S.rev || {};
+  live6Load();
+  return { title: 'Reviews', html: (R.n ? '<div class="card c"><div class="rvbig6">★ ' + Number(R.avg).toFixed(1) + '</div><small>from ' + R.n + (R.n === 1 ? ' review' : ' reviews') +
+      ' — every review counts in this average, good or bad</small></div>' : '') +
+    (items.length ? items.map(x => rev6Card(x, true)).join('') : '<div class="card"><small>No reviews to show yet.</small></div>') +
+    '<button class="btn big gold" data-act="review6">' + (mine.done ? '✏️ Edit my review' : '⭐ Write a review') + '</button>' +
+    '<p class="fine" style="margin-top:10px">Reviews are written by students using the app. We show the ones the writer allowed; nothing here is written by us.</p>' };
+};
+
+// Home: the live numbers under the first card, the reviews before the small print
+const _home6 = V.home;
+V.home = p => {
+  const r = _home6(p); if (!r || !r.html) return r;
+  let h = r.html;
+  const fine = h.lastIndexOf('<p class="fine c">');
+  h = fine >= 0 ? h.slice(0, fine) + revs6Html() + h.slice(fine) : h + revs6Html();
+  const i = h.indexOf('<div class="card'), j = i >= 0 ? h.indexOf('<div class="card', i + 10) : -1;
+  h = j >= 0 ? h.slice(0, j) + live6Html() + h.slice(j) : live6Html() + h;
+  r.html = h;
+  return r;
+};
+// the side menu gets a Reviews row, just above Settings
+const _side6 = sideItems4;
+sideItems4 = () => {
+  const a = _side6(), i = a.findIndex(x => x && /g:settings/.test(x[2]));
+  const R = REVS6 || {};
+  a.splice(i >= 0 ? i : a.length, 0, ['⭐', 'Reviews' + (R.n >= 3 ? ' · ★ ' + Number(R.avg).toFixed(1) : ''), 'data-act="side4" data-arg="g:reviews6"']);
+  return a;
+};
+
+const activeDays6 = () => Object.keys(S.days || {}).filter(d => (S.days[d] || {}).q).length;
+function reviewDue6() {
+  const R = S.rev || {};
+  if (!S.onboard || R.done || (R.asks || 0) >= 3 || Date.now() - (R.asked || 0) < 20 * 864e5) return false;
+  const a = totalQ(), good = (S.mocks || []).some(m => m.n >= 10 && m.sc / m.n >= 0.6);
+  const paidDays = payActive() && S.pay.at ? (Date.now() - S.pay.at) / 864e5 : 0;
+  return (activeDays6() >= 3 && a >= 60) || (good && a >= 40) || (paidDays >= 3 && a >= 20);
+}
+let RV6 = { stars: 0 };
+function rev6Form() {
+  const s = RV6.stars, mine = S.rev || {};
+  const pick = [1, 2, 3, 4, 5].map(k => '<button class="rvs6' + (k <= s ? ' on' : '') + '" data-act="rev6Star" data-arg="' + k + '" aria-label="' + k + ' stars">★</button>').join('');
+  const val = (k, d) => esc(RV6[k] != null ? RV6[k] : (mine[k] || d || ''));
+  let body = '';
+  if (s >= 4) body = '<label>What helped you most?<textarea id="rv6_t" class="inp" rows="3" maxlength="600" placeholder="e.g. The real past papers and the notes">' + val('text') + '</textarea></label>' +
+    '<div class="rvg6"><label>First name (optional)<input id="rv6_n" class="inp" maxlength="30" value="' + val('name', S.name) + '"></label>' +
+    '<label>City (optional)<input id="rv6_c" class="inp" maxlength="30" value="' + val('city') + '"></label></div>' +
+    '<label class="rvok6"><input type="checkbox" id="rv6_ok"' + (mine.show === false ? '' : ' checked') + '> <span>Other students may see my review in the app (first name and city only)</span></label>' +
+    '<button class="btn big gold" data-act="rev6Send">Send my review</button>';
+  else if (s) body = '<label>What should we fix or add first?<textarea id="rv6_t" class="inp" rows="3" maxlength="600" placeholder="Tell us honestly — it goes privately to the team">' + val('text') + '</textarea></label>' +
+    '<p class="fine">This goes privately to the team. We read every message.</p><button class="btn big gold" data-act="rev6Send">Send</button>';
+  return '<div class="c"><h3>How is ' + esc(EXAM.name) + ' helping you?</h3><small>Tap the stars — it takes 20 seconds.</small><div class="rvrow6">' + pick + '</div></div>' + body +
+    '<button class="btn ghost" data-act="close" style="margin-top:8px">' + (s ? 'Cancel' : 'Not now') + '</button>';
+}
+function review6Sheet(asked) {
+  if (asked) { S.rev = Object.assign({}, S.rev, { asked: Date.now(), asks: ((S.rev || {}).asks || 0) + 1 }); save(); track('rev_ask'); }
+  RV6 = { stars: (S.rev && S.rev.stars) || 0 };
+  modal(rev6Form());
+}
+ACT.review6 = () => review6Sheet(false);
+const rev6Keep = () => { [['t', 'text'], ['n', 'name'], ['c', 'city']].forEach(([k, f]) => { const el = $id('rv6_' + k); if (el) RV6[f] = el.value; }); };
+ACT.rev6Star = k => {
+  rev6Keep(); RV6.stars = +k;
+  const sh = document.querySelector('#modal .sheet'); if (sh) sh.innerHTML = rev6Form();
+  try { if (navigator.vibrate) navigator.vibrate(8); } catch (e) { }
+};
+ACT.rev6Send = () => {
+  rev6Keep();
+  const stars = RV6.stars, text = String(RV6.text || '').trim(), name = String(RV6.name || '').trim(), city = String(RV6.city || '').trim();
+  const show = stars >= 4 && !!($id('rv6_ok') || {}).checked;
+  if (!stars) return;
+  if (stars <= 3 && text.length < 3) { toast('Tell us in a few words what to fix'); return; }
+  S.rev = Object.assign({}, S.rev, { done: Date.now(), stars, text, name, city, show }); saveNow();
+  track('review', String(stars));
+  const body = { app: EXAM.key, dev: S.dev, stars, text, name, city, job: '', tier: payActive() ? tierNow() : 0, show };
+  const viaForm = () => formLog({ kind: 'review', plan: EXAM.key + '_' + stars, note: (text + ' | ' + name + ' | ' + city + (show ? ' | may show' : '')).slice(0, 400) });
+  if (apiOn()) apiCall('/review', body).then(r => { if (!r || !r.ok) viaForm(); }).catch(viaForm); else viaForm();
+  closeModal();
+  if (stars >= 4) modal('<div class="c"><div style="font-size:2.6rem">🙏</div><h3>Thank you!</h3></div><p>' + (show ? 'Your review will show in the app once the team has seen it.' : 'Your review reached the team.') +
+    ' One more favour: is a friend preparing too? Send them the app.</p><button class="btn big gold" data-act="rev6Share">📲 Send to a friend</button><button class="btn ghost" data-act="close">Close</button>');
+  else toast('Thank you — we read every message.');
+  if (cur()[0] === 'reviews6') { const y = window.scrollY; const m = $id('modal'); if (m) m.remove(); render(); if (m) document.body.appendChild(m); window.scrollTo(0, y); }
+};
+ACT.rev6Share = () => { closeModal(); ACT.share(); };
+
+/* after Home is drawn: the live numbers, then (once the install sheet has had its turn) the review ask */
+const _render6 = render;
+render = function () {
+  _render6.apply(this, arguments);
+  if (S.onboard && cur()[0] === 'home') {
+    live6Load();
+    if (reviewDue6()) setTimeout(() => { if (cur()[0] === 'home' && !$id('modal') && reviewDue6()) review6Sheet(true); }, 2600);
+  }
+};
+setTimeout(() => { hello6(); live6Load(true); }, 3000);
+setInterval(() => { hello6(); if (cur()[0] === 'home' && !document.hidden) live6Load(); }, 5 * 60e3);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(() => { hello6(); live6Load(); }, 1200); });
 
 /* Start the app (after engine.js and v3.js are loaded), then load the real past papers in the background. */
 boot();
