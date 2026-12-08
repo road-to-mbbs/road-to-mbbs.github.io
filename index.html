@@ -296,6 +296,9 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 .val6 td:last-child{text-align:right;white-space:nowrap}.val6 tr.me td{color:var(--gold2)}.val6 tr.me small{display:block;font-size:.7rem;opacity:.7;font-weight:400}
 .val6 small.mute{display:block;line-height:1.45}
 @media (max-width:360px){.pcard.p6 .pp{font-size:1.05rem}}
+/* 5.3: your next step + getting started */
+.nx6 h3{margin:6px 0 4px;font-size:1.2rem}.nx6 .pill{white-space:nowrap}.nx6 .btn{margin-top:10px}
+.gs6 .trow.ok6 b{color:var(--mute,#8a9a92);font-weight:600;text-decoration:line-through;text-decoration-color:rgba(138,154,146,.5)}.gs6 .btn.sm{margin-top:8px}
 </style>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
    progress and pass in the link: #move=<base64url of the saved JSON>. It runs before the app, synchronously, so the app
@@ -4260,8 +4263,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":589,"p_work":531,"p_rot":60,"p_fluid":48,"p_wave":802,"p_thermo":8,"p_estat":301,"p_curr":850,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":244,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":854,"l_prob":1940,"c_thermo":1610,"c_elec":21,"e_punct":1063,"e_vocab":105,"e_tense":1257,"e_prep":78,"e_agree":1323,"e_correct":771,"l_deduct":1518,"l_crit":42,"b_inher":1536,"b_evo":32,"b_mol":1431,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":261,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18356; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":584,"p_work":531,"p_rot":60,"p_fluid":48,"p_wave":828,"p_thermo":8,"p_estat":288,"p_curr":826,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":243,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":850,"l_prob":1894,"c_thermo":1651,"c_elec":21,"e_punct":1111,"e_vocab":105,"e_tense":1266,"e_prep":78,"e_agree":1324,"e_correct":777,"l_deduct":1502,"l_crit":42,"b_inher":1541,"b_evo":32,"b_mol":1396,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":258,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18344; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -6098,6 +6101,83 @@ render = function () {
 setTimeout(() => { hello6(); live6Load(true); }, 3000);
 setInterval(() => { hello6(); if (cur()[0] === 'home' && !document.hidden) live6Load(); }, 5 * 60e3);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(() => { hello6(); live6Load(); }, 1200); });
+
+/* ---------- 5.3 (Dec 2026): an easy start ----------
+   - "Your next step": one card at the top of Home that always names the ONE thing to do now
+   - "Getting started": five first steps for a new student, ticked as they happen
+   - a streak that forgives one missed day: every 7 days in a row earns a freeze (up to 2), used by itself */
+const FRZ6_MAX = 2;
+function frz6() { if (!S.frz || typeof S.frz !== 'object') S.frz = { n: 0, days: [], got: '' }; S.frz.days = S.frz.days || []; return S.frz; }
+const qOn6 = d => ((S.days[d] || {}).q || 0) > 0;
+streak = function () {
+  const f = frz6(); let n = 0;
+  for (let k = 0; k < 400; k++) { const d = pkDay(Date.now() - k * 864e5); if (qOn6(d)) n++; else if (f.days.includes(d)) continue; else if (k > 0) break; }
+  return n;
+};
+// a day missed yesterday is covered when a freeze is left and the day before still counted
+function frzCheck6() {
+  if (!S.onboard) return;
+  const f = frz6(), y = pkDay(Date.now() - 864e5), y2 = pkDay(Date.now() - 2 * 864e5);
+  if (qOn6(y) || f.days.includes(y) || f.n < 1 || !(qOn6(y2) || f.days.includes(y2))) return;
+  f.days.push(y); f.days = f.days.slice(-30); f.n--; save();
+  setTimeout(() => toast('🧊 A streak freeze kept your streak alive. Answer a question today to keep it going.'), 900);
+}
+{ const _add6 = addDay; addDay = function (q, c) {
+  const first = !qOn6(today()); _add6(q, c);
+  const f = frz6(), s = streak();
+  if (first && s >= 7 && s % 7 === 0 && f.got !== today() && f.n < FRZ6_MAX) { f.n++; f.got = today(); save(); setTimeout(() => toast('🧊 ' + s + ' days in a row: you earned a streak freeze. It saves your streak if you miss one day.'), 1200); }
+}; }
+
+function next6() {
+  const done = (S.days[today()] || {}).q || 0, goal = EXAM.dailyGoal || 40;
+  if (S.hall) return { k: 'CONTINUE YOUR PAPER', t: S.hall.title, s: S.hall.picks.filter(x => x != null).length + ' of ' + S.hall.items.length + ' answered. Your answers are saved.', act: 'resume', b: 'Resume' };
+  if (!S.diag) return { k: 'STEP 1 · ABOUT ' + Math.round(EXAM.diagN * EXAM.secPerQ / 60) + ' MINUTES', t: 'Take the ' + EXAM.diagName, s: EXAM.diagN + ' questions in the real mix. You get your estimated score out of ' + EXAM.total + ' and the topics to fix first.', act: 'diag', b: 'Start the check — free' };
+  const canPractise = isPro() || freeLeftToday() > 0;
+  if (done < goal && canPractise) {
+    const plan = planToday().filter(x => x.act === 'planSubj'), p = plan.find(x => /weakest/.test(x.t)) || plan[0];
+    return { k: 'TODAY · ' + done + ' OF ' + goal + ' DONE', t: done ? 'Keep going: ' + (goal - done) + ' questions left today' : 'Today’s ' + goal + ' questions', s: 'Start with ' + p.k + ' ' + SUBJ[p.s].n + (/weakest/.test(p.t) ? ', your weakest subject' : '') + '. Every answer comes with an explanation.', act: 'planSubj', arg: p.arg, b: done ? 'Continue' : 'Start' };
+  }
+  const due = dueCards().length;
+  if (due) return { k: 'QUICK REVISION', t: due + ' flashcard' + (due === 1 ? '' : 's') + ' due', s: 'Two minutes. Reviewing on time keeps what you learnt from fading.', act: 'cards', b: 'Review now' };
+  if (!S.testDate) return { k: 'ONE TAP', t: 'Set your ' + EXAM.short + ' date', s: 'You get a countdown, and your plan steps up as the paper gets close.', go: 'settings', b: 'Set the date' };
+  if (S.daily[today()] == null) return { k: 'DAILY CHALLENGE', t: '10 real MDCAT questions', s: 'The same 10 for every student today. See how you compare.', act: 'dailyGo', b: 'Take the challenge' };
+  if (done < goal) return { k: 'FREE QUESTIONS DONE FOR TODAY', t: 'Come back tomorrow for ' + EXAM.freeDaily + ' more', s: 'Or open everything with a pass: from Rs ' + fmt(EXAM.plans[0].p) + ' a month, about Rs ' + Math.round(EXAM.plans[0].p / EXAM.plans[0].d) + ' a day.', go: 'passes', b: 'See the passes' };
+  return { k: 'DONE FOR TODAY ✓', t: 'Goal met · ' + streak() + '-day streak', s: 'Want more? One chapter test on a weak topic.', act: 'chapterWeak', b: 'One more test' };
+}
+function nextCard6() {
+  const n = next6(), f = frz6(), s = streak();
+  const tap = n.go ? 'data-go="' + n.go + '"' : 'data-act="' + n.act + '"' + (n.arg ? ' data-arg="' + esc(n.arg) + '"' : '');
+  return '<div class="card startc nx6"><div class="row sp"><small class="k">' + esc(n.k) + '</small>' + (s > 0 ? '<span class="pill">🔥 ' + s + (f.n ? ' · 🧊 ' + f.n : '') + '</span>' : '') + '</div><h3>' + esc(n.t) + '</h3><p class="mute">' + esc(n.s) + '</p><button class="btn gold big" ' + tap + '>' + esc(n.b) + ' →</button></div>';
+}
+const totalQ6 = () => Object.values(S.days || {}).reduce((a, d) => a + (d.q || 0), 0);
+function steps6() {
+  return [
+    [!!S.diag, 'Take the ' + EXAM.diagName, 'diag', ''],
+    [totalQ6() >= 40, 'Answer 40 practice questions', 'go', 'practice'],
+    [Object.keys(S.cards || {}).length > 0, 'Try the flashcards', 'cards', ''],
+    [!!S.testDate, 'Set your ' + EXAM.short + ' date', 'go', 'settings'],
+    [installedMB() || !!elsewhereMB, 'Install the app on your phone', 'install', ''],
+  ];
+}
+function startCard6() {
+  if (S.gs6x || Date.now() - (S.created || 0) > 21 * 864e5) return '';
+  const st = steps6(), n = st.filter(x => x[0]).length;
+  if (n === st.length) return '';
+  return '<div class="card gs6"><div class="row sp"><h3>Getting started</h3><span class="pill">' + n + ' of ' + st.length + '</span></div>' + bar(pct(n, st.length), 'gold') +
+    st.map(([ok, t, a, g]) => '<div class="trow' + (ok ? ' ok6' : ' tap') + '" ' + (ok ? '' : a === 'go' ? 'data-go="' + g + '"' : 'data-act="' + a + '"') + '><div><b>' + (ok ? '✓ ' : '○ ') + esc(t) + '</b></div>' + (ok ? '' : '<span class="chev">›</span>') + '</div>').join('') +
+    '<button class="btn ghost sm" data-act="gs6x">Hide this</button></div>';
+}
+ACT.gs6x = () => { S.gs6x = 1; save(); render(); };
+{ const _home6 = V.home; V.home = p => {
+  const r = _home6(p); if (!r || !r.html) return r;
+  let h = r.html.replace(/<div class="card startc">[\s\S]*?<\/button><\/div>/, '');
+  if (S.hall) h = h.replace(/<div class="card resume tap"[\s\S]*?<\/small><\/div>/, '');
+  const g = h.indexOf('<div class="greet">'), e = g >= 0 ? h.indexOf('</span></div>', g) : -1, at = e >= 0 ? e + 13 : 0;
+  r.html = h.slice(0, at) + nextCard6() + startCard6() + h.slice(at);
+  return r;
+}; }
+window.addEventListener('load', () => setTimeout(() => { frzCheck6(); if (S.onboard && cur()[0] === 'home' && !$id('modal')) render(); }, 300));
+document.addEventListener('visibilitychange', () => { if (!document.hidden) frzCheck6(); });
 
 /* Start the app (after engine.js and v3.js are loaded), then load the real past papers in the background. */
 boot();
