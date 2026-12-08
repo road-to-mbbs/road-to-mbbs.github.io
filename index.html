@@ -286,6 +286,16 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 .rvs6.on{color:var(--gold)}.rvs6:active{transform:scale(.88)}
 .rvg6{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .rvok6{display:flex;gap:8px;align-items:flex-start;font-weight:500;font-size:.86rem;color:var(--fg2);margin:12px 0}.rvok6 input{margin-top:3px;flex:none;accent-color:var(--gold)}
+/* Dec 2026: three short passes side by side */
+.pcards.p6{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}
+.pcard.p6{padding:16px 8px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.pcard.p6 em{right:50%;transform:translateX(50%);white-space:nowrap;font-size:.6rem;padding:2px 8px}
+.pcard.p6 .k{font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;opacity:.8}
+.pcard.p6 .pp{font-size:1.2rem;line-height:1.2;color:var(--gold2)}.pcard.p6 .pd{font-size:.7rem;opacity:.7}.pcard.p6 .save4{font-size:.66rem;margin-top:4px}
+.val6 table{width:100%;border-collapse:collapse;font-size:.84rem;margin:4px 0 8px}.val6 td{padding:8px 2px;border-top:1px solid var(--line)}
+.val6 td:last-child{text-align:right;white-space:nowrap}.val6 tr.me td{color:var(--gold2)}.val6 tr.me small{display:block;font-size:.7rem;opacity:.7;font-weight:400}
+.val6 small.mute{display:block;line-height:1.45}
+@media (max-width:360px){.pcard.p6 .pp{font-size:1.05rem}}
 </style>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
    progress and pass in the link: #move=<base64url of the saved JSON>. It runs before the app, synchronously, so the app
@@ -480,8 +490,14 @@ const EXAM = {
   defaultName: 'Doctor-to-be', papers: 20, paperSalt: 'v1', patternName: 'PMDC MDCAT pattern',
   format: [['bio', 81], ['chem', 45], ['phy', 36], ['eng', 9], ['lr', 9]],
   // passes: each opens a tier (like Claude's Pro / Max): the plan table shows ✓ and ✗ for every feature
-  plans: [{ id: 'w1', n: 'Starter · 7 days', p: 99, d: 7, tier: 1, tag: 'Try it' }, { id: 'm1', n: 'Pro · 30 days', p: 399, d: 30, tier: 2 },
-    { id: 'q3', n: 'Max · 90 days', p: 799, d: 90, tier: 3, tag: 'Most popular' }, { id: 'life', n: 'Ultra · Lifetime', p: 1499, d: 0, tier: 4, tag: 'Best value' }],
+  // Dec 2026 (the owner): every pass opens everything; the only choice is how long. Rs 999 / 1,999 / 3,499.
+  plans: [{ id: 'a1', n: '1 month', p: 999, d: 30, tier: 4 }, { id: 'a3', n: '3 months', p: 1999, d: 90, tier: 4, tag: 'Recommended' },
+    { id: 'a6', n: '6 months', p: 3499, d: 183, tier: 4, tag: 'Best value' }],
+  // passes sold before: they keep the tier they were sold with (names for the status line, restore and approval)
+  oldPlans: [{ id: 'w1', n: 'Starter · 7 days', p: 99, d: 7, tier: 1 }, { id: 'm1', n: 'Pro · 30 days', p: 399, d: 30, tier: 2 },
+    { id: 'q3', n: 'Max · 90 days', p: 799, d: 90, tier: 3 }, { id: 'life', n: 'Ultra · Lifetime', p: 1499, d: 0, tier: 4 }],
+  // what the same preparation costs elsewhere: online MDCAT courses' own published prices (checked Dec 2026), never named
+  fees: [['Online MDCAT courses', 'Rs 6,000–30,000'], ['Full online MDCAT bundles', 'Rs 50,000–70,000']],
   tiers: ['Free', 'Starter', 'Pro', 'Max', 'Ultra'],
   tierLine: ['', 'A focused week of unlimited practice', 'Real exam practice, real past papers', 'Everything to master the paper', 'Every feature, for good'],
   // [key, name, what it gives, lowest tier]
@@ -501,8 +517,7 @@ const EXAM = {
     ['freq', 'Repeat-o-Meter', 'What real MDCATs asked most, topic by topic, 2008–2026', 3],
     ['custom', 'Custom Test Builder', 'Your subjects, your topics, your timer', 3],
     ['expected', '2027 Most-Expected Papers', '5 full forecast papers built from what real papers asked most', 4],
-    ['final', 'Final-30-Days Battle Plan', 'A day-by-day plan for the last month', 4],
-    ['life', 'Lifetime access', 'MDCAT 2027 and any retake — pay once', 4]],
+    ['final', 'Final-30-Days Battle Plan', 'A day-by-day plan for the last month', 4]],
   freeNote: 'Free forever: 30 practice MCQs a day, the daily challenge, 20 new flashcards a day, one mini mock, a 15-MCQ taste of a real paper, all notes, formula sheets, the guide and the MDCAT check.',
   // topics that MDCAT prep sites' analyses of past papers flag as tested most often - where to start, not a prediction
   highYield: ['b_cell', 'b_enz', 'b_energy', 'b_circ', 'b_coord', 'b_homeo', 'b_inher', 'c_eq', 'c_thermo', 'c_elec', 'c_org', 'c_hc', 'c_ald',
@@ -3743,7 +3758,7 @@ const GUIDE = [
     'Ask about the plan, not the score: “What are you revising today?” helps more than “How much did you get?”.',
     'Do not compare with cousins or neighbours; every student’s weak topics are different.',
     'Watch for burnout: no sleep, no appetite, crying or giving up — a day off can save a month.',
-    'Road to MBBS starts at Rs 99 a week and works on any phone, even offline.']],
+    'Road to MBBS starts at Rs 999 a month (about Rs 33 a day); every pass opens everything, and it works on any phone, even offline.']],
   ['For repeaters', '🔁', 'A second attempt is a strong attempt — if it is different.', [
     'Start from facts: take a full Exam Hall paper now and read its Score X-Ray.',
     'Most repeaters lose marks in a few topics again and again; fix those first.',
@@ -4245,8 +4260,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":598,"p_work":526,"p_rot":60,"p_fluid":48,"p_wave":859,"p_thermo":8,"p_estat":302,"p_curr":842,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":241,"c_gas":248,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":842,"l_prob":1874,"c_thermo":1642,"c_elec":21,"e_punct":1024,"e_vocab":105,"e_tense":1268,"e_prep":78,"e_agree":1318,"e_correct":757,"l_deduct":1475,"l_crit":42,"b_inher":1546,"b_evo":32,"b_mol":1398,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":258,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18249; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":589,"p_work":531,"p_rot":60,"p_fluid":48,"p_wave":802,"p_thermo":8,"p_estat":301,"p_curr":850,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":244,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":854,"l_prob":1940,"c_thermo":1610,"c_elec":21,"e_punct":1063,"e_vocab":105,"e_tense":1257,"e_prep":78,"e_agree":1323,"e_correct":771,"l_deduct":1518,"l_crit":42,"b_inher":1536,"b_evo":32,"b_mol":1431,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":261,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18356; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -4338,7 +4353,8 @@ const trialWord = () => TRIAL_H() >= 24 ? 'day' : TRIAL_H() === 1 ? 'hour' : TRI
 const leftText = ms => ms <= 3600e3 ? Math.max(1, Math.ceil(ms / 60000)) + ' min' : Math.max(1, Math.ceil(ms / 3600e3)) + ' h';
 function payActive() { const p = S.pay; if (!p || !p.tid) return false; if ((CFG.blockTids || []).includes(p.tid) || p.off) return false; return p.until === 0 || p.until > Date.now(); }
 // v3: every pass opens a tier (Starter 1, Pro 2, Max 3, Ultra 4); the free first day and passes bought before v3 open everything
-const PLAN_TIER = Object.fromEntries(EXAM.plans.map(p => [p.id, p.tier || 4]));
+const PLAN_TIER = Object.fromEntries(EXAM.plans.concat(EXAM.oldPlans || []).map(p => [p.id, p.tier || 4]));
+const planOf = id => EXAM.plans.find(p => p.id === id) || (EXAM.oldPlans || []).find(p => p.id === id);   // Dec 2026: old passes keep their names
 const V3_START = Date.parse('2026-11-28T23:59:59+05:00');   // passes bought before Road to MBBS 3 were sold as full access
 function tierNow() { if (payActive()) return S.pay.at && S.pay.at < V3_START ? 4 : (PLAN_TIER[S.pay.plan] || 1); return trialLeft() > 0 ? 4 : 0; }
 const tierName = t => (EXAM.tiers || [])[t] || 'Pro';
@@ -4352,7 +4368,7 @@ const hoursLeft = ms => Math.max(1, Math.ceil(ms / 3600e3));
 const needPro = what => need({ mock: 'hall', ask: 'hall' }[what] || what);
 const proSheet = what => planSheet({ mock: 'hall' }[what] || what);
 function oldProSheet(what) {
-  modal('<h3>★ ' + esc(PRO_WHAT[what] || 'This is part of Pro') + '</h3><p>Pro opens chapter and subject tests, ' + EXAM.papers + ' sample papers, high-yield sets, full mocks, unlimited practice and flashcards, and Ask a teacher — from <b>Rs ' + EXAM.plans[0].p + ' a week</b>.</p><button class="btn gold big" data-act="toPasses">See the passes</button><button class="btn ghost big" data-act="close">Not now</button>');
+  modal('<h3>★ ' + esc(PRO_WHAT[what] || 'This is part of Pro') + '</h3><p>Pro opens chapter and subject tests, ' + EXAM.papers + ' sample papers, high-yield sets, full mocks, unlimited practice and flashcards, and Ask a teacher — from <b>Rs ' + fmt(EXAM.plans[0].p) + ' a month</b>.</p><button class="btn gold big" data-act="toPasses">See the passes</button><button class="btn ghost big" data-act="close">Not now</button>');
 }
 const PRO_WHAT = {};
 
@@ -4536,7 +4552,7 @@ function planToday() {
 }
 V.home = () => {
   const d = daysTo(), rd = readiness(), done = (S.days[today()] || {}).q || 0, goal = EXAM.dailyGoal;
-  const trial = trialLeft() && !payActive() ? '<div class="card trialc">★ <b>Your free ' + trialWord() + '</b> · ' + leftText(trialLeft()) + ' left — every test, sample paper and flashcard is open. <button class="btn sm gold" data-act="keepPro">Keep Pro — Rs ' + EXAM.plans[0].p + ' a week</button></div>' : '';
+  const trial = trialLeft() && !payActive() ? '<div class="card trialc">★ <b>Your free ' + trialWord() + '</b> · ' + leftText(trialLeft()) + ' left — every test, sample paper and flashcard is open. <button class="btn sm gold" data-act="keepPro">Keep it all — Rs ' + Math.round(EXAM.plans[0].p / 30) + ' a day</button></div>' : '';
   const start = !S.diag ? '<div class="card startc"><small class="k">START HERE</small><h3>' + esc(EXAM.diagName) + '</h3><p class="mute">' + EXAM.diagN + ' questions in the real mix, about ' + Math.round(EXAM.diagN * EXAM.secPerQ / 60) + ' minutes. You get your estimated score out of ' + EXAM.total + ' and your weakest topics.</p><button class="btn gold big" data-act="diag">Take it free →</button></div>' : '';
   const hero = '<div class="hero"><div><small>' + (d != null ? (d >= 0 ? 'DAYS TO ' + esc(EXAM.short) : 'UPDATE YOUR TEST DATE') : 'YOUR ESTIMATED SCORE') + '</small><div class="big">' + (d != null ? Math.max(0, d) : estScore() + '<span>/' + EXAM.total + '</span>') + '</div>' +
     (d == null ? '<button class="btn sm ghost" data-go="settings">Set test date</button>' : '<small>Estimated score: <b>' + estScore() + '/' + EXAM.total + '</b></small>') + '</div><div class="ring" style="--p:' + rd + '"><b>' + rd + '</b><small>READY</small></div></div>';
@@ -4546,11 +4562,11 @@ V.home = () => {
     plan.map(x => '<div class="trow tap" ' + (x.go ? 'data-go="' + x.go + '"' : 'data-act="' + x.act + '" data-arg="' + esc(x.arg) + '"') + '><div><b>' + esc(x.t) + '</b>' + (x.cards ? '<small>' + dueCards().length + ' due · ' + newCardsLeft() + ' new left today</small>' : '') + '</div><span class="chev">›</span></div>').join('') +
     (!isPro() ? '<small class="mute">Free: ' + freeLeftToday() + ' of ' + EXAM.freeDaily + ' practice questions left today.</small>' : '') + '</div>';
   const subs = '<div class="tiles">' + EXAM.subjects.map(s => { const st = subjStat(s.id); return '<div class="tile" data-go="subject" data-arg="' + s.id + '"><span class="dot" style="background:' + s.c + '"></span><b>' + esc(s.n) + '</b><small>' + (st.n ? pct(st.c, st.n) + '% · ' + st.n + ' done' : fmt(subjCount(s.id)) + '+ questions') + '</small></div>'; }).join('') + '</div>';
-  const pro = !isPro() ? '<div class="card upsell tap" data-go="passes"><b>★ Go Pro — from Rs ' + EXAM.plans[0].p + ' a week</b><small>Chapter & subject tests, ' + EXAM.papers + ' sample papers, high-yield sets, full mocks, unlimited practice.</small></div>' : '';
+  const pro = !isPro() ? '<div class="card upsell tap" data-go="passes"><b>★ Unlock everything — from Rs ' + fmt(EXAM.plans[0].p) + ' a month</b><small>Chapter & subject tests, ' + EXAM.papers + ' sample papers, high-yield sets, full mocks, unlimited practice.</small></div>' : '';
   const mist = S.mist.length ? row('Your mistakes', S.mist.length + ' questions to get right', 'data-act="mistakes"') : '';
   return { title: EXAM.name, tab: 'home', html: trial + hero + start + daily + planCard + subs + pro + mist + installCard() + '<p class="fine c">' + esc(EXAM.disclaimer) + '</p>' };
 };
-ACT.keepPro = () => { S.payPlan = EXAM.plans[0].id; save(); go('passes'); };
+ACT.keepPro = () => { S.payPlan = defPlanMB().id; save(); go('passes'); };
 ACT.planSubj = a => { const [s, k] = String(a).split(':'); const n = gate(+k || 10); if (n) startQuiz({ title: SUBJ[s].n, items: pickSubject(s, n), mode: 'practice' }); };
 ACT.chapterWeak = () => { const t = weakTopics(1)[0] || shuffle(Object.keys(TOPIC).filter(hasQ))[0]; ACT.chapter(t); };
 
@@ -4581,7 +4597,7 @@ function gate(n) {             // free users: EXAM.freeDaily practice questions 
 }
 function limitSheet() {
   track('limit');
-  modal('<h3>That’s today’s ' + EXAM.freeDaily + ' free questions</h3><p>Come back tomorrow for more — or get <b>unlimited practice, chapter tests and ' + EXAM.papers + ' sample papers</b> from <b>Rs ' + EXAM.plans[0].p + ' a week</b>.</p><button class="btn gold big" data-act="toPasses">See the passes</button><button class="btn ghost big" data-act="close">Tomorrow</button>');
+  modal('<h3>That’s today’s ' + EXAM.freeDaily + ' free questions</h3><p>Come back tomorrow for more — or get <b>unlimited practice, chapter tests and ' + EXAM.papers + ' sample papers</b> from <b>Rs ' + fmt(EXAM.plans[0].p) + ' a month</b>.</p><button class="btn gold big" data-act="toPasses">See the passes</button><button class="btn ghost big" data-act="close">Tomorrow</button>');
 }
 ACT.toPasses = () => { closeModal(); go('passes'); };
 ACT.topic = t => { const n = gate(10); if (n) startQuiz({ title: TOPIC[t].n, items: pickTopic(t, n), mode: 'practice' }); };
@@ -4704,7 +4720,7 @@ V.result = () => {
   const miss = {}; Q.items.forEach((q, i) => { if (Q.picks[i] !== q.a) miss[q.t] = (miss[q.t] || 0) + 1; });
   const ts = Object.keys(miss).sort((a, b) => miss[b] - miss[a]).concat(weakTopics(3)).filter((t, i, a) => a.indexOf(t) === i).slice(0, 3);
   const weak = ts.map(t => '<li>' + esc(TOPIC[t].n) + ' <small>(' + esc(SUBJ[TOPIC[t].s].n) + ')</small></li>').join('');
-  const up = !isPro() ? '<div class="card upsell"><h3>Close the gap faster</h3><p>Chapter tests on your weak topics, ' + EXAM.papers + ' sample papers and unlimited practice — from <b>Rs ' + EXAM.plans[0].p + ' a week</b>.</p><button class="btn gold big" data-act="toPasses">See the passes</button></div>' : '';
+  const up = !isPro() ? '<div class="card upsell"><h3>Close the gap faster</h3><p>Chapter tests on your weak topics, ' + EXAM.papers + ' sample papers and unlimited practice — from <b>Rs ' + fmt(EXAM.plans[0].p) + ' a month</b>.</p><button class="btn gold big" data-act="toPasses">See the passes</button></div>' : '';
   const share = Q.mode === 'daily' ? '<button class="btn gold big" data-act="dailyShare">Share my score</button>' : '';
   return { title: diag ? EXAM.diagName : 'Result', noNav: true, html: '<div class="card center res">' + big + '</div>' + rank + share + '<div class="card">' + rows + '</div>' + (weak ? '<div class="card"><h3>Work on these first</h3><ul>' + weak + '</ul><button class="btn" data-act="drill" data-arg="' + ts.join(',') + '">Practise them now</button></div>' : '') + up +
     '<div class="row g"><button class="btn wide" data-act="review">Review answers</button><button class="btn wide ghost" data-act="home">Home</button></div>' };
@@ -4800,7 +4816,7 @@ V.me = () => {
     '<div class="card"><h3>Last 14 days</h3><div class="spark">' + days.map(v => '<i style="height:' + Math.round(100 * v / mx) + '%" title="' + v + '"></i>').join('') + '</div></div>' +
     '<div class="card"><h3>By subject</h3>' + EXAM.subjects.map(s => { const st = subjStat(s.id); return '<div class="trow tap" data-go="subject" data-arg="' + s.id + '"><div><b><span class="dot" style="background:' + s.c + '"></span>' + esc(s.n) + '</b><small>' + (st.n ? pct(st.c, st.n) + '% of ' + st.n : '—') + '</small></div>' + bar(pct(st.c, st.n)) + '</div>'; }).join('') + '</div>' +
     (weakTopics(5).length ? '<div class="card"><h3>Weakest topics</h3>' + weakTopics(5).map(t => '<div class="trow tap" data-go="topicp" data-arg="' + t + '"><div><b>' + esc(TOPIC[t].n) + '</b><small>' + pct(S.stats[t].c, S.stats[t].n) + '% right</small></div><span class="chev">›</span></div>').join('') + '</div>' : '') +
-    row(payActive() ? 'Your pass' : '★ Passes', payActive() ? 'Active' : 'From Rs ' + EXAM.plans[0].p + ' a week', 'data-go="passes"') +
+    row(payActive() ? 'Your pass' : '★ Passes', payActive() ? 'Active' : 'From Rs ' + fmt(EXAM.plans[0].p) + ' a month', 'data-go="passes"') +
     row('Saved questions', S.bm.length + ' bookmarked', 'data-act="saved"') + row('Your mistakes', S.mist.length + ' to get right', 'data-act="mistakes"') +
     row('Settings', 'Name, test date, share, reset', 'data-go="settings"') };
 };
@@ -4858,8 +4874,8 @@ window.addEventListener('appinstalled', () => { track('installed'); toast('Insta
 V.passes = () => {
   track('paywall');
   const P = PAY(), plans = EXAM.plans, sel = plans.find(p => p.id === S.payPlan) || (S.payHist.length ? plans[2] : plans[0]);
-  const status = payActive() ? '<div class="callout okc">✓ <b>' + esc((plans.find(p => p.id === S.pay.plan) || {}).n || 'Pass') + '</b> — ' + (S.pay.until ? 'until ' + pkDay(S.pay.until) : 'yours for good') + '</div>'
-    : trialLeft() ? '<div class="callout tip">★ <b>Your free ' + trialWord() + ' ends in ' + leftText(trialLeft()) + '.</b> A pass keeps everything open — from Rs ' + plans[0].p + ' a week.</div>' : '';
+  const status = payActive() ? '<div class="callout okc">✓ <b>' + esc((planOf(S.pay.plan) || {}).n || 'Pass') + '</b> — ' + (S.pay.until ? 'until ' + pkDay(S.pay.until) : 'yours for good') + '</div>'
+    : trialLeft() ? '<div class="callout tip">★ <b>Your free ' + trialWord() + ' ends in ' + leftText(trialLeft()) + '.</b> A pass keeps everything open — from Rs ' + fmt(plans[0].p) + ' a month.</div>' : '';
   const qr = P.qr || EXAM.qr;
   return { title: 'Passes', tab: 'me', html: status +
     '<div class="card"><h3>What Pro opens</h3><ul class="incl">' + EXAM.proIncl.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul><small class="mute">' + esc(EXAM.freeNote) + '</small></div>' +
@@ -4874,7 +4890,7 @@ ACT.family = () => { const P = defPlanMB(); const t = 'Assalam o Alaikum! I am p
 // (S.payWait); the backend's status decides: 'active' = the owner tapped Approve, 'declined' / 'blocked' = refused.
 // the pass a student means when they have not tapped one: the one the passes page shows selected (Max), everywhere -
 // the IBAN amount, the claim and the family message used to fall back to the first pass (Rs 99)
-function defPlanMB() { return EXAM.plans.find(p => p.id === S.payPlan) || EXAM.plans.find(p => p.id === 'q3') || EXAM.plans[0]; }
+function defPlanMB() { return EXAM.plans.find(p => p.id === S.payPlan) || EXAM.plans.find(p => p.id === 'a3') || EXAM.plans[0]; }
 ACT.unlock = () => {
   const P = PAY(), plan = defPlanMB();
   const tid = ($id('pay_tid').value || '').replace(/\D/g, '');
@@ -4903,7 +4919,7 @@ function waitCheck(force) {
   S.waitChk = Date.now();
   apiCall('/pass/check?tid=' + encodeURIComponent(w.tid) + '&dev=' + encodeURIComponent(S.dev)).then(o => {
     if (!o || !S.payWait || S.payWait.tid !== w.tid) return;
-    const plan = EXAM.plans.find(p => p.id === w.plan) || EXAM.plans[0];
+    const plan = planOf(w.plan) || EXAM.plans[0];
     if (o.pass === 'active') {
       const base = payActive() && S.pay.until ? S.pay.until : Date.now();
       S.pay = { plan: plan.id, tid: w.tid, at: Date.now(), until: plan.d ? base + plan.d * 864e5 : 0 }; S.payWait = null; save(); render(); buzz(40);
@@ -4916,7 +4932,7 @@ function waitCheck(force) {
   }).catch(() => { });
 }
 ACT.waitCheck = () => { toast('Checking…'); waitCheck(true); };
-const waitCard = () => { const w = S.payWait; if (!w) return ''; const plan = EXAM.plans.find(p => p.id === w.plan) || {};
+const waitCard = () => { const w = S.payWait; if (!w) return ''; const plan = planOf(w.plan) || {};
   return '<div class="card waitc"><b>⏳ Waiting for approval</b><small>' + esc(plan.n || 'Your pass') + ' — Transaction ID ' + esc(String(w.tid).replace(/^(\d{3})\d+(\d{3})$/, '$1…$2')) + '. It opens by itself once your payment is confirmed — usually within a few hours.</small><button class="btn sm" data-act="waitCheck">Check now</button></div>'; };
 // a declined or blocked ID is switched off within the hour
 function passCheck() {
@@ -4934,7 +4950,7 @@ function trialEnd() {
   S.trial.told = 1; save(); track('trial_end');
   const q = Math.max(0, totalQ() - (S.trial.q || 0));
   render();
-  setTimeout(() => modal('<h3>★ Your free Ultra ' + trialWord() + ' is over</h3>' + (q ? '<p>You practised <b>' + q + ' questions</b> in it.</p>' : '') + '<p>Keep unlimited practice from <b>Rs ' + EXAM.plans[0].p + ' a week</b>, or the Exam Hall and real past papers with Pro — about Rs ' + Math.round(EXAM.plans[0].p / 7) + ' a day.</p><button class="btn gold big" data-act="keepPro2">Keep Pro</button><button class="btn ghost big" data-act="close">Not now</button>'), 400);
+  setTimeout(() => modal('<h3>★ Your free Ultra ' + trialWord() + ' is over</h3>' + (q ? '<p>You practised <b>' + q + ' questions</b> in it.</p>' : '') + '<p>Every pass keeps <b>everything</b> open — the Exam Hall, real past papers, Score X-Ray and unlimited practice — from <b>Rs ' + fmt(EXAM.plans[0].p) + ' a month</b>, about Rs ' + Math.round(EXAM.plans[0].p / 30) + ' a day.</p><button class="btn gold big" data-act="keepPro2">See the passes</button><button class="btn ghost big" data-act="close">Not now</button>'), 400);
 }
 ACT.keepPro2 = () => { closeModal(); ACT.keepPro(); };
 
@@ -4956,13 +4972,20 @@ const buzz = (ms = 8) => { try { if (navigator.vibrate) navigator.vibrate(ms); }
 const pick1 = a => a[rnd(a.length)];
 
 /* ---------- plans: what a feature needs ---------- */
-function planFor(k) { const t = featTier(k); return EXAM.plans.find(p => (p.tier || 4) >= t) || EXAM.plans[EXAM.plans.length - 1]; }
+function planFor(k) { const t = featTier(k), ok = EXAM.plans.filter(p => (p.tier || 4) >= t); return ok.find(p => p.id === 'a3') || ok[0] || EXAM.plans[EXAM.plans.length - 1]; }
 function planSheet(k) {
-  const f = FEAT[k] || ['', 'This feature', '', 1], t = f[3], p = planFor(k);
-  const adds = EXAM.features.filter(x => x[3] === t).map(x => '<li><b>' + esc(x[1]) + '</b><small>' + esc(x[2]) + '</small></li>').join('');
-  modal('<div class="sheethead"><span class="tier t' + t + '">' + tierName(t) + '</span><h3>' + esc(f[1]) + '</h3><p class="mute">' + esc(f[2]) + '</p></div>' +
-    '<p>Part of <b>' + tierName(t) + '</b> and above — from <b>Rs ' + p.p + '</b>' + (p.d ? ' for ' + p.d + ' days' : ', once, for good') + '. ' + esc(tierName(t)) + ' brings:</p><ul class="ticks">' + adds + '</ul>' +
-    '<button class="btn gold big" data-act="choosePlan" data-arg="' + p.id + '">Get ' + tierName(t) + ' →</button><button class="btn ghost big" data-act="close">Not now</button>');
+  const f = FEAT[k] || ['', 'This feature', '', 1], t = f[3], p = planFor(k), m = EXAM.plans[0];
+  if (payActive() && tierNow() < t) {        // an older, smaller pass: say what it lacks
+    modal('<div class="sheethead"><span class="tier t' + t + '">' + tierName(t) + '</span><h3>' + esc(f[1]) + '</h3><p class="mute">' + esc(f[2]) + '</p></div>' +
+      '<p>Your pass doesn’t include this. Every pass today opens <b>everything</b> — from <b>Rs ' + fmt(m.p) + ' a month</b>, and the days add to the ones you have.</p>' +
+      '<button class="btn gold big" data-act="choosePlan" data-arg="' + p.id + '">See the passes →</button><button class="btn ghost big" data-act="close">Not now</button>');
+    return;
+  }
+  const top = ['hall', 'past', 'xray', 'paper', 'practice'].filter(x => x !== k).slice(0, 4).map(x => FEAT[x]).filter(Boolean);
+  modal('<div class="sheethead"><span class="tier t4">Every pass</span><h3>' + esc(f[1]) + '</h3><p class="mute">' + esc(f[2]) + '</p></div>' +
+    '<p>Opens with any pass — from <b>Rs ' + fmt(m.p) + ' a month</b>, about Rs ' + Math.round(m.p / m.d) + ' a day. The same pass also opens:</p><ul class="ticks">' +
+    top.map(x => '<li><b>' + esc(x[1]) + '</b><small>' + esc(x[2]) + '</small></li>').join('') + '</ul>' +
+    '<button class="btn gold big" data-act="choosePlan" data-arg="' + p.id + '">See the passes →</button><button class="btn ghost big" data-act="close">Not now</button>');
 }
 ACT.choosePlan = id => { S.payPlan = id; save(); closeModal(); go('passes'); };
 const nextTier = () => Math.min(4, tierNow() + 1);
@@ -5277,27 +5300,36 @@ V.home = () => {
     plan.map(x => '<div class="trow tap" ' + (x.go ? 'data-go="' + x.go + '"' : 'data-act="' + x.act + '" data-arg="' + esc(x.arg) + '"') + '><div><b>' + esc(x.t) + '</b>' + (x.cards ? '<small>' + dueCards().length + ' due · ' + newCardsLeft() + ' new left today</small>' : '') + '</div><span class="chev">›</span></div>').join('') +
     (!isPro() ? '<small class="mute">Free: ' + freeLeftToday() + ' of ' + EXAM.freeDaily + ' practice questions left today.</small>' : '') + '</div>';
   const subs = '<div class="tiles">' + EXAM.subjects.map(s => { const st = subjStat(s.id); return '<div class="tile" data-go="subject" data-arg="' + s.id + '"><span class="dot" style="background:' + s.c + '"></span><b>' + esc(s.n) + '</b><small>' + (st.n ? pct(st.c, st.n) + '% · ' + st.n + ' done' : fmt(subjCount(s.id)) + '+ questions') + '</small></div>'; }).join('') + '</div>';
-  const nt = nextTier(), up = t < 4 && (payActive() || !trialLeft()) ? '<div class="card upsell tap" data-act="choosePlan" data-arg="' + (EXAM.plans.find(p => p.tier === Math.max(1, nt)) || EXAM.plans[0]).id + '"><small class="k">' + (t ? 'YOU ARE ON ' + tierName(t).toUpperCase() : 'UPGRADE') + '</small><b>' + tierName(Math.max(1, nt)) + ' adds:</b><ul class="ticks sm">' + EXAM.features.filter(f => f[3] === Math.max(1, nt)).slice(0, 3).map(f => '<li>' + esc(f[1]) + '</li>').join('') + '</ul></div>' : '';
+  const nt = nextTier(), up = !t && !trialLeft() ? '<div class="card upsell tap" data-act="choosePlan" data-arg="' + defPlanMB().id + '"><small class="k">EVERY PASS OPENS EVERYTHING</small><b>From Rs ' + fmt(EXAM.plans[0].p) + ' a month — about Rs ' + Math.round(EXAM.plans[0].p / EXAM.plans[0].d) + ' a day</b><ul class="ticks sm">' + ['hall', 'past', 'xray'].map(x => '<li>' + esc(FEAT[x][1]) + '</li>').join('') + '</ul></div>' : t && t < 4 && payActive() ? '<div class="card upsell tap" data-act="choosePlan" data-arg="' + (EXAM.plans.find(p => p.tier === Math.max(1, nt)) || EXAM.plans[0]).id + '"><small class="k">' + (t ? 'YOU ARE ON ' + tierName(t).toUpperCase() : 'UPGRADE') + '</small><b>' + tierName(Math.max(1, nt)) + ' adds:</b><ul class="ticks sm">' + EXAM.features.filter(f => f[3] === Math.max(1, nt)).slice(0, 3).map(f => '<li>' + esc(f[1]) + '</li>').join('') + '</ul></div>' : '';
   const mist = S.mist.length ? row('🗂 Mistake Vault', S.mist.length + ' saved · ' + mistDue().length + ' due for re-test', 'data-go="vault"') : '';
   return { title: EXAM.name, tab: 'home', html: hi + waitCard() + installCard() + trial + resume + hero + start + tiles + taste + planCard + subs + up + mist + '<p class="fine c">' + esc(EXAM.disclaimer) + '</p>' };
 };
 
-/* ---------- plans: ✓ and ✗, like Claude's plans ---------- */
+/* ---------- plans (Dec 2026): every pass opens everything; the only choice is how long ---------- */
+const save3 = p => { const m = EXAM.plans[0]; if (!p.d || p.id === m.id) return 0; return Math.max(0, m.p * Math.round(p.d / 30) - p.p); };
+const TRUST3 = ['A person checks every payment — nothing opens until it is confirmed', 'Your progress stays when a pass ends', 'Buy again before it ends and the days add up'];
 V.passes = () => {
   track('paywall');
-  const P = PAY(), plans = EXAM.plans, sel = plans.find(p => p.id === S.payPlan) || plans.find(p => p.id === 'q3') || plans[0], st = sel.tier || 4;
-  const status = payActive() ? '<div class="callout okc">✓ <b>' + esc((plans.find(p => p.id === S.pay.plan) || {}).n || 'Pass') + '</b> — ' + (S.pay.until ? 'until ' + pkDay(S.pay.until) : 'yours for good') + '. A bigger plan starts today and keeps your days.</div>'
-    : trialLeft() ? '<div class="callout tip">★ <b>Your free Ultra ' + trialWord() + ' ends in ' + leftText(trialLeft()) + '.</b> Pick a plan to keep going.</div>' : '';
-  const card = p => '<div class="pcard' + (p.id === sel.id ? ' sel' : '') + ' t' + p.tier + '" data-act="plan" data-arg="' + p.id + '">' + (p.tag ? '<em>' + esc(p.tag) + '</em>' : '') + '<div class="row sp"><b class="pn">' + tierName(p.tier) + '</b><span class="pp">Rs ' + fmt(p.p) + '</span></div><small>' + (p.d ? p.d + ' days · about Rs ' + Math.max(1, Math.round(p.p / p.d)) + ' a day' : 'Lifetime · pay once') + '</small><small class="tl2">' + esc((EXAM.tierLine || [])[p.tier] || '') + '</small></div>';
-  const list = '<ul class="fx">' + EXAM.features.map(f => '<li class="' + (st >= f[3] ? 'y' : 'n') + '"><i>' + (st >= f[3] ? '✓' : '✗') + '</i><span><b>' + esc(f[1]) + '</b><small>' + esc(f[2]) + '</small></span></li>').join('') + '</ul>';
-  const table = '<details class="card cmp"><summary><b>Compare all plans</b><small>Tap to open</small></summary><table><tr><th></th>' + ['Free'].concat(plans.map(p => tierName(p.tier))).map(x => '<th>' + x + '</th>').join('') + '</tr>' +
-    EXAM.features.map(f => '<tr><td>' + esc(f[1]) + '</td>' + [0].concat(plans.map(p => p.tier)).map(t => '<td class="' + (t >= f[3] ? 'y' : 'n') + '">' + (t >= f[3] ? '✓' : '✗') + '</td>').join('') + '</tr>').join('') + '<tr><td><b>Price</b></td><td>Rs 0</td>' + plans.map(p => '<td><b>' + fmt(p.p) + '</b></td>').join('') + '</tr></table></details>';
+  const P = PAY(), plans = EXAM.plans, sel = plans.find(p => p.id === S.payPlan) || defPlanMB();
+  const status = payActive() ? '<div class="callout okc">✓ <b>' + esc((planOf(S.pay.plan) || {}).n || 'Pass') + '</b> — ' + (S.pay.until ? 'until ' + pkDay(S.pay.until) : 'yours for good') + '. A new pass adds its days to yours.</div>'
+    : trialLeft() ? '<div class="callout tip">★ <b>Your free ' + trialWord() + ' ends in ' + leftText(trialLeft()) + '.</b> A pass keeps it all open.</div>' : '';
+  const card = p => { const sv = save3(p); return '<div class="pcard p6' + (p.id === sel.id ? ' sel' : '') + '" data-act="plan" data-arg="' + p.id + '">' + (p.tag ? '<em>' + esc(p.tag) + '</em>' : '') +
+    '<small class="k">' + esc(p.n) + '</small><b class="pp">Rs ' + fmt(p.p) + '</b><small class="pd">about Rs ' + Math.max(1, Math.round(p.p / p.d)) + ' a day</small>' + (sv ? '<small class="save4">You save Rs ' + fmt(sv) + '</small>' : '') + '</div>'; };
+  const top = ['practice', 'hall', 'past', 'xray', 'paper', 'expected'].map(k => FEAT[k]).filter(Boolean);
+  const list = '<ul class="fx">' + top.map(f => '<li class="y"><i>✓</i><span><b>' + esc(f[1]) + '</b><small>' + esc(f[2]) + '</small></span></li>').join('') + '</ul>';
+  const all = '<details class="card cmp"><summary><b>Everything a pass opens (' + EXAM.features.length + ')</b><small>Tap to open</small></summary><ul class="fx">' +
+    EXAM.features.map(f => '<li class="y"><i>✓</i><span><b>' + esc(f[1]) + '</b><small>' + esc(f[2]) + '</small></span></li>').join('') + '</ul></details>';
+  const m = plans[0], six = plans[plans.length - 1];
+  const value = '<div class="card val6"><h3>What MDCAT preparation costs</h3><table>' + (EXAM.fees || []).map(r => '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>').join('') +
+    '<tr class="me"><td><b>' + esc(EXAM.name) + ', everything</b></td><td><b>Rs ' + fmt(m.p) + ' a month</b><small>or Rs ' + Math.round(six.p / six.d) + ' a day over 6 months</small></td></tr></table>' +
+    '<small class="mute">Course prices are their own published prices (Dec 2026); live classes and teachers cost more to run. ' + esc(EXAM.name) + ' is practice — your own hard work does the rest, and nobody can promise a seat.</small></div>';
+  const trust = '<div class="card"><ul class="ticks sm">' + TRUST3.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>';
   const qr = P.qr || EXAM.qr;
-  return { title: 'Plans', tab: 'me', html: waitCard() + status + '<div class="phero"><small class="k">CHOOSE YOUR PLAN</small><h2>Practise like the one in six who gets a seat</h2><p class="mute">140,125 candidates sat MDCAT 2025 for about 22,000 seats (PMDC).</p></div>' +
-    '<div class="pcards">' + plans.map(card).join('') + '</div><div class="card"><h3>' + tierName(st) + ' includes</h3>' + list + '</div>' + table +
+  return { title: 'Plans', tab: 'me', html: waitCard() + status + '<div class="phero"><small class="k">CHOOSE YOUR PASS</small><h2>Every pass opens everything</h2><p class="mute">Every test, real paper and tool in the app — the only choice is how long. Longer costs less per day.</p></div>' +
+    '<div class="pcards p6">' + plans.map(card).join('') + '</div><div class="card"><h3>Every pass includes</h3>' + list + '</div>' + value + trust + all +
     '<div class="card center"><h3>Pay Rs ' + fmt(sel.p) + ' with Easypaisa</h3>' + (qr ? '<img src="' + qr + '" alt="Easypaisa QR code" class="payqr">' : '') +
     '<ol class="steps"><li>Take a screenshot of this QR code.</li><li>In Easypaisa: Scan QR → gallery icon → pick the screenshot → pay Rs ' + fmt(sel.p) + '.</li><li>Type the Transaction ID from the receipt below.</li></ol><small class="mute">JazzCash, SadaPay, NayaPay and bank apps can scan it too. Paying for someone else? <a href="#" data-act="family">Ask family to pay</a></small></div>' +
-    '<div class="card"><h3>Your Transaction ID</h3><input id="pay_tid" class="inp big mono" inputmode="numeric" autocomplete="off" placeholder="e.g. 41234567890" maxlength="20"><label class="oath"><input type="checkbox" id="pay_oath"> <span>I confirm I have actually paid Rs ' + fmt(sel.p) + '.</span></label><button class="btn gold big" data-act="unlock">Send for approval</button><small class="mute">' + tierName(st) + ' opens as soon as we confirm the payment in our Easypaisa account — usually within a few hours. Fake or reused IDs are refused.</small></div>' };
+    '<div class="card"><h3>Your Transaction ID</h3><input id="pay_tid" class="inp big mono" inputmode="numeric" autocomplete="off" placeholder="e.g. 41234567890" maxlength="20"><label class="oath"><input type="checkbox" id="pay_oath"> <span>I confirm I have actually paid Rs ' + fmt(sel.p) + '.</span></label><button class="btn gold big" data-act="unlock">Send for approval</button><small class="mute">Everything opens as soon as we confirm the payment in our Easypaisa account — usually within a few hours. Fake or reused IDs are refused.</small></div>' };
 };
 
 
@@ -5807,12 +5839,9 @@ V.passes = () => {
   let h = r.html;
   const q = h.indexOf('<div class="card"><h3>Your Transaction ID</h3>') >= 0 ? h.indexOf('<div class="card"><h3>Your Transaction ID</h3>') : h.indexOf('<div class="card"><h3>3. Enter your Transaction ID</h3>');
   if (q > 0) h = h.slice(0, q) + ibanBox4(sel) + h.slice(q);
-  // anchoring: true arithmetic against the plan below
-  const pro = plans.find(p => p.tier === 2), max = plans.find(p => p.tier === 3), life = plans.find(p => p.tier === 4);
-  if (pro && max && max.d) { const m = Math.round(max.d / 30), save = pro.p * m - max.p; if (save > 0) h = h.replace(new RegExp('(data-arg="' + max.id + '"[\\s\\S]*?<small class="tl2">[\\s\\S]*?</small>)'), '$1<small class="save4">Save Rs ' + fmt(save) + ' against ' + m + ' months of Pro</small>'); }
-  if (life) h = h.replace(new RegExp('(data-arg="' + life.id + '"[\\s\\S]*?<small class="tl2">[\\s\\S]*?</small>)'), '$1<small class="save4">Pay once — for MDCAT 2027 and any retake</small>');
+  // Dec 2026: the savings are on the cards themselves (v3.js save3)
   const st = (CFG.stats || {}).mbbs || {};
-  if (+st.all > 0) { const i = h.indexOf('<div class="pcards">'); if (i > 0) h = h.slice(0, i) + '<div class="proof4">👥 <b>' + fmt(st.all) + (+st.all === 1 ? ' student</b> is' : ' students</b> are') + ' preparing on a Road to MBBS plan' + (+st.week ? ' · <b>' + st.week + '</b> joined this week' : '') + '</div>' + h.slice(i); }
+  if (+st.all > 0) { const i = h.indexOf('<div class="pcards'); if (i > 0) h = h.slice(0, i) + '<div class="proof4">👥 <b>' + fmt(st.all) + (+st.all === 1 ? ' student</b> is' : ' students</b> are') + ' preparing on a Road to MBBS plan' + (+st.week ? ' · <b>' + st.week + '</b> joined this week' : '') + '</div>' + h.slice(i); }
   r.html = h;
   return r;
 };
@@ -5855,7 +5884,7 @@ ACT.passRestore5 = () => {
   toast('Checking…');
   apiCall('/pass/check?tid=' + encodeURIComponent(tid) + '&dev=' + encodeURIComponent(S.dev)).then(o => {
     document.querySelectorAll('.toast').forEach(x => x.remove());   // "Checking…" must not sit on the answer
-    const id = String((o && o.plan) || '').replace(EXAM.key + '_', ''), plan = EXAM.plans.find(p => p.id === id);
+    const id = String((o && o.plan) || '').replace(EXAM.key + '_', ''), plan = planOf(id);
     if (o && o.pass === 'active' && !('plan' in o)) { modal('<h3>Almost ready</h3><p>Restoring passes is being switched on. Try again later today — your pass is safe.</p><button class="btn big" data-act="close">OK</button>'); return; }   // the backend before studio 12.43.1
     if (!o || o.pass !== 'active' || !plan || String(o.plan).indexOf(EXAM.key + '_') !== 0) {
       modal('<h3>Not found</h3><p>' + (o && o.pass === 'pending' ? 'This payment is still waiting for approval — it opens by itself once it is checked.' : 'We could not find an approved ' + esc(EXAM.name) + ' pass with this Transaction ID. Check the number on your receipt.') + '</p><button class="btn big" data-act="close">OK</button>');
