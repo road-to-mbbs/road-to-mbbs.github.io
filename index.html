@@ -299,6 +299,12 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 /* 5.3: your next step + getting started */
 .nx6 h3{margin:6px 0 4px;font-size:1.2rem}.nx6 .pill{white-space:nowrap}.nx6 .btn{margin-top:10px}
 .gs6 .trow.ok6 b{color:var(--mute,#8a9a92);font-weight:600;text-decoration:line-through;text-decoration-color:rgba(138,154,146,.5)}.gs6 .btn.sm{margin-top:8px}
+
+/* 10 Dec: the year pass - its discount badge and monthly price */
+.pcard .off{display:inline-block;margin:0 0 4px;background:#16a34a;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.04em;border-radius:6px;padding:2px 8px}
+.pcard .pm{display:block;color:var(--gold);font-weight:700}
+.pcard.yr:not(.sel){border-color:rgba(217,180,95,.55)}
+.yrn{margin:-2px 0 12px}
 </style>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
    progress and pass in the link: #move=<base64url of the saved JSON>. It runs before the app, synchronously, so the app
@@ -493,12 +499,15 @@ const EXAM = {
   defaultName: 'Doctor-to-be', papers: 20, paperSalt: 'v1', patternName: 'PMDC MDCAT pattern',
   format: [['bio', 81], ['chem', 45], ['phy', 36], ['eng', 9], ['lr', 9]],
   // passes: each opens a tier (like Claude's Pro / Max): the plan table shows ✓ and ✗ for every feature
-  // Dec 2026 (the owner): every pass opens everything; the only choice is how long. Rs 999 / 1,999 / 3,499.
-  plans: [{ id: 'a1', n: '1 month', p: 999, d: 30, tier: 4 }, { id: 'a3', n: '3 months', p: 1999, d: 90, tier: 4, tag: 'Recommended' },
-    { id: 'a6', n: '6 months', p: 3499, d: 183, tier: 4, tag: 'Best value' }],
+  // Dec 2026 (the owner): every pass opens everything; the only choice is how long. Rs 999 / 3,499 / 4,999.
+  // 10 Dec: the 3-month pass gave way to a year (Rs 4,999, shown as % off paying monthly); the year opens selected.
+  plans: [{ id: 'a1', n: '1 month', p: 999, d: 30, tier: 4 }, { id: 'a6', n: '6 months', p: 3499, d: 183, tier: 4 },
+    { id: 'y1', n: '1 year', p: 4999, d: 365, tier: 4, tag: 'Best value', year: true }],
+  defaultPlan: 'y1',
   // passes sold before: they keep the tier they were sold with (names for the status line, restore and approval)
   oldPlans: [{ id: 'w1', n: 'Starter · 7 days', p: 99, d: 7, tier: 1 }, { id: 'm1', n: 'Pro · 30 days', p: 399, d: 30, tier: 2 },
-    { id: 'q3', n: 'Max · 90 days', p: 799, d: 90, tier: 3 }, { id: 'life', n: 'Ultra · Lifetime', p: 1499, d: 0, tier: 4 }],
+    { id: 'q3', n: 'Max · 90 days', p: 799, d: 90, tier: 3 }, { id: 'life', n: 'Ultra · Lifetime', p: 1499, d: 0, tier: 4 },
+    { id: 'a3', n: '3 months', p: 1999, d: 90, tier: 4 }],
   // what the same preparation costs elsewhere: online MDCAT courses' own published prices (checked Dec 2026), never named
   fees: [['Online MDCAT courses', 'Rs 6,000–30,000'], ['Full online MDCAT bundles', 'Rs 50,000–70,000']],
   tiers: ['Free', 'Starter', 'Pro', 'Max', 'Ultra'],
@@ -4263,8 +4272,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":584,"p_work":531,"p_rot":60,"p_fluid":48,"p_wave":828,"p_thermo":8,"p_estat":288,"p_curr":826,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":243,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":850,"l_prob":1894,"c_thermo":1651,"c_elec":21,"e_punct":1111,"e_vocab":105,"e_tense":1266,"e_prep":78,"e_agree":1324,"e_correct":777,"l_deduct":1502,"l_crit":42,"b_inher":1541,"b_evo":32,"b_mol":1396,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":258,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18344; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":597,"p_work":530,"p_rot":60,"p_fluid":48,"p_wave":846,"p_thermo":8,"p_estat":291,"p_curr":852,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":239,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":852,"l_prob":1896,"c_thermo":1607,"c_elec":21,"e_punct":1096,"e_vocab":105,"e_tense":1260,"e_prep":78,"e_agree":1309,"e_correct":761,"l_deduct":1500,"l_crit":42,"b_inher":1618,"b_evo":32,"b_mol":1466,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18458; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -4893,7 +4902,7 @@ ACT.family = () => { const P = defPlanMB(); const t = 'Assalam o Alaikum! I am p
 // (S.payWait); the backend's status decides: 'active' = the owner tapped Approve, 'declined' / 'blocked' = refused.
 // the pass a student means when they have not tapped one: the one the passes page shows selected (Max), everywhere -
 // the IBAN amount, the claim and the family message used to fall back to the first pass (Rs 99)
-function defPlanMB() { return EXAM.plans.find(p => p.id === S.payPlan) || EXAM.plans.find(p => p.id === 'a3') || EXAM.plans[0]; }
+function defPlanMB() { return EXAM.plans.find(p => p.id === S.payPlan) || EXAM.plans.find(p => p.id === EXAM.defaultPlan) || EXAM.plans[0]; }
 ACT.unlock = () => {
   const P = PAY(), plan = defPlanMB();
   const tid = ($id('pay_tid').value || '').replace(/\D/g, '');
@@ -4975,7 +4984,7 @@ const buzz = (ms = 8) => { try { if (navigator.vibrate) navigator.vibrate(ms); }
 const pick1 = a => a[rnd(a.length)];
 
 /* ---------- plans: what a feature needs ---------- */
-function planFor(k) { const t = featTier(k), ok = EXAM.plans.filter(p => (p.tier || 4) >= t); return ok.find(p => p.id === 'a3') || ok[0] || EXAM.plans[EXAM.plans.length - 1]; }
+function planFor(k) { const t = featTier(k), ok = EXAM.plans.filter(p => (p.tier || 4) >= t); return ok.find(p => p.id === EXAM.defaultPlan) || ok[0] || EXAM.plans[EXAM.plans.length - 1]; }
 function planSheet(k) {
   const f = FEAT[k] || ['', 'This feature', '', 1], t = f[3], p = planFor(k), m = EXAM.plans[0];
   if (payActive() && tierNow() < t) {        // an older, smaller pass: say what it lacks
@@ -5310,26 +5319,34 @@ V.home = () => {
 
 /* ---------- plans (Dec 2026): every pass opens everything; the only choice is how long ---------- */
 const save3 = p => { const m = EXAM.plans[0]; if (!p.d || p.id === m.id) return 0; return Math.max(0, m.p * Math.round(p.d / 30) - p.p); };
+// 10 Dec: the year shows its discount as a percentage of paying month by month (Rs 999 x 12 = 11,988 -> 58% off)
+const off3 = p => { const m = EXAM.plans[0], sv = save3(p); return sv ? Math.round(100 * sv / (m.p * Math.round(p.d / 30))) : 0; };
+// the MDCAT a year's pass reaches: the paper is sat around Aug-Oct, so from October on it is next year's
+const examYear3 = () => { const d = new Date(Date.now() + 5 * 3600e3); return d.getUTCFullYear() + (d.getUTCMonth() >= 9 ? 1 : 0); };
 const TRUST3 = ['A person checks every payment — nothing opens until it is confirmed', 'Your progress stays when a pass ends', 'Buy again before it ends and the days add up'];
 V.passes = () => {
   track('paywall');
   const P = PAY(), plans = EXAM.plans, sel = plans.find(p => p.id === S.payPlan) || defPlanMB();
   const status = payActive() ? '<div class="callout okc">✓ <b>' + esc((planOf(S.pay.plan) || {}).n || 'Pass') + '</b> — ' + (S.pay.until ? 'until ' + pkDay(S.pay.until) : 'yours for good') + '. A new pass adds its days to yours.</div>'
     : trialLeft() ? '<div class="callout tip">★ <b>Your free ' + trialWord() + ' ends in ' + leftText(trialLeft()) + '.</b> A pass keeps it all open.</div>' : '';
-  const card = p => { const sv = save3(p); return '<div class="pcard p6' + (p.id === sel.id ? ' sel' : '') + '" data-act="plan" data-arg="' + p.id + '">' + (p.tag ? '<em>' + esc(p.tag) + '</em>' : '') +
-    '<small class="k">' + esc(p.n) + '</small><b class="pp">Rs ' + fmt(p.p) + '</b><small class="pd">about Rs ' + Math.max(1, Math.round(p.p / p.d)) + ' a day</small>' + (sv ? '<small class="save4">You save Rs ' + fmt(sv) + '</small>' : '') + '</div>'; };
+  const card = p => { const sv = save3(p), off = p.year ? off3(p) : 0; return '<div class="pcard p6' + (p.year ? ' yr' : '') + (p.id === sel.id ? ' sel' : '') + '" data-act="plan" data-arg="' + p.id + '">' + (p.tag ? '<em>' + esc(p.tag) + '</em>' : '') +
+    (off ? '<span class="off">' + off + '% OFF</span>' : '') +
+    '<small class="k">' + esc(p.n) + '</small><b class="pp">Rs ' + fmt(p.p) + '</b>' + (p.year ? '<small class="pm">only Rs ' + fmt(Math.round(p.p / 12)) + ' a month</small>' : '') +
+    '<small class="pd">about Rs ' + Math.max(1, Math.round(p.p / p.d)) + ' a day</small>' + (sv ? '<small class="save4">You save Rs ' + fmt(sv) + '</small>' : '') + '</div>'; };
+  const yr = plans.find(p => p.year), yrNote = yr ? '<div class="callout tip yrn">🎯 <b>The 1-year pass covers your whole preparation through MDCAT ' + examYear3() + '</b> — ' + off3(yr) +
+    '% less than paying Rs ' + fmt(plans[0].p) + ' every month (Rs ' + fmt(plans[0].p * 12) + ' a year).</div>' : '';
   const top = ['practice', 'hall', 'past', 'xray', 'paper', 'expected'].map(k => FEAT[k]).filter(Boolean);
   const list = '<ul class="fx">' + top.map(f => '<li class="y"><i>✓</i><span><b>' + esc(f[1]) + '</b><small>' + esc(f[2]) + '</small></span></li>').join('') + '</ul>';
   const all = '<details class="card cmp"><summary><b>Everything a pass opens (' + EXAM.features.length + ')</b><small>Tap to open</small></summary><ul class="fx">' +
     EXAM.features.map(f => '<li class="y"><i>✓</i><span><b>' + esc(f[1]) + '</b><small>' + esc(f[2]) + '</small></span></li>').join('') + '</ul></details>';
   const m = plans[0], six = plans[plans.length - 1];
   const value = '<div class="card val6"><h3>What MDCAT preparation costs</h3><table>' + (EXAM.fees || []).map(r => '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>').join('') +
-    '<tr class="me"><td><b>' + esc(EXAM.name) + ', everything</b></td><td><b>Rs ' + fmt(m.p) + ' a month</b><small>or Rs ' + Math.round(six.p / six.d) + ' a day over 6 months</small></td></tr></table>' +
+    '<tr class="me"><td><b>' + esc(EXAM.name) + ', everything</b></td><td><b>Rs ' + fmt(m.p) + ' a month</b><small>or Rs ' + Math.round(six.p / six.d) + ' a day over ' + (six.year ? 'a year' : esc(six.n)) + '</small></td></tr></table>' +
     '<small class="mute">Course prices are their own published prices (Dec 2026); live classes and teachers cost more to run. ' + esc(EXAM.name) + ' is practice — your own hard work does the rest, and nobody can promise a seat.</small></div>';
   const trust = '<div class="card"><ul class="ticks sm">' + TRUST3.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>';
   const qr = P.qr || EXAM.qr;
   return { title: 'Plans', tab: 'me', html: waitCard() + status + '<div class="phero"><small class="k">CHOOSE YOUR PASS</small><h2>Every pass opens everything</h2><p class="mute">Every test, real paper and tool in the app — the only choice is how long. Longer costs less per day.</p></div>' +
-    '<div class="pcards p6">' + plans.map(card).join('') + '</div><div class="card"><h3>Every pass includes</h3>' + list + '</div>' + value + trust + all +
+    '<div class="pcards p6">' + plans.map(card).join('') + '</div>' + yrNote + '<div class="card"><h3>Every pass includes</h3>' + list + '</div>' + value + trust + all +
     '<div class="card center"><h3>Pay Rs ' + fmt(sel.p) + ' with Easypaisa</h3>' + (qr ? '<img src="' + qr + '" alt="Easypaisa QR code" class="payqr">' : '') +
     '<ol class="steps"><li>Take a screenshot of this QR code.</li><li>In Easypaisa: Scan QR → gallery icon → pick the screenshot → pay Rs ' + fmt(sel.p) + '.</li><li>Type the Transaction ID from the receipt below.</li></ol><small class="mute">JazzCash, SadaPay, NayaPay and bank apps can scan it too. Paying for someone else? <a href="#" data-act="family">Ask family to pay</a></small></div>' +
     '<div class="card"><h3>Your Transaction ID</h3><input id="pay_tid" class="inp big mono" inputmode="numeric" autocomplete="off" placeholder="e.g. 41234567890" maxlength="20"><label class="oath"><input type="checkbox" id="pay_oath"> <span>I confirm I have actually paid Rs ' + fmt(sel.p) + '.</span></label><button class="btn gold big" data-act="unlock">Send for approval</button><small class="mute">Everything opens as soon as we confirm the payment in our Easypaisa account — usually within a few hours. Fake or reused IDs are refused.</small></div>' };
