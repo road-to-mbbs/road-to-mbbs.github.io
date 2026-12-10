@@ -317,6 +317,7 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 .l0{background:rgba(255,255,255,.05)}.l1{background:rgba(90,169,240,.16)}.l2{background:rgba(255,99,99,.2)}.l3{background:rgba(245,180,60,.2)}.l4{background:rgba(63,191,116,.24)}
 .ex6{line-height:1.6;white-space:normal}.ex6b{margin:10px 0 6px;width:100%}
 .cols6 .trow b.cl6{white-space:nowrap;font-size:.85rem}.cols6 .y{color:#5fd38d}.cols6 .n{color:#ff8a7a}.locked6{text-align:center;padding:10px 0}
+.lkl6{margin:10px 0 14px;padding-left:20px}.lkl6 li{margin:4px 0}.lk6 small.mute{display:block;text-align:center;margin-top:8px}
 </style>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
    progress and pass in the link: #move=<base64url of the saved JSON>. It runs before the app, synchronously, so the app
@@ -530,6 +531,10 @@ const EXAM = {
     ['practice', 'Unlimited Practice', 'All 26,500+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
+    ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
+    ['week6', 'Sunday National Test', 'The same 90 MCQs for every student every Sunday, with your rank and the top 10', 1],
+    ['map6', 'Mastery Map', 'All 64 topics coloured by how well you know them', 1],
+    ['parent6', 'Weekly Family Report', 'This week’s progress, ready to send on WhatsApp', 1],
     ['smart6', 'Smart 20', 'Yesterday’s mistakes come back, mixed with your weakest and untouched topics', 1],
     ['college6', 'College Predictor', 'Every college’s last closing merit and the marks you need for each', 1],
     ['explain6', 'Explain this', 'A teacher-style explanation of any answer, in English or Roman Urdu', 1],
@@ -4301,8 +4306,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":599,"p_work":523,"p_rot":60,"p_fluid":48,"p_wave":837,"p_thermo":8,"p_estat":305,"p_curr":835,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":247,"c_eq":131,"c_kin":42,"c_atom":52,"l_series":866,"l_prob":1909,"c_thermo":1606,"c_elec":21,"e_punct":1051,"e_vocab":105,"e_tense":1247,"e_prep":78,"e_agree":1328,"e_correct":758,"l_deduct":1487,"l_crit":42,"b_inher":1554,"b_evo":32,"b_mol":1431,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":266,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18323; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":590,"p_work":528,"p_rot":60,"p_fluid":48,"p_wave":825,"p_thermo":8,"p_estat":305,"p_curr":836,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":251,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":831,"l_prob":1948,"c_thermo":1618,"c_elec":21,"e_punct":1070,"e_vocab":105,"e_tense":1261,"e_prep":78,"e_agree":1316,"e_correct":780,"l_deduct":1473,"l_crit":42,"b_inher":1574,"b_evo":32,"b_mol":1407,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":267,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18353; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -6237,6 +6242,15 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) frzC
 const WK6_N = 90, WK6_MIN = 90, GOAL6 = () => EXAM.dailyGoal || 40;
 const PROMISE6 = { days: 28, pct: 80, firstBy: 10, lastFrom: 21, add: 30, fullN: 90 };
 
+/* ---------- pass holders only (the owner, 10 Dec: "these aren't for free users") ---------- */
+function locked6(k, title, tab, pts) {
+  track('paywall_' + k);
+  const f = FEAT[k] || ['', title, ''], m = EXAM.plans[0];
+  return { title, tab, html: '<div class="card startc lk6"><small class="k">★ WITH ANY PASS</small><h3>' + esc(f[1]) + '</h3><p class="mute">' + esc(f[2]) + '</p>' +
+    '<ul class="lkl6">' + pts.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
+    '<button class="btn gold big" data-go="passes">See the passes →</button><small class="mute">From Rs ' + fmt(m.p) + ' a month · every pass opens everything</small></div>' };
+}
+
 /* ---------- My Merit Plan ---------- */
 const m6 = () => S.merit6 || null;
 const estNow6 = () => { const p = typeof predict4 === 'function' ? predict4() : null; if (p) return p.est; return totalQ() >= 100 ? estScore() : null; };
@@ -6249,6 +6263,7 @@ function goal6(m) {
   const gap = n - e; return gap > 40 ? 80 : gap > 20 ? 60 : GOAL6();
 }
 V.merit6 = () => {
+  if (!has('merit6')) return locked6('merit6', 'My Merit Plan', 'learn', ['Pick your dream college: its last closing merit fills in by itself', 'The exact MDCAT marks you need with your FSc and Matric', 'How far you are today, and the marks to find in each subject', 'A daily question goal sized to your gap', 'Every college you can reach with your score']);
   const m = m6() || {}, F = EXAM.aggregate || [], f = F[m.f || 0] || F[0];
   const inp = (id, v, ph, mx) => '<input id="' + id + '" type="number" inputmode="decimal" class="inp" min="0" max="' + mx + '" placeholder="' + ph + '" value="' + (v != null ? esc(v) : '') + '">';
   const form = '<div class="card mp6f"><h3>🎯 Your marks</h3><label>University formula<select id="mf6" class="inp">' + F.map((x, i) => '<option value="' + i + '"' + ((m.f || 0) === i ? ' selected' : '') + '>' + esc(x.n) + ' — ' + esc(x.how) + '</option>').join('') + '</select></label>' +
@@ -6260,7 +6275,7 @@ V.merit6 = () => {
   const after = () => { const fs = $id('mf6'), cs = $id('col6'), tg = $id('tg6'); if (!fs || !cs) return;
     fs.onchange = () => { const b = (F[+fs.value] || F[0]).b; cs.innerHTML = colOpts6(b, ''); const ma = $id('ma6'); if (ma) ma.closest('.two6').style.display = (F[+fs.value] || F[0]).w.matric ? '' : 'none'; };
     cs.onchange = () => { const c = col6(cs.value); if (c) tg.value = c[5]; }; };
-  if (!m.need) return { title: 'My Merit Plan', tab: 'learn', after, html: '<div class="card startc"><small class="k">MY MERIT PLAN · FREE</small><h3>The MDCAT score you need, worked out for you</h3><p class="mute">Enter your marks and the aggregate you want. You get the exact MDCAT marks you need, how far you are today, and a daily plan to close the gap.</p></div>' + form };
+  if (!m.need) return { title: 'My Merit Plan', tab: 'learn', after, html: '<div class="card startc"><small class="k">MY MERIT PLAN</small><h3>The MDCAT score you need, worked out for you</h3><p class="mute">Enter your marks and the aggregate you want. You get the exact MDCAT marks you need, how far you are today, and a daily plan to close the gap.</p></div>' + form };
   const e = estNow6(), gap = e == null ? null : m.need - e, d = daysTo(), g = goal6(m), ok = m.need <= EXAM.total;
   const plan = EXAM.format.map(([s, n]) => { const st = subjStat(s), acc = st.n ? st.c / st.n : 0, now = Math.round(n * acc), want = Math.min(n, Math.round(n * m.need / EXAM.total)); return [s, n, now, want]; });
   const head = '<div class="card center mp6"><small class="k">YOU NEED IN THE MDCAT</small><div class="big6">' + (m.need <= 0 ? '—' : Math.min(m.need, 999)) + '<small>/' + EXAM.total + '</small></div>' +
@@ -6277,6 +6292,7 @@ V.merit6 = () => {
   return { title: 'My Merit Plan', tab: 'learn', after, html: head + daily + table + collegesCard6(m, e) + '<button class="btn soft" data-act="parent6">📲 Send this week’s report to your family</button>' + '<details class="card"><summary><b>Change my marks or target</b></summary>' + form + '</details>' };
 };
 ACT.merit6 = () => {
+  if (need('merit6')) return;
   const v = id => { const el = $id(id); return el && el.value !== '' ? +el.value : null; };
   const f = +($id('mf6') || {}).value || 0, w = (EXAM.aggregate[f] || EXAM.aggregate[0]).w;
   const m = { f, fsc: v('fs6'), fscT: v('fsT6') || 1100, mat: v('ma6'), matT: v('maT6') || 1100, tgt: v('tg6') };
@@ -6309,7 +6325,7 @@ function collegesCard6(m, e) {
 ACT.college6 = () => { if (!need('college6')) render(); };
 function meritCard6() {
   const m = m6();
-  if (!m || !m.need) return '<div class="card mpc6 tap" data-go="merit6"><small class="k">🎯 MY MERIT PLAN · FREE</small><b>Know the exact MDCAT score you need</b><small>Your marks + your target college → your score, your gap, your daily plan.</small></div>';
+  if (!m || !m.need || !has('merit6')) return '<div class="card mpc6 tap" data-go="merit6"><small class="k">🎯 MY MERIT PLAN' + lock('merit6') + '</small><b>Know the exact MDCAT score you need</b><small>Your marks + your target college → your score, your gap, your daily plan.</small></div>';
   const e = estNow6(), ok = m.need <= EXAM.total && m.need > 0;
   return '<div class="card mpc6 tap" data-go="merit6"><div class="row sp"><small class="k">🎯 MY MERIT PLAN</small><span class="pill">Need ' + (ok ? m.need : '—') + '/' + EXAM.total + '</span></div>' +
     (e == null || !ok ? '<b>' + (ok ? 'Take a full paper to see your gap' : 'Open your plan') + '</b>' : '<b>' + (e >= m.need ? 'On target: about ' + e + ' today ✓' : 'About ' + e + ' today · ' + (m.need - e) + ' marks to find') + '</b>' + bar(pct(Math.min(e, m.need), m.need), 'gold')) + '</div>';
@@ -6330,6 +6346,7 @@ function smartItems6() {
 ACT.smart6 = () => { if (need('smart6')) return; track('smart6'); startQuiz({ title: 'Smart 20', items: smartItems6(), mode: 'practice' }); };
 const lvl6 = t => { const x = S.stats[t]; if (!x || x.n < 5) return x && x.n ? 1 : 0; const a = x.c / x.n; return a >= .75 ? 4 : a >= .5 ? 3 : 2; };
 V.map6 = () => {
+  if (!has('map6')) return locked6('map6', 'Mastery map', 'learn', ['All 64 topics in one view', 'Coloured by how well you know each one', 'One tap to practise the weak ones']);
   const all = Object.keys(TOPIC), c = [0, 0, 0, 0, 0]; all.forEach(t => c[lvl6(t)]++);
   return { title: 'Mastery map', tab: 'learn', html: '<div class="card"><h3>🗺️ The whole syllabus</h3><p class="mute">' + c[4] + ' of ' + all.length + ' topics mastered (75%+ right over 5 or more questions). Tap a topic to practise it.</p>' +
     '<div class="lg6"><span class="l0">Not started</span><span class="l1">Started</span><span class="l2">Under 50%</span><span class="l3">50–74%</span><span class="l4">Mastered</span></div></div>' +
@@ -6345,6 +6362,7 @@ const wk6 = () => (S.wk6 = S.wk6 || {});
 const weekItems6 = w => withSeed(EXAM.key + ':wk:' + w, () => paper(WK6_N / EXAM.total));
 function inLeft6(ms) { const h = Math.floor(ms / 3600e3), m = Math.floor(ms / 60000) % 60; return h >= 48 ? Math.floor(h / 24) + ' days' : h >= 24 ? '1 day ' + (h - 24) + ' h' : h ? h + ' h ' + m + ' min' : m + ' min'; }
 ACT.week6Go = () => {
+  if (need('week6')) return;
   const w = sunday6(); if (!open6()) return toast('The test opens on Sunday at 6 pm');
   if (wk6()[w]) return go('week6');
   if (S.hall && S.hall.mode !== 'weekly' && !confirm('You have an unfinished paper. Start the Sunday test anyway? The other paper stays saved.')) return;
@@ -6377,6 +6395,7 @@ function rankLine6(r) {
   return r;
 }; }
 V.week6 = () => {
+  if (!has('week6')) return locked6('week6', 'Sunday National Test', 'tests', ['Every Sunday 6 pm to midnight', '90 MCQs in 90 minutes in the real MDCAT mix', 'The same paper for every student in Pakistan', 'Your score, your rank and how many you beat', 'The top 10 of the week']);
   const w = sunday6(), on = open6(), mine = wk6()[w];
   const after = () => { if (!apiOn()) return; const want = mine ? w : Object.keys(wk6()).sort().pop(); if (!want) return;
     if (V.week6.got && V.week6.got.w === want && Date.now() - V.week6.got.at < 60e3) return;
@@ -6386,13 +6405,13 @@ V.week6 = () => {
   const top = g && g.top && g.top.length ? '<div class="card"><h3>Top 10 · ' + esc(g.week) + '</h3>' + g.top.map((t, i) => '<div class="trow' + (t.me ? ' me6' : '') + '"><div><b>#' + (i + 1) + (t.me ? ' · You' : '') + '</b><small>' + Math.round(t.secs / 60) + ' min</small></div><b>' + t.score + '/' + t.n + '</b></div>').join('') + '<small class="mute">' + fmt(g.of) + ' students took it. Ties go to the faster paper. Names are never shown.</small></div>' : '';
   const head = mine ? '<div class="card center wk6r"><small class="k">YOUR SUNDAY TEST · ' + esc(w) + '</small><div class="big6">' + mine.sc + '<small>/' + mine.n + '</small></div><p>' + rankLine6(mine) + '</p><small class="mute">One sitting per week, so the ranking is fair. The next test is next Sunday at 6 pm.</small></div>'
     : on ? '<div class="card startc"><small class="k">🔴 LIVE NOW · UNTIL MIDNIGHT</small><h3>The Sunday National Test</h3><p class="mute">' + WK6_N + ' MCQs in ' + WK6_MIN + ' minutes, in the real MDCAT mix. The same paper for every student in Pakistan tonight. One sitting — start by 11 pm so you finish in time.</p><button class="btn gold big" data-act="week6Go">Start the test →</button></div>'
-      : '<div class="card startc"><small class="k">NEXT TEST IN ' + esc(inLeft6(startsIn6()).toUpperCase()) + '</small><h3>The Sunday National Test</h3><p class="mute">Every Sunday from 6 pm to midnight: ' + WK6_N + ' MCQs in ' + WK6_MIN + ' minutes, the same paper for every student. You get your score, your rank and how many students you beat. Free for everyone.</p></div>';
+      : '<div class="card startc"><small class="k">NEXT TEST IN ' + esc(inLeft6(startsIn6()).toUpperCase()) + '</small><h3>The Sunday National Test</h3><p class="mute">Every Sunday from 6 pm to midnight: ' + WK6_N + ' MCQs in ' + WK6_MIN + ' minutes, the same paper for every student. You get your score, your rank and how many students you beat.</p></div>';
   const hist = Object.keys(wk6()).sort().reverse().filter(k => k !== w).slice(0, 8);
   return { title: 'Sunday National Test', tab: 'tests', html: head + top + (hist.length ? '<div class="card"><h3>Your past Sundays</h3>' + hist.map(k => { const r = S.wk6[k]; return '<div class="trow"><div><b>' + esc(k) + '</b><small>' + (r.rank ? '#' + fmt(r.rank) + ' of ' + fmt(r.of) : '—') + '</small></div><b>' + r.sc + '/' + r.n + '</b></div>'; }).join('') + '</div>' : ''), after };
 };
 function weekCard6() {
   const d = new Date(Date.now() + PKT6), day = d.getUTCDay(), w = sunday6(), mine = wk6()[w];
-  if (open6() && !mine) return '<div class="card wk6c tap" data-go="week6"><small class="k">🔴 LIVE NOW · SUNDAY NATIONAL TEST</small><b>' + WK6_N + ' MCQs · the same paper for all of Pakistan</b><small>Open until midnight. See your rank tonight.</small></div>';
+  if (open6() && !mine) return '<div class="card wk6c tap" data-go="week6"><small class="k">🔴 LIVE NOW · SUNDAY NATIONAL TEST</small><b>' + WK6_N + ' MCQs · the same paper for all of Pakistan</b><small>Open until midnight. See your rank tonight.' + (has('week6') ? '' : ' ★ With any pass.') + '</small></div>';
   if (mine && (day === 0 || day === 1)) return '<div class="card wk6c tap" data-go="week6"><small class="k">🏆 YOUR SUNDAY TEST</small><b>' + mine.sc + '/' + mine.n + (mine.rank ? ' · #' + fmt(mine.rank) + ' of ' + fmt(mine.of) : '') + '</b><small>See the top 10</small></div>';
   if (day === 0 || day === 6) return '<div class="card wk6c tap" data-go="week6"><small class="k">🏆 SUNDAY NATIONAL TEST</small><b>' + (day === 0 ? 'Tonight at 6 pm' : 'Tomorrow at 6 pm') + '</b><small>' + WK6_N + ' MCQs, free, the same for every student. Opens in ' + inLeft6(startsIn6()) + '.</small></div>';
   return '';
@@ -6430,6 +6449,7 @@ function week6Numbers() {
   return { q, c, d };
 }
 ACT.parent6 = () => {
+  if (need('parent6')) return;
   const n = week6Numbers(), m = m6(), e = estNow6(), wk = wk6()[Object.keys(wk6()).sort().pop()], dt = daysTo();
   const lines = ['Assalam o Alaikum! ' + (S.name ? S.name + '’s' : 'My') + ' MDCAT week on ' + EXAM.name + ':',
     '📚 ' + fmt(n.q) + ' questions practised, ' + pct(n.c, n.q) + '% right', '📅 Studied on ' + n.d + ' of the last 7 days · ' + streak() + '-day streak',
@@ -6500,20 +6520,20 @@ function extra6(force) {
 }; }
 { const _t6 = V.tests; V.tests = p => {
   const r = _t6(p); if (!r || !r.html) return r;
-  r.html = row('🏆 Sunday National Test', open6() ? '🔴 Live now · until midnight' : 'Every Sunday 6 pm · next in ' + inLeft6(startsIn6()), 'data-go="week6"') +
+  r.html = row('🏆 Sunday National Test' + lock('week6'), open6() ? '🔴 Live now · until midnight' : 'Every Sunday 6 pm · next in ' + inLeft6(startsIn6()), 'data-go="week6"') +
     row('🧠 Smart 20' + lock('smart6'), 'Yesterday’s mistakes, your weakest topics, then new ones', 'data-act="smart6"') + r.html;
   return r;
 }; }
 { const _l6 = V.learn; V.learn = p => {
   const r = _l6(p); if (!r || !r.html) return r;
-  r.html = row('🎯 My Merit Plan', m6() && m6().need ? 'You need ' + m6().need + '/' + EXAM.total + ' · your daily plan' : 'The MDCAT score you need, worked out', 'data-go="merit6"') +
-    row('🗺️ Mastery map', 'All ' + Object.keys(TOPIC).length + ' topics, coloured by how well you know them', 'data-go="map6"') + r.html;
+  r.html = row('🎯 My Merit Plan' + lock('merit6'), has('merit6') && m6() && m6().need ? 'You need ' + m6().need + '/' + EXAM.total + ' · your daily plan' : 'The MDCAT score you need, worked out', 'data-go="merit6"') +
+    row('🗺️ Mastery map' + lock('map6'), 'All ' + Object.keys(TOPIC).length + ' topics, coloured by how well you know them', 'data-go="map6"') + r.html;
   return r;
 }; }
 { const _me6 = V.me; V.me = p => {
   const r = _me6(p); if (!r || !r.html) return r;
   const pr = promise6();
-  r.html += row('🤝 The fair promise', pr ? 'Day ' + pr.days + ' · plan followed on ' + pr.pp + '% of days' : 'Follow the plan, or 30 days are on us', 'data-go="promise6"') + row('📲 Weekly family report', 'Send this week’s progress on WhatsApp', 'data-act="parent6"');
+  r.html += row('🤝 The fair promise', pr ? 'Day ' + pr.days + ' · plan followed on ' + pr.pp + '% of days' : 'Follow the plan, or 30 days are on us', 'data-go="promise6"') + row('📲 Weekly family report' + lock('parent6'), 'Send this week’s progress on WhatsApp', 'data-act="parent6"');
   return r;
 }; }
 { const _p6 = V.passes; V.passes = p => {
