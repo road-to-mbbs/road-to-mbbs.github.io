@@ -4306,8 +4306,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":590,"p_work":528,"p_rot":60,"p_fluid":48,"p_wave":825,"p_thermo":8,"p_estat":305,"p_curr":836,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":251,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":831,"l_prob":1948,"c_thermo":1618,"c_elec":21,"e_punct":1070,"e_vocab":105,"e_tense":1261,"e_prep":78,"e_agree":1316,"e_correct":780,"l_deduct":1473,"l_crit":42,"b_inher":1574,"b_evo":32,"b_mol":1407,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":267,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18353; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":602,"p_work":531,"p_rot":60,"p_fluid":48,"p_wave":856,"p_thermo":8,"p_estat":304,"p_curr":846,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":238,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":835,"l_prob":1902,"c_thermo":1569,"c_elec":21,"e_punct":1063,"e_vocab":105,"e_tense":1256,"e_prep":78,"e_agree":1310,"e_correct":764,"l_deduct":1443,"l_crit":42,"b_inher":1571,"b_evo":32,"b_mol":1447,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":268,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18279; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -4974,8 +4974,14 @@ function waitCheck(force) {
     } else if (o.pass === 'declined' || o.pass === 'blocked') {
       CFG.blockTids = (CFG.blockTids || []).concat([w.tid]); S.payWait = null; save(); render();
       modal('<h3>Not approved</h3><p>Your payment could not be confirmed. If you really paid, send a screenshot of the receipt to the team.</p><button class="btn big" data-act="close">OK</button>');
-    }
+    } else if (o.pass === 'unknown') reclaimMB(w);
   }).catch(() => { });
+}
+// The server has never heard of this Transaction ID: the claim was lost (no internet, or the live settings had not
+// arrived when Unlock was tapped). Send it again - the claim is safe to repeat.
+function reclaimMB(w) {
+  const plan = planOf(w.plan) || {};
+  apiCall('/pass/claim', { tid: w.tid, plan: EXAM.key + '_' + w.plan, rs: plan.p || 0, dev: S.dev, name: S.name || '', course: EXAM.key }).catch(() => { });
 }
 ACT.waitCheck = () => { toast('Checking…'); waitCheck(true); };
 const waitCard = () => { const w = S.payWait; if (!w) return ''; const plan = planOf(w.plan) || {};
