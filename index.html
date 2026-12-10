@@ -500,14 +500,14 @@ const EXAM = {
   format: [['bio', 81], ['chem', 45], ['phy', 36], ['eng', 9], ['lr', 9]],
   // passes: each opens a tier (like Claude's Pro / Max): the plan table shows ✓ and ✗ for every feature
   // Dec 2026 (the owner): every pass opens everything; the only choice is how long. Rs 999 / 3,499 / 4,999.
-  // 10 Dec: the 3-month pass gave way to a year (Rs 4,999, shown as % off paying monthly); the year opens selected.
-  plans: [{ id: 'a1', n: '1 month', p: 999, d: 30, tier: 4 }, { id: 'a6', n: '6 months', p: 3499, d: 183, tier: 4 },
+  // 10 Dec: 1 month is Rs 1,499 (id b1; a1 at Rs 999 is an old pass). The 3-month pass gave way to a year (Rs 4,999, shown as % off paying monthly); the year opens selected.
+  plans: [{ id: 'b1', n: '1 month', p: 1499, d: 30, tier: 4 }, { id: 'a6', n: '6 months', p: 3499, d: 183, tier: 4 },
     { id: 'y1', n: '1 year', p: 4999, d: 365, tier: 4, tag: 'Best value', year: true }],
   defaultPlan: 'y1',
   // passes sold before: they keep the tier they were sold with (names for the status line, restore and approval)
   oldPlans: [{ id: 'w1', n: 'Starter · 7 days', p: 99, d: 7, tier: 1 }, { id: 'm1', n: 'Pro · 30 days', p: 399, d: 30, tier: 2 },
     { id: 'q3', n: 'Max · 90 days', p: 799, d: 90, tier: 3 }, { id: 'life', n: 'Ultra · Lifetime', p: 1499, d: 0, tier: 4 },
-    { id: 'a3', n: '3 months', p: 1999, d: 90, tier: 4 }],
+    { id: 'a3', n: '3 months', p: 1999, d: 90, tier: 4 }, { id: 'a1', n: '1 month', p: 999, d: 30, tier: 4 }],
   // what the same preparation costs elsewhere: online MDCAT courses' own published prices (checked Dec 2026), never named
   fees: [['Online MDCAT courses', 'Rs 6,000–30,000'], ['Full online MDCAT bundles', 'Rs 50,000–70,000']],
   tiers: ['Free', 'Starter', 'Pro', 'Max', 'Ultra'],
@@ -4272,8 +4272,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":597,"p_work":530,"p_rot":60,"p_fluid":48,"p_wave":846,"p_thermo":8,"p_estat":291,"p_curr":852,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":239,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":852,"l_prob":1896,"c_thermo":1607,"c_elec":21,"e_punct":1096,"e_vocab":105,"e_tense":1260,"e_prep":78,"e_agree":1309,"e_correct":761,"l_deduct":1500,"l_crit":42,"b_inher":1618,"b_evo":32,"b_mol":1466,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18458; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":584,"p_work":523,"p_rot":60,"p_fluid":48,"p_wave":837,"p_thermo":8,"p_estat":288,"p_curr":831,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":248,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":852,"l_prob":1913,"c_thermo":1626,"c_elec":21,"e_punct":1049,"e_vocab":105,"e_tense":1255,"e_prep":78,"e_agree":1325,"e_correct":761,"l_deduct":1432,"l_crit":42,"b_inher":1567,"b_evo":32,"b_mol":1454,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":263,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18281; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
