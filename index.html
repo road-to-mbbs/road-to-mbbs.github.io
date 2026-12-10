@@ -305,6 +305,18 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 .pcard .pm{display:block;color:var(--gold);font-weight:700}
 .pcard.yr:not(.sel){border-color:rgba(217,180,95,.55)}
 .yrn{margin:-2px 0 12px}
+/* 6.0: merit plan, Sunday test, mastery map, explain, promise */
+.mp6 .big6,.wk6r .big6{font-size:3.4rem;font-weight:800;color:#f4d685;line-height:1.1}.big6 small{font-size:1rem;color:var(--fg2)}
+.mp6r{margin:10px 0 8px;text-align:center}.mp6r>div{flex:1}.mp6r small{display:block;color:var(--fg2);font-size:.78rem}.mp6r b{font-size:1.5rem}.mp6r .n,.tb4 .n{color:#ff8a7a}.mp6r .y{color:#5fd38d}
+.warn6{color:#ffb4a8}.two6{display:flex;gap:10px}.two6 label{flex:1;min-width:0}.mp6f label{display:block;margin:8px 0}.mp6f select.inp{width:100%}
+.mpc6 b,.wk6c b,.prm6 b{display:block;margin:4px 0}.mpc6 small,.wk6c small,.prm6 small{color:var(--fg2)}.wk6c{border-color:rgba(255,99,99,.45)}.prm6{border-color:rgba(217,180,95,.45)}
+.me6{background:rgba(217,180,95,.12);border-radius:10px}
+.lg6{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.lg6 span{font-size:.72rem;padding:3px 8px;border-radius:99px}
+.map6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.map6 button{text-align:left;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:12px;padding:8px 10px;color:inherit;font:inherit;min-width:0}
+.map6 b{display:block;font-size:.85rem;overflow-wrap:anywhere}.map6 small{font-size:.72rem;color:var(--fg2)}
+.l0{background:rgba(255,255,255,.05)}.l1{background:rgba(90,169,240,.16)}.l2{background:rgba(255,99,99,.2)}.l3{background:rgba(245,180,60,.2)}.l4{background:rgba(63,191,116,.24)}
+.ex6{line-height:1.6;white-space:normal}.ex6b{margin:10px 0 6px;width:100%}
+.cols6 .trow b.cl6{white-space:nowrap;font-size:.85rem}.cols6 .y{color:#5fd38d}.cols6 .n{color:#ff8a7a}.locked6{text-align:center;padding:10px 0}
 </style>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
    progress and pass in the link: #move=<base64url of the saved JSON>. It runs before the app, synchronously, so the app
@@ -518,6 +530,9 @@ const EXAM = {
     ['practice', 'Unlimited Practice', 'All 26,500+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
+    ['smart6', 'Smart 20', 'Yesterday’s mistakes come back, mixed with your weakest and untouched topics', 1],
+    ['college6', 'College Predictor', 'Every college’s last closing merit and the marks you need for each', 1],
+    ['explain6', 'Explain this', 'A teacher-style explanation of any answer, in English or Roman Urdu', 1],
     ['vault', 'Mistake Vault', 'Every wrong answer saved, re-tested after 48 hours', 1],
     ['hall', 'Exam Hall', 'Full 180-MCQ papers laid out like the real paper, one page, one submit', 2],
     ['past', 'Real Past Papers', '2,293 real MCQs from 18 papers: UHS 2008–2025, SZABMU, NUMS', 2],
@@ -535,9 +550,15 @@ const EXAM = {
   highYield: ['b_cell', 'b_enz', 'b_energy', 'b_circ', 'b_coord', 'b_homeo', 'b_inher', 'c_eq', 'c_thermo', 'c_elec', 'c_org', 'c_hc', 'c_ald',
     'p_estat', 'p_curr', 'p_wave', 'p_emag', 'p_modern'],
   highYieldNote: 'Topics that analyses of past MDCAT papers by prep sites flag as tested most often: cell biology, physiology and genetics; organic chemistry, equilibrium, electrochemistry and thermochemistry; electrostatics, current electricity and waves. A guide to where to start — not a prediction of the next paper.',
-  aggregate: [{ n: 'UHS (Punjab public colleges)', how: 'MDCAT 50% + FSc 40% + Matric 10%', w: { test: 50, fsc: 40, matric: 10 } },
-    { n: 'NUMS', how: 'MDCAT 50% + FSc 50% (no Matric)', w: { test: 50, fsc: 50 } }],
-  aggNote: 'Formulas as reported for recent admissions. Universities can change them every year — check the official notice. MDCAT is out of 180 marks since 2025.',
+  // Dec 2026: every admitting university uses 50% test + 40% FSc + 10% Matric (NUMS with its own test, as a percentage)
+  aggregate: [{ n: 'UHS (Punjab)', b: 'UHS', how: 'MDCAT 50% + FSc 40% + Matric 10%', w: { test: 50, fsc: 40, matric: 10 } },
+    { n: 'KMU (Khyber Pakhtunkhwa)', b: 'KMU', how: 'MDCAT 50% + FSc 40% + Matric 10%', w: { test: 50, fsc: 40, matric: 10 } },
+    { n: 'Sindh (DUHS / JSMU / LUMHS / SMBBMU)', b: 'SINDH', how: 'MDCAT 50% + FSc 40% + Matric 10%, district by district', w: { test: 50, fsc: 40, matric: 10 } },
+    { n: 'Balochistan (BUMHS)', b: 'BUMHS', how: 'MDCAT 50% + FSc 40% + Matric 10%', w: { test: 50, fsc: 40, matric: 10 } },
+    { n: 'SZABMU (Islamabad)', b: 'SZABMU', how: 'MDCAT 50% + FSc 40% + Matric 10%', w: { test: 50, fsc: 40, matric: 10 } },
+    { n: 'JAC (Azad Kashmir)', b: 'JAC', how: 'MDCAT 50% + FSc 40% + Matric 10%', w: { test: 50, fsc: 40, matric: 10 } },
+    { n: 'NUMS (Army Medical College, CMH colleges)', b: 'NUMS', how: 'NUMS test % × 50% + FSc 40% + Matric 10%', w: { test: 50, fsc: 40, matric: 10 }, pct: 1 }],
+  aggNote: 'Formulas from the universities’ admission policies, as reported for 2025 admissions. Universities can change them every year — check the official notice. MDCAT is out of 180 marks since 2025.',
   subjects: [
     { id: 'bio', n: 'Biology', c: '#3fbf74', topics: [['b_mol', 'Biological Molecules'], ['b_enz', 'Enzymes'], ['b_cell', 'Cell Structure & Function'],
       ['b_acell', 'Acellular Life (Viruses)'], ['b_energy', 'Bioenergetics'], ['b_dig', 'Digestion'], ['b_resp', 'Respiration & Gaseous Exchange'],
@@ -3800,6 +3821,14 @@ const GUIDE = [
 ];
 const GUIDE_NOTE = 'Rules, dates and pass marks change every year. Always confirm them in PMDC’s and your university’s official notices.';
 
+// Closing merit (open merit, the last admitted aggregate) per college, from the latest session found.
+// Compiled for us from public merit-list summaries (studentpath.pk, eprepare.org, UHS PDFs and others) in Dec 2026;
+// spot-checked against the source. Year = the session's start (2025 = 2025-26). Quota seats close lower.
+// NUMS is left out: its only summary put Army Medical College's BDS closing above MBBS, which looks swapped.
+// [college, city, body, MBBS|BDS, year, closing %]
+EXAM.colleges = [["Bolan Medical College (BMC)", "Quetta", "BUMHS", "MBBS", 2025, 89.4646], ["Mohtarma Benazir Bhutto Shaheed Medical College (MBBSMC)", "Mirpur", "JAC", "MBBS", 2025, 90.9], ["AJK Medical College (AJKMC)", "Muzaffarabad", "JAC", "MBBS", 2025, 90.6], ["Poonch Medical College (PMC)", "Rawalakot", "JAC", "MBBS", 2025, 89.8], ["Khyber College of Dentistry (KCD)", "Peshawar", "KMU", "BDS", 2025, 93.0232], ["Ayub Dental Section (ADS)", "Abbottabad", "KMU", "BDS", 2025, 92.9717], ["Bacha Khan Dental Section (BKDS)", "Mardan", "KMU", "BDS", 2025, 92.8748], ["Saidu College of Dentistry (SCD)", "Swat", "KMU", "BDS", 2025, 92.803], ["KMU Institute of Dental Sciences (KIDS)", "Kohat", "KMU", "BDS", 2025, 92.5535], ["KPK Public Dental Colleges (Overall Final Closing Merit)", "Province-wide", "KMU", "BDS", 2024, 90.62], ["Khyber Medical College (KMC)", "Peshawar", "KMU", "MBBS", 2025, 94.7727], ["Ayub Medical College (AMC)", "Abbottabad", "KMU", "MBBS", 2025, 94.1909], ["Khyber Girls Medical College (KGMC)", "Peshawar", "KMU", "MBBS", 2025, 93.8899], ["Bacha Khan Medical College (BKMC)", "Mardan", "KMU", "MBBS", 2025, 93.8111], ["Saidu Medical College (SMC)", "Swat", "KMU", "MBBS", 2025, 93.7859], ["Nowshera Medical College (NMC)", "Nowshera", "KMU", "MBBS", 2025, 93.6182], ["Gajju Khan Medical College (GKMC)", "Swabi", "KMU", "MBBS", 2025, 93.5626], ["Gomal Medical College (GMC)", "Dera Ismail Khan", "KMU", "MBBS", 2025, 93.4152], ["Bannu Medical College (BMC)", "Bannu", "KMU", "MBBS", 2025, 93.402], ["KMU Institute of Medical Sciences (KIMS)", "Kohat", "KMU", "MBBS", 2025, 93.1131], ["KPK Public Medical Colleges (Overall Final Closing Merit)", "Province-wide", "KMU", "MBBS", 2024, 91.007], ["School of Dentistry, SZABMU", "Islamabad", "SZABMU", "BDS", 2025, 93.4682], ["Federal Medical College (FMC)", "Islamabad", "SZABMU", "MBBS", 2025, 93.8303], ["de'Montmorency College of Dentistry", "Lahore", "UHS", "BDS", 2025, 93.4636], ["Nishtar Institute of Dentistry", "Multan", "UHS", "BDS", 2025, 93.4636], ["Dental Institute, Punjab Medical College (FMU)", "Faisalabad", "UHS", "BDS", 2025, 93.4318], ["Fatima Jinnah Institute of Dental Sciences", "Lahore", "UHS", "BDS", 2025, 93.4212], ["King Edward Medical University (KEMU)", "Lahore", "UHS", "MBBS", 2025, 94.8677], ["Allama Iqbal Medical College (AIMC)", "Lahore", "UHS", "MBBS", 2025, 94.453], ["Services Institute of Medical Sciences (SIMS)", "Lahore", "UHS", "MBBS", 2025, 94.2273], ["Nishtar Medical University (NMU / NMC)", "Multan", "UHS", "MBBS", 2025, 94.1455], ["Ameer-ud-Din Medical College (AMC / PGMI)", "Lahore", "UHS", "MBBS", 2025, 94.0061], ["Rawalpindi Medical University (RMU / RMC)", "Rawalpindi", "UHS", "MBBS", 2025, 93.9263], ["Fatima Jinnah Medical University (FJMU)", "Lahore", "UHS", "MBBS", 2025, 93.8136], ["Punjab Medical College (FMU / PMC)", "Faisalabad", "UHS", "MBBS", 2025, 93.7924], ["Quaid-e-Azam Medical College (QAMC)", "Bahawalpur", "UHS", "MBBS", 2025, 93.7182], ["Gujranwala Medical College (GMC)", "Gujranwala", "UHS", "MBBS", 2025, 93.6742], ["Sahiwal Medical College (SLMC)", "Sahiwal", "UHS", "MBBS", 2025, 93.6606], ["Khawaja Muhammad Safdar Medical College (KMSMC)", "Sialkot", "UHS", "MBBS", 2025, 93.6273], ["Nawaz Sharif Medical College (NSMC)", "Gujrat", "UHS", "MBBS", 2025, 93.6015], ["Sargodha Medical College (SMC)", "Sargodha", "UHS", "MBBS", 2025, 93.5909], ["Sheikh Zayed Medical College (SZMC)", "Rahim Yar Khan", "UHS", "MBBS", 2025, 93.5439], ["D.G. Khan Medical College (DGMC)", "Dera Ghazi Khan", "UHS", "MBBS", 2025, 93.5303], ["Narowal Medical College (NMC)", "Narowal", "UHS", "MBBS", 2025, 93.5091], ["Punjab Public Medical Colleges (Overall Provincial Quota Cutoffs)", "Province-wide", "UHS", "MBBS", 2025, 93.5091]];
+EXAM.collegeNote = 'Last open-merit closing aggregates from published merit-list summaries. Quota seats close lower, and every year is different. Sindh admits district by district and publishes no college-wise closing merit.';
+
 /* Fresh MDCAT calculations: new numbers every time, so a student never runs out and can't memorise answers.
    Each returns { q, o: [correct, three wrong], a: 0, e } — the engine shuffles the options. */
 const GEN = (() => {
@@ -4272,8 +4301,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":584,"p_work":523,"p_rot":60,"p_fluid":48,"p_wave":837,"p_thermo":8,"p_estat":288,"p_curr":831,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":248,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":852,"l_prob":1913,"c_thermo":1626,"c_elec":21,"e_punct":1049,"e_vocab":105,"e_tense":1255,"e_prep":78,"e_agree":1325,"e_correct":761,"l_deduct":1432,"l_crit":42,"b_inher":1567,"b_evo":32,"b_mol":1454,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":263,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18281; EXAM.qPast = 2293; EXAM.qFloor = 26500;
+EXAM.genCount = {"p_vec":5,"p_force":599,"p_work":523,"p_rot":60,"p_fluid":48,"p_wave":837,"p_thermo":8,"p_estat":305,"p_curr":835,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":247,"c_eq":131,"c_kin":42,"c_atom":52,"l_series":866,"l_prob":1909,"c_thermo":1606,"c_elec":21,"e_punct":1051,"e_vocab":105,"e_tense":1247,"e_prep":78,"e_agree":1328,"e_correct":758,"l_deduct":1487,"l_crit":42,"b_inher":1554,"b_evo":32,"b_mol":1431,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":266,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18323; EXAM.qPast = 2293; EXAM.qFloor = 26500;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -6195,6 +6224,306 @@ ACT.gs6x = () => { S.gs6x = 1; save(); render(); };
 }; }
 window.addEventListener('load', () => setTimeout(() => { frzCheck6(); if (S.onboard && cur()[0] === 'home' && !$id('modal')) render(); }, 300));
 document.addEventListener('visibilitychange', () => { if (!document.hidden) frzCheck6(); });
+
+/* ---------- 6.0 (Dec 2026): built to get a student selected ----------
+   - My Merit Plan: marks + the university's formula + the aggregate the student wants -> the MDCAT score needed,
+     the gap from today's estimate, marks to find per subject and a daily question goal
+   - Smart 20: wrong answers come back the next day, mixed with the weakest and untouched topics; a mastery map
+   - the Sunday National Test: the same 90 MCQs for every student, Sunday 6 pm to midnight (PKT), rank and percentile
+   - Explain this: a teacher-style explanation of OUR checked answer (the backend's free AI; never picks an answer)
+   - the weekly family report, shared on WhatsApp
+   - the fair promise: follow the plan for 4 weeks, and if the score has not gone up, 30 days are added free
+     (a person checks every claim) */
+const WK6_N = 90, WK6_MIN = 90, GOAL6 = () => EXAM.dailyGoal || 40;
+const PROMISE6 = { days: 28, pct: 80, firstBy: 10, lastFrom: 21, add: 30, fullN: 90 };
+
+/* ---------- My Merit Plan ---------- */
+const m6 = () => S.merit6 || null;
+const estNow6 = () => { const p = typeof predict4 === 'function' ? predict4() : null; if (p) return p.est; return totalQ() >= 100 ? estScore() : null; };
+function need6(m) {
+  const f = (EXAM.aggregate || [])[m.f] || EXAM.aggregate[0], w = f.w, other = (w.fsc || 0) * m.fsc / m.fscT + (w.matric || 0) * (m.mat || 0) / (m.matT || 1);
+  return Math.ceil(EXAM.total * (m.tgt - other) / w.test - 1e-9);
+}
+function goal6(m) {
+  const n = m ? m.need : null, e = estNow6(); if (n == null || e == null) return GOAL6();
+  const gap = n - e; return gap > 40 ? 80 : gap > 20 ? 60 : GOAL6();
+}
+V.merit6 = () => {
+  const m = m6() || {}, F = EXAM.aggregate || [], f = F[m.f || 0] || F[0];
+  const inp = (id, v, ph, mx) => '<input id="' + id + '" type="number" inputmode="decimal" class="inp" min="0" max="' + mx + '" placeholder="' + ph + '" value="' + (v != null ? esc(v) : '') + '">';
+  const form = '<div class="card mp6f"><h3>🎯 Your marks</h3><label>University formula<select id="mf6" class="inp">' + F.map((x, i) => '<option value="' + i + '"' + ((m.f || 0) === i ? ' selected' : '') + '>' + esc(x.n) + ' — ' + esc(x.how) + '</option>').join('') + '</select></label>' +
+    '<div class="two6"><label>FSc / A-level marks' + inp('fs6', m.fsc, 'e.g. 1010', 1200) + '</label><label>out of' + inp('fsT6', m.fscT || 1100, '1100', 1200) + '</label></div>' +
+    (f.w.matric ? '<div class="two6"><label>Matric marks' + inp('ma6', m.mat, 'e.g. 1050', 1200) + '</label><label>out of' + inp('maT6', m.matT || 1100, '1100', 1200) + '</label></div>' : '') +
+    '<label>Your dream college<select id="col6" class="inp">' + colOpts6(f.b, m.col) + '</select></label>' +
+    '<label>The aggregate you want (%)' + inp('tg6', m.tgt, 'e.g. 90.5', 100) + '</label><small class="mute">Picking a college fills in its last closing merit. Aim a little above it. ' + esc(EXAM.aggNote || '') + '</small>' +
+    '<button class="btn gold big" data-act="merit6">Make my plan</button></div>';
+  const after = () => { const fs = $id('mf6'), cs = $id('col6'), tg = $id('tg6'); if (!fs || !cs) return;
+    fs.onchange = () => { const b = (F[+fs.value] || F[0]).b; cs.innerHTML = colOpts6(b, ''); const ma = $id('ma6'); if (ma) ma.closest('.two6').style.display = (F[+fs.value] || F[0]).w.matric ? '' : 'none'; };
+    cs.onchange = () => { const c = col6(cs.value); if (c) tg.value = c[5]; }; };
+  if (!m.need) return { title: 'My Merit Plan', tab: 'learn', after, html: '<div class="card startc"><small class="k">MY MERIT PLAN · FREE</small><h3>The MDCAT score you need, worked out for you</h3><p class="mute">Enter your marks and the aggregate you want. You get the exact MDCAT marks you need, how far you are today, and a daily plan to close the gap.</p></div>' + form };
+  const e = estNow6(), gap = e == null ? null : m.need - e, d = daysTo(), g = goal6(m), ok = m.need <= EXAM.total;
+  const plan = EXAM.format.map(([s, n]) => { const st = subjStat(s), acc = st.n ? st.c / st.n : 0, now = Math.round(n * acc), want = Math.min(n, Math.round(n * m.need / EXAM.total)); return [s, n, now, want]; });
+  const head = '<div class="card center mp6"><small class="k">YOU NEED IN THE MDCAT</small><div class="big6">' + (m.need <= 0 ? '—' : Math.min(m.need, 999)) + '<small>/' + EXAM.total + '</small></div>' +
+    (!ok ? '<p class="warn6">That aggregate is out of reach with these marks under this formula. Try the next college on your list.</p>' : m.need <= 0 ? '<p>Your marks already reach that aggregate. Aim high anyway: every mark moves you up the merit list.</p>' :
+      '<p class="mute">For ' + esc(String(m.tgt)) + '%' + (m.col && col6(m.col) ? ' (' + esc(shortCol6(m.col)) + ' closed at ' + col6(m.col)[5] + '% in ' + col6(m.col)[4] + '–' + String(col6(m.col)[4] + 1).slice(2) + ')' : '') + ' under ' + esc(f.n) + '.' + (f.pct ? ' That is about <b>' + Math.round(100 * m.need / EXAM.total) + '% in the NUMS test</b>.' : '') + '</p>' + (e == null ? '<p>Take a full paper (Exam Hall or the Sunday test) so we can see how far you are.</p>' :
+        '<div class="row sp mp6r"><div><small>Today, about</small><b>' + e + '</b></div><div><small>' + (gap > 0 ? 'Still to find' : 'Ahead by') + '</small><b class="' + (gap > 0 ? 'n' : 'y') + '">' + Math.abs(gap) + '</b></div><div><small>Days left</small><b>' + (d != null && d >= 0 ? d : '—') + '</b></div></div>' + bar(pct(Math.min(e, m.need), m.need), 'gold') +
+        '<small class="mute">' + pct(Math.min(e, m.need), m.need) + '% of the way to your target</small>')) + '</div>';
+  const today6 = (S.days[today()] || {}).q || 0;
+  const daily = ok && m.need > 0 ? '<div class="card"><h3>📅 Your plan, every day</h3><div class="trow"><div><b>' + g + ' questions</b><small>Today: ' + today6 + ' of ' + g + (today6 >= g ? ' ✓' : '') + '</small></div>' + bar(pct(Math.min(today6, g), g), 'gold') + '</div>' +
+    '<div class="trow tap" data-act="smart6"><div><b>🧠 Smart 20' + lock('smart6') + '</b><small>Yesterday’s mistakes, your weakest topics, then new ones</small></div><span class="chev">›</span></div>' +
+    '<div class="trow tap" data-go="week6"><div><b>🏆 The Sunday National Test</b><small>Every Sunday 6 pm · see your rank among all students</small></div><span class="chev">›</span></div>' +
+    (d == null ? '<div class="trow tap" data-go="settings"><div><b>Set your MDCAT date</b><small>So the plan can count the days</small></div><span class="chev">›</span></div>' : '') + '</div>' : '';
+  const table = ok && m.need > 0 ? '<div class="card"><h3>Where the marks are</h3><table class="tb4"><tr><th>Subject</th><th>Now*</th><th>Need</th><th>Find</th></tr>' + plan.map(([s, n, now, want]) => '<tr><td>' + esc(SUBJ[s].n) + '</td><td>' + now + '/' + n + '</td><td>' + want + '</td><td class="' + (want > now ? 'n' : 'y') + '">' + (want > now ? '+' + (want - now) : '✓') + '</td></tr>').join('') + '</table><small class="mute">*At your accuracy so far in each subject. Start with the biggest “Find”.</small></div>' : '';
+  return { title: 'My Merit Plan', tab: 'learn', after, html: head + daily + table + collegesCard6(m, e) + '<button class="btn soft" data-act="parent6">📲 Send this week’s report to your family</button>' + '<details class="card"><summary><b>Change my marks or target</b></summary>' + form + '</details>' };
+};
+ACT.merit6 = () => {
+  const v = id => { const el = $id(id); return el && el.value !== '' ? +el.value : null; };
+  const f = +($id('mf6') || {}).value || 0, w = (EXAM.aggregate[f] || EXAM.aggregate[0]).w;
+  const m = { f, fsc: v('fs6'), fscT: v('fsT6') || 1100, mat: v('ma6'), matT: v('maT6') || 1100, tgt: v('tg6') };
+  if (m.fsc == null || m.tgt == null || (w.matric && m.mat == null)) return toast('Fill in your marks and the aggregate you want');
+  if (m.fsc > m.fscT || (w.matric && m.mat > m.matT) || m.tgt > 100 || m.tgt < 30) return toast('Check the numbers: marks can’t be more than the total');
+  const cv = ($id('col6') || {}).value || ''; if (cv) m.col = cv;
+  m.need = need6(m); m.at = Date.now(); S.merit6 = m; save(); track('merit6'); render(); window.scrollTo(0, 0);
+};
+const COLS6 = () => EXAM.colleges || [];
+const col6 = name => COLS6().find(c => c[0] === name);
+const shortCol6 = n => (n.match(/\(([^)]+)\)\s*$/) || [])[1] || n;
+function colOpts6(b, sel) {
+  const cs = COLS6().filter(c => c[2] === b);
+  if (!cs.length) return '<option value="">' + (b === 'SINDH' ? 'Sindh publishes no college-wise closing merit' : 'No closing merits published for this one') + '</option>';
+  return '<option value="">Choose a college (optional)</option>' + cs.map(c => '<option value="' + esc(c[0]) + '"' + (c[0] === sel ? ' selected' : '') + '>' + esc(c[0]) + ' · ' + c[3] + ' · ' + c[5] + '%</option>').join('');
+}
+// the colleges this student can reach: the aggregate with today's estimated score against each college's last closing
+function agg6(m, score) { const f = (EXAM.aggregate || [])[m.f] || EXAM.aggregate[0], w = f.w; return w.test * score / EXAM.total + (w.fsc || 0) * m.fsc / m.fscT + (w.matric || 0) * (m.mat || 0) / (m.matT || 1); }
+function collegesCard6(m, e) {
+  const f = (EXAM.aggregate || [])[m.f] || EXAM.aggregate[0], cs = COLS6().filter(c => c[2] === f.b);
+  if (!cs.length || e == null) return '';
+  const a = agg6(m, e), w = f.w;
+  const rows = cs.map(c => { const needM = Math.ceil(EXAM.total * (c[5] - (a - w.test * e / EXAM.total)) / w.test - 1e-9); return [c, needM]; }).sort((x, y) => y[0][5] - x[0][5]);
+  const inR = rows.filter(r => r[1] <= e).length, open = has('college6');
+  const line = ([c, nm]) => '<div class="trow"><div><b>' + esc(c[0]) + '</b><small>' + esc(c[1]) + ' · ' + c[3] + ' · closed ' + c[5] + '% (' + c[4] + '–' + String(c[4] + 1).slice(2) + ')</small></div><b class="' + (nm <= e ? 'y' : 'n') + ' cl6">' + (nm <= e ? '✓ In reach' : nm > EXAM.total ? 'Out of reach' : '+' + (nm - e) + ' marks') + '</b></div>';
+  return '<div class="card cols6"><h3>🏥 Colleges for you</h3><p class="mute">With about ' + e + '/' + EXAM.total + ' today your aggregate is <b>' + a.toFixed(2) + '%</b>: ' + inR + ' of ' + rows.length + ' colleges were in reach last year.</p>' +
+    (open ? rows.map(line).join('') : rows.slice(0, 3).map(line).join('') + '<div class="locked6"><p>See all ' + rows.length + ' colleges and the marks each one needs.</p><button class="btn gold" data-act="college6">Open with a pass' + lock('college6') + '</button></div>') +
+    '<small class="mute">' + esc(EXAM.collegeNote || '') + '</small></div>';
+}
+ACT.college6 = () => { if (!need('college6')) render(); };
+function meritCard6() {
+  const m = m6();
+  if (!m || !m.need) return '<div class="card mpc6 tap" data-go="merit6"><small class="k">🎯 MY MERIT PLAN · FREE</small><b>Know the exact MDCAT score you need</b><small>Your marks + your target college → your score, your gap, your daily plan.</small></div>';
+  const e = estNow6(), ok = m.need <= EXAM.total && m.need > 0;
+  return '<div class="card mpc6 tap" data-go="merit6"><div class="row sp"><small class="k">🎯 MY MERIT PLAN</small><span class="pill">Need ' + (ok ? m.need : '—') + '/' + EXAM.total + '</span></div>' +
+    (e == null || !ok ? '<b>' + (ok ? 'Take a full paper to see your gap' : 'Open your plan') + '</b>' : '<b>' + (e >= m.need ? 'On target: about ' + e + ' today ✓' : 'About ' + e + ' today · ' + (m.need - e) + ' marks to find') + '</b>' + bar(pct(Math.min(e, m.need), m.need), 'gold')) + '</div>';
+}
+
+/* ---------- Smart 20 and the mastery map ---------- */
+{ const _rec6 = record; record = function (q, ok) { _rec6(q, ok); S.mt6 = S.mt6 || {}; if (!ok) S.mt6[q.id] = Date.now(); else delete S.mt6[q.id]; const ks = Object.keys(S.mt6); if (ks.length > 400) ks.sort((a, b) => S.mt6[a] - S.mt6[b]).slice(0, 100).forEach(k => delete S.mt6[k]); }; }
+function smartItems6() {
+  const now = Date.now(), mt = S.mt6 || {}, out = [], ids = new Set();
+  const add = q => { if (q && !ids.has(q.id) && out.length < 20) { ids.add(q.id); out.push(q); } };
+  S.mist.slice().reverse().map(x => typeof x === 'string' ? findQ(x) : x).filter(q => q && TOPIC[q.t] && now - (mt[q.id] || 0) >= 20 * 3600e3).slice(0, 8).forEach(add);
+  weakTopics(3).forEach(t => pickTopic(t, 3).forEach(add));
+  const fresh6 = shuffle(Object.keys(TOPIC).filter(t => hasQ(t) && !(S.stats[t] || {}).n));
+  for (const t of fresh6) { if (out.length >= 20) break; pickTopic(t, 2).forEach(add); }
+  while (out.length < 20) { const before = out.length; paper(10 / EXAM.total).forEach(add); if (out.length === before) break; }
+  return out;
+}
+ACT.smart6 = () => { if (need('smart6')) return; track('smart6'); startQuiz({ title: 'Smart 20', items: smartItems6(), mode: 'practice' }); };
+const lvl6 = t => { const x = S.stats[t]; if (!x || x.n < 5) return x && x.n ? 1 : 0; const a = x.c / x.n; return a >= .75 ? 4 : a >= .5 ? 3 : 2; };
+V.map6 = () => {
+  const all = Object.keys(TOPIC), c = [0, 0, 0, 0, 0]; all.forEach(t => c[lvl6(t)]++);
+  return { title: 'Mastery map', tab: 'learn', html: '<div class="card"><h3>🗺️ The whole syllabus</h3><p class="mute">' + c[4] + ' of ' + all.length + ' topics mastered (75%+ right over 5 or more questions). Tap a topic to practise it.</p>' +
+    '<div class="lg6"><span class="l0">Not started</span><span class="l1">Started</span><span class="l2">Under 50%</span><span class="l3">50–74%</span><span class="l4">Mastered</span></div></div>' +
+    EXAM.subjects.map(s => '<div class="card"><h3><span class="dot" style="background:' + s.c + '"></span>' + esc(s.n) + '</h3><div class="map6">' + s.topics.map(([t, n]) => { const x = S.stats[t]; return '<button class="l' + lvl6(t) + '" data-act="topic" data-arg="' + t + '"><b>' + esc(n) + '</b><small>' + (x && x.n ? pct(x.c, x.n) + '% · ' + x.n : '—') + '</small></button>'; }).join('') + '</div></div>').join('') };
+};
+
+/* ---------- the Sunday National Test ---------- */
+const PKT6 = 5 * 3600e3;
+const sunday6 = (now = Date.now()) => { const d = new Date(now + PKT6 - 3600e3); d.setUTCDate(d.getUTCDate() - d.getUTCDay()); return d.toISOString().slice(0, 10); };
+const open6 = (now = Date.now()) => { const d = new Date(now + PKT6 - 3600e3); return d.getUTCDay() === 0 && d.getUTCHours() + 1 >= 18; };
+const startsIn6 = (now = Date.now()) => { const d = new Date(now + PKT6); const add = (7 - d.getUTCDay()) % 7; const t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() + add, 18) - PKT6; return t > now ? t - now : t + 7 * 864e5 - now; };
+const wk6 = () => (S.wk6 = S.wk6 || {});
+const weekItems6 = w => withSeed(EXAM.key + ':wk:' + w, () => paper(WK6_N / EXAM.total));
+function inLeft6(ms) { const h = Math.floor(ms / 3600e3), m = Math.floor(ms / 60000) % 60; return h >= 48 ? Math.floor(h / 24) + ' days' : h >= 24 ? '1 day ' + (h - 24) + ' h' : h ? h + ' h ' + m + ' min' : m + ' min'; }
+ACT.week6Go = () => {
+  const w = sunday6(); if (!open6()) return toast('The test opens on Sunday at 6 pm');
+  if (wk6()[w]) return go('week6');
+  if (S.hall && S.hall.mode !== 'weekly' && !confirm('You have an unfinished paper. Start the Sunday test anyway? The other paper stays saved.')) return;
+  track('week6_start');
+  startHall({ title: 'Sunday National Test', items: weekItems6(w), limit: WK6_MIN * 60, mode: 'weekly', paper: w });
+};
+function sendWeek6(w) {
+  const r = wk6()[w]; if (!r || r.sent || !apiOn()) return;
+  apiCall('/weekly', { app: EXAM.key, dev: S.dev, week: w, score: r.sc, n: r.n, secs: r.secs }).then(o => {
+    if (!o) return; if (o.ok) { r.sent = 1; r.rank = o.rank; r.of = o.of; r.pct = o.pct; } else if (o.error === 'closed') r.sent = r.late = 1;
+    save(); if (['week6', 'result', 'home'].includes(cur()[0]) && !$id('modal')) render();
+  }).catch(() => { });
+}
+{ const _af6 = typeof afterFinish === 'function' ? afterFinish : () => { };
+  afterFinish = function () {
+    const weekly = Q && Q.mode === 'weekly' && Q.res; _af6();
+    if (!weekly) return;
+    const w = Q.paper; if (!wk6()[w]) { wk6()[w] = { sc: Q.res.c, n: Q.res.n, secs: Q.res.secs, at: Date.now() }; const ks = Object.keys(S.wk6).sort(); while (ks.length > 30) delete S.wk6[ks.shift()]; save(); }
+    track('week6_done', String(Q.res.c)); sendWeek6(w);
+  }; }
+function rankLine6(r) {
+  if (!r) return '';
+  if (r.rank) return '<b>#' + fmt(r.rank) + '</b> of ' + fmt(r.of) + ' students · ahead of ' + r.pct + '%';
+  if (r.late) return 'Sent after midnight, so it is not in this week’s ranking';
+  return apiOn() ? 'Your rank is on its way…' : 'Ranks need the internet';
+}
+{ const _x6 = V.xray; V.xray = () => {
+  const r = _x6(); if (!r || !r.html || !Q || Q.mode !== 'weekly') return r;
+  r.html = '<div class="card center wk6r"><small class="k">🏆 SUNDAY NATIONAL TEST · ' + esc(Q.paper) + '</small><div class="big6">' + Q.res.c + '<small>/' + Q.res.n + '</small></div><p>' + rankLine6(wk6()[Q.paper]) + '</p><button class="btn ghost sm" data-go="week6">The top 10</button></div>' + r.html;
+  return r;
+}; }
+V.week6 = () => {
+  const w = sunday6(), on = open6(), mine = wk6()[w];
+  const after = () => { if (!apiOn()) return; const want = mine ? w : Object.keys(wk6()).sort().pop(); if (!want) return;
+    if (V.week6.got && V.week6.got.w === want && Date.now() - V.week6.got.at < 60e3) return;
+    apiCall('/weekly?app=' + EXAM.key + '&week=' + want + '&dev=' + encodeURIComponent(S.dev)).then(o => { if (o && o.ok) { V.week6.got = { w: want, at: Date.now(), o }; const r = wk6()[want]; if (r && o.rank) { r.rank = o.rank; r.of = o.of; r.pct = o.pct; save(); } if (cur()[0] === 'week6' && !$id('modal')) render(); } }).catch(() => { }); };
+  if (mine && !mine.sent) sendWeek6(w);
+  const g = V.week6.got && V.week6.got.o;
+  const top = g && g.top && g.top.length ? '<div class="card"><h3>Top 10 · ' + esc(g.week) + '</h3>' + g.top.map((t, i) => '<div class="trow' + (t.me ? ' me6' : '') + '"><div><b>#' + (i + 1) + (t.me ? ' · You' : '') + '</b><small>' + Math.round(t.secs / 60) + ' min</small></div><b>' + t.score + '/' + t.n + '</b></div>').join('') + '<small class="mute">' + fmt(g.of) + ' students took it. Ties go to the faster paper. Names are never shown.</small></div>' : '';
+  const head = mine ? '<div class="card center wk6r"><small class="k">YOUR SUNDAY TEST · ' + esc(w) + '</small><div class="big6">' + mine.sc + '<small>/' + mine.n + '</small></div><p>' + rankLine6(mine) + '</p><small class="mute">One sitting per week, so the ranking is fair. The next test is next Sunday at 6 pm.</small></div>'
+    : on ? '<div class="card startc"><small class="k">🔴 LIVE NOW · UNTIL MIDNIGHT</small><h3>The Sunday National Test</h3><p class="mute">' + WK6_N + ' MCQs in ' + WK6_MIN + ' minutes, in the real MDCAT mix. The same paper for every student in Pakistan tonight. One sitting — start by 11 pm so you finish in time.</p><button class="btn gold big" data-act="week6Go">Start the test →</button></div>'
+      : '<div class="card startc"><small class="k">NEXT TEST IN ' + esc(inLeft6(startsIn6()).toUpperCase()) + '</small><h3>The Sunday National Test</h3><p class="mute">Every Sunday from 6 pm to midnight: ' + WK6_N + ' MCQs in ' + WK6_MIN + ' minutes, the same paper for every student. You get your score, your rank and how many students you beat. Free for everyone.</p></div>';
+  const hist = Object.keys(wk6()).sort().reverse().filter(k => k !== w).slice(0, 8);
+  return { title: 'Sunday National Test', tab: 'tests', html: head + top + (hist.length ? '<div class="card"><h3>Your past Sundays</h3>' + hist.map(k => { const r = S.wk6[k]; return '<div class="trow"><div><b>' + esc(k) + '</b><small>' + (r.rank ? '#' + fmt(r.rank) + ' of ' + fmt(r.of) : '—') + '</small></div><b>' + r.sc + '/' + r.n + '</b></div>'; }).join('') + '</div>' : ''), after };
+};
+function weekCard6() {
+  const d = new Date(Date.now() + PKT6), day = d.getUTCDay(), w = sunday6(), mine = wk6()[w];
+  if (open6() && !mine) return '<div class="card wk6c tap" data-go="week6"><small class="k">🔴 LIVE NOW · SUNDAY NATIONAL TEST</small><b>' + WK6_N + ' MCQs · the same paper for all of Pakistan</b><small>Open until midnight. See your rank tonight.</small></div>';
+  if (mine && (day === 0 || day === 1)) return '<div class="card wk6c tap" data-go="week6"><small class="k">🏆 YOUR SUNDAY TEST</small><b>' + mine.sc + '/' + mine.n + (mine.rank ? ' · #' + fmt(mine.rank) + ' of ' + fmt(mine.of) : '') + '</b><small>See the top 10</small></div>';
+  if (day === 0 || day === 6) return '<div class="card wk6c tap" data-go="week6"><small class="k">🏆 SUNDAY NATIONAL TEST</small><b>' + (day === 0 ? 'Tonight at 6 pm' : 'Tomorrow at 6 pm') + '</b><small>' + WK6_N + ' MCQs, free, the same for every student. Opens in ' + inLeft6(startsIn6()) + '.</small></div>';
+  return '';
+}
+
+/* ---------- Explain this ---------- */
+const EX6 = {};
+ACT.explain6 = lang => {
+  const q = Q && Q.items[Q.i]; if (!q) return;
+  if (need('explain6')) return;
+  lang = lang === 'ur' ? 'ur' : 'en';
+  const k = q.id + ':' + lang, show = t => modal('<h3>🧑‍🏫 Why ' + 'ABCD'[q.a] + ' is right</h3><p class="ex6">' + esc(t).replace(/\n+/g, '<br>') + '</p><small class="mute">Explained by an AI teacher from the checked answer. If something looks wrong, tap Report a mistake.</small>' +
+    '<button class="btn soft" data-act="explain6" data-arg="' + (lang === 'ur' ? 'en' : 'ur') + '">' + (lang === 'ur' ? 'In English' : 'Roman Urdu mein samjhao') + '</button><button class="btn ghost big" data-act="close">Close</button>');
+  if (EX6[k]) return show(EX6[k]);
+  if (!apiOn()) return toast('Explain needs the internet');
+  modal('<h3>🧑‍🏫 Thinking…</h3><p class="mute">Writing a simple explanation for you.</p>');
+  track('explain6');
+  apiCall('/explain', { app: EXAM.key, dev: S.dev, q: q.q, o: q.o, a: q.a, e: q.e || '', lang }).then(o => {
+    if (!$id('modal')) return;
+    if (o && o.ok && o.text) { EX6[k] = o.text; return show(o.text); }
+    const why = { pass: 'Explain opens with a pass. If you just paid, it opens once your pass is approved.', limit: 'You have used today’s explanations. They come back tomorrow.', busy: 'Many students are asking right now. Try again in a few minutes.', off: 'Explain is being switched on. Try again later today.' }[o && o.error] || 'Couldn’t get an explanation. Try again.';
+    modal('<h3>🧑‍🏫 Explain this</h3><p>' + esc(why) + '</p>' + (q.e ? '<p class="mute"><b>The note:</b> ' + esc(q.e) + '</p>' : '') + (o && o.error === 'pass' && !payActive() ? '<button class="btn gold big" data-go="passes">See the passes →</button>' : '') + '<button class="btn ghost big" data-act="close">Close</button>');
+  }).catch(() => { if ($id('modal')) modal('<h3>🧑‍🏫 Explain this</h3><p>No internet right now. Try again in a moment.</p><button class="btn ghost big" data-act="close">Close</button>'); });
+};
+{ const _q6 = V.quiz; V.quiz = () => {
+  const r = _q6(); if (!r || !r.html || !Q || isMock() || Q.picks[Q.i] == null) return r;
+  const at = r.html.indexOf('<button class="btn gold big" data-act="next">');
+  if (at > 0) r.html = r.html.slice(0, at) + '<button class="btn soft ex6b" data-act="explain6">🧑‍🏫 Explain this to me' + lock('explain6') + '</button>' + r.html.slice(at);
+  return r;
+}; }
+
+/* ---------- the weekly family report ---------- */
+function week6Numbers() {
+  let q = 0, c = 0, d = 0; for (let k = 0; k < 7; k++) { const x = S.days[pkDay(Date.now() - k * 864e5)]; if (x && x.q) { q += x.q; c += x.c || 0; d++; } }
+  return { q, c, d };
+}
+ACT.parent6 = () => {
+  const n = week6Numbers(), m = m6(), e = estNow6(), wk = wk6()[Object.keys(wk6()).sort().pop()], dt = daysTo();
+  const lines = ['Assalam o Alaikum! ' + (S.name ? S.name + '’s' : 'My') + ' MDCAT week on ' + EXAM.name + ':',
+    '📚 ' + fmt(n.q) + ' questions practised, ' + pct(n.c, n.q) + '% right', '📅 Studied on ' + n.d + ' of the last 7 days · ' + streak() + '-day streak',
+    e != null ? '📈 Likely MDCAT score today: about ' + e + '/' + EXAM.total : '', m && m.need > 0 && m.need <= EXAM.total ? '🎯 Score needed for the target college: ' + m.need + '/' + EXAM.total : '',
+    wk && wk.rank ? '🏆 Sunday National Test: ' + wk.sc + '/' + wk.n + ', #' + fmt(wk.rank) + ' of ' + fmt(wk.of) + ' students' : '', dt != null && dt >= 0 ? '⏳ ' + dt + ' days to the MDCAT' : '', EXAM.url];
+  const t = lines.filter(Boolean).join('\n');
+  track('parent6');
+  if (navigator.share) navigator.share({ text: t }).catch(() => { }); else location.href = 'https://wa.me/?text=' + encodeURIComponent(t);
+};
+if (typeof ACT.family4 === 'function') ACT.family4 = ACT.parent6;
+
+/* ---------- the fair promise ---------- */
+const full6 = () => (S.mocks || []).filter(x => x.n >= PROMISE6.fullN).map(x => Object.assign({ p: pct(x.sc, x.n), t0: Date.parse(x.d + 'T12:00:00+05:00') }, x));
+function promise6() {
+  if (!payActive() || !S.pay.at) return null;
+  const P = PROMISE6, start = S.pay.at, day0 = pkDay(start), days = Math.max(0, Math.floor((Date.now() - start) / 864e5));
+  let hit = 0, n = 0; for (let k = 0; k <= Math.min(days, 400); k++) { const d = pkDay(start + k * 864e5); if (d > today()) break; n++; if (((S.days[d] || {}).q || 0) >= GOAL6()) hit++; }
+  const pp = pct(hit, n), mocks = full6().filter(x => x.d >= day0).sort((a, b) => a.t0 - b.t0);
+  const first = mocks.find(x => x.t0 - start <= P.firstBy * 864e5), last = mocks.filter(x => x.t0 - start >= P.lastFrom * 864e5).pop();
+  const ready = days >= P.days && pp >= P.pct && first && last && last !== first;
+  return { days, hit, n, pp, first, last, ready, up: ready && last.p > first.p, claim: ready && last.p <= first.p };
+}
+V.promise6 = () => {
+  const P = PROMISE6, pr = promise6(), c = S.prm6 && S.pay && S.prm6.tid === S.pay.tid ? S.prm6 : null;
+  const terms = '<div class="card"><h3>🤝 The fair promise</h3><p>Follow the plan for 4 weeks. If your score hasn’t gone up, <b>the next ' + P.add + ' days are on us</b>.</p><ol class="steps">' +
+    '<li>Answer <b>' + GOAL6() + ' questions</b> on at least <b>' + P.pct + '% of days</b> since your pass opened.</li><li>Sit a full paper (' + P.fullN + '+ MCQs: the Sunday test, the Exam Hall or a Grand Test) in your <b>first ' + P.firstBy + ' days</b>.</li>' +
+    '<li>Sit another one <b>after day ' + P.lastFrom + '</b>.</li><li>After day ' + P.days + ', if the second score is not higher, tap Claim. A person checks it and adds ' + P.add + ' days to your pass.</li></ol><small class="mute">One claim per pass. The app counts your days and scores itself; nothing to upload.</small></div>';
+  if (!pr) return { title: 'The fair promise', tab: 'me', html: terms + '<div class="card"><p>The promise comes with every pass.</p><button class="btn gold big" data-go="passes">See the passes →</button></div>' };
+  const st = (ok, t, s) => '<div class="trow"><div><b>' + (ok ? '✓ ' : '○ ') + esc(t) + '</b><small>' + esc(s) + '</small></div></div>';
+  const prog = '<div class="card"><h3>Your progress</h3>' + st(pr.days >= P.days, 'Day ' + pr.days + ' of ' + P.days, pr.days >= P.days ? 'Done' : (P.days - pr.days) + ' days to go') +
+    st(pr.pp >= P.pct, 'Plan followed on ' + pr.pp + '% of days', pr.hit + ' of ' + pr.n + ' days with ' + GOAL6() + '+ questions · you need ' + P.pct + '%') + bar(pr.pp, 'gold') +
+    st(!!pr.first, 'First full paper', pr.first ? pr.first.sc + '/' + pr.first.n + ' (' + pr.first.p + '%)' : 'Sit one before day ' + P.firstBy) +
+    st(!!pr.last, 'Second full paper', pr.last ? pr.last.sc + '/' + pr.last.n + ' (' + pr.last.p + '%)' : 'Sit one after day ' + P.lastFrom) + '</div>';
+  const act = c ? '<div class="card"><h3>' + (c.st === 'granted' ? '✓ ' + P.add + ' days added' : '⏳ Your claim is with the team') + '</h3><p class="mute">' + (c.st === 'granted' ? 'Thank you for working hard. Keep going.' : 'A person checks it, usually within a day. The days are added to your pass by themselves.') + '</p></div>'
+    : pr.up ? '<div class="card startc"><h3>📈 Your score went up: ' + pr.first.p + '% → ' + pr.last.p + '%</h3><p class="mute">The plan is working. That is what the promise is for.</p></div>'
+      : pr.claim ? '<div class="card startc"><h3>You followed the plan</h3><p>Your score did not go up (' + pr.first.p + '% → ' + pr.last.p + '%). Claim your ' + P.add + ' free days.</p><button class="btn gold big" data-act="promise6">Claim ' + P.add + ' free days</button></div>' : '';
+  return { title: 'The fair promise', tab: 'me', html: act + prog + terms };
+};
+ACT.promise6 = () => {
+  const pr = promise6(); if (!pr || !pr.claim) return toast('Not ready to claim yet');
+  if (!apiOn()) return toast('Claiming needs the internet');
+  const body = { app: EXAM.key, dev: S.dev, tid: S.pay.tid, name: S.name || '', plan_pct: pr.pp, first: pr.first.p, last: pr.last.p, days: pr.days, note: pr.first.sc + '/' + pr.first.n + ' -> ' + pr.last.sc + '/' + pr.last.n };
+  apiCall('/promise', body).then(o => {
+    if (!o || !o.ok) return toast(o && o.error === 'pass' ? 'Your pass must be approved first' : 'Couldn’t send it. Try again.');
+    S.prm6 = { tid: S.pay.tid, at: Date.now(), st: o.status === 'granted' ? 'granted' : 'new' }; save(); render();
+    formLog({ kind: 'promise', plan: S.pay.plan, tid: S.pay.tid, note: 'plan ' + pr.pp + '% · ' + body.note });
+    toast('Sent. A person checks it soon.');
+  }).catch(() => toast('No internet right now. Try again.'));
+};
+// a granted claim: the backend adds the days to the Transaction ID (/pass/check "extra"); the phone adds them once
+function extra6(force) {
+  const c = S.prm6; if (!c || c.st === 'granted' || !payActive() || S.pay.tid !== c.tid || !apiOn()) return;
+  if (!force && c.chk && Date.now() - c.chk < 6 * 3600e3) return; c.chk = Date.now(); save();
+  apiCall('/pass/check?tid=' + encodeURIComponent(c.tid) + '&dev=' + encodeURIComponent(S.dev)).then(o => {
+    const ex = +(o && o.extra) || 0, had = +S.pay.ex || 0; if (ex <= had) return;
+    if (S.pay.until) S.pay.until += (ex - had) * 864e5; S.pay.ex = ex; c.st = 'granted'; save(); render();
+    if (window.examCelebrate) window.examCelebrate();
+    modal('<h3>🤝 ' + (ex - had) + ' free days added</h3><p>The team checked your claim. Your pass now runs until <b>' + new Date(S.pay.until).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) + '</b>.</p><button class="btn gold big" data-act="close">Keep going</button>');
+  }).catch(() => { });
+}
+
+/* ---------- where students find it ---------- */
+{ const _home6b = V.home; V.home = p => {
+  const r = _home6b(p); if (!r || !r.html) return r;
+  const add = weekCard6() + meritCard6(), i = r.html.indexOf('class="card startc nx6"'), e = i >= 0 ? r.html.indexOf('</button></div>', i) : -1;
+  r.html = e >= 0 ? r.html.slice(0, e + 15) + add + r.html.slice(e + 15) : add + r.html;
+  return r;
+}; }
+{ const _t6 = V.tests; V.tests = p => {
+  const r = _t6(p); if (!r || !r.html) return r;
+  r.html = row('🏆 Sunday National Test', open6() ? '🔴 Live now · until midnight' : 'Every Sunday 6 pm · next in ' + inLeft6(startsIn6()), 'data-go="week6"') +
+    row('🧠 Smart 20' + lock('smart6'), 'Yesterday’s mistakes, your weakest topics, then new ones', 'data-act="smart6"') + r.html;
+  return r;
+}; }
+{ const _l6 = V.learn; V.learn = p => {
+  const r = _l6(p); if (!r || !r.html) return r;
+  r.html = row('🎯 My Merit Plan', m6() && m6().need ? 'You need ' + m6().need + '/' + EXAM.total + ' · your daily plan' : 'The MDCAT score you need, worked out', 'data-go="merit6"') +
+    row('🗺️ Mastery map', 'All ' + Object.keys(TOPIC).length + ' topics, coloured by how well you know them', 'data-go="map6"') + r.html;
+  return r;
+}; }
+{ const _me6 = V.me; V.me = p => {
+  const r = _me6(p); if (!r || !r.html) return r;
+  const pr = promise6();
+  r.html += row('🤝 The fair promise', pr ? 'Day ' + pr.days + ' · plan followed on ' + pr.pp + '% of days' : 'Follow the plan, or 30 days are on us', 'data-go="promise6"') + row('📲 Weekly family report', 'Send this week’s progress on WhatsApp', 'data-act="parent6"');
+  return r;
+}; }
+{ const _p6 = V.passes; V.passes = p => {
+  const r = _p6(p); if (!r || !r.html) return r;
+  const card = '<div class="card prm6 tap" data-go="promise6"><b>🤝 The fair promise comes with every pass</b><small>Follow the plan for 4 weeks. If your score hasn’t gone up, the next 30 days are free. A person checks each claim.</small></div>';
+  const i = r.html.indexOf('<div class="card ibx4"'); r.html = i > 0 ? r.html.slice(0, i) + card + r.html.slice(i) : r.html + card;
+  return r;
+}; }
+window.addEventListener('load', () => setTimeout(() => extra6(), 1500));
+document.addEventListener('visibilitychange', () => { if (!document.hidden) extra6(); });
 
 /* Start the app (after engine.js and v3.js are loaded), then load the real past papers in the background. */
 boot();
