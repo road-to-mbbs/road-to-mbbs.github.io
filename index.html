@@ -1,7 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 28,500+ MCQs on the PMDC syllabus.">
-<meta name="theme-color" content="#060908"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 28,500+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.">
+<meta name="theme-color" content="#060908"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -361,7 +362,8 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
   var G = window.GATE || {}, ua = navigator.userAgent || '';
   if (window.RTKNative && window.RTKNative.native) return;                 // the Android app installs nothing
   var name = G.name || document.title, accent = G.accent || '#d9b45f';
-  var android = /android/i.test(ua), ios = /iphone|ipad|ipod/i.test(ua) && !window.MSStream;
+  // iPads since iPadOS 13 say "Macintosh": a Mac with a touch screen is an iPad
+  var android = /android/i.test(ua), ios = (/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) && !window.MSStream;
   var inapp = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|Messenger|YouTube|com\.google\.android\.youtube|Line\/|Snapchat|musical_ly|BytedanceWebview|TikTok|Twitter|; wv\)/i.test(ua);
   var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone;
   var store = {
@@ -469,11 +471,14 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
   }
   function later(days) { store.set(KEY, String(Date.now() + days * 864e5)); close(); }
   function installScreen() {
-    var steps = ios ? ['Tap <b>Share</b> (the square with an arrow) at the bottom.', 'Choose <b>Add to Home Screen</b>, then <b>Add</b>.']
+    // iPhone/iPad (Dec 2026): Apple allows no install button, only Share → Add to Home Screen. The home-screen app keeps
+    // its own storage, apart from Safari's, so a pass bought in Safari is restored there with its Transaction ID.
+    var steps = ios ? ['Tap <b>Share</b> (the square with an arrow): at the bottom in Safari, at the top on iPad.', 'Scroll down and choose <b>Add to Home Screen</b>, then <b>Add</b>.', 'Open ' + name + ' from your home screen.']
       : ['Tap <b>⋮</b> at the top right of Chrome.', 'Tap <b>Install app</b> (or <b>Add to Home screen</b>).'];
     var d = sheet(icon + '<h2>Install ' + name + '</h2><p>It opens like a real app from your home screen, works without internet and updates itself. Your progress stays on your phone.</p>' +
       '<div class="gp"><span>⚡ Opens instantly</span><span>📶 Works offline</span><span>🔄 Always up to date</span></div>' +
-      (ios ? '<ol>' + steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol>'
+      (ios ? '<ol>' + steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol>' +
+        '<p>On iPhone, Safari can clear your progress if you don’t open it for a week. Installed, it stays. Already have a pass? Restore it in the installed app with your Transaction ID.</p>'
         : '<button class="gb" id="gate-ok">Install the app</button><ol id="gate-steps" style="display:none">' + steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol>') +
       '<button class="gl" id="gate-later">Continue in the browser</button>');
     var ok = d.querySelector('#gate-ok');
@@ -712,8 +717,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 28,500+ MCQs on the PMDC syllabus.',
-  promise: ['4,400+ real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '28,500+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,400+ real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '29,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -737,7 +742,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'Daily practice, notes & formula sheets', '30 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 28,500+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 29,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -4515,8 +4520,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":584,"p_work":531,"p_rot":60,"p_fluid":48,"p_wave":818,"p_thermo":8,"p_estat":295,"p_curr":853,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":235,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":863,"l_prob":1949,"c_thermo":1600,"c_elec":21,"e_punct":1071,"e_vocab":105,"e_tense":1281,"e_prep":78,"e_agree":1322,"e_correct":763,"l_deduct":1478,"l_crit":42,"b_inher":1526,"b_evo":32,"b_mol":1397,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":263,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18304; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 28500;
+EXAM.genCount = {"p_vec":5,"p_force":598,"p_work":516,"p_rot":60,"p_fluid":48,"p_wave":836,"p_thermo":8,"p_estat":292,"p_curr":857,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":239,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":887,"l_prob":1902,"c_thermo":1613,"c_elec":21,"e_punct":1056,"e_vocab":105,"e_tense":1271,"e_prep":78,"e_agree":1315,"e_correct":775,"l_deduct":1506,"l_crit":42,"b_inher":1541,"b_evo":32,"b_mol":1457,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":265,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18401; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 29000;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -5108,9 +5113,9 @@ ACT.install = () => {
   closeModal(); track('install');
   const p = INSTALL || window.gatePrompt;
   if (p) { p.prompt(); p.userChoice.then(c => { INSTALL = window.gatePrompt = null; if (c && c.outcome === 'accepted') toast('Installing — open it from your home screen'); render(); }).catch(() => { }); return; }
-  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent || '');
-  const steps = ios ? ['Tap <b>Share</b> (the square with an arrow).', 'Choose <b>Add to Home Screen</b>, then <b>Add</b>.'] : ['Tap <b>⋮</b> at the top right of Chrome.', 'Tap <b>Install app</b> (or <b>Add to Home screen</b>).'];
-  modal('<h3>Install ' + esc(EXAM.name) + '</h3><ol class="steps">' + steps.map(x => '<li>' + x + '</li>').join('') + '</ol><button class="btn big gold" data-act="close">OK</button>');
+  const ua = navigator.userAgent || '', ios = (/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1));
+  const steps = ios ? ['Open this page in <b>Safari</b>.', 'Tap <b>Share</b> (the square with an arrow): at the bottom in Safari, at the top on iPad.', 'Scroll down and choose <b>Add to Home Screen</b>, then <b>Add</b>.'] : ['Tap <b>⋮</b> at the top right of Chrome.', 'Tap <b>Install app</b> (or <b>Add to Home screen</b>).'];
+  modal('<h3>Install ' + esc(EXAM.name) + '</h3><ol class="steps">' + steps.map(x => '<li>' + x + '</li>').join('') + '</ol>' + (ios ? '<p class="mute">On iPhone the installed app keeps its own copy, apart from Safari. Already have a pass? In the installed app, tap Restore my pass and type your Transaction ID.</p>' : '') + '<button class="btn big gold" data-act="close">OK</button>');
 };
 ACT.instLater = () => { S.instHide = Date.now() + (paidMB() ? 12 : 24) * 3600e3; save(); render(); };
 function instCheck() {

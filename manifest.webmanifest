@@ -1,13 +1,25 @@
 {
  "name": "Road to MBBS",
  "short_name": "MBBS",
- "description": "Real past papers, a real exam hall and 28,500+ MCQs on the PMDC syllabus.",
+ "description": "Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#060908",
  "theme_color": "#060908",
  "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
   {
    "src": "icon.svg",
    "sizes": "any",
