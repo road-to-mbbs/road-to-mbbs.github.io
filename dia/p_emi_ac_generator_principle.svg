@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-229" data-subject="Physics" data-topic="p_emi">
+  <title id="svg_title">AC Generator &amp; Sinusoidal EMF</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: AC Generator &amp; Sinusoidal EMF. Rotating coil with two separate slip rings produces ε = ε₀ sin(ωt) Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-229 · p_emi</text>
+    <text class="title" x="400" y="29" text-anchor="middle">AC Generator &amp; Sinusoidal EMF</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Rotating coil with two separate slip rings produces ε = ε₀ sin(ωt)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Electromagnetic Induction · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="186" y="88" width="224" height="444" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="198" y="166" width="36" height="108" rx="4" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.25"/>
+    <rect x="362" y="166" width="36" height="108" rx="4" stroke="#60A5FA" stroke-width="1.8" fill="#60A5FA" fill-opacity="0.25"/>
+    <line x1="236" y1="190" x2="360" y2="190" stroke="#A78BFA" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <line x1="236" y1="220" x2="360" y2="220" stroke="#A78BFA" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <line x1="236" y1="250" x2="360" y2="250" stroke="#A78BFA" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <line x1="298" y1="128" x2="298" y2="412" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,3" stroke-linecap="round"/>
+    <path d="M 278 144 Q 298 132 318 144" stroke="#FDE047" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_yellow)"/>
+    <polygon points="260,174 338,160 338,266 260,280" stroke="#FBBF24" stroke-width="2.8" fill="#FBBF24" fill-opacity="0.14" stroke-linejoin="round"/>
+    <line x1="284" y1="276" x2="284" y2="344" stroke="#FBBF24" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="314" y1="270" x2="314" y2="386" stroke="#FBBF24" stroke-width="2.1" stroke-linecap="round"/>
+    <ellipse cx="298" cy="344" rx="26" ry="9" stroke="#38BDF8" stroke-width="2.8" fill="none"/>
+    <ellipse cx="298" cy="386" rx="26" ry="9" stroke="#2DD4BF" stroke-width="2.8" fill="none"/>
+    <rect x="260" y="338" width="11" height="13" stroke="#F1F5F9" stroke-width="1.8" fill="#CBD5E1" fill-opacity="0.65"/>
+    <rect x="325" y="380" width="11" height="13" stroke="#F1F5F9" stroke-width="1.8" fill="#CBD5E1" fill-opacity="0.65"/>
+    <polyline points="260,344 226,344 226,466 248,466" stroke="#F1F5F9" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="346,466 368,466 368,386 336,386" stroke="#F1F5F9" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="248,466 269.56,466 272.3,473 277.79,459 283.28,459 288.77,473 294.26,473 299.74,459 305.23,459 310.72,473 316.21,473 321.7,459 324.44,466 346,466" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="420" y="88" width="194" height="444" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="452" y="166" width="146" height="130" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="488.5" y1="296" x2="488.5" y2="166" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="525" y1="296" x2="525" y2="166" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="561.5" y1="296" x2="561.5" y2="166" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="598" y1="296" x2="598" y2="166" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="452" y1="192" x2="598" y2="192" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="452" y1="296" x2="608" y2="296" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="452" y1="296" x2="452" y2="156" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="488.5" y1="293" x2="488.5" y2="300" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="525" y1="293" x2="525" y2="300" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="561.5" y1="293" x2="561.5" y2="300" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="598" y1="293" x2="598" y2="300" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="448" y1="192" x2="455" y2="192" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="452" y1="296" x2="452" y2="420" stroke="#CBD5E1" stroke-width="1.7" stroke-linecap="round"/>
+    <polygon points="452,296 452,296 453.22,290.56 454.43,285.13 455.65,279.73 456.87,274.38 458.08,269.08 459.3,263.86 460.52,258.73 461.73,253.7 462.95,248.78 464.17,244 465.38,239.36 466.6,234.87 467.82,230.55 469.03,226.41 470.25,222.46 471.47,218.71 472.68,215.18 473.9,211.86 475.12,208.78 476.33,205.93 477.55,203.34 478.77,200.99 479.98,198.91 481.2,197.09 482.42,195.54 483.63,194.27 484.85,193.28 486.07,192.57 487.28,192.14 488.5,192 489.72,192.14 490.93,192.57 492.15,193.28 493.37,194.27 494.58,195.54 495.8,197.09 497.02,198.91 498.23,200.99 499.45,203.34 500.67,205.93 501.88,208.78 503.1,211.86 504.32,215.18 505.53,218.71 506.75,222.46 507.97,226.41 509.18,230.55 510.4,234.87 511.62,239.36 512.83,244 514.05,248.78 515.27,253.7 516.48,258.73 517.7,263.86 518.92,269.08 520.13,274.38 521.35,279.73 522.57,285.13 523.78,290.56 525,296 526.22,301.44 527.43,306.87 528.65,312.27 529.87,317.62 531.08,322.92 532.3,328.14 533.52,333.27 534.73,338.3 535.95,343.22 537.17,348 538.38,352.64 539.6,357.13 540.82,361.45 542.03,365.59 543.25,369.54 544.47,373.29 545.68,376.82 546.9,380.14 548.12,383.22 549.33,386.07 550.55,388.66 551.77,391.01 552.98,393.09 554.2,394.91 555.42,396.46 556.63,397.73 557.85,398.72 559.07,399.43 560.28,399.86 561.5,400 562.72,399.86 563.93,399.43 565.15,398.72 566.37,397.73 567.58,396.46 568.8,394.91 570.02,393.09 571.23,391.01 572.45,388.66 573.67,386.07 574.88,383.22 576.1,380.14 577.32,376.82 578.53,373.29 579.75,369.54 580.97,365.59 582.18,361.45 583.4,357.13 584.62,352.64 585.83,348 587.05,343.22 588.27,338.3 589.48,333.27 590.7,328.14 591.92,322.92 593.13,317.62 594.35,312.27 595.57,306.87 596.78,301.44 598,296 598,296" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.14" stroke-linejoin="round"/>
+    <path d="M 452 296 L 453.22 290.56 L 454.43 285.13 L 455.65 279.73 L 456.87 274.38 L 458.08 269.08 L 459.3 263.86 L 460.52 258.73 L 461.73 253.7 L 462.95 248.78 L 464.17 244 L 465.38 239.36 L 466.6 234.87 L 467.82 230.55 L 469.03 226.41 L 470.25 222.46 L 471.47 218.71 L 472.68 215.18 L 473.9 211.86 L 475.12 208.78 L 476.33 205.93 L 477.55 203.34 L 478.77 200.99 L 479.98 198.91 L 481.2 197.09 L 482.42 195.54 L 483.63 194.27 L 484.85 193.28 L 486.07 192.57 L 487.28 192.14 L 488.5 192 L 489.72 192.14 L 490.93 192.57 L 492.15 193.28 L 493.37 194.27 L 494.58 195.54 L 495.8 197.09 L 497.02 198.91 L 498.23 200.99 L 499.45 203.34 L 500.67 205.93 L 501.88 208.78 L 503.1 211.86 L 504.32 215.18 L 505.53 218.71 L 506.75 222.46 L 507.97 226.41 L 509.18 230.55 L 510.4 234.87 L 511.62 239.36 L 512.83 244 L 514.05 248.78 L 515.27 253.7 L 516.48 258.73 L 517.7 263.86 L 518.92 269.08 L 520.13 274.38 L 521.35 279.73 L 522.57 285.13 L 523.78 290.56 L 525 296 L 526.22 301.44 L 527.43 306.87 L 528.65 312.27 L 529.87 317.62 L 531.08 322.92 L 532.3 328.14 L 533.52 333.27 L 534.73 338.3 L 535.95 343.22 L 537.17 348 L 538.38 352.64 L 539.6 357.13 L 540.82 361.45 L 542.03 365.59 L 543.25 369.54 L 544.47 373.29 L 545.68 376.82 L 546.9 380.14 L 548.12 383.22 L 549.33 386.07 L 550.55 388.66 L 551.77 391.01 L 552.98 393.09 L 554.2 394.91 L 555.42 396.46 L 556.63 397.73 L 557.85 398.72 L 559.07 399.43 L 560.28 399.86 L 561.5 400 L 562.72 399.86 L 563.93 399.43 L 565.15 398.72 L 566.37 397.73 L 567.58 396.46 L 568.8 394.91 L 570.02 393.09 L 571.23 391.01 L 572.45 388.66 L 573.67 386.07 L 574.88 383.22 L 576.1 380.14 L 577.32 376.82 L 578.53 373.29 L 579.75 369.54 L 580.97 365.59 L 582.18 361.45 L 583.4 357.13 L 584.62 352.64 L 585.83 348 L 587.05 343.22 L 588.27 338.3 L 589.48 333.27 L 590.7 328.14 L 591.92 322.92 L 593.13 317.62 L 594.35 312.27 L 595.57 306.87 L 596.78 301.44 L 598 296" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="452" cy="296" r="3.8" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="1"/>
+    <circle cx="488.5" cy="192" r="3.8" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="1"/>
+    <circle cx="525" cy="296" r="3.8" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="1"/>
+    <circle cx="561.5" cy="400" r="3.8" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="1"/>
+    <circle cx="598" cy="296" r="3.8" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="1"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="298" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Generator Mechanism</text>
+    <text x="216" y="226" class="sym" text-anchor="middle" fill="#F87171" font-size="16px" style="font-size:16px">N</text>
+    <text x="380" y="226" class="sym" text-anchor="middle" fill="#60A5FA" font-size="16px" style="font-size:16px">S</text>
+    <text x="324" y="146" class="sym" text-anchor="middle" fill="#FDE047">ω</text>
+    <text x="250" y="174" class="tick" text-anchor="middle" fill="#FFFFFF">B</text>
+    <text x="348" y="160" class="tick" text-anchor="middle" fill="#FFFFFF">C</text>
+    <text x="348" y="266" class="tick" text-anchor="middle" fill="#FFFFFF">D</text>
+    <text x="250" y="280" class="tick" text-anchor="middle" fill="#FFFFFF">A</text>
+    <text x="297" y="450" class="tick" text-anchor="middle" fill="#34D399">R_load</text>
+    <text x="517" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Output  ε = ε₀ sin(ωt)</text>
+    <text x="488.5" y="313" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">90°</text>
+    <text x="525" y="313" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">180°</text>
+    <text x="561.5" y="313" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">270°</text>
+    <text x="598" y="313" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">360°</text>
+    <text x="444" y="195.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">+ε₀</text>
+    <text x="444" y="404" class="tick" text-anchor="end" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">−ε₀</text>
+    <text x="517" y="458" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11.5px" style="font-size:11.5px">ε₀ = N ω A B</text>
+    <text x="517" y="480" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.6px" style="font-size:9.6px">Coil ∥ B → |ε| = ε₀ (max)</text>
+    <text x="517" y="498" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">Coil ⊥ B → ε = 0 (max Φ)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="286,138 204,136 186,136"/>
+    <circle id="dot_01" class="pin" cx="286" cy="138" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="136" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="136">1</text></g>
+    <line class="leader" x1="198" y1="206" x2="186" y2="202"/>
+    <circle id="dot_02" class="pin" cx="198" cy="206" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="202" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="202">2</text></g>
+    <polyline class="leader" points="260,240 204,262 186,262"/>
+    <circle id="dot_03" class="pin" cx="260" cy="240" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="262" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="262">3</text></g>
+    <polyline class="leader" points="272,344 204,340 186,340"/>
+    <circle id="dot_04" class="pin" cx="272" cy="344" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="178" cy="340" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="340">4</text></g>
+    <polyline class="leader" points="265,350 204,392 186,392"/>
+    <circle id="dot_05" class="pin" cx="265" cy="350" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="178" cy="392" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="392">5</text></g>
+    <polyline class="leader" points="260,466 204,462 186,462"/>
+    <circle id="dot_06" class="pin" cx="260" cy="466" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="178" cy="462" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="462">6</text></g>
+    <polyline class="leader" points="488.5,192 596,188 614,188"/>
+    <circle id="dot_07" class="pin" cx="488.5" cy="192" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="622" cy="188" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="188">7</text></g>
+    <polyline class="leader" points="525,296 596,292 614,292"/>
+    <circle id="dot_08" class="pin" cx="525" cy="296" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="622" cy="292" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="292">8</text></g>
+    <polyline class="leader" points="561.5,400 596,396 614,396"/>
+    <circle id="dot_09" class="pin" cx="561.5" cy="400" r="3.6" fill="#FBBF24"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="622" cy="396" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="396">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="140" text-anchor="end" fill="#FFFFFF">Angular velocity ω</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="206" text-anchor="end" fill="#FFFFFF">Stator field magnets</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="266" text-anchor="end" fill="#FFFFFF">Armature coil ABCD</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="166" y="344" text-anchor="end" fill="#FFFFFF">Two full slip rings</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="166" y="396" text-anchor="end" fill="#FFFFFF">Carbon brushes</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="166" y="466" text-anchor="end" fill="#FFFFFF">External load resistor</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="634" y="192" text-anchor="start" fill="#FFFFFF">Peak EMF +ε₀ (90°)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="634" y="296" text-anchor="start" fill="#FFFFFF">Zero EMF (180°)</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="634" y="400" text-anchor="start" fill="#FFFFFF">Negative peak −ε₀</text>
+  </g>
+</svg>

@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-017" data-subject="Biology" data-topic="b_cell">
+  <title id="svg_title">Prokaryotic vs Eukaryotic Cell</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Prokaryotic vs Eukaryotic Cell. Non-compartmentalized bacterium vs organelle-rich eukaryotic cell Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-017 · b_cell</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Prokaryotic vs Eukaryotic Cell</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Non-compartmentalized bacterium vs organelle-rich eukaryotic cell</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Cell Structure &amp; Function · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <line x1="376" y1="94" x2="376" y2="526" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,5" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="222" y1="196" x2="209" y2="189" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="220" y1="240" x2="206" y2="238" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="220" y1="290" x2="206" y2="292" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="222" y1="344" x2="209" y2="350" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="234" y1="386" x2="223" y2="396" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="330" y1="196" x2="343" y2="189" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="332" y1="244" x2="346" y2="242" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="332" y1="296" x2="346" y2="299" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="330" y1="348" x2="343" y2="355" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="318" y1="386" x2="329" y2="396" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="254" y1="148" x2="248" y2="136" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="298" y1="148" x2="304" y2="136" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <rect x="216" y="144" width="120" height="268" rx="60" stroke="#FB923C" stroke-width="1.3" fill="#FB923C" fill-opacity="0.06" stroke-dasharray="4,3"/>
+    <rect x="224" y="152" width="104" height="252" rx="52" stroke="#FBBF24" stroke-width="3.4" fill="#FBBF24" fill-opacity="0.14"/>
+    <rect x="232" y="160" width="88" height="236" rx="44" stroke="#38BDF8" stroke-width="1.6" fill="#2DD4BF" fill-opacity="0.06"/>
+    <path d="M 320.0 274 C 306.0 274, 304.0 290, 320.0 290" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 252 224 C 251.33 216, 266.33 201.67, 274 200 C 281.67 198.33, 300 207.67, 298 214 C 296 220.33, 261 234.33, 262 238 C 263 241.67, 299.67 232, 304 236 C 308.33 240, 296.33 258.67, 288 262 C 279.67 265.33, 252.33 253.67, 254 256 C 255.67 258.33, 295.67 269.67, 298 276 C 300.33 282.33, 276.33 294.67, 268 294 C 259.67 293.33, 246.33 279.67, 248 272 C 249.67 264.33, 277.33 256, 278 248 C 278.67 240, 252.67 232, 252 224 Z" stroke="#60A5FA" stroke-width="2.4" fill="#60A5FA" fill-opacity="0.08" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="282" cy="356" r="16" stroke="#34D399" stroke-width="2.3" fill="#34D399" fill-opacity="0.14"/>
+    <circle cx="282" cy="356" r="12.2" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2"/>
+    <circle cx="248" cy="192" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="298" cy="188" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="246" cy="314" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="258" cy="326" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="306" cy="316" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="252" cy="368" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="306" cy="372" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="276" cy="392" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="294" cy="336" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <circle cx="262" cy="184" r="2.3" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.88"/>
+    <rect x="270" y="404" width="12" height="12" rx="2" stroke="#2DD4BF" stroke-width="1.4" fill="#2DD4BF" fill-opacity="0.36"/>
+    <path d="M 276 416 C 279.33 419, 299.67 427.33, 296 434 C 292.33 440.67, 254.33 448.33, 254 456 C 253.67 463.67, 292.67 472.33, 294 480 C 295.33 487.67, 263.67 495.67, 262 502 C 260.33 508.33, 280.33 515.33, 284 518" stroke="#2DD4BF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 414 212 C 424 184, 436 158.33, 454 146 C 472 133.67, 501.67 132.67, 522 138 C 542.33 143.33, 563.33 159.33, 576 178 C 588.67 196.67, 595 222.67, 598 250 C 601 277.33, 599 313, 594 342 C 589 371, 581.67 401.67, 568 424 C 554.33 446.33, 532.33 469, 512 476 C 491.67 483, 464 477.67, 446 466 C 428 454.33, 412.67 431.33, 404 406 C 395.33 380.67, 392.33 346.33, 394 314 C 395.67 281.67, 404 240, 414 212 Z" stroke="#38BDF8" stroke-width="2.8" fill="#60A5FA" fill-opacity="0.08" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="490" cy="246" r="44" stroke="#A78BFA" stroke-width="2.3" fill="#A78BFA" fill-opacity="0.16" stroke-dasharray="14,3"/>
+    <circle cx="490" cy="246" r="39" stroke="#A78BFA" stroke-width="1.1" fill="none" stroke-dasharray="12,4"/>
+    <path d="M 464 232 C 467.33 230.67, 476 223.33, 484 224 C 492 224.67, 508.33 229, 512 236 C 515.67 243, 512.33 260.67, 506 266 C 499.67 271.33, 479.33 267.67, 474 268" stroke="#F472B6" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <circle cx="480" cy="242" r="14" stroke="#F472B6" stroke-width="1.6" fill="#F472B6" fill-opacity="0.4"/>
+    <path d="M 517.04 203.36 A 52 52 0 0 1 535.76 268.88" stroke="#60A5FA" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="528.21" cy="206.44" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="539.43" cy="221.89" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="544.7" cy="240.25" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="543.37" cy="259.31" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <path d="M 522.24 195.16 A 62 62 0 0 1 544.56 273.28" stroke="#60A5FA" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="535.15" cy="199.24" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="548.42" cy="217.51" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="554.64" cy="239.21" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="553.07" cy="261.72" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <path d="M 527.44 186.96 A 72 72 0 0 1 553.36 277.68" stroke="#60A5FA" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="542.1" cy="192.05" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="557.41" cy="213.12" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="564.59" cy="238.16" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <circle cx="562.77" cy="264.14" r="1.9" stroke="none" stroke-width="1.8" fill="#FFFFFF"/>
+    <path d="M 447.0 225.0 A 50 50 0 0 0 462.0 286.0" stroke="#60A5FA" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 438.4 220.8 A 60 60 0 0 0 456.4 294.0" stroke="#60A5FA" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="536" cy="356" rx="34" ry="15" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.18" transform="rotate(-24 536 356)"/>
+    <path d="M 511.77 366.79 C 510.61 365.1, 510.98 358.18, 511.67 356.78 C 512.37 355.38, 516.94 352.92, 518.21 353.87 C 519.48 354.82, 522.37 364.47, 523.4 365.52 C 524.43 366.57, 527.86 365.07, 527.76 363.58 C 527.66 362.08, 522.22 353.4, 522.49 351.74 C 522.76 350.09, 528.8 347.31, 530.25 348.29 C 531.69 349.27, 534.68 359.66, 535.8 360.78 C 536.93 361.9, 540.73 360.21, 540.65 358.62 C 540.57 357.03, 534.83 347.87, 535.09 346.13 C 535.35 344.39, 541.65 341.68, 543.09 342.57 C 544.52 343.47, 547.26 353.36, 548.35 354.41 C 549.45 355.46, 553.21 353.7, 553.2 352.25 C 553.19 350.8, 547.46 341.83, 548.22 341.07 C 548.98 340.31, 559.25 343.51, 560.23 345.21 C 561.21 346.92, 561.36 353.87, 557.26 356.81 C 553.16 359.74, 527.3 371.26, 522.37 372.34 C 517.45 373.42, 512.93 368.47, 511.77 366.79 Z" stroke="#FB923C" stroke-width="1.45" fill="#FB923C" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="446" cy="362" rx="28" ry="13" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.18" transform="rotate(28 446 362)"/>
+    <path d="M 426.72 351.75 C 427.26 350.06, 432.06 346.55, 433.34 346.26 C 434.63 345.97, 438.55 347.67, 438.55 349.03 C 438.55 350.39, 433.55 357.53, 433.36 358.78 C 433.18 360.04, 435.89 361.5, 436.83 360.63 C 437.78 359.76, 440.87 351.44, 442.1 350.72 C 443.34 350, 448.21 352.51, 448.28 354 C 448.34 355.49, 442.9 363.1, 442.71 364.46 C 442.53 365.81, 445.55 367.42, 446.57 366.51 C 447.59 365.6, 450.84 356.82, 452.13 356.05 C 453.42 355.28, 458.38 357.99, 458.5 359.43 C 458.61 360.87, 453.38 368.05, 453.23 369.35 C 453.07 370.64, 456.12 372.19, 457.08 371.4 C 458.04 370.6, 461.17 361.94, 462.06 362.03 C 462.95 362.12, 465.93 370.68, 465.28 372.25 C 464.63 373.83, 460.07 377.7, 456.07 376.56 C 452.06 375.43, 431.48 364.49, 428.3 361.8 C 425.12 359.11, 426.17 353.43, 426.72 351.75 Z" stroke="#FB923C" stroke-width="1.45" fill="#FB923C" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 476.64 415.87 C 479.04 413.96, 488.6 403.76, 493.07 403.13 C 497.53 402.5, 509.53 409.68, 512.37 410.85 C 515.21 412.03, 515.68 412, 515.75 412.53 C 515.83 413.06, 515.74 415.8, 512.96 415.07 C 510.19 414.35, 498.04 406.08, 493.57 406.7 C 489.1 407.33, 479.7 418.63, 477.23 420.1 C 474.77 421.56, 473.93 418.95, 473.85 418.42 C 473.78 417.89, 474.24 417.78, 476.64 415.87 Z" stroke="#F472B6" stroke-width="1.45" fill="#F472B6" fill-opacity="0.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 474.77 423.17 C 477.53 421.21, 488.86 410.76, 494.04 410.03 C 499.21 409.31, 512.99 416.23, 516.18 417.35 C 519.37 418.48, 519.49 418.5, 519.56 419.03 C 519.64 419.56, 519.9 422.26, 516.77 421.58 C 513.65 420.9, 499.72 412.88, 494.54 413.61 C 489.36 414.33, 478.18 425.88, 475.36 427.4 C 472.54 428.91, 472.05 426.25, 471.98 425.72 C 471.91 425.19, 472.01 425.14, 474.77 423.17 Z" stroke="#F472B6" stroke-width="1.45" fill="#F472B6" fill-opacity="0.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 472.9 430.48 C 476.01 428.47, 489.12 417.76, 495.01 416.94 C 500.89 416.11, 516.45 422.78, 519.99 423.86 C 523.54 424.93, 523.3 425.01, 523.38 425.53 C 523.45 426.06, 524.07 428.71, 520.59 428.08 C 517.1 427.45, 501.4 419.68, 495.51 420.51 C 489.62 421.34, 476.67 433.13, 473.49 434.7 C 470.31 436.26, 470.18 433.55, 470.11 433.02 C 470.03 432.49, 469.78 432.49, 472.9 430.48 Z" stroke="#F472B6" stroke-width="1.45" fill="#F472B6" fill-opacity="0.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 476.71 436.98 C 479.47 435.02, 490.8 424.57, 495.98 423.84 C 501.15 423.11, 514.93 430.03, 518.12 431.16 C 521.31 432.28, 521.43 432.31, 521.5 432.84 C 521.58 433.36, 521.84 436.06, 518.72 435.38 C 515.59 434.7, 501.66 426.68, 496.48 427.41 C 491.3 428.14, 480.12 439.69, 477.3 441.2 C 474.48 442.72, 473.99 440.05, 473.92 439.52 C 473.85 439, 473.95 438.94, 476.71 436.98 Z" stroke="#F472B6" stroke-width="1.45" fill="#F472B6" fill-opacity="0.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 480.52 443.48 C 482.92 441.57, 492.48 431.37, 496.95 430.74 C 501.41 430.11, 513.41 437.29, 516.25 438.46 C 519.09 439.64, 519.56 439.61, 519.63 440.14 C 519.71 440.67, 519.62 443.41, 516.84 442.68 C 514.07 441.95, 501.92 433.68, 497.45 434.31 C 492.98 434.94, 483.58 446.24, 481.11 447.7 C 478.65 449.17, 477.81 446.55, 477.73 446.03 C 477.66 445.5, 478.12 445.39, 480.52 443.48 Z" stroke="#F472B6" stroke-width="1.45" fill="#F472B6" fill-opacity="0.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="525.68" cy="428.94" r="3.12" stroke="#F472B6" stroke-width="1.2" fill="#F472B6" fill-opacity="0.34"/>
+    <circle cx="526.63" cy="418.04" r="2.62" stroke="#F472B6" stroke-width="1.2" fill="#F472B6" fill-opacity="0.34"/>
+    <circle cx="467.45" cy="432.98" r="2.71" stroke="#F472B6" stroke-width="1.2" fill="#F472B6" fill-opacity="0.34"/>
+    <circle cx="508.71" cy="443.74" r="3.44" stroke="#F472B6" stroke-width="1.2" fill="#F472B6" fill-opacity="0.34"/>
+    <circle cx="438" cy="418" r="9.5" stroke="#FBBF24" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.28"/>
+    <circle cx="556" cy="404" r="8" stroke="#FDE047" stroke-width="1.4" fill="#FDE047" fill-opacity="0.25"/>
+    <circle cx="450" cy="186" r="2.9" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="484" cy="178" r="2.9" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="528" cy="176" r="2.9" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="416" cy="294" r="2.9" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="488" cy="330" r="2.9" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="508" cy="384" r="2.9" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="464" cy="444" r="2.9" stroke="none" stroke-width="1.8" fill="#FFFFFF" opacity="0.92"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="276" y="104" class="sym" text-anchor="middle" fill="#FBBF24" font-size="12px" style="font-size:12px">A. Prokaryote</text>
+    <text x="500" y="104" class="sym" text-anchor="middle" fill="#38BDF8" font-size="12px" style="font-size:12px">B. Eukaryote</text>
+    <text x="276" y="536" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">~1–5 μm · No membrane organelles</text>
+    <text x="498" y="536" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">~10–100 μm · Not to scale</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="232,182 203.4,162 188,162"/>
+    <circle id="dot_01" class="pin" cx="232" cy="182" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="162" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="162">1</text></g>
+    <polyline class="leader" points="256,246 206,242 188,242"/>
+    <circle id="dot_02" class="pin" cx="256" cy="246" r="3.6" fill="#60A5FA"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="242" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="242">2</text></g>
+    <polyline class="leader" points="246,316 206,316 188,316"/>
+    <circle id="dot_03" class="pin" cx="246" cy="316" r="3.6" fill="#FFFFFF"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="316" r="8" stroke="#FFFFFF"/><text class="pin-num" x="180" y="316">3</text></g>
+    <polyline class="leader" points="266,360 206,388 188,388"/>
+    <circle id="dot_04" class="pin" cx="266" cy="360" r="3.6" fill="#34D399"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="388" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="388">4</text></g>
+    <polyline class="leader" points="270,480 206,476 188,476"/>
+    <circle id="dot_05" class="pin" cx="270" cy="480" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="476" r="8" stroke="#2DD4BF"/><text class="pin-num" x="180" y="476">5</text></g>
+    <polyline class="leader" points="520,214 594,190 612,190"/>
+    <circle id="dot_06" class="pin" cx="520" cy="214" r="3.6" fill="#A78BFA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="190" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="190">6</text></g>
+    <polyline class="leader" points="560,268 594,270 612,270"/>
+    <circle id="dot_07" class="pin" cx="560" cy="268" r="3.6" fill="#60A5FA"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="270" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="270">7</text></g>
+    <polyline class="leader" points="566,346 595.9,352 612,352"/>
+    <circle id="dot_08" class="pin" cx="566" cy="346" r="3.6" fill="#F87171"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="352" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="352">8</text></g>
+    <polyline class="leader" points="528,424 594,430 612,430"/>
+    <circle id="dot_09" class="pin" cx="528" cy="424" r="3.6" fill="#F472B6"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="430" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="430">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="166" text-anchor="end" fill="#FFFFFF">Peptidoglycan wall</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="246" text-anchor="end" fill="#FFFFFF">Nucleoid (naked DNA)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="320" text-anchor="end" fill="#FFFFFF">70S ribosomes</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="392" text-anchor="end" fill="#FFFFFF">Circular plasmid</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="480" text-anchor="end" fill="#FFFFFF">Bacterial flagellum</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="194" text-anchor="start" fill="#FFFFFF" font-size="11.2px" style="font-size:11.2px">True membrane nucleus</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="274" text-anchor="start" fill="#FFFFFF">Rough ER (with 80S)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="356" text-anchor="start" fill="#FFFFFF">Mitochondrion</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="434" text-anchor="start" fill="#FFFFFF">Golgi apparatus</text>
+  </g>
+</svg>

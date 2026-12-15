@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-086" data-subject="Biology" data-topic="b_coord">
+  <title id="svg_title">Human Brain Median Sagittal Section</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Human Brain Median Sagittal Section. Midline cutaway showing forebrain cerebrum, diencephalon, stem &amp; cerebellum Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-086 · b_coord</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Human Brain Median Sagittal Section</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Midline cutaway showing forebrain cerebrum, diencephalon, stem &amp; cerebellum</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Coordination &amp; Control · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 228 272 C 224.67 260.67, 221 246, 222 232 C 223 218, 226.67 202, 234 188 C 241.33 174, 252.33 159, 266 148 C 279.67 137, 297.67 128.33, 316 122 C 334.33 115.67, 355.67 111.67, 376 110 C 396.33 108.33, 418 108.67, 438 112 C 458 115.33, 479 121.67, 496 130 C 513 138.33, 528.33 149.33, 540 162 C 551.67 174.67, 560.33 190.33, 566 206 C 571.67 221.67, 574.67 240, 574 256 C 573.33 272, 568.67 289.67, 562 302 C 555.33 314.33, 547 324.67, 534 330 C 521 335.33, 499.33 336.33, 484 334 C 468.67 331.67, 454.33 321.33, 442 316 C 429.67 310.67, 422 304, 410 302 C 398 300, 384 301.67, 370 304 C 356 306.33, 342 314, 326 316 C 310 318, 288 318.67, 274 316 C 260 313.33, 249.67 307.33, 242 300 C 234.33 292.67, 231.33 283.33, 228 272 Z" stroke="#38BDF8" stroke-width="2.7" fill="#38BDF8" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 252 224 C 258 221.67, 277 216.33, 288 210 C 299 203.67, 308.67 191, 318 186 C 327.33 181, 339.67 181, 344 180" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 270 174 C 276.33 172, 295.67 167.33, 308 162 C 320.33 156.67, 334.33 148.67, 344 142 C 353.67 135.33, 362.33 125.33, 366 122" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 312 142 C 314 146, 316.67 162.33, 324 166 C 331.33 169.67, 350.67 164.33, 356 164" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 368 118 C 370.33 123, 381 137.33, 382 148 C 383 158.67, 375.33 176.33, 374 182" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 398 116 C 400.67 121.33, 407.67 140, 414 148 C 420.33 156, 426.67 163.33, 436 164 C 445.33 164.67, 464.33 154, 470 152" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 448 120 C 449.33 124.33, 457 136.33, 456 146 C 455 155.67, 444.33 172.67, 442 178" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 496 138 C 494.33 144.33, 491.33 166, 486 176 C 480.67 186, 463.33 191, 464 198 C 464.67 205, 485.67 214.67, 490 218" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 536 170 C 532 174.67, 513.33 188.33, 512 198 C 510.67 207.67, 520.33 223, 528 228 C 535.67 233, 553 228, 558 228" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 496 240 C 501 242.67, 516 251.67, 526 256 C 536 260.33, 551 264.33, 556 266" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 464 268 C 471 271, 493 281.67, 506 286 C 519 290.33, 536 292.67, 542 294" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 244 268 C 249.67 267, 269.33 259, 278 262 C 286.67 265, 293 282, 296 286" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 276 196 C 286.67 194.33, 317.33 187.67, 340 186 C 362.67 184.33, 390.67 183, 412 186 C 433.33 189, 456.33 194.33, 468 204 C 479.67 213.67, 479.67 237.33, 482 244" stroke="#60A5FA" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.62"/>
+    <path d="M 380 294 C 388 291, 413.33 292, 422 296 C 430.67 300, 431.67 310.67, 432 318 C 432.33 325.33, 424.33 331.67, 424 340 C 423.67 348.33, 430.33 357.33, 430 368 C 429.67 378.67, 422.33 391.33, 422 404 C 421.67 416.67, 427.67 423.67, 428 444 C 428.33 464.33, 429 512.33, 424 526 C 419 539.67, 403 536, 398 526 C 393 516, 396.67 483.33, 394 466 C 391.33 448.67, 384.33 432.67, 382 422 C 379.67 411.33, 383.33 408, 380 402 C 376.67 396, 365.67 393.33, 362 386 C 358.33 378.67, 356 366, 358 358 C 360 350, 371.33 345.33, 374 338 C 376.67 330.67, 373 321.33, 374 314 C 375 306.67, 372 297, 380 294 Z" stroke="#FB923C" stroke-width="2.2" fill="#FB923C" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 374 338 Q 399 344 424 338" stroke="#FBBF24" stroke-width="1.4" fill="none" stroke-dasharray="3,2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 380 402 Q 402 406 422 402" stroke="#FBBF24" stroke-width="1.4" fill="none" stroke-dasharray="3,2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <line x1="411" y1="502" x2="411" y2="522" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.5" stroke-linecap="round"/>
+    <circle cx="428" cy="308" r="4.8" stroke="#FB923C" stroke-width="1.2" fill="#FB923C" fill-opacity="0.3"/>
+    <circle cx="428" cy="319" r="4.5" stroke="#FB923C" stroke-width="1.2" fill="#FB923C" fill-opacity="0.3"/>
+    <path d="M 438 344 C 443.33 335.67, 453.67 333.67, 464 332 C 474.33 330.33, 488.67 330.67, 500 334 C 511.33 337.33, 524.33 344.33, 532 352 C 539.67 359.67, 545.33 370, 546 380 C 546.67 390, 542.67 403.67, 536 412 C 529.33 420.33, 517 426.67, 506 430 C 495 433.33, 480.67 434.67, 470 432 C 459.33 429.33, 448.33 422.33, 442 414 C 435.67 405.67, 432.67 393.67, 432 382 C 431.33 370.33, 432.67 352.33, 438 344 Z" stroke="#F87171" stroke-width="2.3" fill="#F87171" fill-opacity="0.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 436 382 C 441.33 381.33, 456.67 382.67, 468 378 C 479.33 373.33, 494.67 357.33, 504 354 C 513.33 350.67, 520.67 357.33, 524 358" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 468 378 L 478 346" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 468 378 C 475.33 378, 501 377.33, 512 378 C 523 378.67, 530.33 381.33, 534 382" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 512 378 L 528 368" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 512 378 L 524 396" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 468 378 C 472.67 383, 489 401.33, 496 408 C 503 414.67, 507.67 416.33, 510 418" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 496 408 L 478 422" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 456 384 L 458 414" stroke="#F1F5F9" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M 300 266 C 297.33 259.67, 293 248.67, 296 240 C 299 231.33, 306.33 220.67, 318 214 C 329.67 207.33, 348.33 201.67, 366 200 C 383.67 198.33, 407.33 200, 424 204 C 440.67 208, 457.33 216.67, 466 224 C 474.67 231.33, 476.67 242, 476 248 C 475.33 254, 467.67 260.67, 462 260 C 456.33 259.33, 451 249.33, 442 244 C 433 238.67, 421.33 231, 408 228 C 394.67 225, 375.67 224.33, 362 226 C 348.33 227.67, 333.33 232.33, 326 238 C 318.67 243.67, 317 254.33, 318 260 C 319 265.67, 333 269, 332 272 C 331 275, 317.33 279, 312 278 C 306.67 277, 302.67 272.33, 300 266 Z" stroke="#FDE047" stroke-width="2.1" fill="#FBBF24" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="394" cy="274" rx="34" ry="20" stroke="#A78BFA" stroke-width="2.1" fill="#A78BFA" fill-opacity="0.34" transform="rotate(-6 394 274)"/>
+    <circle cx="394" cy="273" r="5.5" stroke="#A78BFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.28"/>
+    <circle cx="436" cy="282" r="4.6" stroke="#A3E635" stroke-width="1.3" fill="#A3E635" fill-opacity="0.68"/>
+    <path d="M 338 282 C 343.33 278.33, 360 276.33, 366 280 C 372 283.67, 375.67 296.33, 374 304 C 372.33 311.67, 361 322.33, 356 326 C 351 329.67, 347.67 330, 344 326 C 340.33 322, 335 309.33, 334 302 C 333 294.67, 332.67 285.67, 338 282 Z" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.34" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="348" y1="326" x2="342" y2="344" stroke="#34D399" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="336" cy="353" rx="8.2" ry="9.8" stroke="#F472B6" stroke-width="1.8" fill="#F472B6" fill-opacity="0.38"/>
+    <ellipse cx="348" cy="353" rx="6.8" ry="9" stroke="#A78BFA" stroke-width="1.7" fill="#A78BFA" fill-opacity="0.36"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="244" y="114" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">ANTERIOR</text>
+    <text x="552" y="114" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">POSTERIOR</text>
+    <text x="431" y="514" class="tick" text-anchor="start" fill="#CBD5E1" font-size="8px" style="font-size:8px">Spinal cord</text>
+    <text x="496" y="444" class="tick" text-anchor="middle" fill="#F472B6" font-size="7.8px" style="font-size:7.8px">Arbor vitae</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="268,166 206,148 188,148"/>
+    <circle id="dot_01" class="pin" cx="268" cy="166" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="148" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="148">1</text></g>
+    <polyline class="leader" points="348,304 206,278 188,278"/>
+    <circle id="dot_02" class="pin" cx="348" cy="304" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="278" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="278">2</text></g>
+    <polyline class="leader" points="332,354 206,350 188,350"/>
+    <circle id="dot_03" class="pin" cx="332" cy="354" r="3.6" fill="#F472B6"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="350" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="350">3</text></g>
+    <polyline class="leader" points="366,376 206,414 188,414"/>
+    <circle id="dot_04" class="pin" cx="366" cy="376" r="3.6" fill="#FB923C"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="414" r="8" stroke="#FB923C"/><text class="pin-num" x="180" y="414">4</text></g>
+    <polyline class="leader" points="392,444 206,482 188,482"/>
+    <circle id="dot_05" class="pin" cx="392" cy="444" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="482" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="482">5</text></g>
+    <polyline class="leader" points="446,214 594,158 612,158"/>
+    <circle id="dot_06" class="pin" cx="446" cy="214" r="3.6" fill="#FDE047"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="158" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="158">6</text></g>
+    <polyline class="leader" points="422,270 594,242 612,242"/>
+    <circle id="dot_07" class="pin" cx="422" cy="270" r="3.6" fill="#A78BFA"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="242" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="242">7</text></g>
+    <polyline class="leader" points="424,320 594,318 612,318"/>
+    <circle id="dot_08" class="pin" cx="424" cy="320" r="3.6" fill="#FB923C"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="318" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="318">8</text></g>
+    <polyline class="leader" points="532,392 594,404 612,404"/>
+    <circle id="dot_09" class="pin" cx="532" cy="392" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="404" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="404">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="152" text-anchor="end" fill="#FFFFFF">Cerebral cortex</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="282" text-anchor="end" fill="#FFFFFF">Hypothalamus</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="354" text-anchor="end" fill="#FFFFFF">Pituitary gland</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="418" text-anchor="end" fill="#FFFFFF">Pons</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="486" text-anchor="end" fill="#FFFFFF">Medulla oblongata</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="162" text-anchor="start" fill="#FFFFFF">Corpus callosum</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="246" text-anchor="start" fill="#FFFFFF">Thalamus</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="322" text-anchor="start" fill="#FFFFFF">Midbrain</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="408" text-anchor="start" fill="#FFFFFF">Cerebellum</text>
+  </g>
+</svg>

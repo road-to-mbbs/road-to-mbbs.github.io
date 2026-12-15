@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-025" data-subject="Biology" data-topic="b_cell">
+  <title id="svg_title">Lysosome: Phagocytosis &amp; Autophagy</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Lysosome: Phagocytosis &amp; Autophagy. Intracellular digestion of engulfed food and worn-out organelles Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_lime" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A3E635"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FB923C"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-025 · b_cell</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Lysosome: Phagocytosis &amp; Autophagy</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Intracellular digestion of engulfed food and worn-out organelles</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Cell Structure &amp; Function · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 216 150 C 220.56 136.56, 236 132.32, 242 128 C 248 123.68, 261.2 112.08, 266 114 C 270.8 115.92, 276.96 140.16, 282 144 C 287.04 147.84, 302.72 149.6, 308 146 C 313.28 142.4, 319.28 119.04, 326 114 C 332.72 108.96, 349.6 105.2, 364 104 C 378.4 102.8, 426.32 101.84, 446 104 C 465.68 106.16, 512.4 113.6, 528 122 C 543.6 130.4, 568.32 156.48, 576 174 C 583.68 191.52, 590.8 243.04, 592 268 C 593.2 292.96, 591.04 358.24, 586 382 C 580.96 405.76, 563.2 450.64, 550 466 C 536.8 481.36, 496.88 504.24, 476 510 C 455.12 515.76, 394.72 515.68, 376 514 C 357.28 512.32, 328.64 501.04, 320 496 C 311.36 490.96, 308.32 474.64, 304 472 C 299.68 469.36, 287.6 471.36, 284 474 C 280.4 476.64, 280.72 496.88, 274 494 C 267.28 491.12, 236.16 466.56, 228 450 C 219.84 433.44, 208.88 381.2, 206 356 C 203.12 330.8, 202.8 264.72, 204 240 C 205.2 215.28, 211.44 163.44, 216 150 Z" stroke="#F1F5F9" stroke-width="2.4" fill="#60A5FA" fill-opacity="0.06" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="402" y1="252" x2="402" y2="494" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,5" stroke-opacity="0.35" stroke-linecap="round"/>
+    <ellipse cx="296" cy="120" rx="17" ry="10" stroke="#38BDF8" stroke-width="2.1" fill="#38BDF8" fill-opacity="0.32" transform="rotate(-12 296 120)"/>
+    <circle cx="290" cy="120" r="1.9" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.8"/>
+    <circle cx="296" cy="118" r="1.9" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.8"/>
+    <circle cx="302" cy="121" r="1.9" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.8"/>
+    <line x1="296" y1="152" x2="296" y2="178" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <circle cx="296" cy="210" r="26" stroke="#38BDF8" stroke-width="2.1" fill="#38BDF8" fill-opacity="0.16"/>
+    <ellipse cx="296" cy="210" rx="15" ry="8.5" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.36" transform="rotate(14 296 210)"/>
+    <path d="M 382 137 C 387.67 135.5, 404.67 128, 416 128 C 427.33 128, 444.33 135.5, 450 137" stroke="#34D399" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <path d="M 382 137 C 387.67 135.5, 404.67 128, 416 128 C 427.33 128, 444.33 135.5, 450 137" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 377 149 C 383.5 147.5, 403 140, 416 140 C 429 140, 448.5 147.5, 455 149" stroke="#34D399" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <path d="M 377 149 C 383.5 147.5, 403 140, 416 140 C 429 140, 448.5 147.5, 455 149" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 382 161 C 387.67 159.5, 404.67 152, 416 152 C 427.33 152, 444.33 159.5, 450 161" stroke="#34D399" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <path d="M 382 161 C 387.67 159.5, 404.67 152, 416 152 C 427.33 152, 444.33 159.5, 450 161" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 377 173 C 383.5 171.5, 403 164, 416 164 C 429 164, 448.5 171.5, 455 173" stroke="#34D399" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <path d="M 377 173 C 383.5 171.5, 403 164, 416 164 C 429 164, 448.5 171.5, 455 173" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="416" y1="180" x2="412" y2="212" stroke="#F87171" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <circle cx="410" cy="236" r="19" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.26"/>
+    <circle cx="404" cy="232" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="416" cy="231" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="410" cy="238" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="405" cy="243" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="416" cy="242" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="410" cy="228" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <path d="M 392 248 Q 356 266 330 294" stroke="#F87171" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_coral)"/>
+    <line x1="296" y1="239" x2="296" y2="282" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <circle cx="300" cy="322" r="33" stroke="#F472B6" stroke-width="2.3" fill="#F472B6" fill-opacity="0.2"/>
+    <polygon points="284,312 294,306 297,318" stroke="#38BDF8" stroke-width="1.2" fill="#38BDF8" fill-opacity="0.38" stroke-linejoin="round"/>
+    <polygon points="305,316 316,312 313,325" stroke="#38BDF8" stroke-width="1.2" fill="#38BDF8" fill-opacity="0.38" stroke-linejoin="round"/>
+    <polygon points="288,328 301,334 294,340" stroke="#38BDF8" stroke-width="1.2" fill="#38BDF8" fill-opacity="0.38" stroke-linejoin="round"/>
+    <circle cx="286" cy="324" r="1.9" stroke="none" stroke-width="0" fill="#F87171"/>
+    <circle cx="314" cy="312" r="1.9" stroke="none" stroke-width="0" fill="#F87171"/>
+    <circle cx="312" cy="334" r="1.9" stroke="none" stroke-width="0" fill="#F87171"/>
+    <circle cx="296" cy="308" r="1.9" stroke="none" stroke-width="0" fill="#F87171"/>
+    <circle cx="302" cy="338" r="1.9" stroke="none" stroke-width="0" fill="#F87171"/>
+    <line x1="265" y1="326" x2="234" y2="332" stroke="#A3E635" stroke-width="1.5" stroke-dasharray="3,2" stroke-linecap="round" marker-end="url(#arr_lime)"/>
+    <line x1="298" y1="357" x2="296" y2="384" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <circle cx="296" cy="412" r="22" stroke="#94A3B8" stroke-width="1.9" fill="#94A3B8" fill-opacity="0.2"/>
+    <rect x="286.5" y="407" width="5" height="4" stroke="#CBD5E1" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.55"/>
+    <rect x="297.5" y="405" width="5" height="4" stroke="#CBD5E1" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.55"/>
+    <rect x="291.5" y="416" width="5" height="4" stroke="#CBD5E1" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.55"/>
+    <rect x="300.5" y="414" width="5" height="4" stroke="#CBD5E1" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.55"/>
+    <line x1="296" y1="437" x2="294" y2="464" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <circle cx="285" cy="496" r="2.7" stroke="#94A3B8" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.7"/>
+    <circle cx="294" cy="502" r="2.7" stroke="#94A3B8" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.7"/>
+    <circle cx="303" cy="497" r="2.7" stroke="#94A3B8" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.7"/>
+    <circle cx="291" cy="509" r="2.7" stroke="#94A3B8" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.7"/>
+    <circle cx="300" cy="507" r="2.7" stroke="#94A3B8" stroke-width="0.9" fill="#CBD5E1" fill-opacity="0.7"/>
+    <ellipse cx="516" cy="298" rx="30" ry="17" stroke="#FB923C" stroke-width="2" fill="#FB923C" fill-opacity="0.22" transform="rotate(-15 516 298)"/>
+    <polyline points="497,300 504,292 510,304 518,291 526,303 533,294" stroke="#FBBF24" stroke-width="1.4" fill="none" stroke-dasharray="3,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 486.51 318.65 A 36 36 0 1 1 549.83 285.69" stroke="#FDE047" stroke-width="1.6" fill="none" stroke-dasharray="4,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="514" y1="336" x2="502" y2="368" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <path d="M 428 250 Q 456 308 468 376" stroke="#F87171" stroke-width="1.8" fill="none" stroke-dasharray="4,2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_coral)"/>
+    <circle cx="492" cy="416" r="38" stroke="#FB923C" stroke-width="2.1" fill="#FB923C" fill-opacity="0.14"/>
+    <circle cx="492" cy="416" r="32" stroke="#F87171" stroke-width="1.7" fill="#F472B6" fill-opacity="0.16" stroke-dasharray="4,2"/>
+    <ellipse cx="492" cy="416" rx="21" ry="12" stroke="#FBBF24" stroke-width="1.6" fill="#FB923C" fill-opacity="0.3" transform="rotate(18 492 416)"/>
+    <polyline points="480,414 487,421 494,411 502,419" stroke="#FDE047" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="474" cy="402" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="508" cy="400" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="510" cy="428" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <circle cx="476" cy="431" r="2" stroke="none" stroke-width="0" fill="#F472B6"/>
+    <line x1="453" y1="424" x2="424" y2="434" stroke="#A3E635" stroke-width="1.5" stroke-dasharray="3,2" stroke-linecap="round" marker-end="url(#arr_lime)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="302" y="536" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.6px" style="font-size:9.6px">HETEROPHAGY (Phagocytosis)</text>
+    <text x="496" y="536" class="tick" text-anchor="middle" fill="#FB923C" font-size="9.6px" style="font-size:9.6px">AUTOPHAGY (Self-digestion)</text>
+    <text x="410" y="239" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">pH 5</text>
+    <text x="242" y="346" class="tick" text-anchor="middle" fill="#A3E635" font-size="8.5px" style="font-size:8.5px">Nutrients</text>
+    <text x="438" y="452" class="tick" text-anchor="middle" fill="#A3E635" font-size="8.3px" style="font-size:8.3px">Monomers</text>
+    <text x="492" y="468" class="tick" text-anchor="middle" fill="#FB923C" font-size="8.8px" style="font-size:8.8px">Autolysosome</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="279,120 206,118 188,118"/>
+    <circle id="dot_01" class="pin" cx="279" cy="120" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="118" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="118">1</text></g>
+    <polyline class="leader" points="270,210 206,206 188,206"/>
+    <circle id="dot_02" class="pin" cx="270" cy="210" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="206" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="206">2</text></g>
+    <polyline class="leader" points="267,320 206,312 188,312"/>
+    <circle id="dot_03" class="pin" cx="267" cy="320" r="3.6" fill="#F472B6"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="312" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="312">3</text></g>
+    <polyline class="leader" points="274,412 206,408 188,408"/>
+    <circle id="dot_04" class="pin" cx="274" cy="412" r="3.6" fill="#94A3B8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="408" r="8" stroke="#94A3B8"/><text class="pin-num" x="180" y="408">4</text></g>
+    <polyline class="leader" points="282,498 206,492 188,492"/>
+    <circle id="dot_05" class="pin" cx="282" cy="498" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="492" r="8" stroke="#CBD5E1"/><text class="pin-num" x="180" y="492">5</text></g>
+    <polyline class="leader" points="452,154 594,150 612,150"/>
+    <circle id="dot_06" class="pin" cx="452" cy="154" r="3.6" fill="#34D399"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="150" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="150">6</text></g>
+    <polyline class="leader" points="429,236 594,228 612,228"/>
+    <circle id="dot_07" class="pin" cx="429" cy="236" r="3.6" fill="#F87171"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="228" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="228">7</text></g>
+    <polyline class="leader" points="546,294 594,296 612,296"/>
+    <circle id="dot_08" class="pin" cx="546" cy="294" r="3.6" fill="#FB923C"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="296" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="296">8</text></g>
+    <polyline class="leader" points="530,416 594,410 612,410"/>
+    <circle id="dot_09" class="pin" cx="530" cy="416" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="410" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="410">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="122" text-anchor="end" fill="#FFFFFF">Food particle</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="210" text-anchor="end" fill="#FFFFFF">Phagosome</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="316" text-anchor="end" fill="#FFFFFF">Secondary lysosome</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="412" text-anchor="end" fill="#FFFFFF">Residual body</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="496" text-anchor="end" fill="#FFFFFF">Exocytosis</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="154" text-anchor="start" fill="#FFFFFF">Golgi apparatus</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="232" text-anchor="start" fill="#FFFFFF">Primary lysosome</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="300" text-anchor="start" fill="#FFFFFF">Worn mitochondrion</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="414" text-anchor="start" fill="#FFFFFF">Autophagosome</text>
+  </g>
+</svg>

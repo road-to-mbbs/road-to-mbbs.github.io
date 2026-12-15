@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-062" data-subject="Biology" data-topic="b_circ">
+  <title id="svg_title">Blood Clotting (Coagulation) Cascade</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Blood Clotting (Coagulation) Cascade. From vascular injury &amp; platelet plug to insoluble fibrin mesh clot Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F1F5F9"/></marker>
+    <marker id="arr_orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FB923C"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-062 · b_circ</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Blood Clotting (Coagulation) Cascade</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">From vascular injury &amp; platelet plug to insoluble fibrin mesh clot</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Circulation · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="206" y="92" width="388" height="66" rx="8" stroke="none" stroke-width="1.8" fill="#F87171" fill-opacity="0.09"/>
+    <path d="M 206 96 L 360 96 L 368 106 L 358 114 L 206 114" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 594 96 L 440 96 L 432 106 L 442 114 L 594 114" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="372" y1="84" x2="376" y2="100" stroke="#F1F5F9" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="384" y1="84" x2="388" y2="100" stroke="#F1F5F9" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="396" y1="84" x2="400" y2="100" stroke="#F1F5F9" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="408" y1="84" x2="412" y2="100" stroke="#F1F5F9" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="420" y1="84" x2="424" y2="100" stroke="#F1F5F9" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="430" y1="84" x2="434" y2="100" stroke="#F1F5F9" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round"/>
+    <rect x="206" y="146" width="388" height="12" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.24"/>
+    <polygon points="387,114 382.08,116.96 380.78,122.56 376.44,118.79 370.72,119.29 372.96,114 370.72,108.71 376.44,109.21 380.78,105.44 382.08,111.04" stroke="#FDE047" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.52" stroke-linejoin="round"/>
+    <polygon points="410,108 404.53,111.29 403.09,117.51 398.27,113.33 391.91,113.88 394.4,108 391.91,102.12 398.27,102.67 403.09,98.49 404.53,104.71" stroke="#FDE047" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.52" stroke-linejoin="round"/>
+    <polygon points="431,114 426.08,116.96 424.78,122.56 420.44,118.79 414.72,119.29 416.96,114 414.72,108.71 420.44,109.21 424.78,105.44 426.08,111.04" stroke="#FDE047" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.52" stroke-linejoin="round"/>
+    <polygon points="399,126 394.08,128.96 392.78,134.56 388.44,130.79 382.72,131.29 384.96,126 382.72,120.71 388.44,121.21 392.78,117.44 394.08,123.04" stroke="#FDE047" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.52" stroke-linejoin="round"/>
+    <polygon points="421,126 416.08,128.96 414.78,134.56 410.44,130.79 404.72,131.29 406.96,126 404.72,120.71 410.44,121.21 414.78,117.44 416.08,123.04" stroke="#FDE047" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.52" stroke-linejoin="round"/>
+    <ellipse cx="254" cy="130" rx="14" ry="7.5" stroke="#F87171" stroke-width="1.5" fill="#F87171" fill-opacity="0.38"/>
+    <ellipse cx="304" cy="128" rx="14" ry="7.5" stroke="#F87171" stroke-width="1.5" fill="#F87171" fill-opacity="0.38"/>
+    <ellipse cx="496" cy="130" rx="14" ry="7.5" stroke="#F87171" stroke-width="1.5" fill="#F87171" fill-opacity="0.38"/>
+    <ellipse cx="546" cy="132" rx="14" ry="7.5" stroke="#F87171" stroke-width="1.5" fill="#F87171" fill-opacity="0.38"/>
+    <line x1="400" y1="138" x2="400" y2="186" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <rect x="316" y="188" width="168" height="48" rx="10" stroke="#FBBF24" stroke-width="1.9" fill="#FBBF24" fill-opacity="0.22"/>
+    <rect x="204" y="194" width="82" height="36" rx="12" stroke="#38BDF8" stroke-width="1.9" fill="#38BDF8" fill-opacity="0.2"/>
+    <line x1="286" y1="212" x2="314" y2="212" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <rect x="514" y="194" width="84" height="36" rx="12" stroke="#A78BFA" stroke-width="1.9" fill="#A78BFA" fill-opacity="0.2"/>
+    <line x1="514" y1="212" x2="486" y2="212" stroke="#A78BFA" stroke-width="2" stroke-dasharray="4,2" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <line x1="400" y1="236" x2="400" y2="296" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <rect x="214" y="278" width="140" height="48" rx="10" stroke="#60A5FA" stroke-width="1.9" fill="#60A5FA" fill-opacity="0.22"/>
+    <line x1="356" y1="302" x2="444" y2="302" stroke="#F1F5F9" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr_ink)"/>
+    <rect x="446" y="278" width="140" height="48" rx="10" stroke="#FB923C" stroke-width="1.9" fill="#FB923C" fill-opacity="0.28"/>
+    <path d="M 516 326 L 516 352 Q 516 360 508 360 L 408 360 Q 400 360 400 368 L 400 388" stroke="#FB923C" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="400" y1="376" x2="400" y2="392" stroke="#FB923C" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <rect x="214" y="372" width="140" height="48" rx="10" stroke="#2DD4BF" stroke-width="1.9" fill="#2DD4BF" fill-opacity="0.22"/>
+    <line x1="356" y1="396" x2="444" y2="396" stroke="#F1F5F9" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr_ink)"/>
+    <rect x="446" y="372" width="140" height="48" rx="10" stroke="#34D399" stroke-width="1.9" fill="#34D399" fill-opacity="0.26"/>
+    <line x1="400" y1="422" x2="400" y2="456" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <rect x="224" y="460" width="352" height="76" rx="20" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.1"/>
+    <ellipse cx="268" cy="496" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(18 268 496)"/>
+    <ellipse cx="268" cy="496" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(18 268 496)" opacity="0.55"/>
+    <ellipse cx="308" cy="486" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(-24 308 486)"/>
+    <ellipse cx="308" cy="486" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(-24 308 486)" opacity="0.55"/>
+    <ellipse cx="344" cy="512" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(12 344 512)"/>
+    <ellipse cx="344" cy="512" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(12 344 512)" opacity="0.55"/>
+    <ellipse cx="382" cy="490" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(-15 382 490)"/>
+    <ellipse cx="382" cy="490" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(-15 382 490)" opacity="0.55"/>
+    <ellipse cx="418" cy="510" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(26 418 510)"/>
+    <ellipse cx="418" cy="510" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(26 418 510)" opacity="0.55"/>
+    <ellipse cx="456" cy="488" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(-20 456 488)"/>
+    <ellipse cx="456" cy="488" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(-20 456 488)" opacity="0.55"/>
+    <ellipse cx="496" cy="508" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(10 496 508)"/>
+    <ellipse cx="496" cy="508" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(10 496 508)" opacity="0.55"/>
+    <ellipse cx="534" cy="492" rx="17" ry="10.5" stroke="#F87171" stroke-width="1.6" fill="#F87171" fill-opacity="0.45" transform="rotate(-14 534 492)"/>
+    <ellipse cx="534" cy="492" rx="8" ry="4" stroke="#F472B6" stroke-width="0.8" fill="none" transform="rotate(-14 534 492)" opacity="0.55"/>
+    <line x1="236" y1="464" x2="280" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="236" y1="532" x2="280" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="262" y1="464" x2="306" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="262" y1="532" x2="306" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="288" y1="464" x2="332" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="288" y1="532" x2="332" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="314" y1="464" x2="358" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="314" y1="532" x2="358" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="340" y1="464" x2="384" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="340" y1="532" x2="384" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="366" y1="464" x2="410" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="366" y1="532" x2="410" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="392" y1="464" x2="436" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="392" y1="532" x2="436" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="418" y1="464" x2="462" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="418" y1="532" x2="462" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="444" y1="464" x2="488" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="444" y1="532" x2="488" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="470" y1="464" x2="514" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="470" y1="532" x2="514" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="496" y1="464" x2="540" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="496" y1="532" x2="540" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="522" y1="464" x2="566" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="522" y1="532" x2="566" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="548" y1="464" x2="570" y2="532" stroke="#A3E635" stroke-width="1.8" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="548" y1="532" x2="570" y2="464" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.72" stroke-linecap="round"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="82" class="tick" text-anchor="middle" fill="#F472B6" font-size="9px" style="font-size:9px">Vessel breach · exposed collagen</text>
+    <text x="432" y="174" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.8px" style="font-size:8.8px">PF3 released</text>
+    <text x="400" y="206" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Prothrombin activator</text>
+    <text x="400" y="222" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Thromboplastin (TF / PF3)</text>
+    <text x="245" y="206" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Ca²⁺ ions</text>
+    <text x="245" y="222" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">(Factor IV)</text>
+    <text x="556" y="206" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Vitamin K</text>
+    <text x="556" y="222" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">liver factors</text>
+    <text x="424" y="268" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.4px" style="font-size:9.4px">+ Ca²⁺</text>
+    <text x="284" y="296" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Prothrombin</text>
+    <text x="284" y="312" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">inactive · plasma α₂</text>
+    <text x="516" y="296" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Thrombin</text>
+    <text x="516" y="312" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">active serine protease</text>
+    <text x="284" y="340" class="tick" text-anchor="middle" fill="#A78BFA" font-size="8.6px" style="font-size:8.6px">Made in liver (needs Vit K)</text>
+    <text x="458" y="353" class="tick" text-anchor="middle" fill="#FB923C" font-size="8.8px" style="font-size:8.8px">catalyses (+ Ca²⁺)</text>
+    <text x="284" y="390" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Fibrinogen</text>
+    <text x="284" y="406" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">soluble · liver protein</text>
+    <text x="516" y="390" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Fibrin threads</text>
+    <text x="516" y="406" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">insoluble monomers</text>
+    <text x="460" y="442" class="tick" text-anchor="middle" fill="#34D399" font-size="8.8px" style="font-size:8.8px">Factor XIII cross-links</text>
+    <text x="400" y="549" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">Serum = blood plasma minus clotting proteins (fibrinogen)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="372,114 206,120 188,120"/>
+    <circle id="dot_01" class="pin" cx="372" cy="114" r="3.6" fill="#F87171"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="120" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="120">1</text></g>
+    <line class="leader" x1="204" y1="212" x2="188" y2="208"/>
+    <circle id="dot_02" class="pin" cx="204" cy="212" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="208" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="208">2</text></g>
+    <polyline class="leader" points="214,302 197.1,298 188,298"/>
+    <circle id="dot_03" class="pin" cx="214" cy="302" r="3.6" fill="#60A5FA"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="298" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="298">3</text></g>
+    <polyline class="leader" points="214,396 197.1,392 188,392"/>
+    <circle id="dot_04" class="pin" cx="214" cy="396" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="392" r="8" stroke="#2DD4BF"/><text class="pin-num" x="180" y="392">4</text></g>
+    <polyline class="leader" points="482,200 594,132 612,132"/>
+    <circle id="dot_05" class="pin" cx="482" cy="200" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="132" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="132">5</text></g>
+    <line class="leader" x1="598" y1="212" x2="612" y2="208"/>
+    <circle id="dot_06" class="pin" cx="598" cy="212" r="3.6" fill="#A78BFA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="208" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="208">6</text></g>
+    <polyline class="leader" points="586,302 602.9,298 612,298"/>
+    <circle id="dot_07" class="pin" cx="586" cy="302" r="3.6" fill="#FB923C"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="298" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="298">7</text></g>
+    <polyline class="leader" points="574,496 598.7,484 612,484"/>
+    <circle id="dot_08" class="pin" cx="574" cy="496" r="3.6" fill="#A3E635"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="484" r="8" stroke="#A3E635"/><text class="pin-num" x="620" y="484">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="124" text-anchor="end" fill="#FFFFFF">Injured vessel &amp; plug</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="212" text-anchor="end" fill="#FFFFFF">Ca²⁺ ion cofactor</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="302" text-anchor="end" fill="#FFFFFF">Prothrombin (inactive)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="396" text-anchor="end" fill="#FFFFFF">Fibrinogen (soluble)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="136" text-anchor="start" fill="#FFFFFF">Thromboplastin (PF3)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="212" text-anchor="start" fill="#FFFFFF">Vitamin K cofactor</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="302" text-anchor="start" fill="#FFFFFF">Thrombin (active)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="488" text-anchor="start" fill="#FFFFFF">Insoluble fibrin clot</text>
+  </g>
+</svg>

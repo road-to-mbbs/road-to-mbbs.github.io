@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-222" data-subject="Physics" data-topic="p_curr">
+  <title id="svg_title">Series, Parallel &amp; Meter Setup</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Series, Parallel &amp; Meter Setup. Equivalent resistance rules plus ammeter shunt and voltmeter multiplier hookups Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-222 · p_curr</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Series, Parallel &amp; Meter Setup</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Equivalent resistance rules plus ammeter shunt and voltmeter multiplier hookups</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Current Electricity · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="186" y="86" width="206" height="286" rx="12" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <polyline points="206,148 224.04,148 226.91,154.5 232.65,141.5 238.39,141.5 244.13,154.5 249.87,154.5 255.61,141.5 261.35,141.5 267.09,154.5 269.96,148 288,148" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="288,148 306.48,148 309.42,154.5 315.3,141.5 321.18,141.5 327.06,154.5 332.94,154.5 338.82,141.5 344.7,141.5 350.58,154.5 353.52,148 372,148" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="206" y1="148" x2="206" y2="211" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="206" y1="241" x2="206" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="372" y1="148" x2="372" y2="180" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="372" y1="270" x2="372" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="206" cy="226" r="15" stroke="#38BDF8" stroke-width="2.1" fill="#0F172A" fill-opacity="0"/>
+    <circle cx="206" cy="226" r="15" stroke="#38BDF8" stroke-width="2.1" fill="#38BDF8" fill-opacity="0.14"/>
+    <polyline points="372,180 372,199.8 365.5,202.95 378.5,209.25 378.5,215.55 365.5,221.85 365.5,228.15 378.5,234.45 378.5,240.75 365.5,247.05 372,250.2 372,270" stroke="#2DD4BF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="245,304 280,304" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="280,289 280,319" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="286,296 286,312" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="286,304 292,304" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="292,289 292,319" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="298,296 298,312" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="300,304 335,304" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="206" y1="304" x2="245" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="335" y1="304" x2="372" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="222" y1="148" x2="232" y2="148" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <rect x="408" y="86" width="206" height="286" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="432" y1="162" x2="432" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="590" y1="162" x2="590" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <polyline points="432,200 466.76,200 471.18,206.5 480.03,193.5 488.88,193.5 497.73,206.5 506.58,206.5 515.42,193.5 524.27,193.5 533.12,206.5 541.97,206.5 550.82,193.5 555.24,200 590,200" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="432,252 466.76,252 471.18,258.5 480.03,245.5 488.88,245.5 497.73,258.5 506.58,258.5 515.42,245.5 524.27,245.5 533.12,258.5 541.97,258.5 550.82,245.5 555.24,252 590,252" stroke="#60A5FA" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="466" y1="200" x2="466" y2="146" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="556" y1="200" x2="556" y2="146" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="466" y1="146" x2="496" y2="146" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="526" y1="146" x2="556" y2="146" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="511" cy="146" r="15" stroke="#F472B6" stroke-width="2.1" fill="#0F172A" fill-opacity="0"/>
+    <circle cx="511" cy="146" r="15" stroke="#F472B6" stroke-width="2.1" fill="#F472B6" fill-opacity="0.14"/>
+    <circle cx="466" cy="200" r="3.3" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="1"/>
+    <circle cx="556" cy="200" r="3.3" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="1"/>
+    <circle cx="432" cy="200" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <circle cx="590" cy="200" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <circle cx="432" cy="252" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <circle cx="590" cy="252" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <polyline points="466,304 501,304" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="501,289 501,319" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="507,296 507,312" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="507,304 513,304" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="513,289 513,319" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="519,296 519,312" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="521,304 556,304" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="432" y1="304" x2="466" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="556" y1="304" x2="590" y2="304" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <rect x="186" y="392" width="206" height="148" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="206" y1="444" x2="275" y2="444" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="303" y1="444" x2="372" y2="444" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="289" cy="444" r="14" stroke="#F1F5F9" stroke-width="2.1" fill="#0F172A" fill-opacity="0"/>
+    <circle cx="289" cy="444" r="14" stroke="#F1F5F9" stroke-width="2.1" fill="#F1F5F9" fill-opacity="0.14"/>
+    <line x1="238" y1="444" x2="238" y2="494" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="340" y1="444" x2="340" y2="494" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round"/>
+    <polyline points="238,494 260.44,494 264.01,500 271.15,488 278.29,488 285.43,500 292.57,500 299.71,488 306.85,488 313.99,500 317.56,494 340,494" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="238" cy="444" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <circle cx="340" cy="444" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <rect x="408" y="392" width="206" height="148" rx="12" stroke="#F472B6" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="426" y1="466" x2="454" y2="466" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="482" y1="466" x2="494" y2="466" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="582" y1="466" x2="596" y2="466" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="468" cy="466" r="14" stroke="#F1F5F9" stroke-width="2.1" fill="#0F172A" fill-opacity="0"/>
+    <circle cx="468" cy="466" r="14" stroke="#F1F5F9" stroke-width="2.1" fill="#F1F5F9" fill-opacity="0.14"/>
+    <polyline points="494,466 513.36,466 515.82,472.5 520.75,459.5 525.68,459.5 530.61,472.5 535.54,472.5 540.46,459.5 545.39,459.5 550.32,472.5 555.25,472.5 560.18,459.5 562.64,466 582,466" stroke="#F472B6" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="289" y="106" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Series Circuit  (I same)</text>
+    <text x="247" y="134" class="tick" text-anchor="middle" fill="#34D399">R₁</text>
+    <text x="330" y="134" class="tick" text-anchor="middle" fill="#34D399">R₂</text>
+    <text x="206" y="230.5" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">A</text>
+    <text x="352" y="229" class="tick" text-anchor="middle" fill="#2DD4BF">R₃</text>
+    <text x="289" y="344" class="note" text-anchor="middle" fill="#34D399" font-size="10.6px" style="font-size:10.6px">R_eq = R₁ + R₂ + R₃</text>
+    <text x="289" y="361" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">V = V₁ + V₂ + V₃</text>
+    <text x="511" y="106" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Parallel Circuit  (V same)</text>
+    <text x="511" y="186" class="tick" text-anchor="middle" fill="#38BDF8">R₁</text>
+    <text x="511" y="238" class="tick" text-anchor="middle" fill="#60A5FA">R₂</text>
+    <text x="511" y="150.5" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">V</text>
+    <text x="511" y="344" class="note" text-anchor="middle" fill="#38BDF8" font-size="10.6px" style="font-size:10.6px">1/R_eq = 1/R₁ + 1/R₂</text>
+    <text x="511" y="361" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">I = I₁ + I₂  (R_eq &lt; smallest)</text>
+    <text x="289" y="412" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Galvanometer → Ammeter</text>
+    <text x="289" y="448.5" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">G</text>
+    <text x="289" y="524" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.6px" style="font-size:9.6px">Low R_s = I_g R_g / (I − I_g)</text>
+    <text x="511" y="412" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Galvanometer → Voltmeter</text>
+    <text x="468" y="470.5" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">G</text>
+    <text x="511" y="524" class="tick" text-anchor="middle" fill="#F472B6" font-size="9.6px" style="font-size:9.6px">High R_h = (V / I_g) − R_g</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="247,148 204,144 186,144"/>
+    <circle id="dot_01" class="pin" cx="247" cy="148" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="144" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="144">1</text></g>
+    <line class="leader" x1="191" y1="226" x2="186" y2="222"/>
+    <circle id="dot_02" class="pin" cx="191" cy="226" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="222" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="222">2</text></g>
+    <polyline class="leader" points="248,304 204,300 186,300"/>
+    <circle id="dot_03" class="pin" cx="248" cy="304" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="300" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="300">3</text></g>
+    <polyline class="leader" points="268,494 204,490 186,490"/>
+    <circle id="dot_04" class="pin" cx="268" cy="494" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="178" cy="490" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="490">4</text></g>
+    <polyline class="leader" points="526,146 596,142 614,142"/>
+    <circle id="dot_05" class="pin" cx="526" cy="146" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="622" cy="142" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="142">5</text></g>
+    <polyline class="leader" points="590,200 605.6,200 614,200"/>
+    <circle id="dot_06" class="pin" cx="590" cy="200" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="622" cy="200" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="200">6</text></g>
+    <polyline class="leader" points="562,252 596,252 614,252"/>
+    <circle id="dot_07" class="pin" cx="562" cy="252" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="622" cy="252" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="252">7</text></g>
+    <polyline class="leader" points="560,466 596,462 614,462"/>
+    <circle id="dot_08" class="pin" cx="560" cy="466" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="622" cy="462" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="462">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="148" text-anchor="end" fill="#FFFFFF">Series resistors</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="226" text-anchor="end" fill="#FFFFFF">Series ammeter</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="304" text-anchor="end" fill="#FFFFFF">DC voltage source</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="166" y="494" text-anchor="end" fill="#FFFFFF" font-size="11.7px" style="font-size:11.7px">Low shunt resistor R_s</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="634" y="146" text-anchor="start" fill="#FFFFFF">Parallel voltmeter</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="634" y="204" text-anchor="start" fill="#FFFFFF">Current-splitting node</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="634" y="256" text-anchor="start" fill="#FFFFFF">Parallel branch R₂</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="634" y="466" text-anchor="start" fill="#FFFFFF">High multiplier R_h</text>
+  </g>
+</svg>

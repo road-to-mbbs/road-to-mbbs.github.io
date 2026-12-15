@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
 <meta name="theme-color" content="#F6F9F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0B1414" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -319,6 +319,13 @@ body.sbon4 .sb4{transform:none}body.sbon4 .sb4bg{opacity:1;pointer-events:auto}
 .ex6{line-height:1.6;white-space:normal}.ex6b{margin:10px 0 6px;width:100%}
 .cols6 .trow b.cl6{white-space:nowrap;font-size:.85rem}.cols6 .y{color:#5fd38d}.cols6 .n{color:#ff8a7a}.locked6{text-align:center;padding:10px 0}
 .lkl6{margin:10px 0 14px;padding-left:20px}.lkl6 li{margin:4px 0}.lk6 small.mute{display:block;text-align:center;margin-top:8px}
+/* 7.5 revision cards and diagrams */
+.dw9{background:#0d1b2a;border-radius:12px;padding:8px;margin-top:8px;overflow:auto}
+.dw9 img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
+.dw9.big img{max-height:none}
+.dg9 h3{margin:2px 0}
+.lrow9{display:flex;flex-direction:column;padding:10px 2px;border-top:1px solid var(--line,#2a3a4a);cursor:pointer}
+.c9 details{margin-top:8px}.fc9{margin:6px 0 6px 10px}.fc9 p{margin:4px 0 0}
 /* v7 (Dec 2026): Road to MBBS "Clinical teal". IBM Plex Sans and IBM Plex Mono (SIL OFL 1.1, fonts/OFL-plex.txt). */
 @font-face{font-family:"IBM Plex Sans";src:url(fonts/plex-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url(fonts/plex-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -1063,8 +1070,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.',
-  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '31,000+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '32,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -1091,7 +1098,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'A free taste every day', '15 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 31,000+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 32,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -4872,8 +4879,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":583,"p_work":525,"p_rot":60,"p_fluid":48,"p_wave":820,"p_thermo":8,"p_estat":303,"p_curr":847,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":236,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":856,"l_prob":1896,"c_thermo":1584,"c_elec":21,"e_punct":1081,"e_vocab":105,"e_tense":1270,"e_prep":78,"e_agree":1308,"e_correct":767,"l_deduct":1478,"l_crit":42,"b_inher":1545,"b_evo":32,"b_mol":1432,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
-EXAM.qWritten = 9198; EXAM.qGen = 18269; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e";
+EXAM.genCount = {"p_vec":5,"p_force":584,"p_work":522,"p_rot":60,"p_fluid":48,"p_wave":839,"p_thermo":8,"p_estat":299,"p_curr":849,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":237,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":851,"l_prob":1920,"c_thermo":1599,"c_elec":21,"e_punct":1103,"e_vocab":105,"e_tense":1242,"e_prep":78,"e_agree":1336,"e_correct":780,"l_deduct":1474,"l_crit":42,"b_inher":1555,"b_evo":32,"b_mol":1422,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":266,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18352; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 32000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -7923,6 +7930,63 @@ V.welcome = () => {
     '<section class="w8end"><h2 class="w8h2">Every mark is a seat closer.</h2>' + cta('Start practising free') + (price ? '<p class="w8price">' + esc(price) + ' The daily practice stays free.</p>' : '') +
       '<p class="fine">' + esc(EXAM.disclaimer) + '</p></section></div>' };
 };
+
+/* 7.5 (Dec 2026): revision cards (bank/cards.json) and labelled diagrams (dia/), from Gemini's big week (jobs 2 and 3),
+   read by sample before merging. Both load only when a student opens them. Open to the same students as the full notes
+   (n4open: a pass, or the free taste topics). The library lists every diagram; "Hide labels" swaps in dia/q/<file>,
+   the same picture with its numbered labels hidden. */
+let CARDS9 = null, DIA9 = null, LOAD9 = null;
+function load9() {
+  if (!EXAM.v9) return Promise.resolve();
+  if (!LOAD9) LOAD9 = Promise.all([
+    fetch('bank/cards.json?v=' + EXAM.v9).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch('dia/index.json?v=' + EXAM.v9).then(r => r.ok ? r.json() : []).catch(() => [])
+  ]).then(([c, d]) => { CARDS9 = c || {}; DIA9 = d || []; }).catch(() => { LOAD9 = null; });
+  return LOAD9;
+}
+const dsrc9 = (f, q) => 'dia/' + (q ? 'q/' : '') + f + '?v=' + EXAM.v9;
+const topicName9 = k => TOPIC[k] ? TOPIC[k].n : 'FSc bridge topic';
+function card9(c) {
+  const li = a => '<ul class="n4l">' + a.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>';
+  return '<div class="card n4s c9"><h3>' + esc(c.t) + '</h3><small class="mute">About ' + c.min + ' minutes</small>' + li(c.pts) +
+    (c.fm.length ? '<div class="tbw4"><table class="tb4">' + c.fm.map(([a, b, u]) => '<tr><th>' + esc(a) + '</th><td>' + esc(b) + (u ? ' <small class="mute">(' + esc(u) + ')</small>' : '') + '</td></tr>').join('') + '</table></div>' : '') +
+    (c.mn.length ? '<p><b>Remember it</b></p>' + c.mn.map(([a, b]) => '<p><b>' + esc(a) + '</b> — ' + esc(b) + '</p>').join('') : '') +
+    (c.err.length ? '<details><summary><b>Common mistakes (' + c.err.length + ')</b></summary>' + li(c.err) + '</details>' : '') +
+    (c.fc.length ? '<details><summary><b>Flashcards (' + c.fc.length + ')</b></summary>' + c.fc.map(([f, b]) => '<details class="fc9"><summary>' + esc(f) + '</summary><p>' + esc(b) + '</p></details>').join('') + '</details>' : '') + '</div>';
+}
+const dthumb9 = d => '<div class="card dg9 tap" data-go="dia9t" data-arg="' + esc(d.f) + '"><small class="mute">' + esc(topicName9(d.k)) + '</small><h3>' + esc(d.t) + '</h3><div class="dw9"><img loading="lazy" alt="' + esc(d.t) + '" src="' + dsrc9(d.f) + '"></div></div>';
+// the topic's own cards and diagrams under its notes
+function fill9(t) {
+  const el = $id('x9_' + t); if (!el || !CARDS9) return;
+  const cs = CARDS9[t] || [], ds = (DIA9 || []).filter(d => d.k === t);
+  if (!cs.length && !ds.length) { el.innerHTML = ''; return; }
+  if (!n4open(t)) { el.innerHTML = '<div class="card center lock4"><h3>🔒 ' + (cs.length ? cs.length + ' revision card' + (cs.length > 1 ? 's' : '') : '') + (cs.length && ds.length ? ' and ' : '') + (ds.length ? ds.length + ' labelled diagram' + (ds.length > 1 ? 's' : '') : '') + '</h3><p class="mute">They open with the full notes.</p><button class="btn gold" data-go="passes">See the passes</button></div>'; return; }
+  el.innerHTML = (cs.length ? '<h3 class="sect">Revision cards</h3>' + cs.map(card9).join('') : '') + (ds.length ? '<h3 class="sect">Labelled diagrams</h3>' + ds.map(dthumb9).join('') : '');
+}
+const _n4t9 = V.n4t;
+V.n4t = p => {
+  const r = _n4t9(p); const t = p && p.k;
+  if (r && t && EXAM.v9 && !r.locked) { r.html += '<div id="x9_' + esc(t) + '">' + (CARDS9 ? '' : '<p class="mute center">Loading the revision cards…</p>') + '</div>'; const a = r.after; r.after = function () { if (a) a.apply(this, arguments); load9().then(() => fill9(t)); }; }
+  return r;
+};
+V.dia9 = () => {
+  if (!DIA9) { load9().then(() => { if (cur()[0] === 'dia9' && !document.querySelector('.sheet.on, .modal.on')) render(); }); return { title: 'Labelled diagrams', tab: 'learn', html: '<p class="mute center">Loading…</p>' }; }
+  const subj = [['b', 'Biology'], ['c', 'Chemistry'], ['p', 'Physics']];
+  return { title: 'Labelled diagrams', tab: 'learn', html: '<p class="intro">' + DIA9.length + ' labelled diagrams for the MDCAT syllabus. Open one and tap "Hide labels" to test yourself.' + (has('notes4') ? '' : ' Diagrams of the free topics are open; the rest open with a pass.') + '</p>' +
+    subj.map(([s, n]) => { const ds = DIA9.filter(d => d.k[0] === s); return ds.length ? '<details class="card acc"' + (s === 'b' ? ' open' : '') + '><summary><b>' + n + '</b> <small class="mute">' + ds.length + '</small></summary>' + ds.map(d => '<div class="lrow9" data-go="dia9t" data-arg="' + esc(d.f) + '"><b>' + esc(d.t) + (n4open(d.k) ? '' : ' 🔒') + '</b><small class="mute">' + esc(topicName9(d.k)) + '</small></div>').join('') + '</details>' : ''; }).join('') };
+};
+V.dia9t = p => {
+  const d = (DIA9 || []).find(x => x.f === (p && p.k)); if (!d) return V.dia9();
+  if (!n4open(d.k)) { need('notes4'); return V.dia9(); }
+  const q = !!(p && p.q);
+  return { title: 'Diagram', tab: 'learn', html: '<div class="card dg9"><small class="mute">' + esc(topicName9(d.k)) + '</small><h3>' + esc(d.t) + '</h3>' + (d.s ? '<p class="mute">' + esc(d.s) + '</p>' : '') +
+    '<div class="dw9 big"><img alt="' + esc(d.t) + '" src="' + dsrc9(d.f, q) + '"></div></div>' +
+    '<button class="' + (q ? 'btn big' : 'btn7 pri big') + '" data-act="dq9" data-arg="' + (q ? 0 : 1) + '">' + (q ? 'Show the labels' : '🧠 Hide the labels — quiz me') + '</button>' +
+    (TOPIC[d.k] ? '<button class="btn big" data-go="n4t" data-arg="' + esc(d.k) + '">📘 Notes for ' + esc(TOPIC[d.k].n) + '</button>' : '') };
+};
+ACT.dq9 = v => { const top = stack[stack.length - 1]; top[1] = Object.assign({}, top[1], { q: +v }); render(); };
+const _learn9 = V.learn;
+V.learn = () => { const r = _learn9(); if (EXAM.v9) r.html = row('🖼️ Labelled diagrams' + lock('notes4'), (EXAM.dia9n || '') + ' diagrams with a hide-the-labels quiz', 'data-go="dia9"') + r.html; return r; };
 
 /* Start the app (after engine.js and v3.js are loaded), then load the real past papers in the background. */
 boot();

@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-055" data-subject="Biology" data-topic="b_resp">
+  <title id="svg_title">CO₂ Transport &amp; Chloride Shift (Tissue)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: CO₂ Transport &amp; Chloride Shift (Tissue). Hamburger phenomenon: HCO₃⁻ export balanced by Cl⁻ influx in RBCs Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_s_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_lime" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A3E635"/></marker>
+    <marker id="arr_orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FB923C"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+    <marker id="arr_s_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-055 · b_resp</text>
+    <text class="title" x="400" y="29" text-anchor="middle">CO₂ Transport &amp; Chloride Shift (Tissue)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Hamburger phenomenon: HCO₃⁻ export balanced by Cl⁻ influx in RBCs</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Respiration · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="96" width="76" height="434" rx="18" stroke="#FB923C" stroke-width="2" fill="#FB923C" fill-opacity="0.14"/>
+    <ellipse cx="232" cy="200" rx="21" ry="32" stroke="#FB923C" stroke-width="1.4" fill="#FB923C" fill-opacity="0.22"/>
+    <ellipse cx="232" cy="286" rx="20" ry="11" stroke="#FBBF24" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.24"/>
+    <path d="M 218 286 Q 223 280 228 286 Q 233 292 238 286 Q 243 280 246 286" stroke="#FDE047" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="278" y="96" width="80" height="434" rx="8" stroke="#38BDF8" stroke-width="1.2" fill="#38BDF8" fill-opacity="0.06" stroke-dasharray="5,4"/>
+    <rect x="368" y="102" width="236" height="422" rx="74" stroke="#F87171" stroke-width="4.8" fill="#F87171" fill-opacity="0.12"/>
+    <rect x="374" y="108" width="224" height="410" rx="68" stroke="#F472B6" stroke-width="1.1" fill="none" stroke-opacity="0.55"/>
+    <line x1="256" y1="178" x2="308" y2="178" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <rect x="286" y="188" width="64" height="40" rx="7" stroke="#38BDF8" stroke-width="1.9" fill="#38BDF8" fill-opacity="0.16"/>
+    <line x1="256" y1="266" x2="386" y2="266" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <circle cx="278" cy="138" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="138" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="172" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="172" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="206" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="206" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="240" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="240" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="274" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="274" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="308" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="308" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="342" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="342" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="376" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="376" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="410" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="410" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="444" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="444" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="278" cy="478" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="358" cy="478" r="2" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="216" cy="360" r="2.4" stroke="#FB923C" stroke-width="0.8" fill="#FBBF24" fill-opacity="0.35"/>
+    <circle cx="246" cy="374" r="2.4" stroke="#FB923C" stroke-width="0.8" fill="#FBBF24" fill-opacity="0.35"/>
+    <circle cx="222" cy="404" r="2.4" stroke="#FB923C" stroke-width="0.8" fill="#FBBF24" fill-opacity="0.35"/>
+    <circle cx="242" cy="428" r="2.4" stroke="#FB923C" stroke-width="0.8" fill="#FBBF24" fill-opacity="0.35"/>
+    <path d="M 404 254 Q 404 188 436 184" stroke="#F472B6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_pink)"/>
+    <rect x="438" y="160" width="142" height="48" rx="9" stroke="#F472B6" stroke-width="1.9" fill="#F472B6" fill-opacity="0.18"/>
+    <line x1="456" y1="266" x2="514" y2="266" stroke="#FDE047" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_yellow)" marker-start="url(#arr_s_yellow)"/>
+    <rect x="456" y="232" width="58" height="24" rx="12" stroke="#FDE047" stroke-width="1.6" fill="#FBBF24" fill-opacity="0.34"/>
+    <rect x="518" y="244" width="68" height="44" rx="9" stroke="#FBBF24" stroke-width="1.9" fill="#FBBF24" fill-opacity="0.22"/>
+    <line x1="552" y1="290" x2="552" y2="326" stroke="#34D399" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_emerald)" marker-start="url(#arr_s_emerald)"/>
+    <rect x="514" y="330" width="74" height="38" rx="9" stroke="#34D399" stroke-width="1.9" fill="#34D399" fill-opacity="0.24"/>
+    <rect x="432" y="330" width="52" height="36" rx="9" stroke="#FB923C" stroke-width="1.9" fill="#FB923C" fill-opacity="0.24"/>
+    <ellipse cx="370" cy="376" rx="15" ry="11" stroke="#A78BFA" stroke-width="2" fill="#A78BFA" fill-opacity="0.45"/>
+    <ellipse cx="370" cy="396" rx="15" ry="11" stroke="#A78BFA" stroke-width="2" fill="#A78BFA" fill-opacity="0.45"/>
+    <path d="M 512 358 Q 452 376 336 376" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_emerald)"/>
+    <line x1="318" y1="400" x2="420" y2="400" stroke="#A3E635" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_lime)"/>
+    <line x1="458" y1="368" x2="458" y2="436" stroke="#FB923C" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <rect x="418" y="440" width="150" height="50" rx="10" stroke="#F87171" stroke-width="1.9" fill="#F87171" fill-opacity="0.22"/>
+    <line x1="416" y1="474" x2="256" y2="474" stroke="#F87171" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="232" y="122" class="sym" text-anchor="middle" fill="#FB923C" font-size="10px" style="font-size:10px">TISSUE</text>
+    <text x="232" y="136" class="sym" text-anchor="middle" fill="#FB923C" font-size="10px" style="font-size:10px">CELL</text>
+    <text x="232" y="204" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">Nucleus</text>
+    <text x="232" y="314" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">Respiration</text>
+    <text x="232" y="327" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.5px" style="font-size:10.5px">CO₂ ↑</text>
+    <text x="318" y="118" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10px" style="font-size:10px">PLASMA</text>
+    <text x="318" y="132" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">(Capillary)</text>
+    <text x="486" y="132" class="sym" text-anchor="middle" fill="#F87171" font-size="10.6px" style="font-size:10.6px">ERYTHROCYTE (RBC)</text>
+    <text x="318" y="202" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">CO₂ (aq)</text>
+    <text x="318" y="218" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">~7%</text>
+    <text x="318" y="256" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.2px" style="font-size:9.2px">CO₂ diffuses</text>
+    <text x="420" y="270" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.6px" style="font-size:10.6px">CO₂ + H₂O</text>
+    <text x="509" y="178" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Hb + CO₂ ⇌ HbCO₂</text>
+    <text x="509" y="194" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">~20–23% (amino end)</text>
+    <text x="485" y="248" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" style="font-size:9.6px">CA enz.</text>
+    <text x="552" y="260" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">H₂CO₃</text>
+    <text x="552" y="276" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">unstable</text>
+    <text x="551" y="343" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">HCO₃⁻</text>
+    <text x="551" y="359" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">~70% total</text>
+    <text x="458" y="342" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">H⁺</text>
+    <text x="458" y="358" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">acid</text>
+    <text x="499" y="353" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">+</text>
+    <text x="370" y="389" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.8px" style="font-size:7.8px">AE1</text>
+    <text x="312" y="368" class="sym" text-anchor="middle" fill="#34D399" font-size="10.8px" style="font-size:10.8px">HCO₃⁻</text>
+    <text x="312" y="383" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">+ Na⁺</text>
+    <text x="302" y="404" class="sym" text-anchor="middle" fill="#A3E635" font-size="11px" style="font-size:11px">Cl⁻</text>
+    <text x="438" y="404" class="tick" text-anchor="middle" fill="#A3E635" font-size="9.2px" style="font-size:9.2px">Cl⁻ (KCl)</text>
+    <text x="318" y="424" class="tick" text-anchor="middle" fill="#A3E635" font-size="8.2px" style="font-size:8.2px">Charge</text>
+    <text x="318" y="434" class="tick" text-anchor="middle" fill="#A3E635" font-size="8.2px" style="font-size:8.2px">balance</text>
+    <text x="493" y="459" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">HbO₂ + H⁺ → HHb + O₂</text>
+    <text x="493" y="475" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Buffers pH · Bohr effect</text>
+    <text x="318" y="466" class="sym" text-anchor="middle" fill="#F87171" font-size="9.6px" style="font-size:9.6px">O₂ to cell</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="224,152 200.6,124 188,124"/>
+    <circle id="dot_01" class="pin" cx="224" cy="152" r="3.6" fill="#FB923C"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="124" r="8" stroke="#FB923C"/><text class="pin-num" x="180" y="124">1</text></g>
+    <polyline class="leader" points="286,208 206,208 188,208"/>
+    <circle id="dot_02" class="pin" cx="286" cy="208" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="208" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="208">2</text></g>
+    <polyline class="leader" points="356,376 206,312 188,312"/>
+    <circle id="dot_03" class="pin" cx="356" cy="376" r="3.6" fill="#A78BFA"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="312" r="8" stroke="#A78BFA"/><text class="pin-num" x="180" y="312">3</text></g>
+    <polyline class="leader" points="318,400 206,402 188,402"/>
+    <circle id="dot_04" class="pin" cx="318" cy="400" r="3.6" fill="#A3E635"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="402" r="8" stroke="#A3E635"/><text class="pin-num" x="180" y="402">4</text></g>
+    <polyline class="leader" points="290,474 206,484 188,484"/>
+    <circle id="dot_05" class="pin" cx="290" cy="474" r="3.6" fill="#F87171"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="484" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="484">5</text></g>
+    <polyline class="leader" points="580,184 600.8,164 612,164"/>
+    <circle id="dot_06" class="pin" cx="580" cy="184" r="3.6" fill="#F472B6"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="164" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="164">6</text></g>
+    <polyline class="leader" points="514,244 594,238 612,238"/>
+    <circle id="dot_07" class="pin" cx="514" cy="244" r="3.6" fill="#FDE047"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="238" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="238">7</text></g>
+    <polyline class="leader" points="588,348 603.6,340 612,340"/>
+    <circle id="dot_08" class="pin" cx="588" cy="348" r="3.6" fill="#34D399"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="340" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="340">8</text></g>
+    <polyline class="leader" points="568,466 596.6,462 612,462"/>
+    <circle id="dot_09" class="pin" cx="568" cy="466" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="462" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="462">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="128" text-anchor="end" font-size="10.8px" fill="#FFFFFF" style="font-size:10.8px">Tissue cell (CO₂ source)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="212" text-anchor="end" fill="#FFFFFF">Dissolved CO₂ (~7%)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="316" text-anchor="end" fill="#FFFFFF" font-size="11.1px" style="font-size:11.1px">Band-3 exchanger (AE1)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="406" text-anchor="end" fill="#FFFFFF">Chloride shift (Cl⁻ in)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="488" text-anchor="end" fill="#FFFFFF">O₂ release to tissue</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="168" text-anchor="start" fill="#FFFFFF" font-size="11.3px" style="font-size:11.3px">Carbaminohaemoglobin</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="242" text-anchor="start" fill="#FFFFFF">Carbonic anhydrase</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="344" text-anchor="start" fill="#FFFFFF" font-size="11.3px" style="font-size:11.3px">Bicarbonate ion (~70%)</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="466" text-anchor="start" font-size="10.3px" fill="#FFFFFF" style="font-size:10.3px">Haemoglobinic acid (HHb)</text>
+  </g>
+</svg>

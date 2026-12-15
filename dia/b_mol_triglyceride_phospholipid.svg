@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-008" data-subject="Biology" data-topic="b_mol">
+  <title id="svg_title">Triglyceride vs Phospholipid Structure</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Triglyceride vs Phospholipid Structure. Non-polar neutral fat (3 fatty acids) vs amphipathic membrane lipid Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-008 · b_mol</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Triglyceride vs Phospholipid Structure</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Non-polar neutral fat (3 fatty acids) vs amphipathic membrane lipid</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Biological Molecules · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="88" width="198" height="448" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="408" y="88" width="198" height="448" rx="12" stroke="#A78BFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="207" y="168" width="30" height="252" rx="10" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.18"/>
+    <line x1="237" y1="194" x2="250" y2="194" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="262" y1="194" x2="273" y2="194" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="276.2" y1="189" x2="276.2" y2="175" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="279.8" y1="189" x2="279.8" y2="175" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="237" y1="294" x2="250" y2="294" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="262" y1="294" x2="273" y2="294" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="276.2" y1="289" x2="276.2" y2="275" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="279.8" y1="289" x2="279.8" y2="275" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="237" y1="394" x2="250" y2="394" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="262" y1="394" x2="273" y2="394" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="276.2" y1="389" x2="276.2" y2="375" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="279.8" y1="389" x2="279.8" y2="375" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    <polyline points="284,194 294.2,187 304.4,201 314.6,187 324.8,201 335,187 345.2,201 355.4,187 365.6,201 375.8,187" stroke="#38BDF8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="284,294 294.2,287 304.4,301 314.6,287 324.8,301 335,287 345.2,301 355.4,287 365.6,301 375.8,287" stroke="#38BDF8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="284,394 294,387 304,394 314,387" stroke="#F472B6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="314" y1="387" x2="329" y2="398" stroke="#F87171" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="311" y1="391" x2="326" y2="402" stroke="#FDE047" stroke-width="1.9" stroke-linecap="round"/>
+    <polyline points="329,398 332,412 344,419 347,433 359,440 362,454 374,461" stroke="#F472B6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="321" cy="394" r="12.5" stroke="#FDE047" stroke-width="1.2" fill="#FDE047" fill-opacity="0.1" stroke-dasharray="3,2"/>
+    <ellipse cx="507" cy="182" rx="56" ry="56" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.1" stroke-dasharray="4,3"/>
+    <rect x="471" y="134" width="72" height="28" rx="14" stroke="#A78BFA" stroke-width="2" fill="#A78BFA" fill-opacity="0.28"/>
+    <line x1="507" y1="162" x2="507" y2="178" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="507" cy="200" r="21" stroke="#FB923C" stroke-width="2.1" fill="#FB923C" fill-opacity="0.28"/>
+    <line x1="507" y1="221" x2="507" y2="240" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <rect x="461" y="240" width="92" height="26" rx="9" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.22"/>
+    <line x1="479" y1="266" x2="479" y2="286" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="479" cy="290" r="4.2" stroke="#FBBF24" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.35"/>
+    <line x1="535" y1="266" x2="535" y2="286" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="535" cy="290" r="4.2" stroke="#FBBF24" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.35"/>
+    <polyline points="479,294 472.5,308.5 485.5,323 472.5,337.5 485.5,352 472.5,366.5 485.5,381 472.5,395.5 485.5,410 472.5,424.5 485.5,439 472.5,453.5 485.5,468" stroke="#FBBF24" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="535,294 541,309 529,324 541,339 534,354" stroke="#F472B6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="534" y1="354" x2="545" y2="369" stroke="#F87171" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="538" y1="351" x2="549" y2="366" stroke="#FDE047" stroke-width="1.9" stroke-linecap="round"/>
+    <polyline points="545,369 558,377 556,392 569,401 567,416 580,425 578,441 588,452" stroke="#F472B6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="578,130 586,130 586,264 578,264" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <polyline points="588,292 596,292 596,466 588,466" stroke="#FBBF24" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="293" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">A. Neutral Fat</text>
+    <text x="507" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">B. Membrane Lipid</text>
+    <text x="222" y="198" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.5px" style="font-size:10.5px">C1</text>
+    <text x="256" y="197.5" class="tick" text-anchor="middle" fill="#F87171" font-size="9.6px" font-weight="700" style="font-size:9.6px">O</text>
+    <text x="278" y="197.5" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.4px" font-weight="700" style="font-size:9.4px">C</text>
+    <text x="278" y="171" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9px" font-weight="700" style="font-size:9px">O</text>
+    <text x="222" y="298" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.5px" style="font-size:10.5px">C2</text>
+    <text x="256" y="297.5" class="tick" text-anchor="middle" fill="#F87171" font-size="9.6px" font-weight="700" style="font-size:9.6px">O</text>
+    <text x="278" y="297.5" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.4px" font-weight="700" style="font-size:9.4px">C</text>
+    <text x="278" y="271" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9px" font-weight="700" style="font-size:9px">O</text>
+    <text x="222" y="398" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.5px" style="font-size:10.5px">C3</text>
+    <text x="256" y="397.5" class="tick" text-anchor="middle" fill="#F87171" font-size="9.6px" font-weight="700" style="font-size:9.6px">O</text>
+    <text x="278" y="397.5" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.4px" font-weight="700" style="font-size:9.4px">C</text>
+    <text x="278" y="371" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9px" font-weight="700" style="font-size:9px">O</text>
+    <text x="350" y="384" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.6px" font-weight="700" style="font-size:8.6px">cis C=C</text>
+    <text x="293" y="502" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.3px" style="font-size:9.3px">3 ester links · −3 H₂O</text>
+    <text x="293" y="518" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">Non-polar energy store</text>
+    <text x="507" y="152" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">N⁺(CH₃)₃</text>
+    <text x="507" y="204" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">PO₄⁻</text>
+    <text x="507" y="257" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" font-weight="700" style="font-size:9.2px">Glycerol (3C)</text>
+    <text x="507" y="502" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.3px" style="font-size:9.3px">2 fatty acids + polar head</text>
+    <text x="507" y="518" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">Amphipathic bilayer unit</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="206,194 194.3,182 188,182"/>
+    <circle id="dot_01" class="pin" cx="206" cy="194" r="3.6" fill="#34D399"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="182" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="182">1</text></g>
+    <polyline class="leader" points="314,200 206,242 188,242"/>
+    <circle id="dot_02" class="pin" cx="314" cy="200" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="242" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="242">2</text></g>
+    <polyline class="leader" points="268,294 206,304 188,304"/>
+    <circle id="dot_03" class="pin" cx="268" cy="294" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="304" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="304">3</text></g>
+    <polyline class="leader" points="318,400 206,414 188,414"/>
+    <circle id="dot_04" class="pin" cx="318" cy="400" r="3.6" fill="#F472B6"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="414" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="414">4</text></g>
+    <polyline class="leader" points="544,148 594,144 612,144"/>
+    <circle id="dot_05" class="pin" cx="544" cy="148" r="3.6" fill="#A78BFA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="144" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="144">5</text></g>
+    <polyline class="leader" points="528,200 594,200 612,200"/>
+    <circle id="dot_06" class="pin" cx="528" cy="200" r="3.6" fill="#FB923C"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="200" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="200">6</text></g>
+    <polyline class="leader" points="586,232 602.9,260 612,260"/>
+    <circle id="dot_07" class="pin" cx="586" cy="232" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="260" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="260">7</text></g>
+    <line class="leader" x1="596" y1="386" x2="612" y2="388"/>
+    <circle id="dot_08" class="pin" cx="596" cy="386" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="388" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="388">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="186" text-anchor="end" fill="#FFFFFF">Glycerol backbone</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="246" text-anchor="end" fill="#FFFFFF">Saturated fatty acid</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="308" text-anchor="end" fill="#FFFFFF">Ester bond (−COO−)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="418" text-anchor="end" fill="#FFFFFF">Unsaturated kink</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="148" text-anchor="start" fill="#FFFFFF">Choline base (+)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="204" text-anchor="start" fill="#FFFFFF">Phosphate group (−)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="264" text-anchor="start" fill="#FFFFFF">Hydrophilic head</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="392" text-anchor="start" fill="#FFFFFF">Hydrophobic tails</text>
+  </g>
+</svg>

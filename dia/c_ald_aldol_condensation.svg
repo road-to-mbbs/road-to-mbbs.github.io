@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-173" data-subject="Chemistry" data-topic="c_ald">
+  <title id="svg_title">Base-Catalyzed Aldol Condensation</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Base-Catalyzed Aldol Condensation. Self-condensation of ethanal (with α-H) via enolate ion to crotonaldehyde Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_s_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-173 · c_ald</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Base-Catalyzed Aldol Condensation</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Self-condensation of ethanal (with α-H) via enolate ion to crotonaldehyde</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Aldehydes and Ketones · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="200" y="74" width="400" height="102" rx="10" stroke="#FBBF24" stroke-width="1.15" fill="#FBBF24" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="80" width="173.2" height="16.5" rx="8" stroke="#FBBF24" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <circle cx="236" cy="132.1" r="1.3" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="236" cy="135.9" r="1.3" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="264" y1="134" x2="280" y2="134" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 238 130 Q 247 114 255 126" stroke="#FBBF24" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 272 130 Q 282 115 291 126" stroke="#FBBF24" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 360 131.4 L 386 131.4 L 381.8 128.3" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 386 136.6 L 360 136.6 L 364.2 139.7" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 106 L 394 106 L 394 164 L 400 164" stroke="#FBBF24" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 582 106 L 588 106 L 588 164 L 582 164" stroke="#FBBF24" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="415.2" cy="126" r="1.2" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="418.8" cy="126" r="1.2" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <path d="M 418 123 Q 428 113 439 125" stroke="#FBBF24" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 464 126 Q 470 115 474 125" stroke="#FBBF24" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="480" y1="134" x2="498" y2="134" stroke="#38BDF8" stroke-width="1.35" stroke-linecap="round" marker-end="url(#arr_cyan)" marker-start="url(#arr_s_cyan)"/>
+    <rect x="200" y="186" width="400" height="110" rx="10" stroke="#38BDF8" stroke-width="1.15" fill="#38BDF8" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="192" width="199.4" height="16.5" rx="8" stroke="#38BDF8" stroke-width="0.9" fill="#38BDF8" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <line x1="241" y1="252" x2="256" y2="252" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="263.5" y1="244" x2="263.5" y2="224" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="266.5" y1="244" x2="266.5" y2="224" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="319" cy="246.1" r="1.35" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="319" cy="249.9" r="1.35" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <path d="M 317 244 Q 294 228 274 248" stroke="#FBBF24" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 268 234 Q 276 226 271 219" stroke="#FBBF24" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="410" y1="252" x2="444" y2="252" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <rect x="450" y="220" width="140" height="62" rx="8" stroke="#A78BFA" stroke-width="1.5" fill="#A78BFA" fill-opacity="0.14"/>
+    <line x1="495" y1="240" x2="495" y2="232" stroke="#F87171" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="506" y1="255" x2="518" y2="255" stroke="#34D399" stroke-width="2.3" stroke-linecap="round"/>
+    <rect x="200" y="306" width="400" height="100" rx="10" stroke="#34D399" stroke-width="1.15" fill="#34D399" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="312" width="147" height="16.5" rx="8" stroke="#34D399" stroke-width="0.9" fill="#34D399" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <line x1="247" y1="362" x2="247" y2="350" stroke="#F87171" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="262" cy="340.3" r="1.2" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="262" cy="343.7" r="1.2" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <path d="M 265 338 Q 302 323 338 341" stroke="#FBBF24" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 348 345 Q 356 334 362 341" stroke="#FBBF24" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 386 361.2 L 418 361.2 L 413.5 358.1" stroke="#34D399" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 418 366.8 L 386 366.8 L 390.5 369.9" stroke="#34D399" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="424" y="332" width="166" height="62" rx="8" stroke="#34D399" stroke-width="1.75" fill="#34D399" fill-opacity="0.16"/>
+    <rect x="200" y="416" width="400" height="96" rx="10" stroke="#F87171" stroke-width="1.15" fill="#F87171" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="422" width="192.85" height="16.5" rx="8" stroke="#F87171" stroke-width="0.9" fill="#F87171" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <line x1="267" y1="474" x2="267" y2="485" stroke="#F87171" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="294" y1="474" x2="294" y2="485" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="254" y="483" width="50" height="18" rx="7" stroke="#60A5FA" stroke-width="1.15" fill="#60A5FA" fill-opacity="0.12" stroke-dasharray="3,2"/>
+    <line x1="356" y1="468" x2="412" y2="468" stroke="#F87171" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="420" y="440" width="170" height="58" rx="8" stroke="#F472B6" stroke-width="1.75" fill="#F472B6" fill-opacity="0.15"/>
+    <line x1="474" y1="460.4" x2="500" y2="460.4" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="474" y1="463.6" x2="500" y2="463.6" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>
+    <rect x="200" y="520" width="400" height="24" rx="7" stroke="#94A3B8" stroke-width="1" fill="#FFFFFF" fill-opacity="0.04"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="294.6" y="91.3" class="sym" text-anchor="middle" fill="#FBBF24" font-size="8.1px" style="font-size:8.1px">STEP 1 · α-H ABSTRACTION</text>
+    <text x="590" y="91.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">Requires acidic α-hydrogen</text>
+    <text x="221" y="138" class="sym" text-anchor="middle" fill="#34D399" font-size="9.6px" style="font-size:9.6px">HO⁻</text>
+    <text x="257" y="138" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.8px" style="font-size:9.8px">H</text>
+    <text x="320" y="138" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.4px" style="font-size:9.4px">CH₂–CH═O</text>
+    <text x="294" y="152" class="tick" text-anchor="middle" fill="#38BDF8" font-size="7.4px" style="font-size:7.4px">α-C</text>
+    <text x="373" y="148" class="tick" text-anchor="middle" fill="#60A5FA" font-size="7.2px" style="font-size:7.2px">−H₂O</text>
+    <text x="590" y="114" class="sym" text-anchor="start" fill="#FBBF24" font-size="9.6px" style="font-size:9.6px">−</text>
+    <text x="440" y="138" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.9px" style="font-size:8.9px">⁻CH₂–CH═O</text>
+    <text x="542" y="138" class="sym" text-anchor="middle" fill="#F472B6" font-size="8.9px" style="font-size:8.9px">CH₂═CH–O⁻</text>
+    <text x="491" y="157" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.6px" style="font-size:7.6px">resonance-stabilized enolate</text>
+    <text x="307.7" y="203.3" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.1px" style="font-size:8.1px">STEP 2 · NUCLEOPHILIC ATTACK</text>
+    <text x="590" y="203.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">Forms new C–C bond</text>
+    <text x="226" y="256" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" style="font-size:9.6px">CH₃</text>
+    <text x="266" y="256" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.8px" style="font-size:9.8px">CH</text>
+    <text x="266" y="270" class="tick" text-anchor="middle" fill="#38BDF8" font-size="7.8px" style="font-size:7.8px">δ⁺</text>
+    <text x="265" y="221" class="sym" text-anchor="middle" fill="#F87171" font-size="9.8px" style="font-size:9.8px">O</text>
+    <text x="277" y="221" class="tick" text-anchor="middle" fill="#F87171" font-size="7.8px" style="font-size:7.8px">δ⁻</text>
+    <text x="298" y="256" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="362" y="256" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.5px" style="font-size:9.5px">⁻CH₂–CH═O</text>
+    <text x="520" y="250" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.6px" style="font-size:8.6px">CH₃–CH–CH₂–CHO</text>
+    <text x="499" y="231" class="sym" text-anchor="middle" fill="#F87171" font-size="8px" style="font-size:8px">O⁻</text>
+    <text x="520" y="271" class="tick" text-anchor="middle" fill="#A78BFA" font-size="7.6px" style="font-size:7.6px">alkoxide (new C–C)</text>
+    <text x="281.5" y="323.3" class="sym" text-anchor="middle" fill="#34D399" font-size="8.1px" style="font-size:8.1px">STEP 3 · PROTONATION</text>
+    <text x="590" y="323.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">Cold dil. NaOH · regenerates HO⁻</text>
+    <text x="272" y="372" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="8.9px" style="font-size:8.9px">CH₃–CH–CH₂–CHO</text>
+    <text x="250" y="348" class="sym" text-anchor="middle" fill="#F87171" font-size="8.6px" style="font-size:8.6px">O⁻</text>
+    <text x="350" y="350" class="sym" text-anchor="middle" fill="#60A5FA" font-size="9.2px" style="font-size:9.2px">H–OH</text>
+    <text x="507" y="358" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.4px" style="font-size:8.4px">CH₃–CH(OH)–CH₂–CHO</text>
+    <text x="507" y="373" class="sym" text-anchor="middle" fill="#34D399" font-size="8.1px" style="font-size:8.1px">3-Hydroxybutanal (aldol)</text>
+    <text x="507" y="386" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.3px" style="font-size:7.3px">β-hydroxy aldehyde  +  HO⁻</text>
+    <text x="304.43" y="433.3" class="sym" text-anchor="middle" fill="#F87171" font-size="8.1px" style="font-size:8.1px">STEP 4 · DEHYDRATION (−H₂O)</text>
+    <text x="590" y="433.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">Heating drives condensation</text>
+    <text x="286" y="470" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.4px" style="font-size:9.4px">CH₃–CH–CH–CHO</text>
+    <text x="267" y="496" class="sym" text-anchor="middle" fill="#F87171" font-size="8.2px" style="font-size:8.2px">OH</text>
+    <text x="294" y="496" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.2px" style="font-size:8.2px">H</text>
+    <text x="267" y="456" class="tick" text-anchor="middle" fill="#F87171" font-size="7.5px" style="font-size:7.5px">β</text>
+    <text x="294" y="456" class="tick" text-anchor="middle" fill="#38BDF8" font-size="7.5px" style="font-size:7.5px">α</text>
+    <text x="384" y="458" class="sym" text-anchor="middle" fill="#FB923C" font-size="8.2px" style="font-size:8.2px">Δ (heat)</text>
+    <text x="384" y="480" class="sym" text-anchor="middle" fill="#60A5FA" font-size="8.2px" style="font-size:8.2px">−H₂O</text>
+    <text x="448" y="466" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">CH₃–CH</text>
+    <text x="532" y="466" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">CH–CHO</text>
+    <text x="505" y="486" class="sym" text-anchor="middle" fill="#F472B6" font-size="8px" style="font-size:8px">Crotonaldehyde (but-2-enal)</text>
+    <text x="400" y="535.5" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">Aldol = aldehyde + alcohol  ·  Conjugated C=C–C=O drives H₂O loss on heating</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="248,134 206,130 188,130"/>
+    <circle id="dot_01" class="pin" cx="248" cy="134" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="130" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="130">1</text></g>
+    <polyline class="leader" points="212,252 196.4,248 188,248"/>
+    <circle id="dot_02" class="pin" cx="212" cy="252" r="3.6" fill="#F472B6"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="248" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="248">2</text></g>
+    <polyline class="leader" points="214,368 197.1,364 188,364"/>
+    <circle id="dot_03" class="pin" cx="214" cy="368" r="3.6" fill="#34D399"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="364" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="364">3</text></g>
+    <polyline class="leader" points="252,490 206,482 188,482"/>
+    <circle id="dot_04" class="pin" cx="252" cy="490" r="3.6" fill="#60A5FA"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="482" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="482">4</text></g>
+    <polyline class="leader" points="588,134 603.6,130 612,130"/>
+    <circle id="dot_05" class="pin" cx="588" cy="134" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="130" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="130">5</text></g>
+    <polyline class="leader" points="590,251 604.3,247 612,247"/>
+    <circle id="dot_06" class="pin" cx="590" cy="251" r="3.6" fill="#A78BFA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="247" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="247">6</text></g>
+    <polyline class="leader" points="590,363 604.3,359 612,359"/>
+    <circle id="dot_07" class="pin" cx="590" cy="363" r="3.6" fill="#34D399"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="359" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="359">7</text></g>
+    <polyline class="leader" points="590,469 604.3,465 612,465"/>
+    <circle id="dot_08" class="pin" cx="590" cy="469" r="3.6" fill="#F472B6"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="465" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="465">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="134" text-anchor="end" fill="#FFFFFF">Acidic α-Hydrogen</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="252" text-anchor="end" fill="#FFFFFF">2nd Ethanal Carbonyl</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="368" text-anchor="end" fill="#FFFFFF">Alkoxide Protonation</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="486" text-anchor="end" fill="#FFFFFF">Water Elimination</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="134" text-anchor="start" fill="#FFFFFF">Enolate Ion</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="251" text-anchor="start" fill="#FFFFFF">Alkoxide Adduct</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="363" text-anchor="start" fill="#FFFFFF">Aldol Product</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="469" text-anchor="start" fill="#FFFFFF">Crotonaldehyde</text>
+  </g>
+</svg>

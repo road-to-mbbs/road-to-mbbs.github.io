@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-143" data-subject="Chemistry" data-topic="c_thermo">
+  <title id="svg_title">Born-Haber Cycle for NaCl(s)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Born-Haber Cycle for NaCl(s). True-to-scale enthalpy cycle determining lattice energy of solid NaCl Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FB923C"/></marker>
+    <marker id="arr_teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#2DD4BF"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-143 · c_thermo</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Born-Haber Cycle for NaCl(s)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">True-to-scale enthalpy cycle determining lattice energy of solid NaCl</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Thermochemistry · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="236" y="106" width="360" height="382" rx="4" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.02"/>
+    <line x1="236" y1="488" x2="236" y2="96" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="232" y1="469.66" x2="239" y2="469.66" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="232" y1="408.54" x2="239" y2="408.54" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="232" y1="347.42" x2="239" y2="347.42" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="236" y1="347.42" x2="596" y2="347.42" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,4" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="232" y1="286.3" x2="239" y2="286.3" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="232" y1="225.18" x2="239" y2="225.18" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="232" y1="164.06" x2="239" y2="164.06" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="232" y1="125.86" x2="239" y2="125.86" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="246.8" y1="347.42" x2="437.6" y2="347.42" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="257.6" y1="314.42" x2="416" y2="314.42" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="268.4" y1="277.44" x2="423.2" y2="277.44" stroke="#FB923C" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="300.8" y1="125.86" x2="552.8" y2="125.86" stroke="#F87171" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="437.6" y1="232.52" x2="581.6" y2="232.52" stroke="#2DD4BF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="293.6" y1="473.03" x2="581.6" y2="473.03" stroke="#34D399" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="286.4" y1="346.2" x2="286.4" y2="315.64" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="322.4" y1="313.2" x2="322.4" y2="278.66" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <line x1="351.2" y1="275.91" x2="351.2" y2="127.7" stroke="#F87171" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="495.2" y1="127.7" x2="495.2" y2="230.68" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_teal)"/>
+    <line x1="524" y1="234.35" x2="524" y2="471.19" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <line x1="344" y1="349.26" x2="344" y2="471.19" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <rect x="248" y="128" width="86" height="20" rx="5" stroke="#F87171" stroke-width="1" fill="#F87171" fill-opacity="0.14"/>
+    <rect x="496" y="128" width="86" height="20" rx="5" stroke="#2DD4BF" stroke-width="1" fill="#2DD4BF" fill-opacity="0.14"/>
+    <line x1="256" y1="408" x2="290" y2="408" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="256" y1="408" x2="256" y2="442" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="256" y1="425" x2="290" y2="425" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="273" y1="408" x2="273" y2="442" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="256" y1="442" x2="290" y2="442" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="290" y1="408" x2="290" y2="442" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <circle cx="256" cy="408" r="4" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.48"/>
+    <circle cx="273" cy="408" r="5.8" stroke="#34D399" stroke-width="1.1" fill="#34D399" fill-opacity="0.48"/>
+    <circle cx="290" cy="408" r="4" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.48"/>
+    <circle cx="256" cy="425" r="5.8" stroke="#34D399" stroke-width="1.1" fill="#34D399" fill-opacity="0.48"/>
+    <circle cx="273" cy="425" r="4" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.48"/>
+    <circle cx="290" cy="425" r="5.8" stroke="#34D399" stroke-width="1.1" fill="#34D399" fill-opacity="0.48"/>
+    <circle cx="256" cy="442" r="4" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.48"/>
+    <circle cx="273" cy="442" r="5.8" stroke="#34D399" stroke-width="1.1" fill="#34D399" fill-opacity="0.48"/>
+    <circle cx="290" cy="442" r="4" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.48"/>
+    <rect x="206" y="512" width="388" height="30" rx="8" stroke="#94A3B8" stroke-width="1" fill="#A78BFA" fill-opacity="0.07"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="236" y="86" class="tick" text-anchor="middle" fill="#F1F5F9" font-weight="600" style="font-size:9.6px">Enthalpy, H (kJ mol⁻¹)</text>
+    <text x="229" y="472.86" class="tick" text-anchor="end" fill="#94A3B8" style="font-size:8.6px">-400</text>
+    <text x="229" y="411.74" class="tick" text-anchor="end" fill="#94A3B8" style="font-size:8.6px">-200</text>
+    <text x="229" y="350.62" class="tick" text-anchor="end" fill="#FFFFFF" style="font-size:8.6px">0</text>
+    <text x="229" y="289.5" class="tick" text-anchor="end" fill="#94A3B8" style="font-size:8.6px">200</text>
+    <text x="229" y="228.38" class="tick" text-anchor="end" fill="#94A3B8" style="font-size:8.6px">400</text>
+    <text x="229" y="167.26" class="tick" text-anchor="end" fill="#94A3B8" style="font-size:8.6px">600</text>
+    <text x="229" y="129.06" class="tick" text-anchor="end" fill="#94A3B8" style="font-size:8.6px">+725</text>
+    <text x="250.8" y="359.42" class="tick" text-anchor="start" fill="#38BDF8" font-weight="600" style="font-size:8.3px">Na(s) + ½Cl₂(g)  [0]</text>
+    <text x="336.8" y="308.42" class="tick" text-anchor="middle" fill="#FBBF24" font-weight="600" style="font-size:8.5px">Na(g) + ½Cl₂(g)  [+108]</text>
+    <text x="345.8" y="271.44" class="tick" text-anchor="middle" fill="#FB923C" font-weight="600" style="font-size:8.5px">Na(g) + Cl(g)  [+229]</text>
+    <text x="426.8" y="119.86" class="tick" text-anchor="middle" fill="#F87171" font-weight="600" style="font-size:8.5px">Na⁺(g) + e⁻ + Cl(g)  [+725]</text>
+    <text x="509.6" y="226.52" class="tick" text-anchor="middle" fill="#2DD4BF" font-weight="600" style="font-size:8.5px">Na⁺(g) + Cl⁻(g)  [+376]</text>
+    <text x="437.6" y="487.03" class="sym" text-anchor="middle" fill="#34D399" style="font-size:9.6px">NaCl(s)  [−411 kJ mol⁻¹]</text>
+    <text x="292.4" y="333.92" class="tick" text-anchor="start" fill="#FBBF24" font-weight="600" style="font-size:8.6px">+108</text>
+    <text x="328.4" y="298.93" class="tick" text-anchor="start" fill="#FB923C" font-weight="600" style="font-size:8.6px">+121</text>
+    <text x="357.2" y="204.81" class="tick" text-anchor="start" fill="#F87171" font-weight="600" style="font-size:8.6px">IE₁ = +496</text>
+    <text x="501.2" y="182.19" class="tick" text-anchor="start" fill="#2DD4BF" font-weight="600" style="font-size:8.6px">EA₁ = −349</text>
+    <text x="518" y="355.77" class="tick" text-anchor="end" fill="#A78BFA" font-weight="600" style="font-size:8.6px">ΔH_lat = −787</text>
+    <text x="350" y="413.22" class="tick" text-anchor="start" fill="#34D399" font-weight="600" style="font-size:8.6px">ΔH_f° = −411</text>
+    <text x="291" y="141.5" class="tick" text-anchor="middle" fill="#F87171" font-weight="600" style="font-size:8.2px">↑ Endothermic</text>
+    <text x="539" y="141.5" class="tick" text-anchor="middle" fill="#2DD4BF" font-weight="600" style="font-size:8.2px">↓ Exothermic</text>
+    <text x="273" y="456" class="tick" text-anchor="middle" fill="#94A3B8" style="font-size:7.4px">NaCl lattice</text>
+    <text x="400" y="531" class="sym" text-anchor="middle" fill="#F1F5F9" style="font-size:10.1px">+108 + 121 + 496 − 349 − 787 = −411 kJ mol⁻¹</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="351.2,197.68 206,194 188,194"/>
+    <circle id="dot_01" class="pin" cx="351.2" cy="197.68" r="3.6" fill="#F87171"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="194" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="194">1</text></g>
+    <polyline class="leader" points="322.4,296.08 206,286 188,286"/>
+    <circle id="dot_02" class="pin" cx="322.4" cy="296.08" r="3.6" fill="#FB923C"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="286" r="8" stroke="#FB923C"/><text class="pin-num" x="180" y="286">2</text></g>
+    <polyline class="leader" points="286.4,330.92 206,338 188,338"/>
+    <circle id="dot_03" class="pin" cx="286.4" cy="330.92" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="338" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="338">3</text></g>
+    <polyline class="leader" points="344,411.6 206,424 188,424"/>
+    <circle id="dot_04" class="pin" cx="344" cy="411.6" r="3.6" fill="#34D399"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="424" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="424">4</text></g>
+    <polyline class="leader" points="545.6,125.86 594,126 612,126"/>
+    <circle id="dot_05" class="pin" cx="545.6" cy="125.86" r="3.6" fill="#F87171"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="126" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="126">5</text></g>
+    <polyline class="leader" points="495.2,182.4 594,202 612,202"/>
+    <circle id="dot_06" class="pin" cx="495.2" cy="182.4" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="202" r="8" stroke="#2DD4BF"/><text class="pin-num" x="620" y="202">6</text></g>
+    <polyline class="leader" points="567.2,232.52 596.32,262 612,262"/>
+    <circle id="dot_07" class="pin" cx="567.2" cy="232.52" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="262" r="8" stroke="#2DD4BF"/><text class="pin-num" x="620" y="262">7</text></g>
+    <polyline class="leader" points="524,356.59 594,372 612,372"/>
+    <circle id="dot_08" class="pin" cx="524" cy="356.59" r="3.6" fill="#A78BFA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="372" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="372">8</text></g>
+    <polyline class="leader" points="567.2,473.03 596.32,470 612,470"/>
+    <circle id="dot_09" class="pin" cx="567.2" cy="473.03" r="3.6" fill="#34D399"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="470" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="470">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="198" text-anchor="end" fill="#FFFFFF">IE₁ of Na (+496)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="290" text-anchor="end" fill="#FFFFFF">ΔH_at of Cl (+121)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="342" text-anchor="end" fill="#FFFFFF">ΔH_at of Na (+108)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="428" text-anchor="end" fill="#FFFFFF">ΔH_f° (−411 kJ)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="130" text-anchor="start" fill="#FFFFFF">Highest Ion State</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="206" text-anchor="start" fill="#FFFFFF">EA₁ of Cl (−349)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="266" text-anchor="start" fill="#FFFFFF">Gaseous Ions</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="376" text-anchor="start" fill="#FFFFFF">Lattice Energy (−787)</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="474" text-anchor="start" fill="#FFFFFF">NaCl(s) Crystal</text>
+  </g>
+</svg>

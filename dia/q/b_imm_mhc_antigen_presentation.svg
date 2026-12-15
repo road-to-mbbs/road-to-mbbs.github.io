@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-067" data-subject="Biology" data-topic="b_imm">
+  <title id="svg_title">MHC Class I vs MHC Class II Pathway</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: MHC Class I vs MHC Class II Pathway. Endogenous vs exogenous peptide docking onto T-cell receptors Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-067 · b_imm</text>
+    <text class="title" x="400" y="29" text-anchor="middle">MHC Class I vs MHC Class II Pathway</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Endogenous vs exogenous peptide docking onto T-cell receptors</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Immunity · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="78" width="198" height="464" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="408" y="78" width="198" height="464" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <path d="M 206 112 L 380 112 L 380 202 Q 293.0 238 206 202 Z" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 224 156 Q 234 146 244 156 Q 254 166 264 156" stroke="#F472B6" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="266" y1="156" x2="278" y2="156" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <rect x="280" y="144" width="26" height="24" rx="5" stroke="#FB923C" stroke-width="1.6" fill="#FB923C" fill-opacity="0.3"/>
+    <line x1="282" y1="150" x2="304" y2="150" stroke="#F1F5F9" stroke-width="0.8" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="282" y1="156" x2="304" y2="156" stroke="#F1F5F9" stroke-width="0.8" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="282" y1="162" x2="304" y2="162" stroke="#F1F5F9" stroke-width="0.8" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="293" y1="170" x2="293" y2="200" stroke="#FDE047" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <polygon points="293,182 300,189 293,196 286,189" stroke="#FDE047" stroke-width="1.2" fill="#FDE047" fill-opacity="0.75" stroke-linejoin="round"/>
+    <rect x="279" y="214" width="14" height="34" rx="5" stroke="#38BDF8" stroke-width="1.7" fill="#38BDF8" fill-opacity="0.34"/>
+    <ellipse cx="303" cy="236" rx="9" ry="11" stroke="#2DD4BF" stroke-width="1.6" fill="#2DD4BF" fill-opacity="0.38"/>
+    <path d="M 269.0 248 L 317.0 248 L 317.0 274 L 307.0 274 L 303.0 262 L 283.0 262 L 279.0 274 L 269.0 274 Z" stroke="#38BDF8" stroke-width="1.9" fill="#38BDF8" fill-opacity="0.36" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="293,264 303,273 293,282 283,273" stroke="#FFFFFF" stroke-width="1.2" fill="#FDE047" fill-opacity="0.92" stroke-linejoin="round"/>
+    <rect x="280" y="304" width="11" height="56" rx="4" stroke="#A78BFA" stroke-width="1.7" fill="#A78BFA" fill-opacity="0.38"/>
+    <rect x="295" y="304" width="11" height="56" rx="4" stroke="#A78BFA" stroke-width="1.7" fill="#A78BFA" fill-opacity="0.38"/>
+    <path d="M 277.0 306 L 277.0 284 L 293.0 292 L 309.0 284 L 309.0 306 Z" stroke="#A78BFA" stroke-width="1.7" fill="#F472B6" fill-opacity="0.34" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 255.0 362 L 255.0 252 Q 255.0 234 277.0 234" stroke="#34D399" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <path d="M 255.0 362 L 255.0 252 Q 255.0 234 277.0 234" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="255" cy="260" rx="7" ry="11" stroke="#34D399" stroke-width="1.5" fill="#34D399" fill-opacity="0.45"/>
+    <path d="M 206 496 L 206 382 Q 293.0 342 380 382 L 380 496 Z" stroke="#A78BFA" stroke-width="2.2" fill="#A78BFA" fill-opacity="0.18" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="293" cy="444" rx="42" ry="28" stroke="#A78BFA" stroke-width="1.4" fill="#A78BFA" fill-opacity="0.32"/>
+    <path d="M 420 112 L 594 112 L 594 202 Q 507.0 238 420 202 Z" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.16" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="507" cy="158" r="17" stroke="#F472B6" stroke-width="1.5" fill="#F472B6" fill-opacity="0.16" stroke-dasharray="3,2"/>
+    <ellipse cx="501" cy="154" rx="4.5" ry="2.8" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="0.8"/>
+    <ellipse cx="513" cy="156" rx="4.5" ry="2.8" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="0.8"/>
+    <ellipse cx="507" cy="165" rx="4.5" ry="2.8" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="0.8"/>
+    <line x1="507" y1="176" x2="507" y2="200" stroke="#F472B6" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <ellipse cx="507" cy="189" rx="8.5" ry="4" stroke="#F472B6" stroke-width="1.2" fill="#F472B6" fill-opacity="0.78"/>
+    <rect x="492" y="214" width="13" height="35" rx="5" stroke="#FBBF24" stroke-width="1.7" fill="#FBBF24" fill-opacity="0.34"/>
+    <rect x="509" y="214" width="13" height="35" rx="5" stroke="#FB923C" stroke-width="1.7" fill="#FB923C" fill-opacity="0.34"/>
+    <rect x="485" y="248" width="20" height="18" rx="4" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.38"/>
+    <rect x="509" y="248" width="20" height="18" rx="4" stroke="#FB923C" stroke-width="1.8" fill="#FB923C" fill-opacity="0.38"/>
+    <ellipse cx="507" cy="274" rx="16" ry="5.5" stroke="#FFFFFF" stroke-width="1.2" fill="#F472B6" fill-opacity="0.92"/>
+    <rect x="494" y="304" width="11" height="56" rx="4" stroke="#60A5FA" stroke-width="1.7" fill="#60A5FA" fill-opacity="0.38"/>
+    <rect x="509" y="304" width="11" height="56" rx="4" stroke="#60A5FA" stroke-width="1.7" fill="#60A5FA" fill-opacity="0.38"/>
+    <path d="M 491.0 306 L 491.0 284 L 507.0 292 L 523.0 284 L 523.0 306 Z" stroke="#60A5FA" stroke-width="1.7" fill="#38BDF8" fill-opacity="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 545.0 362 L 545.0 252 Q 545.0 234 523.0 234" stroke="#A3E635" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.36"/>
+    <path d="M 545.0 362 L 545.0 252 Q 545.0 234 523.0 234" stroke="#A3E635" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="545" cy="254" r="5" stroke="#A3E635" stroke-width="1.3" fill="#A3E635" fill-opacity="0.42"/>
+    <circle cx="545" cy="278" r="5" stroke="#A3E635" stroke-width="1.3" fill="#A3E635" fill-opacity="0.42"/>
+    <circle cx="545" cy="302" r="5" stroke="#A3E635" stroke-width="1.3" fill="#A3E635" fill-opacity="0.42"/>
+    <circle cx="545" cy="326" r="5" stroke="#A3E635" stroke-width="1.3" fill="#A3E635" fill-opacity="0.42"/>
+    <path d="M 420 496 L 420 382 Q 507.0 342 594 382 L 594 496 Z" stroke="#60A5FA" stroke-width="2.2" fill="#60A5FA" fill-opacity="0.18" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="507" cy="444" rx="42" ry="28" stroke="#60A5FA" stroke-width="1.4" fill="#60A5FA" fill-opacity="0.32"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="293" y="98" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">A. MHC Class I (I × 8 = 8)</text>
+    <text x="507" y="98" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">B. MHC Class II (II × 4 = 8)</text>
+    <text x="293" y="130" class="sym" text-anchor="middle" fill="#F87171" font-size="9.4px" style="font-size:9.4px">INFECTED HOST CELL</text>
+    <text x="244" y="144" class="tick" text-anchor="middle" fill="#F472B6" font-size="7.8px" style="font-size:7.8px">Viral prot.</text>
+    <text x="338" y="154" class="tick" text-anchor="middle" fill="#FB923C" font-size="8px" style="font-size:8px">Proteasome</text>
+    <text x="338" y="164" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.8px" style="font-size:7.8px">→ ER load</text>
+    <text x="286" y="234" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">α₃</text>
+    <text x="303" y="239" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" style="font-size:7.6px">β₂</text>
+    <text x="293" y="258" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" style="font-size:7.6px">α₁  α₂</text>
+    <text x="293" y="336" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.8px" style="font-size:7.8px">TCR</text>
+    <text x="239" y="306" class="sym" text-anchor="middle" fill="#34D399" font-size="9.2px" style="font-size:9.2px">CD8</text>
+    <text x="293" y="440" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">CYTOTOXIC</text>
+    <text x="293" y="454" class="sym" text-anchor="middle" fill="#F472B6" font-size="9px" style="font-size:9px">T-CELL (TC)</text>
+    <text x="293" y="518" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9px" style="font-size:9px">All nucleated cells</text>
+    <text x="293" y="531" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">Outcome: target apoptosis</text>
+    <text x="507" y="130" class="sym" text-anchor="middle" fill="#2DD4BF" font-size="9.4px" style="font-size:9.4px">PROFESSIONAL APC</text>
+    <text x="558" y="154" class="tick" text-anchor="middle" fill="#F472B6" font-size="8px" style="font-size:8px">Phago-</text>
+    <text x="558" y="164" class="tick" text-anchor="middle" fill="#F472B6" font-size="8px" style="font-size:8px">lysosome</text>
+    <text x="498.5" y="234" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">α₂</text>
+    <text x="515.5" y="234" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">β₂</text>
+    <text x="495" y="260" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" style="font-size:7.6px">α₁</text>
+    <text x="519" y="260" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" style="font-size:7.6px">β₁</text>
+    <text x="507" y="336" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.8px" style="font-size:7.8px">TCR</text>
+    <text x="563" y="306" class="sym" text-anchor="middle" fill="#A3E635" font-size="9.2px" style="font-size:9.2px">CD4</text>
+    <text x="507" y="440" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" style="font-size:9.6px">HELPER</text>
+    <text x="507" y="454" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9px" style="font-size:9px">T-CELL (TH)</text>
+    <text x="507" y="518" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.6px" style="font-size:8.6px">Macrophages · B · dendritic</text>
+    <text x="507" y="531" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">Outcome: cytokine release</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="214,152 197.1,130 188,130"/>
+    <circle id="dot_01" class="pin" cx="214" cy="152" r="3.6" fill="#F87171"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="130" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="130">1</text></g>
+    <polyline class="leader" points="286,189 206,202 188,202"/>
+    <circle id="dot_02" class="pin" cx="286" cy="189" r="3.6" fill="#FDE047"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="202" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="202">2</text></g>
+    <polyline class="leader" points="269,258 206,268 188,268"/>
+    <circle id="dot_03" class="pin" cx="269" cy="258" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="268" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="268">3</text></g>
+    <polyline class="leader" points="255,322 206,340 188,340"/>
+    <circle id="dot_04" class="pin" cx="255" cy="322" r="3.6" fill="#34D399"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="340" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="340">4</text></g>
+    <polyline class="leader" points="224,444 200.6,440 188,440"/>
+    <circle id="dot_05" class="pin" cx="224" cy="444" r="3.6" fill="#A78BFA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="440" r="8" stroke="#A78BFA"/><text class="pin-num" x="180" y="440">5</text></g>
+    <polyline class="leader" points="516,189 594,178 612,178"/>
+    <circle id="dot_06" class="pin" cx="516" cy="189" r="3.6" fill="#F472B6"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="178" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="178">6</text></g>
+    <polyline class="leader" points="529,256 594,260 612,260"/>
+    <circle id="dot_07" class="pin" cx="529" cy="256" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="260" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="260">7</text></g>
+    <polyline class="leader" points="545,324 594,340 612,340"/>
+    <circle id="dot_08" class="pin" cx="545" cy="324" r="3.6" fill="#A3E635"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="340" r="8" stroke="#A3E635"/><text class="pin-num" x="620" y="340">8</text></g>
+    <polyline class="leader" points="578,444 600.1,440 612,440"/>
+    <circle id="dot_09" class="pin" cx="578" cy="444" r="3.6" fill="#60A5FA"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="440" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="440">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="134" text-anchor="end" fill="#FFFFFF" font-size="11.7px" style="font-size:11.7px">Infected nucleated cell</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="206" text-anchor="end" fill="#FFFFFF">Endogenous peptide</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="272" text-anchor="end" fill="#FFFFFF">MHC Class I (α + β₂m)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="344" text-anchor="end" fill="#FFFFFF">CD8 co-receptor</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="444" text-anchor="end" fill="#FFFFFF">Cytotoxic T-cell</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="182" text-anchor="start" fill="#FFFFFF">Exogenous peptide</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="264" text-anchor="start" fill="#FFFFFF">MHC Class II (α + β)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="344" text-anchor="start" fill="#FFFFFF">CD4 co-receptor</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="444" text-anchor="start" fill="#FFFFFF">Helper T-cell</text>
+  </g>
+</svg>
