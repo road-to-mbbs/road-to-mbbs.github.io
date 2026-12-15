@@ -563,7 +563,7 @@ main.enter,main{animation:in7 .2s ease both}
 .b8 .ic7{width:20px;height:20px}
 .b8:active{transform:translateY(4px);box-shadow:0 0 0 var(--st-acc-lip),0 4px 14px rgba(var(--st-acc-rgb),.2)}
 /* ---------- the landing ---------- */
-.w8{margin:-14px -16px 0;padding-bottom:calc(24px + env(safe-area-inset-bottom));font-family:var(--f-ui);color:var(--tx)}
+.w8{margin:0;overflow-x:hidden;padding-bottom:calc(24px + env(safe-area-inset-bottom));font-family:var(--f-ui);color:var(--tx)}
 .w8stage{position:relative;overflow:hidden;color:var(--st-tx);background:radial-gradient(120% 60% at 85% -5%,rgba(var(--st-acc-rgb),.30),transparent 60%),radial-gradient(90% 50% at -10% 30%,rgba(var(--st-acc-rgb),.10),transparent 65%),linear-gradient(180deg,var(--st-bg2),var(--st-bg));
   padding:calc(16px + env(safe-area-inset-top)) 20px 26px;border-radius:0 0 28px 28px}
 .w8stage::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;background-image:radial-gradient(rgba(255,255,255,.9) 1px,transparent 1.2px);background-size:18px 18px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
@@ -578,8 +578,8 @@ main.enter,main{animation:in7 .2s ease both}
 .w8h em{font-style:normal;color:var(--st-acc);background:linear-gradient(90deg,var(--st-acc),var(--st-gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .w8sub{margin:0 0 22px;font:400 16px/25px var(--f-ui);color:var(--st-tx2)}
 .w8sub b{color:var(--st-tx);font-weight:600}
-.w8terms{display:flex;align-items:center;justify-content:center;gap:6px;margin:12px 0 0;font:500 13px/18px var(--f-ui);color:var(--st-tx2);text-align:center}
-.w8terms .ic7{width:15px;height:15px;flex:none;color:var(--st-acc)}
+.w8terms{display:block;margin:12px 0 0;font:500 13px/18px var(--f-ui);color:var(--st-tx2);text-align:center}
+.w8terms .ic7{display:inline-block;width:15px;height:15px;vertical-align:-3px;margin-right:5px;color:var(--st-acc)}
 /* try one real question */
 .w8try{margin:24px 0 0;padding:16px;border-radius:20px;background:rgba(255,255,255,.055);border:1px solid var(--st-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .w8k{display:flex;align-items:center;gap:6px;font:700 11.5px/16px var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--st-gold)}
@@ -4863,8 +4863,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":597,"p_work":519,"p_rot":60,"p_fluid":48,"p_wave":838,"p_thermo":8,"p_estat":311,"p_curr":856,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":237,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":851,"l_prob":1907,"c_thermo":1597,"c_elec":21,"e_punct":1056,"e_vocab":105,"e_tense":1275,"e_prep":78,"e_agree":1315,"e_correct":779,"l_deduct":1482,"l_crit":42,"b_inher":1583,"b_evo":32,"b_mol":1421,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":262,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18359; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 29000;
+EXAM.genCount = {"p_vec":5,"p_force":596,"p_work":531,"p_rot":60,"p_fluid":48,"p_wave":850,"p_thermo":8,"p_estat":298,"p_curr":838,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":238,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":828,"l_prob":1952,"c_thermo":1602,"c_elec":21,"e_punct":1102,"e_vocab":105,"e_tense":1265,"e_prep":78,"e_agree":1370,"e_correct":773,"l_deduct":1503,"l_crit":42,"b_inher":1573,"b_evo":32,"b_mol":1426,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":262,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18481; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 29000;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
