@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.">
 <meta name="theme-color" content="#F6F9F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0B1414" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -742,10 +742,12 @@ main.enter,main{animation:in7 .2s ease both}
    tiers?, label? }. me() = { dev, name, tier, inst, n, ok } with n/ok = today's answered/correct.
    - Each app's Home puts <div id="b9"></div> where the card goes; this file fills it (MutationObserver), so it needs
      no hook into the app's own render.
-   - Live (v3, backend 12.75): today's numbers go to the backend with /hello a few seconds after they change (at most
-     every 30 s, and when the page is hidden), and the board (GET /board) is fetched every 30 s while it is on screen
-     (every 2 minutes after 5 quiet minutes). The backend adds today's answers within ~15 s; the student's own row moves
-     at once on their phone. (v3: half the calls of v2 - Cloudflare's free plan counts every call and every row.)
+   - v4 (backend 12.85, Dec 2026): no polling. Today's numbers go to the backend with /hello at most every 60 s while
+     they change (and when the page is hidden). The board (GET /board) is fetched when Home opens, when the student
+     comes back after 5 minutes away, and when a tab is tapped (at most once a minute) - never on a timer. The
+     student's own row still moves at once on their phone. With fewer than 25 students (the backend's `few`), the
+     board card is hidden (adverts stay) and asked for again at most every hour. Cloudflare's free plan counts every
+     call and every row, and the old 30-second refresh was most of them.
      Tabs: Today (live), This week (rolling, today included), All time. An older backend (no
      `live`) still works: the first tab is then yesterday's best, as before.
    - Colours come from the app's own theme (--card, --fg/--ink, --mute, --line, --ac, --gold), light or dark.
@@ -796,7 +798,7 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
     const c = C(), a = api(); if (!c || !a) return;
     let m; try { m = c.me() || {}; } catch (e) { return; }
     if (!m.dev || !(m.n > 0) || m.n === sentN) return;
-    if (!beacon && Date.now() - sentAt < 30e3) return;
+    if (!beacon && Date.now() - sentAt < 60e3) return;
     const body = JSON.stringify({ app: c.app, dev: m.dev, tier: m.tier || 0, inst: m.inst ? 1 : 0, n: m.n, ok: m.ok || 0, name: m.name || '' });
     sentN = m.n; sentAt = Date.now();
     if (beacon && navigator.sendBeacon) { try { navigator.sendBeacon(a + '/hello', body); return; } catch (e) { } }
@@ -805,12 +807,14 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
   }
   const onScreen = () => !document.hidden && !!document.getElementById('b9');
 
-  function load(force) {
+  // how old the board may be before it is asked for again (ms): `fresh` on a tab tap, 2 minutes when Home is drawn
+  // again, 5 when the student comes back; a board with too few students waits an hour
+  function load(fresh) {
     const c = C(), a = api(); if (!c) return;
     const kb = 'b9_board_' + c.app, kp = 'b9_ads_' + c.app;
     if (!B) B = ls.get(kb); if (!P) P = ls.get(kp);
-    const quiet = Date.now() - changedAt > 5 * 60e3, every = quiet ? 120e3 : 30e3;
-    if (a && (force || Date.now() - bAt > every - 500)) {
+    const got = Math.max(bAt, (B && B.got) || 0), wait = B && B.few ? 3600e3 : fresh == null ? 120e3 : fresh;
+    if (a && Date.now() - got > wait) {
       bAt = Date.now();
       let dev = ''; try { dev = (c.me() || {}).dev || ''; } catch (e) { }
       fetch(a + '/board?app=' + c.app + '&dev=' + encodeURIComponent(dev), { cache: 'no-store' }).then(r => r.json()).then(o => {
@@ -886,7 +890,7 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
       (mine ? '<div class="me9">' + mine + (tab === 'week' && (tot.week || {}).phones ? '<br>This week: ' + num(tot.week.phones) + ' students, ' + num(tot.week.answers) + ' answers, ' + num(tot.week.pro || 0) + ' with a pass.' : '') + '</div>' : '') +
       '<div class="row">' + (list.length > 5 ? '<button class="gh" data-b9="more">' + (open ? 'Show less' : 'See top 20') + '</button>' : '') +
       '<button class="' + (defName ? 'go' : 'gh') + '" data-b9="name">' + (defName ? 'Put my name on the board' : 'My name: ' + esc(me.name)) + '</button></div>' +
-      '<div class="ft">' + (live ? 'Live · updated ' + ago((B && B.got) || Date.now()) + ' · ranked by correct answers.' : 'Ranked by correct answers.') + ' Today you: ' + num(nToday) + ' answered, ' + num(okToday) + ' correct.</div>';
+      '<div class="ft">' + (live ? 'Updated ' + ago((B && B.got) || Date.now()) + ' (tap a tab to refresh) · ranked by correct answers.' : 'Ranked by correct answers.') + ' Today you: ' + num(nToday) + ' answered, ' + num(okToday) + ' correct.</div>';
   }
 
   function adsHtml() {
@@ -912,15 +916,15 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
   function fill() {
     const el = document.getElementById('b9'); if (!el || !C()) return;
     style();
-    const a = adsHtml();
-    el.innerHTML = (a ? '<div class="a9">' + a + '</div>' : '') + '<div class="b9">' + boardHtml() + '</div>';
+    const a = adsHtml(), hide = !!(B && B.few);         // v4: too few students for a board worth showing
+    el.innerHTML = (a ? '<div class="a9">' + a + '</div>' : '') + (hide ? '' : '<div class="b9">' + boardHtml() + '</div>');
     el.dataset.f = '1';
   }
 
   document.addEventListener('click', e => {
     const t = e.target.closest && e.target.closest('[data-b9t],[data-b9]'); if (!t || !t.closest('#b9')) return;
     e.preventDefault(); e.stopPropagation();
-    if (t.dataset.b9t) { tab = t.dataset.b9t; fill(); return; }
+    if (t.dataset.b9t) { tab = t.dataset.b9t; fill(); load(60e3); return; }
     if (t.dataset.b9 === 'more') { open = !open; fill(); return; }
     if (t.dataset.b9 === 'name') {
       const c = C(); let me = {}; try { me = c.me() || {}; } catch (e2) { }
@@ -933,11 +937,11 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 
   function watch() {
     const el = document.getElementById('b9');
-    if (el && !el.dataset.f) { fill(); load(true); }
+    if (el && !el.dataset.f) { fill(); load(); }
   }
   new MutationObserver(watch).observe(document.documentElement, { childList: true, subtree: true });
-  setTimeout(() => { send(); load(true); watch(); }, 3000);
-  // every 4 s: note a new answer, send it when due, refresh the board when due, and redraw this phone's own row
+  setTimeout(() => { send(); if (document.getElementById('b9')) load(0); watch(); }, 3000);
+  // every 4 s: note a new answer, send it when due, and redraw this phone's own row (nothing is fetched here)
   let lastN = -1;
   setInterval(() => {
     const c = C(); if (!c || document.hidden) return;
@@ -945,9 +949,9 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
     const changed = (m.n || 0) !== lastN; if (changed) { lastN = m.n || 0; changedAt = Date.now(); }
     send();
     if (!onScreen()) return;
-    load(); if (changed) fill(); else { const f = document.querySelector('#b9 .ft'); if (f && B && B.live) fill(); }
+    if (changed) fill(); else { const f = document.querySelector('#b9 .ft'); if (f && B && B.live) fill(); }
   }, 4000);
-  document.addEventListener('visibilitychange', () => { if (document.hidden) send(true); else setTimeout(() => { changedAt = Date.now(); load(true); watch(); }, 800); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) send(true); else setTimeout(() => { changedAt = Date.now(); if (onScreen()) load(5 * 60e3); watch(); }, 800); });
   window.board9Fill = fill;
 })();
 </script>
@@ -956,8 +960,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.',
-  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '28,000+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '29,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -983,7 +987,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'Daily practice, notes & formula sheets', '30 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 28,000+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 29,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -4761,8 +4765,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":577,"p_work":528,"p_rot":60,"p_fluid":48,"p_wave":847,"p_thermo":8,"p_estat":289,"p_curr":840,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":246,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":827,"l_prob":1884,"c_thermo":1625,"c_elec":21,"e_punct":1074,"e_vocab":105,"e_tense":1273,"e_prep":78,"e_agree":1316,"e_correct":760,"l_deduct":1493,"l_crit":42,"b_inher":1565,"b_evo":32,"b_mol":1403,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18286; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 28000;
+EXAM.genCount = {"p_vec":5,"p_force":586,"p_work":526,"p_rot":60,"p_fluid":48,"p_wave":839,"p_thermo":8,"p_estat":302,"p_curr":839,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":240,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":850,"l_prob":1911,"c_thermo":1615,"c_elec":21,"e_punct":1064,"e_vocab":105,"e_tense":1269,"e_prep":78,"e_agree":1292,"e_correct":754,"l_deduct":1545,"l_crit":42,"b_inher":1580,"b_evo":32,"b_mol":1439,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":258,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18384; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 29000;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
