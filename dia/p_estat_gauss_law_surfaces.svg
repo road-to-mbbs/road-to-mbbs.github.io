@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-219" data-subject="Physics" data-topic="p_estat">
+  <title id="svg_title">Gauss&#39;s Law Applications (3 Cases)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Gauss&#39;s Law Applications (3 Cases). Electric flux Φ = q(enc) / ε₀ for hollow sphere, sheet, and parallel plates Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-219 · p_estat</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Gauss&#39;s Law Applications (3 Cases)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Electric flux Φ = q(enc) / ε₀ for hollow sphere, sheet, and parallel plates</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Electrostatics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="50" y="126" width="222" height="344" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="50" y="526" width="222" height="30" rx="7" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.11"/>
+    <circle cx="161" cy="318" r="74" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.06" stroke-dasharray="5,4"/>
+    <circle cx="161" cy="318" r="48" stroke="#38BDF8" stroke-width="4.6" fill="#38BDF8" fill-opacity="0.14"/>
+    <circle cx="161" cy="318" r="43" stroke="#38BDF8" stroke-width="0.8" fill="none" opacity="0.45"/>
+    <circle cx="161" cy="318" r="27" stroke="#34D399" stroke-width="1.6" fill="#34D399" fill-opacity="0.08" stroke-dasharray="4,3"/>
+    <line x1="223" y1="318" x2="254" y2="318" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="204.84" y1="361.84" x2="226.76" y2="383.76" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="161" y1="380" x2="161" y2="411" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="117.16" y1="361.84" x2="95.24" y2="383.76" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="99" y1="318" x2="68" y2="318" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="117.16" y1="274.16" x2="95.24" y2="252.24" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="161" y1="256" x2="161" y2="225" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="204.84" y1="274.16" x2="226.76" y2="252.24" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="289" y="126" width="222" height="344" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="289" y="526" width="222" height="30" rx="7" stroke="#38BDF8" stroke-width="1.1" fill="#38BDF8" fill-opacity="0.11"/>
+    <polygon points="384,232 416,252 416,404 384,384" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.22" stroke-linejoin="round"/>
+    <rect x="334" y="296" width="132" height="44" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.1"/>
+    <line x1="334" y1="296" x2="466" y2="296" stroke="#FBBF24" stroke-width="1.7" stroke-dasharray="4,3" stroke-linecap="round"/>
+    <line x1="334" y1="340" x2="466" y2="340" stroke="#FBBF24" stroke-width="1.7" stroke-dasharray="4,3" stroke-linecap="round"/>
+    <ellipse cx="400" cy="318" rx="8" ry="22" stroke="#FDE047" stroke-width="1.5" fill="#FDE047" fill-opacity="0.2"/>
+    <ellipse cx="334" cy="318" rx="8" ry="22" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.18"/>
+    <ellipse cx="466" cy="318" rx="8" ry="22" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.18"/>
+    <line x1="376" y1="266" x2="332" y2="266" stroke="#F87171" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="424" y1="266" x2="468" y2="266" stroke="#F87171" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="334" y1="318" x2="300" y2="318" stroke="#F87171" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="466" y1="318" x2="500" y2="318" stroke="#F87171" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="376" y1="370" x2="332" y2="370" stroke="#F87171" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="424" y1="370" x2="468" y2="370" stroke="#F87171" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="528" y="126" width="222" height="344" rx="12" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="528" y="526" width="222" height="30" rx="7" stroke="#34D399" stroke-width="1.1" fill="#34D399" fill-opacity="0.11"/>
+    <rect x="582" y="234" width="14" height="168" rx="2" stroke="#F87171" stroke-width="1.9" fill="#F87171" fill-opacity="0.26"/>
+    <rect x="684" y="234" width="14" height="168" rx="2" stroke="#60A5FA" stroke-width="1.9" fill="#60A5FA" fill-opacity="0.26"/>
+    <line x1="600" y1="260" x2="680" y2="260" stroke="#FBBF24" stroke-width="2.05" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="600" y1="289" x2="680" y2="289" stroke="#FBBF24" stroke-width="2.05" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="600" y1="318" x2="680" y2="318" stroke="#FBBF24" stroke-width="2.05" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="600" y1="347" x2="680" y2="347" stroke="#FBBF24" stroke-width="2.05" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="600" y1="376" x2="680" y2="376" stroke="#FBBF24" stroke-width="2.05" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <rect x="562" y="292" width="78" height="52" rx="2" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.11" stroke-dasharray="4,3"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="161" y="146" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11px" style="font-size:11px">1. HOLLOW SPHERE</text>
+    <text x="161" y="545" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">r &lt; R: E = 0 · r &gt; R: kQ/r²</text>
+    <text x="161" y="315" class="tick" text-anchor="middle" fill="#34D399" font-size="9.2px" font-weight="700" style="font-size:9.2px">q = 0</text>
+    <text x="161" y="328" class="sym" text-anchor="middle" fill="#34D399" font-size="10.2px" style="font-size:10.2px">E = 0</text>
+    <text x="215.09" y="335.69" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="200.6" y="360.8" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="175.49" y="375.29" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="146.51" y="375.29" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="121.4" y="360.8" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="106.91" y="335.69" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="106.91" y="306.71" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="121.4" y="281.6" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="146.51" y="267.11" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="175.49" y="267.11" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="200.6" y="281.6" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="215.09" y="306.71" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">+</text>
+    <text x="254" y="308" class="sym" text-anchor="middle" fill="#F87171" font-size="10px" style="font-size:10px">E</text>
+    <text x="215" y="258" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9.6px" font-weight="700" style="font-size:9.6px">S₂</text>
+    <text x="196" y="456" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">Shielded cavity</text>
+    <text x="302" y="146" class="sym" text-anchor="start" fill="#38BDF8" font-size="11px" style="font-size:11px">2. SHEET (+σ)</text>
+    <text x="400" y="545" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">E = σ / (2ε₀)  (2 flat caps)</text>
+    <text x="395" y="260" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="407" y="270" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="395" y="286" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="407" y="296" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="395" y="350" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="407" y="360" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="395" y="376" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="407" y="386" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" font-weight="700" style="font-size:9.6px">+</text>
+    <text x="400" y="322" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.6px" font-weight="700" style="font-size:8.6px">+A</text>
+    <text x="312" y="307" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">E</text>
+    <text x="488" y="307" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">E</text>
+    <text x="400" y="456" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">2EA = σA / ε₀</text>
+    <text x="540" y="146" class="sym" text-anchor="start" fill="#34D399" font-size="11px" style="font-size:11px">3. PLATES (±σ)</text>
+    <text x="639" y="545" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">E = σ / ε₀  (between plates)</text>
+    <text x="589" y="257" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="691" y="257" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11px" style="font-size:11px">−</text>
+    <text x="589" y="283" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="691" y="283" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11px" style="font-size:11px">−</text>
+    <text x="589" y="309" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="691" y="309" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11px" style="font-size:11px">−</text>
+    <text x="589" y="335" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="691" y="335" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11px" style="font-size:11px">−</text>
+    <text x="589" y="361" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="691" y="361" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11px" style="font-size:11px">−</text>
+    <text x="589" y="387" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="691" y="387" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11px" style="font-size:11px">−</text>
+    <text x="552" y="276" class="tick" text-anchor="middle" fill="#94A3B8" font-size="9px" font-weight="600" style="font-size:9px">E=0</text>
+    <text x="722" y="318" class="tick" text-anchor="middle" fill="#94A3B8" font-size="9px" font-weight="600" style="font-size:9px">E=0</text>
+    <text x="596" y="456" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">EA = σA / ε₀</text>
+  </g>
+  <g id="layer_leaders">
+    <line class="leader" x1="109" y1="266" x2="104" y2="98"/>
+    <circle id="dot_01" class="pin" cx="109" cy="266" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="38.5" cy="90" r="8" stroke="#FBBF24"/><text class="pin-num" x="38.5" y="90">1</text></g>
+    <line class="leader" x1="195" y1="284" x2="286" y2="98"/>
+    <circle id="dot_02" class="pin" cx="195" cy="284" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="208.9" cy="90" r="8" stroke="#38BDF8"/><text class="pin-num" x="208.9" y="90">2</text></g>
+    <line class="leader" x1="410" y1="246" x2="474" y2="98"/>
+    <circle id="dot_03" class="pin" cx="410" cy="246" r="3.6" fill="#F87171"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="403.61" cy="90" r="8" stroke="#F87171"/><text class="pin-num" x="403.61" y="90">3</text></g>
+    <line class="leader" x1="691" y1="234" x2="684" y2="98"/>
+    <circle id="dot_04" class="pin" cx="691" cy="234" r="3.6" fill="#60A5FA"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="613.75" cy="90" r="8" stroke="#60A5FA"/><text class="pin-num" x="613.75" y="90">4</text></g>
+    <line class="leader" x1="147" y1="341" x2="108" y2="488"/>
+    <circle id="dot_05" class="pin" cx="147" cy="341" r="3.6" fill="#34D399"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="45.88" cy="498" r="8" stroke="#34D399"/><text class="pin-num" x="45.88" y="498">5</text></g>
+    <line class="leader" x1="362" y1="340" x2="314" y2="488"/>
+    <circle id="dot_06" class="pin" cx="362" cy="340" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="253.76" cy="498" r="8" stroke="#FBBF24"/><text class="pin-num" x="253.76" y="498">6</text></g>
+    <line class="leader" x1="472" y1="332" x2="492" y2="488"/>
+    <circle id="dot_07" class="pin" cx="472" cy="332" r="3.6" fill="#F87171"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="427.47" cy="498" r="8" stroke="#F87171"/><text class="pin-num" x="427.47" y="498">7</text></g>
+    <line class="leader" x1="658" y1="347" x2="676" y2="488"/>
+    <circle id="dot_08" class="pin" cx="658" cy="347" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="610.98" cy="498" r="8" stroke="#FBBF24"/><text class="pin-num" x="610.98" y="498">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="104" y="94" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">Outer Surface (S₂)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="286" y="94" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">Conducting Shell (+Q)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="474" y="94" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">Charged Sheet (+σ)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="684" y="94" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">Negative Plate (−σ)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="108" y="502" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">Zero-Field Cavity</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="314" y="502" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">Gaussian Pillbox</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="492" y="502" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">End-Cap Flux (EA)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="676" y="502" text-anchor="middle" font-size="10.5px" fill="#FFFFFF" style="font-size:10.5px">Uniform Gap Field</text>
+  </g>
+</svg>

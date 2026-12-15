@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-163" data-subject="Chemistry" data-topic="c_hc">
+  <title id="svg_title">Markovnikov Electrophilic Addition (HBr)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Markovnikov Electrophilic Addition (HBr). Regioselective HBr addition to propene governed by carbocation stability Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-163 · c_hc</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Markovnikov Electrophilic Addition (HBr)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Regioselective HBr addition to propene governed by carbocation stability</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Chemistry of Hydrocarbons · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="202" y="76" width="396" height="114" rx="10" stroke="#38BDF8" stroke-width="1.15" fill="#38BDF8" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="210" y="82" width="205.95" height="16.5" rx="8" stroke="#38BDF8" stroke-width="0.9" fill="#38BDF8" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <line x1="286" y1="144" x2="322" y2="144" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="354" y1="142" x2="398" y2="142" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="354" y1="146" x2="398" y2="146" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="488" y1="144" x2="524" y2="144" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="551" cy="141.5" r="1.4" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="551" cy="146.5" r="1.4" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <path d="M 376 138 Q 426 102 474 133" stroke="#FBBF24" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 506 140 Q 522 118 535 133" stroke="#FBBF24" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="348" y1="192" x2="304" y2="232" stroke="#34D399" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="452" y1="192" x2="496" y2="232" stroke="#F87171" stroke-width="1.8" stroke-dasharray="4,3" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="202" y="236" width="188" height="260" rx="11" stroke="#34D399" stroke-width="1.7" fill="#34D399" fill-opacity="0.06"/>
+    <rect x="224" y="245" width="144" height="20" rx="9" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.22"/>
+    <rect x="214" y="276" width="164" height="70" rx="8" stroke="#34D399" stroke-width="1.2" fill="#FFFFFF" fill-opacity="0.03"/>
+    <path d="M 296 306 C 289.5 297.6, 288.85 286, 296 286 C 303.15 286, 302.5 297.6, 296 306 Z" stroke="#F472B6" stroke-width="1.35" fill="#F472B6" fill-opacity="0.16" stroke-dasharray="2,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 296 306 C 289.5 314.4, 288.85 326, 296 326 C 303.15 326, 302.5 314.4, 296 306 Z" stroke="#F472B6" stroke-width="1.35" fill="#F472B6" fill-opacity="0.16" stroke-dasharray="2,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="259" y1="306" x2="282" y2="306" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="296" cy="289" r="5.6" stroke="#34D399" stroke-width="1.15" fill="#34D399" fill-opacity="0.2"/>
+    <line x1="310" y1="306" x2="332" y2="306" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="293.7" cy="359" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="298.3" cy="359" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <path d="M 290 355 Q 274 336 290 317" stroke="#FBBF24" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="296" y1="381" x2="296" y2="412" stroke="#34D399" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <rect x="216" y="417" width="160" height="66" rx="8" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.16"/>
+    <line x1="260" y1="438" x2="282" y2="438" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="310" y1="438" x2="332" y2="438" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="296" y1="445" x2="296" y2="456" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="410" y="236" width="188" height="260" rx="11" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.05" stroke-dasharray="5,3"/>
+    <rect x="432" y="245" width="144" height="20" rx="9" stroke="#F87171" stroke-width="1" fill="#F87171" fill-opacity="0.2"/>
+    <rect x="422" y="276" width="164" height="70" rx="8" stroke="#F87171" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.03"/>
+    <path d="M 558 306 C 551.5 297.6, 550.85 286, 558 286 C 565.15 286, 564.5 297.6, 558 306 Z" stroke="#F87171" stroke-width="1.35" fill="#F87171" fill-opacity="0.15" stroke-dasharray="2,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 558 306 C 551.5 314.4, 550.85 326, 558 326 C 565.15 326, 564.5 314.4, 558 306 Z" stroke="#F87171" stroke-width="1.35" fill="#F87171" fill-opacity="0.15" stroke-dasharray="2,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="464" y1="306" x2="486" y2="306" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="520" y1="306" x2="540" y2="306" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="558" cy="289" r="5.6" stroke="#F87171" stroke-width="1.15" fill="#F87171" fill-opacity="0.2"/>
+    <circle cx="501.7" cy="359" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="506.3" cy="359" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <path d="M 510 355 Q 536 342 554 317" stroke="#FBBF24" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="504" y1="381" x2="504" y2="412" stroke="#F87171" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="424" y="417" width="160" height="66" rx="8" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.13"/>
+    <line x1="463" y1="438" x2="480" y2="438" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="511" y1="438" x2="528" y2="438" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="544" y1="445" x2="544" y2="456" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="202" y="508" width="396" height="32" rx="8" stroke="#38BDF8" stroke-width="1.1" fill="#38BDF8" fill-opacity="0.08"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="312.98" y="93.3" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.3px" style="font-size:8.3px">STEP 1 · ELECTROPHILIC ATTACK</text>
+    <text x="588" y="93.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">Propene π-bond attacks polar H–Br</text>
+    <text x="266" y="148" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11.5px" style="font-size:11.5px">CH₃</text>
+    <text x="338" y="148" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11.5px" style="font-size:11.5px">CH</text>
+    <text x="338" y="165" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8px" style="font-size:8px">C-2</text>
+    <text x="416" y="148" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11.5px" style="font-size:11.5px">CH₂</text>
+    <text x="416" y="165" class="tick" text-anchor="middle" fill="#34D399" font-size="8px" style="font-size:8px">C-1 (more H)</text>
+    <text x="266" y="165" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8px" style="font-size:8px">C-3</text>
+    <text x="452" y="148" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="11.5px" style="font-size:11.5px">+</text>
+    <text x="478" y="148" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11.8px" style="font-size:11.8px">H</text>
+    <text x="478" y="163" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.2px" style="font-size:9.2px">δ⁺</text>
+    <text x="538" y="148" class="sym" text-anchor="middle" fill="#F87171" font-size="11.8px" style="font-size:11.8px">Br</text>
+    <text x="538" y="163" class="sym" text-anchor="middle" fill="#F87171" font-size="9.2px" style="font-size:9.2px">δ⁻</text>
+    <text x="288" y="211" class="sym" text-anchor="middle" fill="#34D399" font-size="8.8px" style="font-size:8.8px">H⁺ → C-1</text>
+    <text x="288" y="222" class="tick" text-anchor="middle" fill="#34D399" font-size="8px" style="font-size:8px">lower Eₐ</text>
+    <text x="514" y="211" class="sym" text-anchor="middle" fill="#F87171" font-size="8.8px" style="font-size:8.8px">H⁺ → C-2</text>
+    <text x="514" y="222" class="tick" text-anchor="middle" fill="#F87171" font-size="8px" style="font-size:8px">higher Eₐ</text>
+    <text x="296" y="258.5" class="sym" text-anchor="middle" fill="#34D399" font-size="9px" style="font-size:9px">MAJOR PATH (FAST)</text>
+    <text x="242" y="310" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.6px" style="font-size:10.6px">CH₃</text>
+    <text x="296" y="310" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.8px" style="font-size:10.8px">CH</text>
+    <text x="296" y="292.1" class="sym" text-anchor="middle" fill="#34D399" font-size="9.2px" style="font-size:9.2px">+</text>
+    <text x="351" y="310" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.6px" style="font-size:10.6px">CH₃</text>
+    <text x="296" y="336" class="tick" text-anchor="middle" fill="#34D399" font-size="8.5px" style="font-size:8.5px">2° carbocation · 6 α-H</text>
+    <text x="296" y="372" class="sym" text-anchor="middle" fill="#FB923C" font-size="10.8px" style="font-size:10.8px">Br⁻</text>
+    <text x="318" y="400" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">Step 2 fast</text>
+    <text x="244" y="442" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.2px" style="font-size:10.2px">CH₃</text>
+    <text x="296" y="442" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.2px" style="font-size:10.2px">CH</text>
+    <text x="350" y="442" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.2px" style="font-size:10.2px">CH₃</text>
+    <text x="296" y="466" class="sym" text-anchor="middle" fill="#FB923C" font-size="9.8px" style="font-size:9.8px">Br</text>
+    <text x="296" y="478" class="tick" text-anchor="middle" fill="#34D399" font-size="8.5px" style="font-size:8.5px">2-Bromopropane (~90%)</text>
+    <text x="504" y="258.5" class="sym" text-anchor="middle" fill="#F87171" font-size="9px" style="font-size:9px">MINOR PATH (SLOW)</text>
+    <text x="448" y="310" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.4px" style="font-size:10.4px">CH₃</text>
+    <text x="503" y="310" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.4px" style="font-size:10.4px">CH₂</text>
+    <text x="558" y="310" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.4px" style="font-size:10.4px">CH₂</text>
+    <text x="558" y="292.1" class="sym" text-anchor="middle" fill="#F87171" font-size="9.2px" style="font-size:9.2px">+</text>
+    <text x="504" y="336" class="tick" text-anchor="middle" fill="#F87171" font-size="8.5px" style="font-size:8.5px">1° carbocation · 2 α-H</text>
+    <text x="504" y="372" class="sym" text-anchor="middle" fill="#FB923C" font-size="10.8px" style="font-size:10.8px">Br⁻</text>
+    <text x="526" y="400" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">Step 2 fast</text>
+    <text x="448" y="442" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10px" style="font-size:10px">CH₃</text>
+    <text x="496" y="442" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10px" style="font-size:10px">CH₂</text>
+    <text x="544" y="442" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10px" style="font-size:10px">CH₂</text>
+    <text x="544" y="466" class="sym" text-anchor="middle" fill="#FB923C" font-size="9.8px" style="font-size:9.8px">Br</text>
+    <text x="504" y="478" class="tick" text-anchor="middle" fill="#F87171" font-size="8.5px" style="font-size:8.5px">1-Bromopropane (~10%)</text>
+    <text x="400" y="528" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.3px" style="font-size:9.3px">Carbocation Stability:  3°  &gt;  2°  &gt;  1°  &gt;  CH₃⁺   (+I &amp; hyperconjugation)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="414,116 206,110 188,110"/>
+    <circle id="dot_01" class="pin" cx="414" cy="116" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="110" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="110">1</text></g>
+    <polyline class="leader" points="248,145 206,150 188,150"/>
+    <circle id="dot_02" class="pin" cx="248" cy="145" r="3.6" fill="#F472B6"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="150" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="150">2</text></g>
+    <polyline class="leader" points="214,310 197.1,306 188,306"/>
+    <circle id="dot_03" class="pin" cx="214" cy="310" r="3.6" fill="#34D399"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="306" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="306">3</text></g>
+    <polyline class="leader" points="216,450 197.8,446 188,446"/>
+    <circle id="dot_04" class="pin" cx="216" cy="450" r="3.6" fill="#34D399"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="446" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="446">4</text></g>
+    <polyline class="leader" points="558,146 594,142 612,142"/>
+    <circle id="dot_05" class="pin" cx="558" cy="146" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="142" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="142">5</text></g>
+    <polyline class="leader" points="586,310 602.9,306 612,306"/>
+    <circle id="dot_06" class="pin" cx="586" cy="310" r="3.6" fill="#F87171"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="306" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="306">6</text></g>
+    <polyline class="leader" points="520,368 594,366 612,366"/>
+    <circle id="dot_07" class="pin" cx="520" cy="368" r="3.6" fill="#FB923C"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="366" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="366">7</text></g>
+    <polyline class="leader" points="584,450 602.2,446 612,446"/>
+    <circle id="dot_08" class="pin" cx="584" cy="450" r="3.6" fill="#F87171"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="446" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="446">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="114" text-anchor="end" fill="#FFFFFF">π-Bond Attack</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="154" text-anchor="end" fill="#FFFFFF">Unsymmetrical Alkene</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="310" text-anchor="end" fill="#FFFFFF">2° Carbocation</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="450" text-anchor="end" fill="#FFFFFF">2-Bromopropane</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="146" text-anchor="start" fill="#FFFFFF">Polar H–Br Reagent</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="310" text-anchor="start" fill="#FFFFFF">1° Carbocation</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="370" text-anchor="start" fill="#FFFFFF">Bromide Nucleophile</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="450" text-anchor="start" fill="#FFFFFF">1-Bromopropane</text>
+  </g>
+</svg>

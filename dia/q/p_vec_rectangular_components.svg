@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-181" data-subject="Physics" data-topic="p_vec">
+  <title id="svg_title">Vector Resolution into Components</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Vector Resolution into Components. Vector A at 35° split into orthogonal Cartesian components Aₓ and Aᵧ Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-181 · p_vec</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Vector Resolution into Components</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Vector A at 35° split into orthogonal Cartesian components Aₓ and Aᵧ</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Vectors and Equilibrium · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="198" y="86" width="404" height="412" rx="14" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="258" y1="114" x2="258" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="298" y1="114" x2="298" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="338" y1="114" x2="338" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="378" y1="114" x2="378" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="418" y1="114" x2="418" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="458" y1="114" x2="458" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="498" y1="114" x2="498" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="538" y1="114" x2="538" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="578" y1="114" x2="578" y2="466" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="422" x2="582" y2="422" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="382" x2="582" y2="382" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="342" x2="582" y2="342" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="302" x2="582" y2="302" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="262" x2="582" y2="262" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="222" x2="582" y2="222" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="182" x2="582" y2="182" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="218" y1="142" x2="582" y2="142" stroke="#94A3B8" stroke-width="0.65" stroke-dasharray="3,4" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="216" y1="422" x2="258" y2="422" stroke="#CBD5E1" stroke-width="1.4" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="258" y1="468" x2="258" y2="422" stroke="#CBD5E1" stroke-width="1.4" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="258" y1="422" x2="582" y2="422" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="258" y1="422" x2="258" y2="112" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <polygon points="258,422 507.02,422 507.02,247.63" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.09" stroke-linejoin="round"/>
+    <polygon points="258,422 258,247.63 507.02,247.63" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.05" stroke-linejoin="round"/>
+    <line x1="507.02" y1="247.63" x2="507.02" y2="422" stroke="#34D399" stroke-width="1.55" stroke-dasharray="5,4" stroke-opacity="0.85" stroke-linecap="round"/>
+    <line x1="507.02" y1="247.63" x2="258" y2="247.63" stroke="#38BDF8" stroke-width="1.55" stroke-dasharray="5,4" stroke-opacity="0.85" stroke-linecap="round"/>
+    <polyline points="495.52,422 495.52,410.5 507.02,410.5" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="268,247.63 268,257.63 258,257.63" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="258,422 334,422 333.98,420.34 333.93,418.68 333.84,417.03 333.71,415.38 333.55,413.73 333.35,412.08 333.12,410.44 332.85,408.8 332.54,407.17 332.2,405.55 331.82,403.94 331.41,402.33 330.96,400.73 330.48,399.15 329.97,397.57 329.42,396.01 328.83,394.45 328.21,392.92 327.56,391.39 326.88,389.88 326.16,388.39 325.41,386.91 324.63,385.44 323.82,384 322.97,382.57 322.1,381.17 321.19,379.78 320.26,378.41" stroke="none" stroke-width="0" fill="#A78BFA" fill-opacity="0.22" stroke-linejoin="round"/>
+    <polyline points="334,422 333.98,420.34 333.93,418.68 333.84,417.03 333.71,415.38 333.55,413.73 333.35,412.08 333.12,410.44 332.85,408.8 332.54,407.17 332.2,405.55 331.82,403.94 331.41,402.33 330.96,400.73 330.48,399.15 329.97,397.57 329.42,396.01 328.83,394.45 328.21,392.92 327.56,391.39 326.88,389.88 326.16,388.39 325.41,386.91 324.63,385.44 323.82,384 322.97,382.57 322.1,381.17 321.19,379.78 320.26,378.41" stroke="#A78BFA" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="258" y1="422" x2="499.02" y2="422" stroke="#38BDF8" stroke-width="6.5" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="258" y1="422" x2="507.02" y2="422" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="258" y1="422" x2="258" y2="255.63" stroke="#34D399" stroke-width="6.5" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="258" y1="422" x2="258" y2="247.63" stroke="#34D399" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="514.02" y1="422" x2="514.02" y2="247.63" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4,3" stroke-opacity="0.8" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="258" y1="422" x2="500.47" y2="252.22" stroke="#FBBF24" stroke-width="9" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="422" x2="507.02" y2="247.63" stroke="#FBBF24" stroke-width="3.3" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="258" cy="422" r="3.8" stroke="#F1F5F9" stroke-width="1.2" fill="#FFFFFF"/>
+    <circle cx="507.02" cy="247.63" r="3.8" stroke="#FBBF24" stroke-width="1.4" fill="#FBBF24"/>
+    <line x1="258" y1="434" x2="314" y2="434" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <line x1="246" y1="422" x2="246" y2="366" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <rect x="466" y="102" width="118" height="94" rx="9" stroke="#60A5FA" stroke-width="1.2" fill="#60A5FA" fill-opacity="0.08"/>
+    <line x1="476" y1="157" x2="574" y2="157" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+    <line x1="525" y1="125" x2="525" y2="189" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+    <rect x="191" y="513" width="418" height="26" rx="13" stroke="#94A3B8" stroke-width="1.05" fill="#FFFFFF" fill-opacity="0.06" stroke-opacity="0.5"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="586" y="426" class="axis-label" text-anchor="start" fill="#CBD5E1" font-size="11.5px" style="font-size:11.5px">+x</text>
+    <text x="258" y="102" class="axis-label" text-anchor="middle" fill="#CBD5E1" font-size="11.5px" style="font-size:11.5px">+y</text>
+    <text x="244" y="440" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="11.5px" style="font-size:11.5px">O</text>
+    <text x="352.42" y="395.73" class="sym" text-anchor="middle" fill="#A78BFA" font-size="11.2px" style="font-size:11.2px">θ = 35°</text>
+    <text x="525.02" y="338.82" class="sym" text-anchor="start" fill="#34D399" font-size="11.5px" style="font-size:11.5px">Aᵧ</text>
+    <text x="286" y="450" class="sym" text-anchor="middle" fill="#F472B6" font-size="12.5px" style="font-size:12.5px">î</text>
+    <text x="234" y="398" class="sym" text-anchor="middle" fill="#F472B6" font-size="12.5px" style="font-size:12.5px">ĵ</text>
+    <text x="392.51" y="442" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11.5px" style="font-size:11.5px">Aₓ = A cos θ</text>
+    <text x="268" y="330.82" class="sym" text-anchor="start" fill="#34D399" font-size="10.8px" style="font-size:10.8px">Aᵧ = A sin θ</text>
+    <text x="372" y="320" class="sym" text-anchor="middle" fill="#FBBF24" font-size="15px" style="font-size:15px">A</text>
+    <text x="513.02" y="237.63" class="tick" text-anchor="start" fill="#CBD5E1" font-size="10px" style="font-size:10px">P(Aₓ, Aᵧ)</text>
+    <text x="525" y="117" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.8px" style="font-size:9.8px">Quadrant Signs</text>
+    <text x="499" y="144" class="sym" text-anchor="middle" fill="#34D399" font-size="9px" style="font-size:9px">S · Q-II</text>
+    <text x="499" y="154" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">(−, +)</text>
+    <text x="551" y="144" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9px" style="font-size:9px">A · Q-I</text>
+    <text x="551" y="154" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">(+, +)</text>
+    <text x="499" y="170" class="sym" text-anchor="middle" fill="#F87171" font-size="9px" style="font-size:9px">T · Q-III</text>
+    <text x="499" y="180" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">(−, −)</text>
+    <text x="551" y="170" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9px" style="font-size:9px">C · Q-IV</text>
+    <text x="551" y="180" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">(+, −)</text>
+    <text x="400" y="529.71" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.6px" style="font-size:10.6px">A = Aₓ î + Aᵧ ĵ   ·   A = √(Aₓ² + Aᵧ²)   ·   tan θ = Aᵧ / Aₓ</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="336,247.63 206,172 188,172"/>
+    <circle id="dot_01" class="pin" cx="336" cy="247.63" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="172" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="172">1</text></g>
+    <polyline class="leader" points="258,316 206,264 188,264"/>
+    <circle id="dot_02" class="pin" cx="258" cy="316" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="264" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="264">2</text></g>
+    <polyline class="leader" points="246,386 206,362 188,362"/>
+    <circle id="dot_03" class="pin" cx="246" cy="386" r="3.6" fill="#F472B6"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="362" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="362">3</text></g>
+    <polyline class="leader" points="286,434 206,452 188,452"/>
+    <circle id="dot_04" class="pin" cx="286" cy="434" r="3.6" fill="#F472B6"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="452" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="452">4</text></g>
+    <polyline class="leader" points="584,149 602.2,146 612,146"/>
+    <circle id="dot_05" class="pin" cx="584" cy="149" r="3.6" fill="#60A5FA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="146" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="146">5</text></g>
+    <polyline class="leader" points="454,285 594,244 612,244"/>
+    <circle id="dot_06" class="pin" cx="454" cy="285" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="244" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="244">6</text></g>
+    <polyline class="leader" points="497.02,412 594,340 612,340"/>
+    <circle id="dot_07" class="pin" cx="497.02" cy="412" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="340" r="8" stroke="#CBD5E1"/><text class="pin-num" x="620" y="340">7</text></g>
+    <polyline class="leader" points="434,422 594,420 612,420"/>
+    <circle id="dot_08" class="pin" cx="434" cy="422" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="420" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="420">8</text></g>
+    <line class="leader" x1="324" y1="400" x2="336" y2="466"/>
+    <circle id="dot_09" class="pin" cx="324" cy="400" r="3.6" fill="#A78BFA"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="279.17" cy="476" r="8" stroke="#A78BFA"/><text class="pin-num" x="279.17" y="476">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="176" text-anchor="end" fill="#FFFFFF">Horizontal projection</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="268" text-anchor="end" fill="#FFFFFF" font-size="11.3px" style="font-size:11.3px">Component Aᵧ = A sin θ</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="366" text-anchor="end" fill="#FFFFFF">Unit vector ĵ</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="456" text-anchor="end" fill="#FFFFFF">Unit vector î</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="150" text-anchor="start" fill="#FFFFFF">ASTC sign grid</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="248" text-anchor="start" fill="#FFFFFF">Resultant vector A</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="344" text-anchor="start" fill="#FFFFFF">Right angle (90°)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="424" text-anchor="start" fill="#FFFFFF" font-size="11.2px" style="font-size:11.2px">Component Aₓ = A cos θ</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="336" y="480" text-anchor="middle" fill="#FFFFFF">Angle θ = 35°</text>
+  </g>
+</svg>

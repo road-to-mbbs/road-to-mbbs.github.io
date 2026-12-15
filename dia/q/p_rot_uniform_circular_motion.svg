@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-192" data-subject="Physics" data-topic="p_rot">
+  <title id="svg_title">Uniform Circular Motion Vectors</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Uniform Circular Motion Vectors. Constant-speed orbit with v ⊥ a_c and velocity subtraction triangle Δv Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-192 · p_rot</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Uniform Circular Motion Vectors</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Constant-speed orbit with v ⊥ a_c and velocity subtraction triangle Δv</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Rotational and Circular Motion · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="86" width="412" height="414" rx="14" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <circle cx="354" cy="304" r="138" stroke="#94A3B8" stroke-width="0.6" fill="none" stroke-dasharray="2,5" opacity="0.28"/>
+    <circle cx="354" cy="304" r="106" stroke="#94A3B8" stroke-width="0.6" fill="none" stroke-dasharray="2,5" opacity="0.22"/>
+    <line x1="220" y1="304" x2="488" y2="304" stroke="#94A3B8" stroke-width="0.8" stroke-dasharray="4,4" stroke-opacity="0.35" stroke-linecap="round"/>
+    <line x1="354" y1="170" x2="354" y2="438" stroke="#94A3B8" stroke-width="0.8" stroke-dasharray="4,4" stroke-opacity="0.35" stroke-linecap="round"/>
+    <circle cx="354" cy="304" r="122" stroke="#60A5FA" stroke-width="2.3" fill="#60A5FA" fill-opacity="0.05"/>
+    <line x1="354" y1="304" x2="444.66" y2="222.37" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="5,3" stroke-linecap="round"/>
+    <polyline points="382.19,293.74 380.54,290.01 378.4,286.54 375.8,283.39 372.81,280.63 369.46,278.29 365.84,276.43 361.99,275.08 357.99,274.27 353.92,274 349.86,274.29 345.86,275.12 342.02,276.49 338.4,278.37 335.07,280.72 332.09,283.51 329.51,286.67 327.39,290.15 325.76,293.88 324.65,297.81 324.08,301.85 324.06,305.92 324.6,309.97 325.68,313.9 327.28,317.65 329.38,321.14 331.93,324.32 334.89,327.13 338.21,329.51 341.81,331.41 345.64,332.81 349.63,333.68 353.69,334 357.76,333.76" stroke="#A78BFA" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="357.76" y1="333.76" x2="361.76" y2="332.98" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <circle cx="354" cy="304" r="4.2" stroke="#F1F5F9" stroke-width="1.2" fill="#FFFFFF"/>
+    <polyline points="345,182 345,191 354,191" stroke="#CBD5E1" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="354" y1="182" x2="294" y2="182" stroke="#38BDF8" stroke-width="6" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="354" y1="182" x2="286" y2="182" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="354" y1="182" x2="354" y2="228" stroke="#FBBF24" stroke-width="5.5" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="354" y1="182" x2="354" y2="236" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="354" cy="182" r="10.7" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.11"/>
+    <circle cx="354" cy="182" r="8.5" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.28"/>
+    <ellipse cx="351.62" cy="179.45" rx="2.72" ry="1.61" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.38" transform="rotate(-32 351.62 179.45)"/>
+    <polyline points="232,313 241,313 241,304" stroke="#CBD5E1" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="232" y1="304" x2="232" y2="364" stroke="#38BDF8" stroke-width="6" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="232" y1="304" x2="232" y2="372" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="232" y1="304" x2="278" y2="304" stroke="#FBBF24" stroke-width="5.5" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="232" y1="304" x2="286" y2="304" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="232" cy="304" r="10.7" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.11"/>
+    <circle cx="232" cy="304" r="8.5" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.28"/>
+    <ellipse cx="229.62" cy="301.45" rx="2.72" ry="1.61" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.38" transform="rotate(-32 229.62 301.45)"/>
+    <polyline points="363,426 363,417 354,417" stroke="#CBD5E1" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="354" y1="426" x2="414" y2="426" stroke="#38BDF8" stroke-width="6" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="354" y1="426" x2="422" y2="426" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="359" y1="426" x2="359" y2="391" stroke="#F87171" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="354" y1="426" x2="354" y2="380" stroke="#FBBF24" stroke-width="5.5" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="354" y1="426" x2="354" y2="372" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="354" cy="426" r="10.7" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.11"/>
+    <circle cx="354" cy="426" r="8.5" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.28"/>
+    <ellipse cx="351.62" cy="423.45" rx="2.72" ry="1.61" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.38" transform="rotate(-32 351.62 423.45)"/>
+    <polyline points="476,295 467,295 467,304" stroke="#CBD5E1" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="476" y1="304" x2="476" y2="244" stroke="#38BDF8" stroke-width="6" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="476" y1="304" x2="476" y2="236" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="476" y1="299" x2="441" y2="299" stroke="#F87171" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="476" y1="304" x2="430" y2="304" stroke="#FBBF24" stroke-width="5.5" stroke-opacity="0.16" stroke-linecap="round"/>
+    <line x1="476" y1="304" x2="422" y2="304" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="476" cy="304" r="10.7" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.11"/>
+    <circle cx="476" cy="304" r="8.5" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.28"/>
+    <ellipse cx="473.62" cy="301.45" rx="2.72" ry="1.61" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.38" transform="rotate(-32 473.62 301.45)"/>
+    <circle cx="429.11" cy="207.86" r="4.5" stroke="#34D399" stroke-width="1.4" fill="#34D399" fill-opacity="0.25" stroke-dasharray="2,2"/>
+    <line x1="429.11" y1="207.86" x2="392.86" y2="179.54" stroke="#34D399" stroke-width="1.8" stroke-dasharray="3,2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <rect x="498" y="102" width="96" height="126" rx="9" stroke="#F87171" stroke-width="1.2" fill="#F87171" fill-opacity="0.06"/>
+    <polygon points="558,198 558,178 557.24,178.01 556.49,178.06 555.74,178.13 554.99,178.23 554.24,178.36 553.5,178.51 552.77,178.7 552.04,178.91 551.32,179.15 550.62,179.41 549.92,179.71 549.23,180.02 548.56,180.37 547.9,180.74 547.25,181.13 546.62,181.55 546.01,181.99 545.41,182.46 544.83,182.94 544.28,183.45 543.73,183.98 543.22,184.53 542.72,185.1 542.24,185.69" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.24" stroke-linejoin="round"/>
+    <polyline points="558,178 557.24,178.01 556.49,178.06 555.74,178.13 554.99,178.23 554.24,178.36 553.5,178.51 552.77,178.7 552.04,178.91 551.32,179.15 550.62,179.41 549.92,179.71 549.23,180.02 548.56,180.37 547.9,180.74 547.25,181.13 546.62,181.55 546.01,181.99 545.41,182.46 544.83,182.94 544.28,183.45 543.73,183.98 543.22,184.53 542.72,185.1 542.24,185.69" stroke="#FDE047" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="558" y1="198" x2="558" y2="140" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="558" y1="198" x2="512.3" y2="162.29" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="558" y1="140" x2="512.3" y2="162.29" stroke="#F87171" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="498" y="392" width="96" height="66" rx="8" stroke="#94A3B8" stroke-width="0.95" fill="#FFFFFF" fill-opacity="0.04"/>
+    <rect x="184" y="513.5" width="432" height="25" rx="12.5" stroke="#94A3B8" stroke-width="1.05" fill="#FFFFFF" fill-opacity="0.06" stroke-opacity="0.5"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="407.33" y="275.18" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="12.5px" style="font-size:12.5px">r</text>
+    <text x="369" y="294" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">O</text>
+    <text x="335" y="276" class="sym" text-anchor="middle" fill="#A78BFA" font-size="13px" style="font-size:13px">ω</text>
+    <text x="318" y="171" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11.5px" style="font-size:11.5px">v</text>
+    <text x="368" y="212" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.5px" style="font-size:10.5px">a_c</text>
+    <text x="217" y="342" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11.5px" style="font-size:11.5px">v</text>
+    <text x="260" y="293" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.5px" style="font-size:10.5px">a_c</text>
+    <text x="390" y="443" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11.5px" style="font-size:11.5px">v</text>
+    <text x="338" y="398" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.5px" style="font-size:10.5px">a_c</text>
+    <text x="490" y="268" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11.5px" style="font-size:11.5px">v₁</text>
+    <text x="448" y="318" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.5px" style="font-size:10.5px">a_c</text>
+    <text x="372" y="404" class="sym" text-anchor="middle" fill="#F87171" font-size="10px" style="font-size:10px">F_c</text>
+    <text x="393.11" y="175.86" class="tick" text-anchor="middle" fill="#34D399" font-size="9.6px" style="font-size:9.6px">v₂</text>
+    <text x="546" y="118" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10px" style="font-size:10px">Δv Triangle</text>
+    <text x="569" y="169" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.2px" style="font-size:9.2px">v₁</text>
+    <text x="504.3" y="186.15" class="tick" text-anchor="middle" fill="#34D399" font-size="9.2px" style="font-size:9.2px">v₂</text>
+    <text x="531.15" y="143.15" class="sym" text-anchor="middle" fill="#F87171" font-size="9.6px" style="font-size:9.6px">Δv</text>
+    <text x="546" y="217" class="tick" text-anchor="middle" fill="#F87171" font-size="8.6px" style="font-size:8.6px">Δv → center</text>
+    <text x="546" y="410" class="sym" text-anchor="middle" fill="#34D399" font-size="8.9px" style="font-size:8.9px">Constant:</text>
+    <text x="546" y="422" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.1px" style="font-size:8.1px">speed |v|, KE, ω</text>
+    <text x="546" y="437" class="sym" text-anchor="middle" fill="#F87171" font-size="8.9px" style="font-size:8.9px">Changing:</text>
+    <text x="546" y="449" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.1px" style="font-size:8.1px">v, p, a_c, F_c dir.</text>
+    <text x="400" y="529.61" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.3px" style="font-size:10.3px">v = rω   ·   a_c = v²/r = rω²   ·   F_c = mv²/r   ·   Work by F_c = 0 J</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="318,182 206,174 188,174"/>
+    <circle id="dot_01" class="pin" cx="318" cy="182" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="174" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="174">1</text></g>
+    <polyline class="leader" points="345,191 206,236 188,236"/>
+    <circle id="dot_02" class="pin" cx="345" cy="191" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="236" r="8" stroke="#CBD5E1"/><text class="pin-num" x="180" y="236">2</text></g>
+    <polyline class="leader" points="225,304 200.95,300 188,300"/>
+    <circle id="dot_03" class="pin" cx="225" cy="304" r="3.6" fill="#34D399"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="300" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="300">3</text></g>
+    <polyline class="leader" points="266.16,388.18 206,392 188,392"/>
+    <circle id="dot_04" class="pin" cx="266.16" cy="388.18" r="3.6" fill="#60A5FA"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="392" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="392">4</text></g>
+    <polyline class="leader" points="594,162 605.7,158 612,158"/>
+    <circle id="dot_05" class="pin" cx="594" cy="162" r="3.6" fill="#F87171"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="158" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="158">5</text></g>
+    <polyline class="leader" points="376,284 594,262 612,262"/>
+    <circle id="dot_06" class="pin" cx="376" cy="284" r="3.6" fill="#A78BFA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="262" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="262">6</text></g>
+    <polyline class="leader" points="446,304 594,332 612,332"/>
+    <circle id="dot_07" class="pin" cx="446" cy="304" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="332" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="332">7</text></g>
+    <polyline class="leader" points="359,404 594,430 612,430"/>
+    <circle id="dot_08" class="pin" cx="359" cy="404" r="3.6" fill="#F87171"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="430" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="430">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="178" text-anchor="end" fill="#FFFFFF">Tangential velocity v</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="240" text-anchor="end" fill="#FFFFFF">Right angle (v ⊥ a_c)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="304" text-anchor="end" fill="#FFFFFF">Orbiting particle m</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="396" text-anchor="end" fill="#FFFFFF">Circular path (r)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="162" text-anchor="start" fill="#FFFFFF">Δv subtraction proof</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="266" text-anchor="start" fill="#FFFFFF">Angular velocity ω</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="336" text-anchor="start" fill="#FFFFFF">Centripetal accel. a_c</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="434" text-anchor="start" fill="#FFFFFF">Centripetal force F_c</text>
+  </g>
+</svg>

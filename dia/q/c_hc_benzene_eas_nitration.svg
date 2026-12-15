@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-166" data-subject="Chemistry" data-topic="c_hc">
+  <title id="svg_title">Electrophilic Aromatic Nitration</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Electrophilic Aromatic Nitration. Three-step nitronium (NO₂⁺) substitution at 50–55 °C preserving the ring Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_s_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-166 · c_hc</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Electrophilic Aromatic Nitration</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Three-step nitronium (NO₂⁺) substitution at 50–55 °C preserving the ring</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Chemistry of Hydrocarbons · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="200" y="76" width="400" height="96" rx="10" stroke="#FBBF24" stroke-width="1.15" fill="#FBBF24" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="82" width="153.55" height="16.5" rx="8" stroke="#FBBF24" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <rect x="209" y="114" width="112" height="30" rx="7" stroke="#38BDF8" stroke-width="1.1" fill="#38BDF8" fill-opacity="0.1"/>
+    <path d="M 327 126 L 355 126 L 350.2 122.7" stroke="#CBD5E1" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 355 132 L 327 132 L 331.8 135.3" stroke="#CBD5E1" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="486" y="110" width="102" height="36" rx="8" stroke="#F87171" stroke-width="1.7" fill="#F87171" fill-opacity="0.18"/>
+    <rect x="200" y="186" width="400" height="204" rx="10" stroke="#F87171" stroke-width="1.15" fill="#F87171" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="192" width="140.45" height="16.5" rx="8" stroke="#F87171" stroke-width="0.9" fill="#F87171" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <polygon points="250,265 275.11,279.5 275.11,308.5 250,323 224.89,308.5 224.89,279.5" stroke="#F1F5F9" stroke-width="2.1" fill="#38BDF8" fill-opacity="0.07" stroke-linejoin="round"/>
+    <line x1="250" y1="271.38" x2="269.59" y2="282.69" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="269.59" y1="305.31" x2="250" y2="316.62" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="230.41" y1="305.31" x2="230.41" y2="282.69" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 263 278 Q 274 252 286 249" stroke="#FBBF24" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="294" y1="294" x2="338" y2="294" stroke="#F87171" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <path d="M 353.5 224 L 346 224 L 346 354 L 353.5 354" stroke="#F472B6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 582.5 224 L 590 224 L 590 354 L 582.5 354" stroke="#F472B6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="388,270 408.78,282 408.78,306 388,318 367.22,306 367.22,282" stroke="#F1F5F9" stroke-width="1.9" fill="#F472B6" fill-opacity="0.07" stroke-linejoin="round"/>
+    <line x1="403.59" y1="303" x2="388" y2="312" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="372.41" y1="303" x2="372.41" y2="285" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="388" y1="270" x2="376" y2="256" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="388" y1="270" x2="400" y2="256" stroke="#F87171" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M 397 309 Q 412 300 405 286" stroke="#FBBF24" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="420" y1="294" x2="436" y2="294" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_cyan)" marker-start="url(#arr_s_cyan)"/>
+    <polygon points="468,270 488.78,282 488.78,306 468,318 447.22,306 447.22,282" stroke="#F1F5F9" stroke-width="1.9" fill="#F472B6" fill-opacity="0.07" stroke-linejoin="round"/>
+    <line x1="483.59" y1="285" x2="483.59" y2="303" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="452.41" y1="303" x2="452.41" y2="285" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="468" y1="270" x2="456" y2="256" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="468" y1="270" x2="480" y2="256" stroke="#F87171" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M 451 294 Q 452 312 463 314" stroke="#FBBF24" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="500" y1="294" x2="516" y2="294" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_cyan)" marker-start="url(#arr_s_cyan)"/>
+    <polygon points="548,270 568.78,282 568.78,306 548,318 527.22,306 527.22,282" stroke="#F1F5F9" stroke-width="1.9" fill="#F472B6" fill-opacity="0.07" stroke-linejoin="round"/>
+    <line x1="563.59" y1="285" x2="563.59" y2="303" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="548" y1="312" x2="532.41" y2="303" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="548" y1="270" x2="536" y2="256" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="548" y1="270" x2="560" y2="256" stroke="#F87171" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="200" y="404" width="400" height="140" rx="10" stroke="#34D399" stroke-width="1.15" fill="#34D399" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="410" width="192.85" height="16.5" rx="8" stroke="#34D399" stroke-width="0.9" fill="#34D399" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <circle cx="253" cy="442.9" r="1.4" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="253" cy="447.1" r="1.4" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <polygon points="298,464 322.25,478 322.25,506 298,520 273.75,506 273.75,478" stroke="#F1F5F9" stroke-width="2.1" fill="#F472B6" fill-opacity="0.09" stroke-linejoin="round"/>
+    <path d="M 311.77 483.39 A 16.24 16.24 0 1 1 284.23 483.39" stroke="#F472B6" stroke-width="1.9" fill="none" stroke-dasharray="3,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="298" y1="464" x2="280" y2="446" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="298" y1="464" x2="316" y2="446" stroke="#F87171" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M 250 442 Q 260 431 269 441" stroke="#FBBF24" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 288 455 Q 275 464 282 476" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_emerald)"/>
+    <line x1="344" y1="492" x2="406" y2="492" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <polygon points="458,464 482.25,478 482.25,506 458,520 433.75,506 433.75,478" stroke="#F1F5F9" stroke-width="2.2" fill="#34D399" fill-opacity="0.12" stroke-linejoin="round"/>
+    <circle cx="458" cy="492" r="16.8" stroke="#38BDF8" stroke-width="1.6" fill="none" stroke-dasharray="4,2"/>
+    <line x1="458" y1="464" x2="458" y2="446" stroke="#F87171" stroke-width="2" stroke-linecap="round"/>
+    <rect x="522" y="475" width="62" height="32" rx="7" stroke="#FBBF24" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.14"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="284.77" y="93.3" class="sym" text-anchor="middle" fill="#FBBF24" font-size="8.3px" style="font-size:8.3px">STEP 1 · ELECTROPHILE</text>
+    <text x="590" y="93.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">Conc. mix · 50–55 °C</text>
+    <text x="265" y="133" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.2px" style="font-size:9.2px">HNO₃ + 2H₂SO₄</text>
+    <text x="422" y="133" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="9.4px" style="font-size:9.4px">2HSO₄⁻ + H₃O⁺ +</text>
+    <text x="537" y="132" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">O=N⁺=O</text>
+    <text x="400" y="161" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.2px" style="font-size:8.2px">H₂SO₄ protonates HNO₃ (base) → dehydration gives linear sp nitronium ion</text>
+    <text x="278.23" y="203.3" class="sym" text-anchor="middle" fill="#F87171" font-size="8.3px" style="font-size:8.3px">STEP 2 · SLOW (RDS)</text>
+    <text x="590" y="203.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">Forms resonance-stabilized arenium ion</text>
+    <text x="297" y="250" class="sym" text-anchor="middle" fill="#F87171" font-size="10.5px" style="font-size:10.5px">NO₂⁺</text>
+    <text x="250" y="338" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">benzene</text>
+    <text x="316" y="285" class="sym" text-anchor="middle" fill="#F87171" font-size="8.5px" style="font-size:8.5px">slow</text>
+    <text x="592" y="232" class="sym" text-anchor="start" fill="#F87171" font-size="10.5px" style="font-size:10.5px">+</text>
+    <text x="373" y="254" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.3px" style="font-size:8.3px">H</text>
+    <text x="406" y="254" class="sym" text-anchor="middle" fill="#F87171" font-size="8px" style="font-size:8px">NO₂</text>
+    <text x="401.3" y="289.52" class="sym" text-anchor="middle" fill="#F87171" font-size="10.5px" style="font-size:10.5px">+</text>
+    <text x="388" y="333" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">ortho⁺</text>
+    <text x="453" y="254" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.3px" style="font-size:8.3px">H</text>
+    <text x="486" y="254" class="sym" text-anchor="middle" fill="#F87171" font-size="8px" style="font-size:8px">NO₂</text>
+    <text x="468" y="312.56" class="sym" text-anchor="middle" fill="#F87171" font-size="10.5px" style="font-size:10.5px">+</text>
+    <text x="468" y="333" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">para⁺</text>
+    <text x="533" y="254" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.3px" style="font-size:8.3px">H</text>
+    <text x="566" y="254" class="sym" text-anchor="middle" fill="#F87171" font-size="8px" style="font-size:8px">NO₂</text>
+    <text x="534.7" y="289.52" class="sym" text-anchor="middle" fill="#F87171" font-size="10.5px" style="font-size:10.5px">+</text>
+    <text x="548" y="333" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">ortho⁺</text>
+    <text x="400" y="376" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">Aromaticity is temporarily lost at the tetrahedral sp³ ipso carbon</text>
+    <text x="304.43" y="421.3" class="sym" text-anchor="middle" fill="#34D399" font-size="8.3px" style="font-size:8.3px">STEP 3 · FAST DEPROTONATION</text>
+    <text x="590" y="421.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">Aromatic 6π sextet restored</text>
+    <text x="233" y="450" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.4px" style="font-size:9.4px">HSO₄⁻</text>
+    <text x="298" y="497" class="sym" text-anchor="middle" fill="#F87171" font-size="12px" style="font-size:12px">+</text>
+    <text x="274" y="447" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.8px" style="font-size:9.8px">H</text>
+    <text x="326" y="447" class="sym" text-anchor="middle" fill="#F87171" font-size="9.4px" style="font-size:9.4px">NO₂</text>
+    <text x="375" y="483" class="sym" text-anchor="middle" fill="#34D399" font-size="9px" style="font-size:9px">fast</text>
+    <text x="458" y="442" class="sym" text-anchor="middle" fill="#F87171" font-size="10px" style="font-size:10px">NO₂</text>
+    <text x="454" y="533" class="sym" text-anchor="middle" fill="#34D399" font-size="8.8px" style="font-size:8.8px">Nitrobenzene</text>
+    <text x="508" y="496" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">+</text>
+    <text x="553" y="495" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.8px" style="font-size:9.8px">H₂SO₄</text>
+    <text x="553" y="520" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">catalyst</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="209,129 195.35,125 188,125"/>
+    <circle id="dot_01" class="pin" cx="209" cy="129" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="125" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="125">1</text></g>
+    <polyline class="leader" points="262,270 206,272 188,272"/>
+    <circle id="dot_02" class="pin" cx="262" cy="270" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="272" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="272">2</text></g>
+    <polyline class="leader" points="206,448 194.3,444 188,444"/>
+    <circle id="dot_03" class="pin" cx="206" cy="448" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="444" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="444">3</text></g>
+    <polyline class="leader" points="270,494 206,498 188,498"/>
+    <circle id="dot_04" class="pin" cx="270" cy="494" r="3.6" fill="#F472B6"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="498" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="498">4</text></g>
+    <polyline class="leader" points="588,128 603.6,124 612,124"/>
+    <circle id="dot_05" class="pin" cx="588" cy="128" r="3.6" fill="#F87171"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="124" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="124">5</text></g>
+    <polyline class="leader" points="590,292 604.3,288 612,288"/>
+    <circle id="dot_06" class="pin" cx="590" cy="292" r="3.6" fill="#F472B6"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="288" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="288">6</text></g>
+    <polyline class="leader" points="584,490 602.2,484 612,484"/>
+    <circle id="dot_07" class="pin" cx="584" cy="490" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="484" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="484">7</text></g>
+    <polyline class="leader" points="498,530 594,530 612,530"/>
+    <circle id="dot_08" class="pin" cx="498" cy="530" r="3.6" fill="#34D399"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="530" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="530">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="129" text-anchor="end" fill="#FFFFFF">Nitrating Mixture</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="276" text-anchor="end" fill="#FFFFFF">π-Bond Attack</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="448" text-anchor="end" fill="#FFFFFF">HSO₄⁻ Base</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="502" text-anchor="end" fill="#FFFFFF">Arenium Hybrid</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="128" text-anchor="start" fill="#FFFFFF">Nitronium Ion (NO₂⁺)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="292" text-anchor="start" fill="#FFFFFF">σ-Complex Resonance</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="488" text-anchor="start" fill="#FFFFFF">Regenerated H₂SO₄</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="534" text-anchor="start" fill="#FFFFFF">Nitrobenzene</text>
+  </g>
+</svg>

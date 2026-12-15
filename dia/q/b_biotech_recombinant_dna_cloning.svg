@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-107" data-subject="Biology" data-topic="b_biotech">
+  <title id="svg_title">Recombinant DNA &amp; Plasmid Cloning</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Recombinant DNA &amp; Plasmid Cloning. EcoRI restriction cut, sticky-end ligation, transformation &amp; cloning Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-107 · b_biotech</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Recombinant DNA &amp; Plasmid Cloning</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">EcoRI restriction cut, sticky-end ligation, transformation &amp; cloning</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Biotechnology · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <line x1="212" y1="142" x2="250" y2="142" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="250" y1="142" x2="338" y2="142" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+    <line x1="338" y1="142" x2="376" y2="142" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="212" y1="152" x2="250" y2="152" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="250" y1="152" x2="338" y2="152" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+    <line x1="338" y1="152" x2="376" y2="152" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="218" y1="142" x2="218" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="228" y1="142" x2="228" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="238" y1="142" x2="238" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="248" y1="142" x2="248" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="258" y1="142" x2="258" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="268" y1="142" x2="268" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="278" y1="142" x2="278" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="288" y1="142" x2="288" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="298" y1="142" x2="298" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="308" y1="142" x2="308" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="318" y1="142" x2="318" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="328" y1="142" x2="328" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="338" y1="142" x2="338" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="348" y1="142" x2="348" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="358" y1="142" x2="358" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="368" y1="142" x2="368" y2="152" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="250" y1="126" x2="250" y2="168" stroke="#F87171" stroke-width="1.4" stroke-dasharray="3,2" stroke-linecap="round"/>
+    <line x1="338" y1="126" x2="338" y2="168" stroke="#F87171" stroke-width="1.4" stroke-dasharray="3,2" stroke-linecap="round"/>
+    <circle cx="508" cy="148" r="41" stroke="#A78BFA" stroke-width="3.6" fill="#A78BFA" fill-opacity="0.07"/>
+    <circle cx="508" cy="148" r="36.5" stroke="#A78BFA" stroke-width="1.1" fill="none" opacity="0.55"/>
+    <path d="M 470 163 A 41.0 41.0 0 0 0 498 188" stroke="#FBBF24" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 518 188 A 41.0 41.0 0 0 0 546 163" stroke="#2DD4BF" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="461" y1="138" x2="477" y2="146" stroke="#F87171" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="414" y1="140" x2="430" y2="153" stroke="#F87171" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="414" y1="156" x2="430" y2="143" stroke="#F87171" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="412" cy="139" r="3.2" stroke="#F87171" stroke-width="1.4" fill="none"/>
+    <circle cx="412" cy="157" r="3.2" stroke="#F87171" stroke-width="1.4" fill="none"/>
+    <circle cx="421" cy="148" r="1.5" stroke="none" stroke-width="0" fill="#FDE047"/>
+    <line x1="296" y1="184" x2="362" y2="246" stroke="#34D399" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="496" y1="192" x2="438" y2="246" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <rect x="240" y="206" width="94" height="24" rx="5" stroke="#34D399" stroke-width="1.2" fill="#34D399" fill-opacity="0.14"/>
+    <rect x="468" y="206" width="94" height="24" rx="5" stroke="#A78BFA" stroke-width="1.2" fill="#A78BFA" fill-opacity="0.14"/>
+    <circle cx="400" cy="294" r="44" stroke="#A78BFA" stroke-width="4" fill="#A78BFA" fill-opacity="0.09"/>
+    <circle cx="400" cy="294" r="39.2" stroke="#A78BFA" stroke-width="1.1" fill="none" opacity="0.5"/>
+    <path d="M 366 266 A 44.0 44.0 0 0 1 434 266" stroke="#34D399" stroke-width="6.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="366" cy="266" r="4.4" stroke="#FDE047" stroke-width="1.4" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="434" cy="266" r="4.4" stroke="#FDE047" stroke-width="1.4" fill="#FDE047" fill-opacity="0.85"/>
+    <path d="M 360 312 A 44.0 44.0 0 0 0 390 337" stroke="#FBBF24" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 410 337 A 44.0 44.0 0 0 0 440 312" stroke="#2DD4BF" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="400" y1="340" x2="400" y2="376" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <rect x="294" y="380" width="212" height="68" rx="34" stroke="#2DD4BF" stroke-width="2.4" fill="#2DD4BF" fill-opacity="0.13"/>
+    <rect x="300" y="386" width="200" height="56" rx="28" stroke="#60A5FA" stroke-width="1.1" fill="none" opacity="0.65"/>
+    <path d="M 324 412 C 325.67 406.83, 333.67 399, 340 398 C 346.33 397, 355 405.83, 362 406 C 369 406.17, 376.67 397.33, 382 399 C 387.33 400.67, 395 410.83, 394 416 C 393 421.17, 383.33 428.67, 376 430 C 368.67 431.33, 357.67 424.17, 350 424 C 342.33 423.83, 334.33 431, 330 429 C 325.67 427, 322.33 417.17, 324 412 Z" stroke="#94A3B8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="452" cy="414" r="19" stroke="#A78BFA" stroke-width="2.8" fill="#A78BFA" fill-opacity="0.14"/>
+    <path d="M 437 402 A 19 19 0 0 1 467 402" stroke="#34D399" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="400" y1="450" x2="400" y2="480" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <rect x="206" y="484" width="266" height="52" rx="16" stroke="#34D399" stroke-width="1.6" fill="#34D399" fill-opacity="0.1"/>
+    <rect x="224" y="496" width="60" height="28" rx="14" stroke="#2DD4BF" stroke-width="1.4" fill="#2DD4BF" fill-opacity="0.18"/>
+    <circle cx="266" cy="510" r="7.2" stroke="#A78BFA" stroke-width="1.8" fill="none"/>
+    <path d="M 260 506 A 7.2 7.2 0 0 1 272 506" stroke="#34D399" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="242" cy="510" r="6" stroke="#94A3B8" stroke-width="1" fill="none" stroke-dasharray="2,1"/>
+    <rect x="308" y="496" width="60" height="28" rx="14" stroke="#2DD4BF" stroke-width="1.4" fill="#2DD4BF" fill-opacity="0.18"/>
+    <circle cx="350" cy="510" r="7.2" stroke="#A78BFA" stroke-width="1.8" fill="none"/>
+    <path d="M 344 506 A 7.2 7.2 0 0 1 356 506" stroke="#34D399" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="326" cy="510" r="6" stroke="#94A3B8" stroke-width="1" fill="none" stroke-dasharray="2,1"/>
+    <rect x="392" y="496" width="60" height="28" rx="14" stroke="#2DD4BF" stroke-width="1.4" fill="#2DD4BF" fill-opacity="0.18"/>
+    <circle cx="434" cy="510" r="7.2" stroke="#A78BFA" stroke-width="1.8" fill="none"/>
+    <path d="M 428 506 A 7.2 7.2 0 0 1 440 506" stroke="#34D399" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="410" cy="510" r="6" stroke="#94A3B8" stroke-width="1" fill="none" stroke-dasharray="2,1"/>
+    <line x1="474" y1="510" x2="500" y2="510" stroke="#F472B6" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <rect x="504" y="488" width="92" height="44" rx="10" stroke="#F472B6" stroke-width="1.8" fill="#F472B6" fill-opacity="0.2"/>
+    <circle cx="524" cy="503" r="4" stroke="none" stroke-width="0" fill="#F472B6" fill-opacity="0.9"/>
+    <circle cx="534" cy="506" r="4" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.9"/>
+    <circle cx="544" cy="502" r="4" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.9"/>
+    <circle cx="554" cy="506" r="4" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.9"/>
+    <circle cx="564" cy="503" r="4" stroke="none" stroke-width="0" fill="#F472B6" fill-opacity="0.9"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="294" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">Donor DNA (e.g. human)</text>
+    <text x="250" y="122" class="tick" text-anchor="middle" fill="#F87171" font-size="7.2px" style="font-size:7.2px">GAATTC</text>
+    <text x="338" y="122" class="tick" text-anchor="middle" fill="#F87171" font-size="7.2px" style="font-size:7.2px">GAATTC</text>
+    <text x="294" y="174" class="tick" text-anchor="middle" fill="#34D399" font-size="8.6px" style="font-size:8.6px">Target insert</text>
+    <text x="508" y="96" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">Bacterial plasmid</text>
+    <text x="492" y="166" class="sym" text-anchor="middle" fill="#FBBF24" font-size="7.6px" style="font-size:7.6px">ampᴿ</text>
+    <text x="525" y="166" class="sym" text-anchor="middle" fill="#2DD4BF" font-size="7.8px" style="font-size:7.8px">ori</text>
+    <text x="508" y="132" class="tick" text-anchor="middle" fill="#F87171" font-size="7.4px" style="font-size:7.4px">GAATTC</text>
+    <text x="422" y="170" class="sym" text-anchor="middle" fill="#F87171" font-size="9.2px" style="font-size:9.2px">EcoRI</text>
+    <text x="287" y="221" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.1px" style="font-size:8.1px">AATT—gene—G</text>
+    <text x="515" y="221" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.1px" style="font-size:8.1px">G ···· TTAA</text>
+    <text x="384" y="314" class="sym" text-anchor="middle" fill="#FBBF24" font-size="7.6px" style="font-size:7.6px">ampᴿ</text>
+    <text x="418" y="314" class="sym" text-anchor="middle" fill="#2DD4BF" font-size="7.8px" style="font-size:7.8px">ori</text>
+    <text x="400" y="286" class="sym" text-anchor="middle" fill="#FDE047" font-size="7.8px" style="font-size:7.8px">+ DNA ligase</text>
+    <text x="400" y="297" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="7.8px" style="font-size:7.8px">rDNA</text>
+    <text x="410" y="362" class="tick" text-anchor="start" fill="#38BDF8" font-size="8.3px" style="font-size:8.3px">Transformation (CaCl₂ / heat shock)</text>
+    <text x="358" y="416" class="tick" text-anchor="middle" fill="#94A3B8" font-size="7.6px" style="font-size:7.6px">Host DNA</text>
+    <text x="410" y="469" class="tick" text-anchor="start" fill="#34D399" font-size="8.3px" style="font-size:8.3px">Clone on ampicillin plate</text>
+    <text x="550" y="522" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" style="font-size:8.6px">e.g. Insulin</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="250,146 206,142 188,142"/>
+    <circle id="dot_01" class="pin" cx="250" cy="146" r="3.6" fill="#34D399"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="142" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="142">1</text></g>
+    <polyline class="leader" points="240,218 206,214 188,214"/>
+    <circle id="dot_02" class="pin" cx="240" cy="218" r="3.6" fill="#FDE047"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="214" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="214">2</text></g>
+    <polyline class="leader" points="362,318 206,318 188,318"/>
+    <circle id="dot_03" class="pin" cx="362" cy="318" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="318" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="318">3</text></g>
+    <polyline class="leader" points="294,414 206,410 188,410"/>
+    <circle id="dot_04" class="pin" cx="294" cy="414" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="410" r="8" stroke="#2DD4BF"/><text class="pin-num" x="180" y="410">4</text></g>
+    <polyline class="leader" points="549,148 594,144 612,144"/>
+    <circle id="dot_05" class="pin" cx="549" cy="148" r="3.6" fill="#A78BFA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="144" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="144">5</text></g>
+    <polyline class="leader" points="562,218 594.5,214 612,214"/>
+    <circle id="dot_06" class="pin" cx="562" cy="218" r="3.6" fill="#F87171"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="214" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="214">6</text></g>
+    <polyline class="leader" points="444,294 594,290 612,290"/>
+    <circle id="dot_07" class="pin" cx="444" cy="294" r="3.6" fill="#A78BFA"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="290" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="290">7</text></g>
+    <polyline class="leader" points="434,326 594,338 612,338"/>
+    <circle id="dot_08" class="pin" cx="434" cy="326" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="338" r="8" stroke="#2DD4BF"/><text class="pin-num" x="620" y="338">8</text></g>
+    <line class="leader" x1="596" y1="510" x2="612" y2="506"/>
+    <circle id="dot_09" class="pin" cx="596" cy="510" r="3.6" fill="#F472B6"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="506" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="506">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="146" text-anchor="end" fill="#FFFFFF">Gene of interest</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="218" text-anchor="end" fill="#FFFFFF">Sticky ends (AATT)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="322" text-anchor="end" fill="#FFFFFF">Antibiotic marker</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="414" text-anchor="end" fill="#FFFFFF">Transformed host cell</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="148" text-anchor="start" fill="#FFFFFF">Plasmid vector</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="218" text-anchor="start" fill="#FFFFFF">EcoRI sticky cut</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="294" text-anchor="start" fill="#FFFFFF">Recombinant plasmid</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="342" text-anchor="start" fill="#FFFFFF">Origin of replication</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="510" text-anchor="start" fill="#FFFFFF">Expressed product</text>
+  </g>
+</svg>

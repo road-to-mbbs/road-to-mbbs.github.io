@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-237" data-subject="Physics" data-topic="p_modern">
+  <title id="svg_title">Compton Effect &amp; Pair Production</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Compton Effect &amp; Pair Production. Particle nature of photons in elastic electron scattering and matter creation Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-237 · p_modern</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Compton Effect &amp; Pair Production</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Particle nature of photons in elastic electron scattering and matter creation</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Dawn of Modern Physics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="186" y="88" width="224" height="444" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="210" y1="290" x2="394" y2="290" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,4" stroke-linecap="round"/>
+    <polyline points="200,290 200.95,292.1 201.9,293.89 202.85,295.08 203.8,295.5 204.75,295.08 205.7,293.89 206.65,292.1 207.6,290 208.55,287.9 209.5,286.11 210.45,284.92 211.4,284.5 212.35,284.92 213.3,286.11 214.25,287.9 215.2,290 216.15,292.1 217.1,293.89 218.05,295.08 219,295.5 219.95,295.08 220.9,293.89 221.85,292.1 222.8,290 223.75,287.9 224.7,286.11 225.65,284.92 226.6,284.5 227.55,284.92 228.5,286.11 229.45,287.9 230.4,290 231.35,292.1 232.3,293.89 233.25,295.08 234.2,295.5 235.15,295.08 236.1,293.89 237.05,292.1 238,290 238.95,287.9 239.9,286.11 240.85,284.92 241.8,284.5 242.75,284.92 243.7,286.11 244.65,287.9 245.6,290 246.55,292.1 247.5,293.89 248.45,295.08 249.4,295.5 250.35,295.08 251.3,293.89 252.25,292.1 253.2,290 254.15,287.9 255.1,286.11 256.05,284.92 257,284.5 257.95,284.92 258.9,286.11 259.85,287.9 260.8,290 261.75,292.1 262.7,293.89 263.65,295.08 264.6,295.5 265.55,295.08 266.5,293.89 267.45,292.1 268.4,290 269.35,287.9 270.3,286.11 271.25,284.92 272.2,284.5 273.15,284.92 274.1,286.11 275.05,287.9 276,290" stroke="#38BDF8" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="276" y1="290" x2="286" y2="290" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <circle cx="296" cy="290" r="9" stroke="#FDE047" stroke-width="2" fill="#FDE047" fill-opacity="0.35"/>
+    <polyline points="304,284 307.25,283.96 310.24,283.68 312.78,282.95 314.71,281.62 315.99,279.66 316.66,277.11 316.87,274.11 316.84,270.86 316.8,267.61 317.01,264.61 317.68,262.06 318.96,260.1 320.89,258.77 323.43,258.04 326.42,257.76 329.67,257.72 332.92,257.68 335.91,257.4 338.45,256.66 340.38,255.34 341.66,253.38 342.33,250.83 342.54,247.82 342.51,244.58 342.47,241.33 342.68,238.33 343.35,235.78 344.63,233.81 346.56,232.49 349.1,231.76 352.09,231.47 355.34,231.44 358.59,231.4 361.59,231.12 364.12,230.38 366.05,229.06 367.33,227.1 368,224.54 368.22,221.54 368.18,218.29 368.14,215.05 368.35,212.05 369.02,209.49 370.3,207.53 372.23,206.21 374.77,205.47 377.77,205.19 381.01,205.15" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="381.01" y1="205.15" x2="388" y2="198" stroke="#FBBF24" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="303" y1="297" x2="372" y2="376" stroke="#34D399" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <circle cx="378" cy="383" r="8" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.45"/>
+    <rect x="420" y="88" width="194" height="444" rx="12" stroke="#F472B6" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="434.2" y1="148.2" x2="441.8" y2="155.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="155.8" x2="441.8" y2="148.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="198.2" x2="441.8" y2="205.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="205.8" x2="441.8" y2="198.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="248.2" x2="441.8" y2="255.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="255.8" x2="441.8" y2="248.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="298.2" x2="441.8" y2="305.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="305.8" x2="441.8" y2="298.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="348.2" x2="441.8" y2="355.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="355.8" x2="441.8" y2="348.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="398.2" x2="441.8" y2="405.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="434.2" y1="405.8" x2="441.8" y2="398.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="148.2" x2="494.47" y2="155.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="155.8" x2="494.47" y2="148.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="198.2" x2="494.47" y2="205.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="205.8" x2="494.47" y2="198.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="248.2" x2="494.47" y2="255.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="255.8" x2="494.47" y2="248.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="298.2" x2="494.47" y2="305.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="305.8" x2="494.47" y2="298.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="348.2" x2="494.47" y2="355.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="355.8" x2="494.47" y2="348.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="398.2" x2="494.47" y2="405.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="486.87" y1="405.8" x2="494.47" y2="398.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="148.2" x2="547.13" y2="155.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="155.8" x2="547.13" y2="148.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="198.2" x2="547.13" y2="205.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="205.8" x2="547.13" y2="198.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="248.2" x2="547.13" y2="255.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="255.8" x2="547.13" y2="248.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="298.2" x2="547.13" y2="305.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="305.8" x2="547.13" y2="298.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="348.2" x2="547.13" y2="355.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="355.8" x2="547.13" y2="348.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="398.2" x2="547.13" y2="405.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.53" y1="405.8" x2="547.13" y2="398.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="148.2" x2="599.8" y2="155.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="155.8" x2="599.8" y2="148.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="198.2" x2="599.8" y2="205.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="205.8" x2="599.8" y2="198.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="248.2" x2="599.8" y2="255.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="255.8" x2="599.8" y2="248.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="298.2" x2="599.8" y2="305.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="305.8" x2="599.8" y2="298.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="348.2" x2="599.8" y2="355.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="355.8" x2="599.8" y2="348.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="398.2" x2="599.8" y2="405.8" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="592.2" y1="405.8" x2="599.8" y2="398.2" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <polyline points="516,412 517.84,411 519.39,410 520.43,409 520.8,408 520.43,407 519.39,406 517.84,405 516,404 514.16,403 512.61,402 511.57,401 511.2,400 511.57,399 512.61,398 514.16,397 516,396 517.84,395 519.39,394 520.43,393 520.8,392 520.43,391 519.39,390 517.84,389 516,388 514.16,387 512.61,386 511.57,385 511.2,384 511.57,383 512.61,382 514.16,381 516,380 517.84,379 519.39,378 520.43,377 520.8,376 520.43,375 519.39,374 517.84,373 516,372 514.16,371 512.61,370 511.57,369 511.2,368 511.57,367 512.61,366 514.16,365 516,364 517.84,363 519.39,362 520.43,361 520.8,360 520.43,359 519.39,358 517.84,357 516,356 514.16,355 512.61,354 511.57,353 511.2,352 511.57,351 512.61,350 514.16,349 516,348 517.84,347 519.39,346 520.43,345 520.8,344 520.43,343 519.39,342 517.84,341 516,340 514.16,339 512.61,338 511.57,337 511.2,336 511.57,335 512.61,334 514.16,333 516,332 517.84,331 519.39,330 520.43,329 520.8,328 520.43,327 519.39,326 517.84,325 516,324" stroke="#F472B6" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="516" y1="324" x2="516" y2="314" stroke="#F472B6" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <circle cx="476" cy="316" r="15" stroke="#FB923C" stroke-width="2.1" fill="#FB923C" fill-opacity="0.35"/>
+    <path d="M 516 304 C 510 242, 478 210, 448 214" stroke="#F87171" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_coral)"/>
+    <path d="M 516 304 C 522 242, 554 210, 584 214" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_cyan)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="298" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Compton Scattering</text>
+    <text x="242" y="274" class="tick" text-anchor="middle" fill="#38BDF8">λ (hf)</text>
+    <text x="296" y="293.5" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">e⁻</text>
+    <text x="354" y="190" class="tick" text-anchor="middle" fill="#FBBF24">λ&#39; &gt; λ</text>
+    <text x="336" y="276" class="sym" text-anchor="middle" fill="#FBBF24">θ</text>
+    <text x="378" y="386.5" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.8px" style="font-size:8.8px">e⁻</text>
+    <text x="330" y="312" class="sym" text-anchor="middle" fill="#34D399">φ</text>
+    <text x="298" y="452" class="note" text-anchor="middle" fill="#38BDF8" font-size="10.3px" style="font-size:10.3px">Δλ = (h / m_e c)(1 − cos θ)</text>
+    <text x="298" y="474" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">λ_C = 2.43 × 10⁻¹² m</text>
+    <text x="298" y="494" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9.6px" style="font-size:9.6px">Max Δλ = 2λ_C at θ = 180°</text>
+    <text x="517" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Pair Production</text>
+    <text x="538" y="376" class="tick" text-anchor="middle" fill="#F472B6">γ-ray</text>
+    <text x="476" y="320" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9.8px" style="font-size:9.8px">+Ze</text>
+    <text x="462" y="196" class="sym" text-anchor="middle" fill="#F87171" font-size="13px" style="font-size:13px">e⁺</text>
+    <text x="570" y="196" class="sym" text-anchor="middle" fill="#38BDF8" font-size="13px" style="font-size:13px">e⁻</text>
+    <text x="517" y="452" class="note" text-anchor="middle" fill="#F472B6" font-size="9.8px" style="font-size:9.8px">hf = 2m_e c² + K(e⁻) + K(e⁺)</text>
+    <text x="517" y="474" class="tick" text-anchor="middle" fill="#FDE047" font-size="10px" style="font-size:10px">Threshold = 1.022 MeV</text>
+    <text x="517" y="494" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">Charge: 0 → (+e) + (−e)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="234,290 202.8,256 186,256"/>
+    <circle id="dot_01" class="pin" cx="234" cy="290" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="256" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="256">1</text></g>
+    <polyline class="leader" points="288,292 204,310 186,310"/>
+    <circle id="dot_02" class="pin" cx="288" cy="292" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="310" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="310">2</text></g>
+    <polyline class="leader" points="348,350 204,380 186,380"/>
+    <circle id="dot_03" class="pin" cx="348" cy="350" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="380" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="380">3</text></g>
+    <polyline class="leader" points="376,208 596,174 614,174"/>
+    <circle id="dot_04" class="pin" cx="376" cy="208" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="622" cy="174" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="174">4</text></g>
+    <polyline class="leader" points="466,218 596,220 614,220"/>
+    <circle id="dot_05" class="pin" cx="466" cy="218" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="622" cy="220" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="220">5</text></g>
+    <polyline class="leader" points="576,216 600.7,264 614,264"/>
+    <circle id="dot_06" class="pin" cx="576" cy="216" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="622" cy="264" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="264">6</text></g>
+    <polyline class="leader" points="490,318 596,322 614,322"/>
+    <circle id="dot_07" class="pin" cx="490" cy="318" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="622" cy="322" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="322">7</text></g>
+    <polyline class="leader" points="520,372 596,380 614,380"/>
+    <circle id="dot_08" class="pin" cx="520" cy="372" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="622" cy="380" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="380">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="260" text-anchor="end" fill="#FFFFFF">Incident X-ray (λ)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="314" text-anchor="end" fill="#FFFFFF">Free target electron</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="384" text-anchor="end" fill="#FFFFFF">Recoil electron (φ)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="634" y="178" text-anchor="start" fill="#FFFFFF">Scattered photon (λ&#39;)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="634" y="224" text-anchor="start" fill="#FFFFFF">Positron track (e⁺)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="634" y="268" text-anchor="start" fill="#FFFFFF">Electron track (e⁻)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="634" y="326" text-anchor="start" fill="#FFFFFF">Heavy nucleus (+Ze)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="634" y="384" text-anchor="start" fill="#FFFFFF">Gamma ≥ 1.022 MeV</text>
+  </g>
+</svg>

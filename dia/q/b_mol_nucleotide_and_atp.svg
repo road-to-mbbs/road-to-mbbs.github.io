@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-010" data-subject="Biology" data-topic="b_mol">
+  <title id="svg_title">DNA Nucleotide vs ATP Molecule</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: DNA Nucleotide vs ATP Molecule. Deoxyribonucleotide monomer vs energy-rich ribonucleoside triphosphate Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-010 · b_mol</text>
+    <text class="title" x="400" y="29" text-anchor="middle">DNA Nucleotide vs ATP Molecule</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Deoxyribonucleotide monomer vs energy-rich ribonucleoside triphosphate</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Biological Molecules · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="88" width="412" height="208" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="194" y="316" width="412" height="222" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <polygon points="394,180 433.1,209.24 417.8,243.24 370.2,243.24 354.9,209.24" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.14" stroke-linejoin="round"/>
+    <line x1="386" y1="186" x2="354.9" y2="209.24" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="402" y1="186" x2="433.1" y2="209.24" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="354.9" y1="209.24" x2="370.2" y2="243.24" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="433.1" y1="209.24" x2="417.8" y2="243.24" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="370.2" y1="243.24" x2="417.8" y2="243.24" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="354.9" y1="209.24" x2="342.9" y2="177.24" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="370.2" y1="243.24" x2="370.2" y2="261.24" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="417.8" y1="243.24" x2="417.8" y2="261.24" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cx="417.8" cy="269.24" rx="15" ry="10" stroke="#F472B6" stroke-width="1.5" fill="#F472B6" fill-opacity="0.2" stroke-dasharray="3,2"/>
+    <line x1="278" y1="178" x2="326.9" y2="177.24" stroke="#34D399" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="302" cy="178" r="8.5" stroke="#34D399" stroke-width="1.3" fill="#34D399" fill-opacity="0.22"/>
+    <circle cx="256" cy="178" r="22" stroke="#FBBF24" stroke-width="2.2" fill="#FBBF24" fill-opacity="0.28"/>
+    <polygon points="542.56,143 562.48,154.5 562.48,177.5 542.56,189 522.64,177.5 522.64,154.5" stroke="#A78BFA" stroke-width="2" fill="#A78BFA" fill-opacity="0.18" stroke-linejoin="round"/>
+    <polygon points="522.64,154.5 504.7,151.74 494.12,166 504.7,180.26 522.64,177.5" stroke="#A78BFA" stroke-width="2" fill="#A78BFA" fill-opacity="0.22" stroke-linejoin="round"/>
+    <line x1="542.56" y1="148.52" x2="557.7" y2="157.26" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="557.7" y1="174.74" x2="542.56" y2="183.48" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="527.42" y1="174.74" x2="527.42" y2="157.26" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="503.7" y1="156.74" x2="498.12" y2="167" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="433.1" y1="209.24" x2="504.7" y2="180.26" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <polygon points="442,413 477.65,439.66 463.7,470.66 420.3,470.66 406.35,439.66" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <line x1="434" y1="419" x2="406.35" y2="439.66" stroke="#2DD4BF" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="450" y1="419" x2="477.65" y2="439.66" stroke="#2DD4BF" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="406.35" y1="439.66" x2="420.3" y2="470.66" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="477.65" y1="439.66" x2="463.7" y2="470.66" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="420.3" y1="470.66" x2="463.7" y2="470.66" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="406.35" y1="439.66" x2="394.35" y2="407.66" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="420.3" y1="470.66" x2="420.3" y2="488.66" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="463.7" y1="470.66" x2="463.7" y2="488.66" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cx="463.7" cy="496.66" rx="15" ry="10" stroke="#A3E635" stroke-width="1.5" fill="#A3E635" fill-opacity="0.2" stroke-dasharray="3,2"/>
+    <line x1="376" y1="408" x2="386.35" y2="407.66" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 248 408 C 248.39 408.5, 249.56 410.13, 250.33 411 C 251.11 411.87, 251.89 412.7, 252.67 413.2 C 253.44 413.7, 254.22 414, 255 414 C 255.78 414, 256.56 413.7, 257.33 413.2 C 258.11 412.7, 258.89 411.87, 259.67 411 C 260.44 410.13, 261.22 409, 262 408 C 262.78 407, 263.56 405.87, 264.33 405 C 265.11 404.13, 265.89 403.3, 266.67 402.8 C 267.44 402.3, 268.22 402, 269 402 C 269.78 402, 270.56 402.3, 271.33 402.8 C 272.11 403.3, 272.89 404.13, 273.67 405 C 274.44 405.87, 275.61 407.5, 276 408" stroke="#F87171" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 312 408 C 312.39 408.5, 313.56 410.13, 314.33 411 C 315.11 411.87, 315.89 412.7, 316.67 413.2 C 317.44 413.7, 318.22 414, 319 414 C 319.78 414, 320.56 413.7, 321.33 413.2 C 322.11 412.7, 322.89 411.87, 323.67 411 C 324.44 410.13, 325.22 409, 326 408 C 326.78 407, 327.56 405.87, 328.33 405 C 329.11 404.13, 329.89 403.3, 330.67 402.8 C 331.44 402.3, 332.22 402, 333 402 C 333.78 402, 334.56 402.3, 335.33 402.8 C 336.11 403.3, 336.89 404.13, 337.67 405 C 338.44 405.87, 339.61 407.5, 340 408" stroke="#F87171" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="230" cy="408" r="18" stroke="#FBBF24" stroke-width="2.1" fill="#FB923C" fill-opacity="0.28"/>
+    <circle cx="294" cy="408" r="18" stroke="#FBBF24" stroke-width="2.1" fill="#FBBF24" fill-opacity="0.28"/>
+    <circle cx="358" cy="408" r="18" stroke="#FBBF24" stroke-width="2.1" fill="#FBBF24" fill-opacity="0.28"/>
+    <polygon points="557.12,375 575.31,385.5 575.31,406.5 557.12,417 538.93,406.5 538.93,385.5" stroke="#F472B6" stroke-width="2" fill="#F472B6" fill-opacity="0.18" stroke-linejoin="round"/>
+    <polygon points="538.93,385.5 522.55,382.98 512.89,396 522.55,409.02 538.93,406.5" stroke="#F472B6" stroke-width="2" fill="#F472B6" fill-opacity="0.22" stroke-linejoin="round"/>
+    <line x1="557.12" y1="380.04" x2="570.94" y2="388.02" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="570.94" y1="403.98" x2="557.12" y2="411.96" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="543.3" y1="403.98" x2="543.3" y2="388.02" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="521.55" y1="387.98" x2="516.89" y2="397" stroke="#F472B6" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="557.12" y1="375" x2="557.12" y2="361" stroke="#F1F5F9" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="477.65" y1="439.66" x2="522.55" y2="409.02" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="340" y1="464" x2="376" y2="464" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="276" y1="486" x2="376" y2="486" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="212" y1="508" x2="376" y2="508" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">A. DNA Monomer (Deoxyribonucleotide)</text>
+    <text x="400" y="336" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">B. Cellular Energy Currency (ATP)</text>
+    <text x="394" y="184" class="sym" text-anchor="middle" fill="#F87171" font-size="11.5px" style="font-size:11.5px">O</text>
+    <text x="423.1" y="213.24" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">1&#39;</text>
+    <text x="411.8" y="238.24" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">2&#39;</text>
+    <text x="376.2" y="238.24" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">3&#39;</text>
+    <text x="364.9" y="213.24" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">4&#39;</text>
+    <text x="343.9" y="171.24" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">5&#39; CH₂</text>
+    <text x="370.2" y="272.24" class="sym" text-anchor="middle" fill="#34D399" font-size="9.6px" style="font-size:9.6px">OH</text>
+    <text x="417.8" y="272.74" class="sym" text-anchor="middle" fill="#F472B6" font-size="9.8px" style="font-size:9.8px">H</text>
+    <text x="302" y="181.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" font-weight="700" style="font-size:9px">O</text>
+    <text x="256" y="182" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.2px" style="font-size:10.2px">PO₄²⁻</text>
+    <text x="542" y="214" class="tick" text-anchor="middle" fill="#A78BFA" font-size="9.2px" font-weight="600" style="font-size:9.2px">A, G, C, or T</text>
+    <text x="442" y="417" class="sym" text-anchor="middle" fill="#F87171" font-size="11.5px" style="font-size:11.5px">O</text>
+    <text x="467.65" y="443.66" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">1&#39;</text>
+    <text x="457.7" y="465.66" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">2&#39;</text>
+    <text x="426.3" y="465.66" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">3&#39;</text>
+    <text x="416.35" y="443.66" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">4&#39;</text>
+    <text x="395.35" y="401.66" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">5&#39; CH₂</text>
+    <text x="420.3" y="499.66" class="sym" text-anchor="middle" fill="#34D399" font-size="9.6px" style="font-size:9.6px">OH</text>
+    <text x="463.7" y="500.16" class="sym" text-anchor="middle" fill="#A3E635" font-size="9.8px" style="font-size:9.8px">OH</text>
+    <text x="230" y="412" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">Pγ</text>
+    <text x="294" y="412" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">Pβ</text>
+    <text x="358" y="412" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">Pα</text>
+    <text x="262" y="386" class="tick" text-anchor="middle" fill="#F87171" font-size="8.3px" font-weight="700" style="font-size:8.3px">7.3 kcal/mol</text>
+    <text x="326" y="386" class="tick" text-anchor="middle" fill="#F87171" font-size="8.3px" font-weight="700" style="font-size:8.3px">7.3 kcal/mol</text>
+    <text x="557.12" y="357" class="tick" text-anchor="middle" fill="#F472B6" font-size="9.6px" font-weight="700" style="font-size:9.6px">NH₂</text>
+    <text x="520.55" y="419.02" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.4px" font-weight="700" style="font-size:8.4px">N</text>
+    <text x="358" y="476" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8px" style="font-size:8px">AMP</text>
+    <text x="326" y="498" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">ADP</text>
+    <text x="294" y="520" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.4px" font-weight="600" style="font-size:8.4px">ATP (−30.5 kJ/mol per ~)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="234,178 204.1,174 188,174"/>
+    <circle id="dot_01" class="pin" cx="234" cy="178" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="174" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="174">1</text></g>
+    <polyline class="leader" points="302,186 206,240 188,240"/>
+    <circle id="dot_02" class="pin" cx="302" cy="186" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="240" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="240">2</text></g>
+    <polyline class="leader" points="212,408 196.4,396 188,396"/>
+    <circle id="dot_03" class="pin" cx="212" cy="408" r="3.6" fill="#FB923C"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="396" r="8" stroke="#FB923C"/><text class="pin-num" x="180" y="396">3</text></g>
+    <polyline class="leader" points="262,413 206,460 188,460"/>
+    <circle id="dot_04" class="pin" cx="262" cy="413" r="3.6" fill="#F87171"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="460" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="460">4</text></g>
+    <polyline class="leader" points="564,166 595.2,162 612,162"/>
+    <circle id="dot_05" class="pin" cx="564" cy="166" r="3.6" fill="#A78BFA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="162" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="162">5</text></g>
+    <polyline class="leader" points="432.8,269.24 594,260 612,260"/>
+    <circle id="dot_06" class="pin" cx="432.8" cy="269.24" r="3.6" fill="#F472B6"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="260" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="260">6</text></g>
+    <polyline class="leader" points="576,396 599.4,392 612,392"/>
+    <circle id="dot_07" class="pin" cx="576" cy="396" r="3.6" fill="#F472B6"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="392" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="392">7</text></g>
+    <polyline class="leader" points="478.7,496.66 594,492 612,492"/>
+    <circle id="dot_08" class="pin" cx="478.7" cy="496.66" r="3.6" fill="#A3E635"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="492" r="8" stroke="#A3E635"/><text class="pin-num" x="620" y="492">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="178" text-anchor="end" fill="#FFFFFF">5&#39; phosphate group</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="244" text-anchor="end" fill="#FFFFFF">Phosphoester bond</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="400" text-anchor="end" fill="#FFFFFF">Triphosphate tail</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="464" text-anchor="end" fill="#FFFFFF">Phosphoanhydride (~)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="166" text-anchor="start" fill="#FFFFFF">Nitrogenous base</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="264" text-anchor="start" fill="#FFFFFF">Deoxyribose (2&#39;-H)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="396" text-anchor="start" fill="#FFFFFF">Adenine purine ring</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="496" text-anchor="start" fill="#FFFFFF">Ribose sugar (2&#39;-OH)</text>
+  </g>
+</svg>

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-066" data-subject="Biology" data-topic="b_imm">
+  <title id="svg_title">Humoral vs Cell-Mediated Immunity</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Humoral vs Cell-Mediated Immunity. Helper T-cell coordination of B-cell (antibody) &amp; T-cell (lytic) arms Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#2DD4BF"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-066 · b_imm</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Humoral vs Cell-Mediated Immunity</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Helper T-cell coordination of B-cell (antibody) &amp; T-cell (lytic) arms</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Immunity · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 356 102 C 361.67 96, 372 88.67, 382 86 C 392 83.33, 405.67 83.67, 416 86 C 426.33 88.33, 438 93.67, 444 100 C 450 106.33, 452.67 116.67, 452 124 C 451.33 131.33, 446 139.67, 440 144 C 434 148.33, 425.33 149, 416 150 C 406.67 151, 393.33 151.33, 384 150 C 374.67 148.67, 366 146.67, 360 142 C 354 137.33, 348.67 128.67, 348 122 C 347.33 115.33, 350.33 108, 356 102 Z" stroke="#FB923C" stroke-width="2.1" fill="#FB923C" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="382" cy="114" rx="13" ry="9" stroke="#FB923C" stroke-width="1.1" fill="#FB923C" fill-opacity="0.45"/>
+    <rect x="392" y="148" width="16" height="12" rx="3" stroke="#FBBF24" stroke-width="1.6" fill="#FBBF24" fill-opacity="0.45"/>
+    <circle cx="400" cy="162" r="4.2" stroke="#FFFFFF" stroke-width="0.9" fill="#F472B6"/>
+    <circle cx="400" cy="212" r="32" stroke="#FBBF24" stroke-width="2.4" fill="#FBBF24" fill-opacity="0.24"/>
+    <circle cx="400" cy="214" r="17" stroke="#FB923C" stroke-width="1.1" fill="#FB923C" fill-opacity="0.35"/>
+    <line x1="400" y1="167" x2="400" y2="180" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 368 222 Q 326 232 304 274" stroke="#FDE047" stroke-width="2.2" fill="none" stroke-dasharray="5,3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_yellow)"/>
+    <path d="M 432 222 Q 474 232 496 274" stroke="#FDE047" stroke-width="2.2" fill="none" stroke-dasharray="5,3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_yellow)"/>
+    <rect x="196" y="256" width="196" height="286" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="408" y="256" width="196" height="286" rx="12" stroke="#A78BFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <circle cx="294" cy="316" r="25" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.24"/>
+    <circle cx="294" cy="318" r="13" stroke="#38BDF8" stroke-width="1" fill="#60A5FA" fill-opacity="0.35"/>
+    <polyline points="272.7,308.51 265.47,305.14 254.63,307.5" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="262.99" y1="307.46" x2="255.07" y2="309.56" stroke="#34D399" stroke-width="1.5" stroke-linecap="round"/>
+    <polyline points="273.76,306.23 266.53,302.86 261.38,293.04" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="266.72" y1="299.47" x2="263.23" y2="292.05" stroke="#34D399" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="266.61" y1="305.67" x2="267.67" y2="303.39" stroke="#FDE047" stroke-width="1" stroke-linecap="round"/>
+    <polyline points="314.24,306.23 321.47,302.86 326.62,293.04" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="321.28" y1="299.47" x2="324.77" y2="292.05" stroke="#34D399" stroke-width="1.5" stroke-linecap="round"/>
+    <polyline points="315.3,308.51 322.53,305.14 333.37,307.5" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="325.01" y1="307.46" x2="332.93" y2="309.56" stroke="#34D399" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="320.33" y1="303.39" x2="321.39" y2="305.67" stroke="#FDE047" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="258" cy="300" r="3.5" stroke="none" stroke-width="1.8" fill="#F472B6"/>
+    <line x1="280" y1="342" x2="252" y2="384" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="308" y1="342" x2="338" y2="386" stroke="#2DD4BF" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_teal)"/>
+    <ellipse cx="248" cy="418" rx="34" ry="24" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.28"/>
+    <circle cx="232" cy="418" r="9" stroke="#60A5FA" stroke-width="1.1" fill="#60A5FA" fill-opacity="0.68"/>
+    <path d="M 250.6 404 Q 263.9 418 250.6 432" stroke="#F1F5F9" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <path d="M 253.6 404 Q 268.4 418 253.6 432" stroke="#F1F5F9" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <path d="M 256.6 404 Q 272.9 418 256.6 432" stroke="#F1F5F9" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <circle cx="344" cy="418" r="20" stroke="#2DD4BF" stroke-width="2.1" fill="#2DD4BF" fill-opacity="0.28"/>
+    <circle cx="344" cy="418" r="25" stroke="#2DD4BF" stroke-width="0.9" fill="none" stroke-dasharray="3,2" opacity="0.65"/>
+    <line x1="248" y1="458" x2="248" y2="476" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <polyline points="230.87,485.29 233.62,495.57 245.32,504.61" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="238.11" y1="496.1" x2="247.05" y2="502.4" stroke="#A3E635" stroke-width="1.5" stroke-linecap="round"/>
+    <polyline points="227.62,486.16 230.38,496.43 224.77,510.11" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="226.76" y1="499.14" x2="222.17" y2="509.07" stroke="#A3E635" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="233.19" y1="493.94" x2="229.94" y2="494.81" stroke="#FDE047" stroke-width="1" stroke-linecap="round"/>
+    <polyline points="263.68,485.36 263.68,496 272.64,507.76" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="267.88" y1="497.68" x2="274.88" y2="506.08" stroke="#A3E635" stroke-width="1.5" stroke-linecap="round"/>
+    <polyline points="260.32,485.36 260.32,496 251.36,507.76" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="256.12" y1="497.68" x2="249.12" y2="506.08" stroke="#A3E635" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="263.68" y1="494.32" x2="260.32" y2="494.32" stroke="#FDE047" stroke-width="1" stroke-linecap="round"/>
+    <polyline points="299.22,486.58 295.58,496.57 299.98,510.69" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="298.95" y1="499.59" x2="302.66" y2="509.88" stroke="#A3E635" stroke-width="1.5" stroke-linecap="round"/>
+    <polyline points="296.06,485.43 292.42,495.43 279.98,503.41" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="287.9" y1="495.57" x2="278.45" y2="501.07" stroke="#A3E635" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="296.15" y1="495" x2="293" y2="493.85" stroke="#FDE047" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="262" cy="520" r="8.5" stroke="#F87171" stroke-width="1.4" fill="#F472B6" fill-opacity="0.45"/>
+    <circle cx="506" cy="316" r="25" stroke="#A78BFA" stroke-width="2.2" fill="#A78BFA" fill-opacity="0.26"/>
+    <circle cx="506" cy="318" r="13" stroke="#A78BFA" stroke-width="1" fill="#F472B6" fill-opacity="0.35"/>
+    <line x1="492" y1="344" x2="464" y2="386" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_violet)"/>
+    <line x1="520" y1="344" x2="548" y2="386" stroke="#F472B6" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <circle cx="460" cy="418" r="23" stroke="#A78BFA" stroke-width="2.2" fill="#A78BFA" fill-opacity="0.34"/>
+    <circle cx="554" cy="418" r="20" stroke="#F472B6" stroke-width="2.1" fill="#F472B6" fill-opacity="0.28"/>
+    <circle cx="554" cy="418" r="25" stroke="#F472B6" stroke-width="0.9" fill="none" stroke-dasharray="3,2" opacity="0.65"/>
+    <line x1="460" y1="443" x2="460" y2="476" stroke="#F87171" stroke-width="2" stroke-dasharray="2,2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <circle cx="450" cy="460" r="2" stroke="none" stroke-width="1.8" fill="#FDE047"/>
+    <circle cx="470" cy="462" r="2" stroke="none" stroke-width="1.8" fill="#FDE047"/>
+    <circle cx="455" cy="470" r="2" stroke="none" stroke-width="1.8" fill="#FDE047"/>
+    <circle cx="466" cy="469" r="2" stroke="none" stroke-width="1.8" fill="#FDE047"/>
+    <ellipse cx="460" cy="504" rx="30" ry="18" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.26" stroke-dasharray="5,3"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="418" y="114" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.5px" style="font-size:10.5px">APC</text>
+    <text x="412" y="128" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.2px" style="font-size:8.2px">engulfs Ag</text>
+    <text x="432" y="162" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.4px" style="font-size:8.4px">MHC-II</text>
+    <text x="400" y="210" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.5px" style="font-size:12.5px">TH</text>
+    <text x="400" y="224" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.8px" style="font-size:8.8px">CD4⁺</text>
+    <text x="320" y="240" class="sym" text-anchor="middle" fill="#FDE047" font-size="9.6px" style="font-size:9.6px">IL-2</text>
+    <text x="480" y="240" class="sym" text-anchor="middle" fill="#FDE047" font-size="9.6px" style="font-size:9.6px">IL-2</text>
+    <text x="294" y="276" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">HUMORAL (Extracellular)</text>
+    <text x="506" y="276" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">CELL-MEDIATED</text>
+    <text x="294" y="320" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="13px" style="font-size:13px">B</text>
+    <text x="294" y="366" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.2px" style="font-size:8.2px">clone</text>
+    <text x="248" y="453" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.6px" style="font-size:8.6px">Plasma cell</text>
+    <text x="344" y="422" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.4px" style="font-size:8.4px">Mem B</text>
+    <text x="326" y="520" class="tick" text-anchor="middle" fill="#34D399" font-size="8.4px" style="font-size:8.4px">Neutralised</text>
+    <text x="506" y="319" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12px" style="font-size:12px">TC</text>
+    <text x="506" y="351" class="tick" text-anchor="middle" fill="#A78BFA" font-size="7.8px" style="font-size:7.8px">MHC-I check</text>
+    <text x="460" y="421" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.4px" style="font-size:8.4px">Active TC</text>
+    <text x="554" y="422" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.4px" style="font-size:8.4px">Mem T</text>
+    <text x="460" y="508" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.4px" style="font-size:8.4px">Target lyses</text>
+    <text x="544" y="496" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.2px" style="font-size:8.2px">Perforin &amp;</text>
+    <text x="544" y="508" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.2px" style="font-size:8.2px">granzymes</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="352,118 206,114 188,114"/>
+    <circle id="dot_01" class="pin" cx="352" cy="118" r="3.6" fill="#FB923C"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="114" r="8" stroke="#FB923C"/><text class="pin-num" x="180" y="114">1</text></g>
+    <polyline class="leader" points="328,240 206,226 188,226"/>
+    <circle id="dot_02" class="pin" cx="328" cy="240" r="3.6" fill="#FDE047"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="226" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="226">2</text></g>
+    <polyline class="leader" points="268,316 206,312 188,312"/>
+    <circle id="dot_03" class="pin" cx="268" cy="316" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="312" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="312">3</text></g>
+    <polyline class="leader" points="214,418 197.1,414 188,414"/>
+    <circle id="dot_04" class="pin" cx="214" cy="418" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="414" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="414">4</text></g>
+    <polyline class="leader" points="232,498 203.4,500 188,500"/>
+    <circle id="dot_05" class="pin" cx="232" cy="498" r="3.6" fill="#34D399"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="500" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="500">5</text></g>
+    <polyline class="leader" points="432,212 594,204 612,204"/>
+    <circle id="dot_06" class="pin" cx="432" cy="212" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="204" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="204">6</text></g>
+    <polyline class="leader" points="532,316 594,312 612,312"/>
+    <circle id="dot_07" class="pin" cx="532" cy="316" r="3.6" fill="#A78BFA"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="312" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="312">7</text></g>
+    <polyline class="leader" points="578,418 600.1,414 612,414"/>
+    <circle id="dot_08" class="pin" cx="578" cy="418" r="3.6" fill="#F472B6"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="414" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="414">8</text></g>
+    <polyline class="leader" points="490,504 594,500 612,500"/>
+    <circle id="dot_09" class="pin" cx="490" cy="504" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="500" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="500">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="118" text-anchor="end" fill="#FFFFFF" font-size="11.4px" style="font-size:11.4px">Antigen-presenting cell</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="230" text-anchor="end" fill="#FFFFFF">Cytokines (IL-2 signal)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="316" text-anchor="end" fill="#FFFFFF">B-lymphocyte</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="418" text-anchor="end" fill="#FFFFFF">Plasma effector cell</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="504" text-anchor="end" fill="#FFFFFF">Secreted antibodies</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="208" text-anchor="start" fill="#FFFFFF">Helper T-cell (CD4⁺)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="316" text-anchor="start" fill="#FFFFFF">Cytotoxic T-cell (CD8⁺)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="418" text-anchor="start" fill="#FFFFFF">Memory T-cell</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="504" text-anchor="start" fill="#FFFFFF">Infected cell lysis</text>
+  </g>
+</svg>

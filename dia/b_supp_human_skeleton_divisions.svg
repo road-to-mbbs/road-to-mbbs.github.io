@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-075" data-subject="Biology" data-topic="b_supp">
+  <title id="svg_title">Axial (80) vs Appendicular (126) Skeleton</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Axial (80) vs Appendicular (126) Skeleton. 206 adult bones split into central axial core (80) and limb girdles (126) Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-075 · b_supp</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Axial (80) vs Appendicular (126) Skeleton</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">206 adult bones split into central axial core (80) and limb girdles (126)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Support &amp; Movement · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="206" y="90" width="126" height="26" rx="13" stroke="#FBBF24" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.14"/>
+    <circle cx="221" cy="103" r="5" stroke="none" stroke-width="0" fill="#FBBF24"/>
+    <rect x="462" y="90" width="136" height="26" rx="13" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.14"/>
+    <circle cx="477" cy="103" r="5" stroke="none" stroke-width="0" fill="#38BDF8"/>
+    <path d="M 400 96 C 392 96, 380.83 99, 376 104 C 371.17 109, 370.67 119.33, 371 126 C 371.33 132.67, 375.67 138.67, 378 144 C 380.33 149.33, 381.33 154.83, 385 158 C 388.67 161.17, 395 163, 400 163 C 405 163, 411.33 161.17, 415 158 C 418.67 154.83, 419.67 149.33, 422 144 C 424.33 138.67, 428.67 132.67, 429 126 C 429.33 119.33, 428.83 109, 424 104 C 419.17 99, 408 96, 400 96 Z" stroke="#FBBF24" stroke-width="2.2" fill="#FBBF24" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="389" cy="128" rx="6.2" ry="5.2" stroke="#FBBF24" stroke-width="1.3" fill="#F1F5F9" fill-opacity="0.12"/>
+    <ellipse cx="411" cy="128" rx="6.2" ry="5.2" stroke="#FBBF24" stroke-width="1.3" fill="#F1F5F9" fill-opacity="0.12"/>
+    <polygon points="400,133 396.5,143 403.5,143" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.12" stroke-linejoin="round"/>
+    <line x1="389" y1="151" x2="411" y2="151" stroke="#FBBF24" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 392 169 Q 400 173 408 169" stroke="#FDE047" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="395" y="171.4" width="10" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="394.5" y="178.4" width="11" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="394" y="186.4" width="12" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="393.5" y="196.4" width="13" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="393.5" y="206.4" width="13" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="393" y="216.4" width="14" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="393" y="226.4" width="14" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="393" y="236.4" width="14" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="393" y="246.4" width="14" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="392.5" y="256.4" width="15" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="392" y="267.4" width="16" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="391.5" y="278.4" width="17" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="391" y="289.4" width="18" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="391" y="300.4" width="18" height="6.8" rx="2" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.26"/>
+    <polygon points="385,310 415,310 408,336 400,346 392,336" stroke="#FBBF24" stroke-width="1.7" fill="#FBBF24" fill-opacity="0.28" stroke-linejoin="round"/>
+    <path d="M 394 193 C 366 191, 368 201, 392.5 198" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 406 193 C 434 191, 432 201, 407.5 198" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 394 202 C 356 200, 358 211, 392.5 208" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 406 202 C 444 200, 442 211, 407.5 208" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 394 211 C 350 209, 352 220, 392.5 217" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 406 211 C 450 209, 448 220, 407.5 217" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 394 220 C 346 218, 348 229, 392.5 226" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 406 220 C 454 218, 452 229, 407.5 226" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 394 229 C 344 227, 346 238, 392.5 235" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 406 229 C 456 227, 454 238, 407.5 235" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 394 238 C 344 236, 346 247, 392.5 244" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 406 238 C 456 236, 454 247, 407.5 244" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 394 247 C 347 245, 349 254, 392.5 251" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 406 247 C 453 245, 451 254, 407.5 251" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 393 256 C 351 258, 355 265, 386 255" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M 407 256 C 449 258, 445 265, 414 255" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M 393 265 C 357 267, 361 270, 381.95 260" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M 407 265 C 443 267, 439 270, 418.05 260" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M 393 273 C 364 275, 368 276, 378.35 266" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M 407 273 C 436 275, 432 276, 421.65 266" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M 392 282 Q 373 285 376 289" stroke="#FBBF24" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+    <path d="M 408 282 Q 427 285 424 289" stroke="#FBBF24" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+    <path d="M 392 291 Q 378 294 381 297" stroke="#FBBF24" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+    <path d="M 408 291 Q 422 294 419 297" stroke="#FBBF24" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+    <polygon points="391,190 409,190 406,203 405,246 400,257 395,246 394,203" stroke="#FDE047" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.4" stroke-linejoin="round"/>
+    <polygon points="362,189 338,193 346,232 364,224" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.14" stroke-linejoin="round"/>
+    <path d="M 391 188 C 387.17 186.83, 375.17 181.33, 368 181 C 360.83 180.67, 353.33 184.33, 348 186 C 342.67 187.67, 338 190.17, 336 191" stroke="#38BDF8" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="334" cy="196" r="6.5" stroke="#38BDF8" stroke-width="1.7" fill="#38BDF8" fill-opacity="0.28"/>
+    <line x1="334" y1="202" x2="324" y2="268" stroke="#38BDF8" stroke-width="6.2" stroke-opacity="0.32" stroke-linecap="round"/>
+    <line x1="334" y1="202" x2="324" y2="268" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="323" cy="271" r="4.8" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.26"/>
+    <path d="M 320 275 C 318.5 280.17, 313.33 295.83, 311 306 C 308.67 316.17, 306.83 331, 306 336" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 326 275 C 324.83 280.17, 321 295.83, 319 306 C 317 316.17, 314.83 331, 314 336" stroke="#2DD4BF" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="309" cy="342" rx="6.5" ry="4.2" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.24"/>
+    <line x1="318" y1="346" x2="318.25" y2="356" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="314.5" y1="346" x2="313.18" y2="362" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="311" y1="346" x2="308.1" y2="362" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="307.5" y1="346" x2="303.02" y2="359" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="304" y1="346" x2="297.95" y2="356" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M 386 312 C 382.17 306.33, 372.33 298.33, 366 298 C 359.67 297.67, 350.33 303.67, 348 310 C 345.67 316.33, 349.33 328.67, 352 336 C 354.67 343.33, 359 351.33, 364 354 C 369 356.67, 376.67 354.33, 382 352 C 387.33 349.67, 394.83 343.33, 396 340 C 397.17 336.67, 390.67 336.67, 389 332 C 387.33 327.33, 389.83 317.67, 386 312 Z" stroke="#38BDF8" stroke-width="2" fill="#38BDF8" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="376" cy="342" rx="6" ry="5" stroke="#38BDF8" stroke-width="1.1" fill="none" opacity="0.75"/>
+    <circle cx="358" cy="344" r="6.8" stroke="#38BDF8" stroke-width="1.7" fill="#38BDF8" fill-opacity="0.3"/>
+    <line x1="358" y1="344" x2="352" y2="353" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="352" y1="353" x2="368" y2="434" stroke="#38BDF8" stroke-width="7.2" stroke-opacity="0.32" stroke-linecap="round"/>
+    <line x1="352" y1="353" x2="368" y2="434" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="368" cy="438" rx="5.5" ry="6.2" stroke="#2DD4BF" stroke-width="1.5" fill="#38BDF8" fill-opacity="0.36"/>
+    <line x1="371" y1="444" x2="374" y2="514" stroke="#38BDF8" stroke-width="5.6" stroke-opacity="0.32" stroke-linecap="round"/>
+    <line x1="371" y1="444" x2="374" y2="514" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="363" y1="446" x2="367" y2="513" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round"/>
+    <polygon points="379,516 365,516 354,530 381,530" stroke="#38BDF8" stroke-width="1.6" fill="#38BDF8" fill-opacity="0.24" stroke-linejoin="round"/>
+    <polygon points="438,189 462,193 454,232 436,224" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.14" stroke-linejoin="round"/>
+    <path d="M 409 188 C 412.83 186.83, 424.83 181.33, 432 181 C 439.17 180.67, 446.67 184.33, 452 186 C 457.33 187.67, 462 190.17, 464 191" stroke="#38BDF8" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="466" cy="196" r="6.5" stroke="#38BDF8" stroke-width="1.7" fill="#38BDF8" fill-opacity="0.28"/>
+    <line x1="466" y1="202" x2="476" y2="268" stroke="#38BDF8" stroke-width="6.2" stroke-opacity="0.32" stroke-linecap="round"/>
+    <line x1="466" y1="202" x2="476" y2="268" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="477" cy="271" r="4.8" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.26"/>
+    <path d="M 480 275 C 481.5 280.17, 486.67 295.83, 489 306 C 491.33 316.17, 493.17 331, 494 336" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 474 275 C 475.17 280.17, 479 295.83, 481 306 C 483 316.17, 485.17 331, 486 336" stroke="#2DD4BF" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="491" cy="342" rx="6.5" ry="4.2" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.24"/>
+    <line x1="482" y1="346" x2="481.75" y2="356" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="485.5" y1="346" x2="486.82" y2="362" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="489" y1="346" x2="491.9" y2="362" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="492.5" y1="346" x2="496.98" y2="359" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="496" y1="346" x2="502.05" y2="356" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M 414 312 C 417.83 306.33, 427.67 298.33, 434 298 C 440.33 297.67, 449.67 303.67, 452 310 C 454.33 316.33, 450.67 328.67, 448 336 C 445.33 343.33, 441 351.33, 436 354 C 431 356.67, 423.33 354.33, 418 352 C 412.67 349.67, 405.17 343.33, 404 340 C 402.83 336.67, 409.33 336.67, 411 332 C 412.67 327.33, 410.17 317.67, 414 312 Z" stroke="#38BDF8" stroke-width="2" fill="#38BDF8" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="424" cy="342" rx="6" ry="5" stroke="#38BDF8" stroke-width="1.1" fill="none" opacity="0.75"/>
+    <circle cx="442" cy="344" r="6.8" stroke="#38BDF8" stroke-width="1.7" fill="#38BDF8" fill-opacity="0.3"/>
+    <line x1="442" y1="344" x2="448" y2="353" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="448" y1="353" x2="432" y2="434" stroke="#38BDF8" stroke-width="7.2" stroke-opacity="0.32" stroke-linecap="round"/>
+    <line x1="448" y1="353" x2="432" y2="434" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="432" cy="438" rx="5.5" ry="6.2" stroke="#2DD4BF" stroke-width="1.5" fill="#38BDF8" fill-opacity="0.36"/>
+    <line x1="429" y1="444" x2="426" y2="514" stroke="#38BDF8" stroke-width="5.6" stroke-opacity="0.32" stroke-linecap="round"/>
+    <line x1="429" y1="444" x2="426" y2="514" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="437" y1="446" x2="433" y2="513" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round"/>
+    <polygon points="421,516 435,516 446,530 419,530" stroke="#38BDF8" stroke-width="1.6" fill="#38BDF8" fill-opacity="0.24" stroke-linejoin="round"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="276" y="107" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.2px" style="font-size:10.2px">AXIAL  (80)</text>
+    <text x="536" y="107" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10px" style="font-size:10px">APPENDIC. (126)</text>
+    <text x="400" y="549" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">Total adult human skeleton = 206 bones (80 + 126)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="372,130 206,130 188,130"/>
+    <circle id="dot_01" class="pin" cx="372" cy="130" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="130" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="130">1</text></g>
+    <polyline class="leader" points="394,210 206,202 188,202"/>
+    <circle id="dot_02" class="pin" cx="394" cy="210" r="3.6" fill="#FDE047"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="202" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="202">2</text></g>
+    <polyline class="leader" points="350,238 206,268 188,268"/>
+    <circle id="dot_03" class="pin" cx="350" cy="238" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="268" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="268">3</text></g>
+    <polyline class="leader" points="392,294 206,350 188,350"/>
+    <circle id="dot_04" class="pin" cx="392" cy="294" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="350" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="350">4</text></g>
+    <polyline class="leader" points="452,186 594,164 612,164"/>
+    <circle id="dot_05" class="pin" cx="452" cy="186" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="164" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="164">5</text></g>
+    <polyline class="leader" points="474,260 594,262 612,262"/>
+    <circle id="dot_06" class="pin" cx="474" cy="260" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="262" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="262">6</text></g>
+    <polyline class="leader" points="448,326 594,340 612,340"/>
+    <circle id="dot_07" class="pin" cx="448" cy="326" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="340" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="340">7</text></g>
+    <polyline class="leader" points="434,428 594,440 612,440"/>
+    <circle id="dot_08" class="pin" cx="434" cy="428" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="440" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="440">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="134" text-anchor="end" fill="#FFFFFF">Skull &amp; hyoid (29)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="206" text-anchor="end" fill="#FFFFFF">Sternum (1)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="272" text-anchor="end" fill="#FFFFFF">Rib cage (24)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="354" text-anchor="end" fill="#FFFFFF">Vertebral column (26)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="168" text-anchor="start" fill="#FFFFFF">Pectoral girdle (4)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="266" text-anchor="start" fill="#FFFFFF">Upper limbs (60)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="344" text-anchor="start" fill="#FFFFFF">Pelvic girdle (2)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="444" text-anchor="start" fill="#FFFFFF">Lower limbs (60)</text>
+  </g>
+</svg>

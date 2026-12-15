@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-224" data-subject="Physics" data-topic="p_curr">
+  <title id="svg_title">Wheatstone Bridge &amp; Potentiometer</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Wheatstone Bridge &amp; Potentiometer. Precision null-deflection resistance bridge and zero-current EMF comparator Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+    <marker id="arr_s_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-224 · p_curr</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Wheatstone Bridge &amp; Potentiometer</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Precision null-deflection resistance bridge and zero-current EMF comparator</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Current Electricity · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="186" y="88" width="214" height="450" rx="12" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <polyline points="293,158 274.74,179.56 267.26,179.11 270.6,193.73 264.79,200.59 249.83,199.69 244.02,206.55 247.36,221.17 241.55,228.03 226.59,227.13 228.26,234.44 210,256" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="293,158 311.26,179.56 309.59,186.87 324.55,185.97 330.36,192.83 327.02,207.45 332.83,214.31 347.79,213.41 353.6,220.27 350.26,234.89 357.74,234.44 376,256" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="210,256 228.26,277.56 226.59,284.87 241.55,283.97 247.36,290.83 244.02,305.45 249.83,312.31 264.79,311.41 270.6,318.27 267.26,332.89 274.74,332.44 293,354" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="376,256 357.74,277.56 350.26,277.11 353.6,291.73 347.79,298.59 332.83,297.69 327.02,304.55 330.36,319.17 324.55,326.03 309.59,325.13 311.26,332.44 293,354" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="210" y1="256" x2="277" y2="256" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>
+    <line x1="309" y1="256" x2="376" y2="256" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="293" cy="256" r="16" stroke="#F472B6" stroke-width="2.1" fill="#0F172A" fill-opacity="0"/>
+    <circle cx="293" cy="256" r="16" stroke="#F472B6" stroke-width="2.1" fill="#F472B6" fill-opacity="0.14"/>
+    <circle cx="293" cy="158" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <circle cx="293" cy="354" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <circle cx="210" cy="256" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <circle cx="376" cy="256" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+    <line x1="293" y1="158" x2="293" y2="130" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="293" y1="130" x2="390" y2="130" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="390" y1="130" x2="390" y2="412" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="293" y1="354" x2="293" y2="412" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <polyline points="312,412 338,412" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="338,397 338,427" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="344,404 344,420" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="346,412 372,412" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="293" y1="412" x2="312" y2="412" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="372" y1="412" x2="390" y2="412" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="412" y="88" width="202" height="450" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="432" y1="166" x2="462" y2="166" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="514" y1="166" x2="522" y2="166" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="586" y1="166" x2="594" y2="166" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <polyline points="462,166 478,166" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="478,151 478,181" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="484,158 484,174" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="484,166 490,166" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="490,151 490,181" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="496,158 496,174" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="498,166 514,166" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="522,166 536.08,166 538.32,171.5 542.8,160.5 547.28,160.5 551.76,171.5 556.24,171.5 560.72,160.5 565.2,160.5 569.68,171.5 571.92,166 586,166" stroke="#CBD5E1" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="432" y1="166" x2="432" y2="266" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="594" y1="166" x2="594" y2="266" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <rect x="432" y="262" width="162" height="8" rx="2" stroke="#38BDF8" stroke-width="1.5" fill="#38BDF8" fill-opacity="0.35"/>
+    <line x1="432" y1="248" x2="536" y2="248" stroke="#FDE047" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_yellow)" marker-start="url(#arr_s_yellow)"/>
+    <line x1="432" y1="270" x2="432" y2="358" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <polyline points="448,358 466,358" stroke="#F87171" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="466,343 466,373" stroke="#F87171" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="472,350 472,366" stroke="#F87171" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="474,358 492,358" stroke="#F87171" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="432" y1="358" x2="448" y2="358" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="492" y1="358" x2="494" y2="358" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="522" y1="358" x2="536" y2="358" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="508" cy="358" r="14" stroke="#F472B6" stroke-width="2.1" fill="#0F172A" fill-opacity="0"/>
+    <circle cx="508" cy="358" r="14" stroke="#F472B6" stroke-width="2.1" fill="#F472B6" fill-opacity="0.14"/>
+    <line x1="536" y1="358" x2="536" y2="272" stroke="#FDE047" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <circle cx="432" cy="266" r="3.3" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="1"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="293" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Wheatstone Bridge</text>
+    <text x="236" y="198" class="sym" text-anchor="middle" fill="#34D399">R₁</text>
+    <text x="350" y="198" class="sym" text-anchor="middle" fill="#34D399">R₂</text>
+    <text x="236" y="318" class="sym" text-anchor="middle" fill="#38BDF8">R₃</text>
+    <text x="350" y="318" class="sym" text-anchor="middle" fill="#FBBF24">R₄ (X)</text>
+    <text x="293" y="260.5" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">G</text>
+    <text x="281" y="150" class="tick" text-anchor="middle" fill="#F1F5F9">A</text>
+    <text x="281" y="368" class="tick" text-anchor="middle" fill="#F1F5F9">C</text>
+    <text x="198" y="260" class="tick" text-anchor="middle" fill="#F1F5F9">B</text>
+    <text x="388" y="260" class="tick" text-anchor="middle" fill="#F1F5F9">D</text>
+    <text x="293" y="466" class="note" text-anchor="middle" fill="#F472B6" font-size="10.5px" style="font-size:10.5px">Null: V_B = V_D  (I_g = 0)</text>
+    <text x="293" y="488" class="sym" text-anchor="middle" fill="#34D399" font-size="12px" style="font-size:12px">R₁ / R₂ = R₃ / R₄</text>
+    <text x="513" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Slide-Wire Potentiometer</text>
+    <text x="488" y="146" class="tick" text-anchor="middle" fill="#FBBF24">E (driver)</text>
+    <text x="426" y="269" class="sym" text-anchor="end" fill="#38BDF8">A</text>
+    <text x="600" y="269" class="sym" text-anchor="start" fill="#38BDF8">B</text>
+    <text x="484" y="240" class="sym" text-anchor="middle" fill="#FDE047">l</text>
+    <text x="508" y="362.5" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">G</text>
+    <text x="546" y="316" class="sym" text-anchor="middle" fill="#FDE047">J</text>
+    <text x="468" y="384" class="sym" text-anchor="middle" fill="#F87171">ε_x</text>
+    <text x="513" y="466" class="note" text-anchor="middle" fill="#38BDF8" font-size="10.5px" style="font-size:10.5px">Zero current at balance</text>
+    <text x="513" y="488" class="sym" text-anchor="middle" fill="#FDE047" font-size="12px" style="font-size:12px">ε₁ / ε₂ = l₁ / l₂</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="250,208 204,182 186,182"/>
+    <circle id="dot_01" class="pin" cx="250" cy="208" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="182" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="182">1</text></g>
+    <polyline class="leader" points="277,256 204,252 186,252"/>
+    <circle id="dot_02" class="pin" cx="277" cy="256" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="252" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="252">2</text></g>
+    <polyline class="leader" points="328,314 204,340 186,340"/>
+    <circle id="dot_03" class="pin" cx="328" cy="314" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="340" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="340">3</text></g>
+    <polyline class="leader" points="315,412 204,408 186,408"/>
+    <circle id="dot_04" class="pin" cx="315" cy="412" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="178" cy="408" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="408">4</text></g>
+    <polyline class="leader" points="505,166 596,162 614,162"/>
+    <circle id="dot_05" class="pin" cx="505" cy="166" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="622" cy="162" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="162">5</text></g>
+    <polyline class="leader" points="588,266 604.9,262 614,262"/>
+    <circle id="dot_06" class="pin" cx="588" cy="266" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="622" cy="262" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="262">6</text></g>
+    <polyline class="leader" points="536,304 596,312 614,312"/>
+    <circle id="dot_07" class="pin" cx="536" cy="304" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="622" cy="312" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="312">7</text></g>
+    <polyline class="leader" points="470,358 596,366 614,366"/>
+    <circle id="dot_08" class="pin" cx="470" cy="358" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="622" cy="366" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="366">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="186" text-anchor="end" fill="#FFFFFF">Known bridge arm R₁</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="256" text-anchor="end" fill="#FFFFFF">Null galvanometer</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="344" text-anchor="end" fill="#FFFFFF">Unknown resistor X</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="166" y="412" text-anchor="end" fill="#FFFFFF">Bridge power supply</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="634" y="166" text-anchor="start" fill="#FFFFFF">Driver cell (E &gt; ε_x)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="634" y="266" text-anchor="start" fill="#FFFFFF">Uniform wire AB</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="634" y="316" text-anchor="start" fill="#FFFFFF">Sliding jockey J</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="634" y="370" text-anchor="start" fill="#FFFFFF">Unknown cell ε_x</text>
+  </g>
+</svg>

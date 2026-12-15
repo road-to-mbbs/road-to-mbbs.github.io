@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-034" data-subject="Biology" data-topic="b_energy">
+  <title id="svg_title">Cyclic Photophosphorylation</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Cyclic Photophosphorylation. Closed PSI electron loop generating extra ATP without O₂ or NADPH Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-034 · b_energy</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Cyclic Photophosphorylation</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Closed PSI electron loop generating extra ATP without O₂ or NADPH</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Bioenergetics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <line x1="218" y1="444" x2="218" y2="108" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <ellipse cx="404" cy="276" rx="118" ry="114" stroke="#2DD4BF" stroke-width="1.1" fill="#2DD4BF" fill-opacity="0.04" stroke-dasharray="4,5"/>
+    <rect x="252" y="354" width="112" height="60" rx="13" stroke="#2DD4BF" stroke-width="2.4" fill="#2DD4BF" fill-opacity="0.25"/>
+    <polyline points="232,296 231.84,297.72 232.02,299.24 232.74,300.42 232.37,302.27 235.6,301.93 238.83,301.59 241.11,301.84 241.83,303.02 240.99,305.15 239.2,307.86 237.41,310.57 236.58,312.7 237.3,313.89 239.57,314.13 242.8,313.79 246.04,313.46 248.31,313.7 249.03,314.89 248.2,317.01 246.41,319.73 244.61,322.44 243.78,324.57 244.5,325.75 246.77,326 250.01,325.66 253.24,325.32 255.51,325.56 256.23,326.75 255.4,328.88 253.61,331.59 251.82,334.3 250.98,336.43 251.7,337.62 253.98,337.86 257.21,337.52 260.44,337.18 260.07,339.03 260.79,340.22 260.97,341.73 260.81,343.45" stroke="#FDE047" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="260.81" y1="343.45" x2="266" y2="352" stroke="#FDE047" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <rect x="256" y="132" width="104" height="46" rx="10" stroke="#38BDF8" stroke-width="2.1" fill="#38BDF8" fill-opacity="0.22"/>
+    <line x1="308" y1="352" x2="308" y2="181" stroke="#FDE047" stroke-width="3" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <circle cx="472" cy="178" r="25" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.24"/>
+    <path d="M 362 148 Q 418 134 452 158" stroke="#38BDF8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_cyan)"/>
+    <rect x="426" y="238" width="102" height="46" rx="10" stroke="#34D399" stroke-width="2.2" fill="#34D399" fill-opacity="0.24"/>
+    <path d="M 486 200 Q 496 218 488 235" stroke="#38BDF8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_cyan)"/>
+    <path d="M 528 260 Q 560 276 548 304" stroke="#FBBF24" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <rect x="492" y="306" width="98" height="32" rx="8" stroke="#FBBF24" stroke-width="1.9" fill="#FBBF24" fill-opacity="0.24"/>
+    <circle cx="472" cy="384" r="24" stroke="#60A5FA" stroke-width="2.2" fill="#60A5FA" fill-opacity="0.24"/>
+    <path d="M 464 286 Q 454 328 462 358" stroke="#38BDF8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_cyan)"/>
+    <line x1="446" y1="384" x2="367" y2="384" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <circle cx="270" cy="418" r="3.6" stroke="#34D399" stroke-width="0.9" fill="#34D399" fill-opacity="0.65"/>
+    <circle cx="284" cy="420" r="3.6" stroke="#A3E635" stroke-width="0.9" fill="#A3E635" fill-opacity="0.65"/>
+    <circle cx="298" cy="421" r="3.6" stroke="#2DD4BF" stroke-width="0.9" fill="#2DD4BF" fill-opacity="0.65"/>
+    <circle cx="318" cy="421" r="3.6" stroke="#2DD4BF" stroke-width="0.9" fill="#2DD4BF" fill-opacity="0.65"/>
+    <circle cx="332" cy="420" r="3.6" stroke="#A3E635" stroke-width="0.9" fill="#A3E635" fill-opacity="0.65"/>
+    <circle cx="346" cy="418" r="3.6" stroke="#34D399" stroke-width="0.9" fill="#34D399" fill-opacity="0.65"/>
+    <circle cx="416" cy="248" r="3.2" stroke="#F87171" stroke-width="1" fill="#F87171" fill-opacity="0.45"/>
+    <circle cx="416" cy="260" r="3.2" stroke="#F87171" stroke-width="1" fill="#F87171" fill-opacity="0.45"/>
+    <circle cx="416" cy="272" r="3.2" stroke="#F87171" stroke-width="1" fill="#F87171" fill-opacity="0.45"/>
+    <line x1="416" y1="242" x2="416" y2="282" stroke="#F87171" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="214" y1="152" x2="220" y2="152" stroke="#94A3B8" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="214" y1="214" x2="220" y2="214" stroke="#94A3B8" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="214" y1="276" x2="220" y2="276" stroke="#94A3B8" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="214" y1="338" x2="220" y2="338" stroke="#94A3B8" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="214" y1="398" x2="220" y2="398" stroke="#94A3B8" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="276" cy="496" r="4.2" stroke="#F87171" stroke-width="1" fill="#0F172A" fill-opacity="0.9"/>
+    <line x1="274" y1="494" x2="278" y2="498" stroke="#F87171" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="278" y1="494" x2="274" y2="498" stroke="#F87171" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="402" cy="496" r="4.2" stroke="#F87171" stroke-width="1" fill="#0F172A" fill-opacity="0.9"/>
+    <line x1="400" y1="494" x2="404" y2="498" stroke="#F87171" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="404" y1="494" x2="400" y2="498" stroke="#F87171" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="524" cy="496" r="4.2" stroke="#F87171" stroke-width="1" fill="#0F172A" fill-opacity="0.9"/>
+    <line x1="522" y1="494" x2="526" y2="498" stroke="#F87171" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="526" y1="494" x2="522" y2="498" stroke="#F87171" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="206" y="468" width="388" height="70" rx="11" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.07" stroke-dasharray="5,3"/>
+    <rect x="218" y="496" width="116" height="24" rx="6" stroke="#F87171" stroke-width="1.2" fill="#F87171" fill-opacity="0.14"/>
+    <rect x="344" y="496" width="116" height="24" rx="6" stroke="#F87171" stroke-width="1.2" fill="#F87171" fill-opacity="0.14"/>
+    <rect x="466" y="496" width="116" height="24" rx="6" stroke="#F87171" stroke-width="1.2" fill="#F87171" fill-opacity="0.14"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="204" y="276" class="axis-label" text-anchor="middle" fill="#CBD5E1" font-size="10.6px" transform="rotate(-90 204 276)" style="font-size:10.6px">Electron Energy Level →</text>
+    <text x="394" y="268" class="sym" text-anchor="middle" fill="#2DD4BF" font-size="10.2px" style="font-size:10.2px">CLOSED e⁻ LOOP</text>
+    <text x="394" y="286" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">PSI (P700) only</text>
+    <text x="394" y="302" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">No terminal acceptor</text>
+    <text x="308" y="378" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Photosystem I</text>
+    <text x="308" y="394" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Reaction center P700</text>
+    <text x="242" y="288" class="sym" text-anchor="middle" fill="#FDE047" font-size="10.8px" style="font-size:10.8px">hν</text>
+    <text x="308" y="149" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Primary e⁻</text>
+    <text x="308" y="165" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Acceptor (A₀)</text>
+    <text x="322" y="268" class="sym" text-anchor="middle" fill="#FDE047" font-size="10.8px" style="font-size:10.8px">2e⁻</text>
+    <text x="472" y="176" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11.5px" style="font-size:11.5px">Fd</text>
+    <text x="472" y="190" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.2px" style="font-size:8.2px">Fe-S</text>
+    <text x="477" y="255" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Cyt b₆f</text>
+    <text x="477" y="271" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">H⁺ proton pump</text>
+    <text x="541" y="326" class="sym" text-anchor="middle" fill="#FDE047" font-size="11.5px" style="font-size:11.5px">ADP+Pi → ATP</text>
+    <text x="472" y="382" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="11.5px" style="font-size:11.5px">Pc</text>
+    <text x="472" y="396" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.2px" style="font-size:8.2px">Cu²⁺</text>
+    <text x="406" y="375" class="tick" text-anchor="middle" fill="#34D399" font-size="9.1px" style="font-size:9.1px">2e⁻ return</text>
+    <text x="409" y="244" class="tick" text-anchor="end" fill="#F87171" font-size="7.4px" style="font-size:7.4px">H⁺</text>
+    <text x="400" y="487" class="sym" text-anchor="middle" fill="#F87171" font-size="10.1px" style="font-size:10.1px">NOT produced or used in cyclic pathway:</text>
+    <text x="276" y="512" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">No H₂O photolysis</text>
+    <text x="402" y="512" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">No O₂ released</text>
+    <text x="524" y="512" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">No NADPH made</text>
+    <text x="400" y="532" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">Balances ATP : NADPH ratio (3 : 2) required for carbon fixation</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="256,155 206,151 188,151"/>
+    <circle id="dot_01" class="pin" cx="256" cy="155" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="151" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="151">1</text></g>
+    <polyline class="leader" points="240,294 206,280 188,280"/>
+    <circle id="dot_02" class="pin" cx="240" cy="294" r="3.6" fill="#FDE047"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="280" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="280">2</text></g>
+    <polyline class="leader" points="252,384 206,380 188,380"/>
+    <circle id="dot_03" class="pin" cx="252" cy="384" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="380" r="8" stroke="#2DD4BF"/><text class="pin-num" x="180" y="380">3</text></g>
+    <polyline class="leader" points="206,504 194.3,500 188,500"/>
+    <circle id="dot_04" class="pin" cx="206" cy="504" r="3.6" fill="#F87171"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="500" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="500">4</text></g>
+    <polyline class="leader" points="497,178 594,174 612,174"/>
+    <circle id="dot_05" class="pin" cx="497" cy="178" r="3.6" fill="#F87171"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="174" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="174">5</text></g>
+    <polyline class="leader" points="528,250 594,244 612,244"/>
+    <circle id="dot_06" class="pin" cx="528" cy="250" r="3.6" fill="#34D399"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="244" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="244">6</text></g>
+    <polyline class="leader" points="590,322 604.3,318 612,318"/>
+    <circle id="dot_07" class="pin" cx="590" cy="322" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="318" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="318">7</text></g>
+    <polyline class="leader" points="496,384 594,380 612,380"/>
+    <circle id="dot_08" class="pin" cx="496" cy="384" r="3.6" fill="#60A5FA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="380" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="380">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="155" text-anchor="end" fill="#FFFFFF">Primary acceptor</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="284" text-anchor="end" fill="#FFFFFF">Photon excitation</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="384" text-anchor="end" fill="#FFFFFF">Photosystem I (P700)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="504" text-anchor="end" fill="#FFFFFF">No O₂ / NADPH</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="178" text-anchor="start" fill="#FFFFFF">Ferredoxin (Fd)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="248" text-anchor="start" fill="#FFFFFF">Cyt b₆f complex</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="322" text-anchor="start" fill="#FFFFFF">ATP produced</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="384" text-anchor="start" fill="#FFFFFF">Plastocyanin (Pc)</text>
+  </g>
+</svg>

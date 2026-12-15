@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-047" data-subject="Biology" data-topic="b_dig">
+  <title id="svg_title">Liver, Gallbladder &amp; Pancreatic Ducts</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Liver, Gallbladder &amp; Pancreatic Ducts. Biliary tree merging with the pancreatic duct into the duodenum Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_lime" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A3E635"/></marker>
+    <marker id="arr_s_lime" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A3E635"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-047 · b_dig</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Liver, Gallbladder &amp; Pancreatic Ducts</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Biliary tree merging with the pancreatic duct into the duodenum</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Digestion · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 214 242 C 208.67 229, 202.33 198.67, 206 178 C 209.67 157.33, 217.33 131.67, 236 118 C 254.67 104.33, 288.67 98.67, 318 96 C 347.33 93.33, 383.67 98, 412 102 C 440.33 106, 468.67 112.67, 488 120 C 507.33 127.33, 525 137.33, 528 146 C 531 154.67, 521 165.33, 506 172 C 491 178.67, 462 179, 438 186 C 414 193, 387.33 205.33, 362 214 C 336.67 222.67, 306.67 231, 286 238 C 265.33 245, 250 255.33, 238 256 C 226 256.67, 219.33 255, 214 242 Z" stroke="#FB923C" stroke-width="2" fill="#F87171" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 378 100 Q 380 144 384 198" stroke="#94A3B8" stroke-width="1.2" fill="none" stroke-dasharray="4,3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <path d="M 286 304 C 298 293.67, 340.33 296.67, 356 300 C 371.67 303.33, 375.67 313, 380 324 C 384.33 335, 386 357.33, 382 366 C 378 374.67, 363.33 371, 356 376 C 348.67 381, 341 384.67, 338 396 C 335 407.33, 334.67 432, 338 444 C 341.33 456, 345.67 463, 358 468 C 370.33 473, 401.67 464.67, 412 474 C 422.33 483.33, 431.33 515.67, 420 524 C 408.67 532.33, 365 529.33, 344 524 C 323 518.67, 304.33 507, 294 492 C 283.67 477, 283.67 455.67, 282 434 C 280.33 412.33, 283.33 383.67, 284 362 C 284.67 340.33, 274 314.33, 286 304 Z" stroke="#F472B6" stroke-width="2.2" fill="#F472B6" fill-opacity="0.16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 304 326 C 311.67 319, 339.67 317.67, 346 324 C 352.33 330.33, 345.67 352.33, 342 364 C 338.33 375.67, 327 380, 324 394 C 321 408, 320 433, 324 448 C 328 463, 335 477, 348 484 C 361 491, 392.67 486, 402 490 C 411.33 494, 414 505, 404 508 C 394 511, 358 512.67, 342 508 C 326 503.33, 315.33 493.33, 308 480 C 300.67 466.67, 299.33 447, 298 428 C 296.67 409, 299 383, 300 366 C 301 349, 296.33 333, 304 326 Z" stroke="#F87171" stroke-width="1.2" fill="#F87171" fill-opacity="0.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="302" y1="342" x2="338" y2="344" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="357" x2="338" y2="359" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="372" x2="338" y2="374" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="387" x2="324" y2="389" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="402" x2="324" y2="404" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="417" x2="324" y2="419" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="432" x2="324" y2="434" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="447" x2="324" y2="449" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="462" x2="324" y2="464" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="302" y1="477" x2="324" y2="479" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="346" y1="490" x2="344" y2="507" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="359" y1="490" x2="357" y2="507" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="372" y1="490" x2="370" y2="507" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="385" y1="490" x2="383" y2="507" stroke="#F472B6" stroke-width="1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <path d="M 352 398 C 354 385.67, 356.67 373, 366 366 C 375.33 359, 391.67 358.67, 408 356 C 424.33 353.33, 444 354, 464 350 C 484 346, 509 336.33, 528 332 C 547 327.67, 567 323, 578 324 C 589 325, 593.67 331, 594 338 C 594.33 345, 590 357, 580 366 C 570 375, 551.33 383.67, 534 392 C 516.67 400.33, 494.33 407.67, 476 416 C 457.67 424.33, 439.67 435.33, 424 442 C 408.33 448.67, 393.67 456.33, 382 456 C 370.33 455.67, 359 449.67, 354 440 C 349 430.33, 350 410.33, 352 398 Z" stroke="#FBBF24" stroke-width="2.1" fill="#FBBF24" fill-opacity="0.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="398" cy="376" rx="16" ry="10" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 398 376)" stroke-opacity="0.55"/>
+    <ellipse cx="438" cy="368" rx="17" ry="10" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 438 368)" stroke-opacity="0.55"/>
+    <ellipse cx="480" cy="358" rx="17" ry="10" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 480 358)" stroke-opacity="0.55"/>
+    <ellipse cx="524" cy="348" rx="16" ry="9" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 524 348)" stroke-opacity="0.55"/>
+    <ellipse cx="562" cy="340" rx="13" ry="8" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 562 340)" stroke-opacity="0.55"/>
+    <ellipse cx="406" cy="428" rx="17" ry="10" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 406 428)" stroke-opacity="0.55"/>
+    <ellipse cx="448" cy="408" rx="17" ry="10" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 448 408)" stroke-opacity="0.55"/>
+    <ellipse cx="492" cy="390" rx="17" ry="10" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 492 390)" stroke-opacity="0.55"/>
+    <ellipse cx="536" cy="372" rx="15" ry="9" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 536 372)" stroke-opacity="0.55"/>
+    <ellipse cx="376" cy="412" rx="14" ry="11" stroke="#FBBF24" stroke-width="0.9" fill="#FDE047" fill-opacity="0.09" transform="rotate(-16 376 412)" stroke-opacity="0.55"/>
+    <path d="M 258 152 L 304 172" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 274 140 L 304 172" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 262 184 L 316 186" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 314 142 L 334 176" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 454 144 L 418 166" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 468 158 L 418 166" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 426 138 L 404 172" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 294 170 Q 334 180 368 206" stroke="#34D399" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M 294 170 Q 334 180 368 206" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 428 164 Q 396 180 368 206" stroke="#34D399" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M 428 164 Q 396 180 368 206" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 368 206 L 368 262" stroke="#34D399" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M 368 206 L 368 262" stroke="#34D399" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 228 286 C 224 280.33, 220 270.67, 222 264 C 224 257.33, 232.67 248.67, 240 246 C 247.33 243.33, 258 245.67, 266 248 C 274 250.33, 281.67 257, 288 260 C 294.33 263, 303 262.33, 304 266 C 305 269.67, 299.33 277.33, 294 282 C 288.67 286.67, 280 291.33, 272 294 C 264 296.67, 253.33 299.33, 246 298 C 238.67 296.67, 232 291.67, 228 286 Z" stroke="#34D399" stroke-width="2.3" fill="#34D399" fill-opacity="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 300 270 Q 332 250 368 262" stroke="#34D399" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M 300 270 Q 332 250 368 262" stroke="#34D399" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="314" y1="255" x2="317" y2="265" stroke="#A3E635" stroke-width="1.1" stroke-opacity="0.8" stroke-linecap="round"/>
+    <line x1="326" y1="255" x2="329" y2="265" stroke="#A3E635" stroke-width="1.1" stroke-opacity="0.8" stroke-linecap="round"/>
+    <line x1="338" y1="255" x2="341" y2="265" stroke="#A3E635" stroke-width="1.1" stroke-opacity="0.8" stroke-linecap="round"/>
+    <line x1="350" y1="255" x2="353" y2="265" stroke="#A3E635" stroke-width="1.1" stroke-opacity="0.8" stroke-linecap="round"/>
+    <path d="M 368 262 L 368 354 Q 368 398 344 412" stroke="#34D399" stroke-width="7.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.34"/>
+    <path d="M 368 262 L 368 302" stroke="#34D399" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 368 302 L 368 368" stroke="#34D399" stroke-width="2.2" fill="none" stroke-dasharray="5,3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 368 368 Q 368 398 344 412" stroke="#34D399" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 580 342 C 569.67 346, 539.33 357.67, 518 366 C 496.67 374.33, 473 384.33, 452 392 C 431 399.67, 410 408, 392 412 C 374 416, 352 415.33, 344 416" stroke="#FDE047" stroke-width="6.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M 580 342 C 569.67 346, 539.33 357.67, 518 366 C 496.67 374.33, 473 384.33, 452 392 C 431 399.67, 410 408, 392 412 C 374 416, 352 415.33, 344 416" stroke="#FDE047" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="542" y1="356" x2="532" y2="340" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="542" y1="356" x2="548" y2="370" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="500" y1="372" x2="488" y2="354" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="500" y1="372" x2="506" y2="390" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="458" y1="389" x2="444" y2="370" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="458" y1="389" x2="466" y2="408" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="416" y1="404" x2="404" y2="384" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="416" y1="404" x2="424" y2="424" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="386" y1="412" x2="378" y2="434" stroke="#FDE047" stroke-width="1.1" stroke-opacity="0.72" stroke-linecap="round"/>
+    <path d="M 402 406 Q 372 384 342 382" stroke="#FDE047" stroke-width="1.3" fill="none" stroke-dasharray="3,2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <ellipse cx="336" cy="414" rx="11" ry="8" stroke="#A3E635" stroke-width="2" fill="#FDE047" fill-opacity="0.38"/>
+    <ellipse cx="326" cy="414" rx="4" ry="9" stroke="#F1F5F9" stroke-width="1.4" fill="#F87171" fill-opacity="0.45"/>
+    <line x1="368" y1="218" x2="368" y2="248" stroke="#A3E635" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_lime)"/>
+    <line x1="320" y1="260" x2="346" y2="258" stroke="#A3E635" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arr_lime)" marker-start="url(#arr_s_lime)"/>
+    <line x1="496" y1="374" x2="464" y2="386" stroke="#FDE047" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="334" y1="414" x2="314" y2="414" stroke="#A3E635" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_lime)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="266" y="130" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Right lobe</text>
+    <text x="448" y="136" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Left lobe</text>
+    <text x="254" y="275" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" style="font-size:9.6px">Bile</text>
+    <text x="398" y="498" class="tick" text-anchor="middle" fill="#A3E635" font-size="9.2px" style="font-size:9.2px">pH ~8</text>
+    <text x="508" y="448" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">Bile + pancreatic juice</text>
+    <text x="508" y="463" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">neutralise acid chyme</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="316,176 206,141 188,141"/>
+    <circle id="dot_01" class="pin" cx="316" cy="176" r="3.6" fill="#34D399"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="141" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="141">1</text></g>
+    <polyline class="leader" points="242,268 206,228 188,228"/>
+    <circle id="dot_02" class="pin" cx="242" cy="268" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="228" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="228">2</text></g>
+    <polyline class="leader" points="326,260 206,311 188,311"/>
+    <circle id="dot_03" class="pin" cx="326" cy="260" r="3.6" fill="#A3E635"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="311" r="8" stroke="#A3E635"/><text class="pin-num" x="180" y="311">3</text></g>
+    <polyline class="leader" points="336,414 206,406 188,406"/>
+    <circle id="dot_04" class="pin" cx="336" cy="414" r="3.6" fill="#FDE047"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="406" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="406">4</text></g>
+    <polyline class="leader" points="318,488 206,492 188,492"/>
+    <circle id="dot_05" class="pin" cx="318" cy="488" r="3.6" fill="#F472B6"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="492" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="492">5</text></g>
+    <polyline class="leader" points="416,170 594,148 612,148"/>
+    <circle id="dot_06" class="pin" cx="416" cy="170" r="3.6" fill="#34D399"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="148" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="148">6</text></g>
+    <polyline class="leader" points="372,232 594,228 612,228"/>
+    <circle id="dot_07" class="pin" cx="372" cy="232" r="3.6" fill="#34D399"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="228" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="228">7</text></g>
+    <polyline class="leader" points="372,286 594,302 612,302"/>
+    <circle id="dot_08" class="pin" cx="372" cy="286" r="3.6" fill="#A3E635"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="302" r="8" stroke="#A3E635"/><text class="pin-num" x="620" y="302">8</text></g>
+    <polyline class="leader" points="514,368 594,392 612,392"/>
+    <circle id="dot_09" class="pin" cx="514" cy="368" r="3.6" fill="#FDE047"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="392" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="392">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="145" text-anchor="end" fill="#FFFFFF">Right hepatic duct</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="232" text-anchor="end" fill="#FFFFFF">Gallbladder</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="315" text-anchor="end" fill="#FFFFFF">Cystic duct</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="410" text-anchor="end" font-size="10.2px" fill="#FFFFFF" style="font-size:10.2px">Hepatopancreatic ampulla</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="496" text-anchor="end" fill="#FFFFFF">Duodenum (C-loop)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="152" text-anchor="start" fill="#FFFFFF">Left hepatic duct</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="232" text-anchor="start" fill="#FFFFFF">Common hepatic duct</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="306" text-anchor="start" fill="#FFFFFF">Common bile duct</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="396" text-anchor="start" fill="#FFFFFF">Main pancreatic duct</text>
+  </g>
+</svg>

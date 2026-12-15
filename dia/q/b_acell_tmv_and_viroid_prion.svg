@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-004" data-subject="Biology" data-topic="b_acell">
+  <title id="svg_title">TMV vs Viroid and Prion Comparison</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: TMV vs Viroid and Prion Comparison. Comparing an RNA rod virus with naked RNA and protein-only infectious agents Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FB923C"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-004 · b_acell</text>
+    <text class="title" x="400" y="29" text-anchor="middle">TMV vs Viroid and Prion Comparison</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Comparing an RNA rod virus with naked RNA and protein-only infectious agents</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Acellular Life · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="114" width="128" height="392" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="336" y="114" width="128" height="392" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="478" y="114" width="128" height="392" rx="12" stroke="#F87171" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="248" y="166" width="20" height="276" stroke="#94A3B8" stroke-width="1.1" fill="#60A5FA" fill-opacity="0.1" stroke-dasharray="3,3"/>
+    <ellipse cx="226.3" cy="245.2" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 226.3 245.2)"/>
+    <ellipse cx="241.8" cy="246.6" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 241.8 246.6)"/>
+    <ellipse cx="257.3" cy="248" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 257.3 248)"/>
+    <ellipse cx="272.8" cy="249.4" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 272.8 249.4)"/>
+    <ellipse cx="288.3" cy="250.8" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 288.3 250.8)"/>
+    <ellipse cx="227.7" cy="260.4" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 227.7 260.4)"/>
+    <ellipse cx="243.2" cy="261.8" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 243.2 261.8)"/>
+    <ellipse cx="258.7" cy="263.2" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 258.7 263.2)"/>
+    <ellipse cx="274.2" cy="264.6" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 274.2 264.6)"/>
+    <ellipse cx="289.7" cy="266" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 289.7 266)"/>
+    <ellipse cx="226.3" cy="275.6" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 226.3 275.6)"/>
+    <ellipse cx="241.8" cy="277" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 241.8 277)"/>
+    <ellipse cx="257.3" cy="278.4" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 257.3 278.4)"/>
+    <ellipse cx="272.8" cy="279.8" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 272.8 279.8)"/>
+    <ellipse cx="288.3" cy="281.2" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 288.3 281.2)"/>
+    <ellipse cx="227.7" cy="290.8" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 227.7 290.8)"/>
+    <ellipse cx="243.2" cy="292.2" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 243.2 292.2)"/>
+    <ellipse cx="258.7" cy="293.6" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 258.7 293.6)"/>
+    <ellipse cx="274.2" cy="295" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 274.2 295)"/>
+    <ellipse cx="289.7" cy="296.4" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 289.7 296.4)"/>
+    <ellipse cx="226.3" cy="306" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 226.3 306)"/>
+    <ellipse cx="241.8" cy="307.4" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 241.8 307.4)"/>
+    <ellipse cx="257.3" cy="308.8" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 257.3 308.8)"/>
+    <ellipse cx="272.8" cy="310.2" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 272.8 310.2)"/>
+    <ellipse cx="288.3" cy="311.6" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 288.3 311.6)"/>
+    <ellipse cx="227.7" cy="321.2" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 227.7 321.2)"/>
+    <ellipse cx="243.2" cy="322.6" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 243.2 322.6)"/>
+    <ellipse cx="258.7" cy="324" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 258.7 324)"/>
+    <ellipse cx="274.2" cy="325.4" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 274.2 325.4)"/>
+    <ellipse cx="289.7" cy="326.8" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 289.7 326.8)"/>
+    <ellipse cx="226.3" cy="336.4" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 226.3 336.4)"/>
+    <ellipse cx="241.8" cy="337.8" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 241.8 337.8)"/>
+    <ellipse cx="257.3" cy="339.2" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 257.3 339.2)"/>
+    <ellipse cx="272.8" cy="340.6" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 272.8 340.6)"/>
+    <ellipse cx="288.3" cy="342" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 288.3 342)"/>
+    <ellipse cx="227.7" cy="351.6" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 227.7 351.6)"/>
+    <ellipse cx="243.2" cy="353" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 243.2 353)"/>
+    <ellipse cx="258.7" cy="354.4" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 258.7 354.4)"/>
+    <ellipse cx="274.2" cy="355.8" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 274.2 355.8)"/>
+    <ellipse cx="289.7" cy="357.2" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 289.7 357.2)"/>
+    <ellipse cx="226.3" cy="366.8" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 226.3 366.8)"/>
+    <ellipse cx="241.8" cy="368.2" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 241.8 368.2)"/>
+    <ellipse cx="257.3" cy="369.6" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 257.3 369.6)"/>
+    <ellipse cx="272.8" cy="371" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 272.8 371)"/>
+    <ellipse cx="288.3" cy="372.4" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 288.3 372.4)"/>
+    <ellipse cx="227.7" cy="382" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 227.7 382)"/>
+    <ellipse cx="243.2" cy="383.4" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 243.2 383.4)"/>
+    <ellipse cx="258.7" cy="384.8" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 258.7 384.8)"/>
+    <ellipse cx="274.2" cy="386.2" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 274.2 386.2)"/>
+    <ellipse cx="289.7" cy="387.6" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 289.7 387.6)"/>
+    <ellipse cx="226.3" cy="397.2" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 226.3 397.2)"/>
+    <ellipse cx="241.8" cy="398.6" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 241.8 398.6)"/>
+    <ellipse cx="257.3" cy="400" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 257.3 400)"/>
+    <ellipse cx="272.8" cy="401.4" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 272.8 401.4)"/>
+    <ellipse cx="288.3" cy="402.8" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 288.3 402.8)"/>
+    <ellipse cx="227.7" cy="412.4" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 227.7 412.4)"/>
+    <ellipse cx="243.2" cy="413.8" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 243.2 413.8)"/>
+    <ellipse cx="258.7" cy="415.2" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 258.7 415.2)"/>
+    <ellipse cx="274.2" cy="416.6" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 274.2 416.6)"/>
+    <ellipse cx="289.7" cy="418" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 289.7 418)"/>
+    <ellipse cx="226.3" cy="427.6" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 226.3 427.6)"/>
+    <ellipse cx="241.8" cy="429" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 241.8 429)"/>
+    <ellipse cx="257.3" cy="430.4" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 257.3 430.4)"/>
+    <ellipse cx="272.8" cy="431.8" rx="9.2" ry="6.2" stroke="#38BDF8" stroke-width="1.25" fill="#38BDF8" fill-opacity="0.28" transform="rotate(8 272.8 431.8)"/>
+    <ellipse cx="288.3" cy="433.2" rx="9.2" ry="6.2" stroke="#2DD4BF" stroke-width="1.25" fill="#2DD4BF" fill-opacity="0.28" transform="rotate(8 288.3 433.2)"/>
+    <path d="M 234.0 174 C 234.0 164, 282.0 164, 282.0 174" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M 234.0 174 C 234.0 184, 282.0 184, 282.0 174" stroke="#A3E635" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 234.0 193 C 234.0 183, 282.0 183, 282.0 193" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M 234.0 193 C 234.0 203, 282.0 203, 282.0 193" stroke="#A3E635" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 234.0 212 C 234.0 202, 282.0 202, 282.0 212" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M 234.0 212 C 234.0 222, 282.0 222, 282.0 212" stroke="#A3E635" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 234.0 231 C 234.0 221, 282.0 221, 282.0 231" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M 234.0 231 C 234.0 241, 282.0 241, 282.0 231" stroke="#A3E635" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 234.0 250 C 234.0 240, 282.0 240, 282.0 250" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M 234.0 250 C 234.0 260, 282.0 260, 282.0 250" stroke="#A3E635" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="258" cy="444" rx="37" ry="13" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.2"/>
+    <ellipse cx="258" cy="444" rx="12" ry="4.8" stroke="#FFFFFF" stroke-width="1.6" fill="#0F172A" fill-opacity="0.72"/>
+    <path d="M 400 174 C 397.73 175.13, 385.7 177.47, 384 182 C 382.3 186.53, 388.57 199.48, 388 206 C 387.43 212.52, 380 221.77, 380 228 C 380 234.23, 388.57 243.2, 388 250 C 387.43 256.8, 376 268.92, 376 276 C 376 283.08, 387.72 292.92, 388 300 C 388.28 307.08, 378 318.92, 378 326 C 378 333.08, 387.86 342.92, 388 350 C 388.14 357.08, 379 368.92, 379 376 C 379 383.08, 387.29 393.2, 388 400 C 388.71 406.8, 382.3 419.18, 384 424 C 385.7 428.82, 395.47 434, 400 434 C 404.53 434, 414.3 428.82, 416 424 C 417.7 419.18, 411.29 406.8, 412 400 C 412.71 393.2, 421 383.08, 421 376 C 421 368.92, 411.86 357.08, 412 350 C 412.14 342.92, 422 333.08, 422 326 C 422 318.92, 411.72 307.08, 412 300 C 412.28 292.92, 424 283.08, 424 276 C 424 268.92, 412.57 256.8, 412 250 C 411.43 243.2, 420 234.23, 420 228 C 420 221.77, 412.57 212.52, 412 206 C 411.43 199.48, 417.7 186.53, 416 182 C 414.3 177.47, 402.27 175.13, 400 174 C 397.73 172.87, 402.27 172.87, 400 174 Z" stroke="#FBBF24" stroke-width="2.8" fill="#FBBF24" fill-opacity="0.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="390" y1="196" x2="410" y2="196" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="204" x2="410" y2="204" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="212" x2="410" y2="212" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="242" x2="410" y2="242" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="250" x2="410" y2="250" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="258" x2="410" y2="258" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="292" x2="410" y2="292" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="300" x2="410" y2="300" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="308" x2="410" y2="308" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="342" x2="410" y2="342" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="350" x2="410" y2="350" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="358" x2="410" y2="358" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="392" x2="410" y2="392" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="400" x2="410" y2="400" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="390" y1="408" x2="410" y2="408" stroke="#FDE047" stroke-width="1.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <circle cx="380" cy="228" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="420" cy="228" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="376" cy="276" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="424" cy="276" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="378" cy="326" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="422" cy="326" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="379" cy="376" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="421" cy="376" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="400" cy="174" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <circle cx="400" cy="434" r="2.5" stroke="#FB923C" stroke-width="1" fill="#FDE047"/>
+    <path d="M 516 176 C 516.69 176.61, 519.01 178.44, 520.17 179.67 C 521.32 180.89, 522.4 182.11, 522.93 183.33 C 523.46 184.56, 523.63 185.78, 523.36 187 C 523.08 188.22, 522.29 189.44, 521.3 190.67 C 520.32 191.89, 518.83 193.11, 517.46 194.33 C 516.1 195.56, 514.41 196.78, 513.13 198 C 511.85 199.22, 510.54 200.44, 509.76 201.67 C 508.99 202.89, 508.5 204.11, 508.5 205.33 C 508.5 206.56, 508.99 207.78, 509.76 209 C 510.54 210.22, 511.85 211.44, 513.13 212.67 C 514.41 213.89, 516.1 215.11, 517.46 216.33 C 518.83 217.56, 520.32 218.78, 521.3 220 C 522.29 221.22, 523.08 222.44, 523.36 223.67 C 523.63 224.89, 523.46 226.11, 522.93 227.33 C 522.4 228.56, 521.32 229.78, 520.17 231 C 519.01 232.22, 517.39 233.44, 516 234.67 C 514.61 235.89, 512.99 237.11, 511.83 238.33 C 510.68 239.56, 509.6 240.78, 509.07 242 C 508.54 243.22, 508.37 244.44, 508.64 245.67 C 508.92 246.89, 509.71 248.11, 510.7 249.33 C 511.68 250.56, 513.17 251.78, 514.54 253 C 515.9 254.22, 517.59 255.44, 518.87 256.67 C 520.15 257.89, 521.46 259.11, 522.24 260.33 C 523.01 261.56, 523.29 263.39, 523.5 264" stroke="#60A5FA" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <path d="M 517.4 176 C 518.09 176.61, 520.41 178.44, 521.57 179.67 C 522.72 180.89, 523.8 182.11, 524.33 183.33 C 524.86 184.56, 525.03 185.78, 524.76 187 C 524.48 188.22, 523.69 189.44, 522.7 190.67 C 521.72 191.89, 520.23 193.11, 518.86 194.33 C 517.5 195.56, 515.81 196.78, 514.53 198 C 513.25 199.22, 511.94 200.44, 511.16 201.67 C 510.39 202.89, 509.9 204.11, 509.9 205.33 C 509.9 206.56, 510.39 207.78, 511.16 209 C 511.94 210.22, 513.25 211.44, 514.53 212.67 C 515.81 213.89, 517.5 215.11, 518.86 216.33 C 520.23 217.56, 521.72 218.78, 522.7 220 C 523.69 221.22, 524.48 222.44, 524.76 223.67 C 525.03 224.89, 524.86 226.11, 524.33 227.33 C 523.8 228.56, 522.72 229.78, 521.57 231 C 520.41 232.22, 518.79 233.44, 517.4 234.67 C 516.01 235.89, 514.39 237.11, 513.23 238.33 C 512.08 239.56, 511 240.78, 510.47 242 C 509.94 243.22, 509.77 244.44, 510.04 245.67 C 510.32 246.89, 511.11 248.11, 512.1 249.33 C 513.08 250.56, 514.57 251.78, 515.94 253 C 517.3 254.22, 518.99 255.44, 520.27 256.67 C 521.55 257.89, 522.86 259.11, 523.64 260.33 C 524.41 261.56, 524.69 263.39, 524.9 264" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 542 168 C 542.69 168.61, 545.01 170.44, 546.17 171.67 C 547.32 172.89, 548.4 174.11, 548.93 175.33 C 549.46 176.56, 549.63 177.78, 549.36 179 C 549.08 180.22, 548.29 181.44, 547.3 182.67 C 546.32 183.89, 544.83 185.11, 543.46 186.33 C 542.1 187.56, 540.41 188.78, 539.13 190 C 537.85 191.22, 536.54 192.44, 535.76 193.67 C 534.99 194.89, 534.5 196.11, 534.5 197.33 C 534.5 198.56, 534.99 199.78, 535.76 201 C 536.54 202.22, 537.85 203.44, 539.13 204.67 C 540.41 205.89, 542.1 207.11, 543.46 208.33 C 544.83 209.56, 546.32 210.78, 547.3 212 C 548.29 213.22, 549.08 214.44, 549.36 215.67 C 549.63 216.89, 549.46 218.11, 548.93 219.33 C 548.4 220.56, 547.32 221.78, 546.17 223 C 545.01 224.22, 543.39 225.44, 542 226.67 C 540.61 227.89, 538.99 229.11, 537.83 230.33 C 536.68 231.56, 535.6 232.78, 535.07 234 C 534.54 235.22, 534.37 236.44, 534.64 237.67 C 534.92 238.89, 535.71 240.11, 536.7 241.33 C 537.68 242.56, 539.17 243.78, 540.54 245 C 541.9 246.22, 543.59 247.44, 544.87 248.67 C 546.15 249.89, 547.46 251.11, 548.24 252.33 C 549.01 253.56, 549.29 255.39, 549.5 256" stroke="#60A5FA" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <path d="M 543.4 168 C 544.09 168.61, 546.41 170.44, 547.57 171.67 C 548.72 172.89, 549.8 174.11, 550.33 175.33 C 550.86 176.56, 551.03 177.78, 550.76 179 C 550.48 180.22, 549.69 181.44, 548.7 182.67 C 547.72 183.89, 546.23 185.11, 544.86 186.33 C 543.5 187.56, 541.81 188.78, 540.53 190 C 539.25 191.22, 537.94 192.44, 537.16 193.67 C 536.39 194.89, 535.9 196.11, 535.9 197.33 C 535.9 198.56, 536.39 199.78, 537.16 201 C 537.94 202.22, 539.25 203.44, 540.53 204.67 C 541.81 205.89, 543.5 207.11, 544.86 208.33 C 546.23 209.56, 547.72 210.78, 548.7 212 C 549.69 213.22, 550.48 214.44, 550.76 215.67 C 551.03 216.89, 550.86 218.11, 550.33 219.33 C 549.8 220.56, 548.72 221.78, 547.57 223 C 546.41 224.22, 544.79 225.44, 543.4 226.67 C 542.01 227.89, 540.39 229.11, 539.23 230.33 C 538.08 231.56, 537 232.78, 536.47 234 C 535.94 235.22, 535.77 236.44, 536.04 237.67 C 536.32 238.89, 537.11 240.11, 538.1 241.33 C 539.08 242.56, 540.57 243.78, 541.94 245 C 543.3 246.22, 544.99 247.44, 546.27 248.67 C 547.55 249.89, 548.86 251.11, 549.64 252.33 C 550.41 253.56, 550.69 255.39, 550.9 256" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 568 176 C 568.69 176.61, 571.01 178.44, 572.17 179.67 C 573.32 180.89, 574.4 182.11, 574.93 183.33 C 575.46 184.56, 575.63 185.78, 575.36 187 C 575.08 188.22, 574.29 189.44, 573.3 190.67 C 572.32 191.89, 570.83 193.11, 569.46 194.33 C 568.1 195.56, 566.41 196.78, 565.13 198 C 563.85 199.22, 562.54 200.44, 561.76 201.67 C 560.99 202.89, 560.5 204.11, 560.5 205.33 C 560.5 206.56, 560.99 207.78, 561.76 209 C 562.54 210.22, 563.85 211.44, 565.13 212.67 C 566.41 213.89, 568.1 215.11, 569.46 216.33 C 570.83 217.56, 572.32 218.78, 573.3 220 C 574.29 221.22, 575.08 222.44, 575.36 223.67 C 575.63 224.89, 575.46 226.11, 574.93 227.33 C 574.4 228.56, 573.32 229.78, 572.17 231 C 571.01 232.22, 569.39 233.44, 568 234.67 C 566.61 235.89, 564.99 237.11, 563.83 238.33 C 562.68 239.56, 561.6 240.78, 561.07 242 C 560.54 243.22, 560.37 244.44, 560.64 245.67 C 560.92 246.89, 561.71 248.11, 562.7 249.33 C 563.68 250.56, 565.17 251.78, 566.54 253 C 567.9 254.22, 569.59 255.44, 570.87 256.67 C 572.15 257.89, 573.46 259.11, 574.24 260.33 C 575.01 261.56, 575.29 263.39, 575.5 264" stroke="#60A5FA" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <path d="M 569.4 176 C 570.09 176.61, 572.41 178.44, 573.57 179.67 C 574.72 180.89, 575.8 182.11, 576.33 183.33 C 576.86 184.56, 577.03 185.78, 576.76 187 C 576.48 188.22, 575.69 189.44, 574.7 190.67 C 573.72 191.89, 572.23 193.11, 570.86 194.33 C 569.5 195.56, 567.81 196.78, 566.53 198 C 565.25 199.22, 563.94 200.44, 563.16 201.67 C 562.39 202.89, 561.9 204.11, 561.9 205.33 C 561.9 206.56, 562.39 207.78, 563.16 209 C 563.94 210.22, 565.25 211.44, 566.53 212.67 C 567.81 213.89, 569.5 215.11, 570.86 216.33 C 572.23 217.56, 573.72 218.78, 574.7 220 C 575.69 221.22, 576.48 222.44, 576.76 223.67 C 577.03 224.89, 576.86 226.11, 576.33 227.33 C 575.8 228.56, 574.72 229.78, 573.57 231 C 572.41 232.22, 570.79 233.44, 569.4 234.67 C 568.01 235.89, 566.39 237.11, 565.23 238.33 C 564.08 239.56, 563 240.78, 562.47 242 C 561.94 243.22, 561.77 244.44, 562.04 245.67 C 562.32 246.89, 563.11 248.11, 564.1 249.33 C 565.08 250.56, 566.57 251.78, 567.94 253 C 569.3 254.22, 570.99 255.44, 572.27 256.67 C 573.55 257.89, 574.86 259.11, 575.64 260.33 C 576.41 261.56, 576.69 263.39, 576.9 264" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 516 176 Q 529 154 542 168" stroke="#38BDF8" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 542 256 Q 555 276 568 264" stroke="#38BDF8" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="542" y1="296" x2="542" y2="336" stroke="#FB923C" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <polygon points="500,346 566,346 566,341 586,352 566,363 566,358 500,358" stroke="#F87171" stroke-width="1.7" fill="#F87171" fill-opacity="0.3" stroke-linejoin="round"/>
+    <line x1="520" y1="359" x2="520" y2="371" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="542" y1="359" x2="542" y2="371" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="564" y1="359" x2="564" y2="371" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <polygon points="584,372 518,372 518,367 498,378 518,389 518,384 584,384" stroke="#F87171" stroke-width="1.7" fill="#F472B6" fill-opacity="0.3" stroke-linejoin="round"/>
+    <line x1="520" y1="385" x2="520" y2="397" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="542" y1="385" x2="542" y2="397" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="564" y1="385" x2="564" y2="397" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <polygon points="500,398 566,398 566,393 586,404 566,415 566,410 500,410" stroke="#F87171" stroke-width="1.7" fill="#F87171" fill-opacity="0.3" stroke-linejoin="round"/>
+    <line x1="520" y1="411" x2="520" y2="423" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="542" y1="411" x2="542" y2="423" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="564" y1="411" x2="564" y2="423" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <polygon points="584,424 518,424 518,419 498,430 518,441 518,436 584,436" stroke="#F87171" stroke-width="1.7" fill="#F472B6" fill-opacity="0.3" stroke-linejoin="round"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="258" y="134" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">A. TMV Rod</text>
+    <text x="400" y="134" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">B. Plant Agent</text>
+    <text x="542" y="134" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">C. Protein Agent</text>
+    <text x="258" y="478" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">~300 × 18 nm rod</text>
+    <text x="258" y="493" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">RNA + protein coat</text>
+    <text x="400" y="478" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">~250–400 nt RNA</text>
+    <text x="400" y="493" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">No protein capsid</text>
+    <text x="542" y="286" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.9px" style="font-size:8.9px">Soluble, non-toxic</text>
+    <text x="518" y="320" class="tick" text-anchor="middle" fill="#FB923C" font-size="8.6px" style="font-size:8.6px">Refold</text>
+    <text x="542" y="456" class="tick" text-anchor="middle" fill="#F87171" font-size="8.9px" style="font-size:8.9px">Insoluble amyloid</text>
+    <text x="542" y="478" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">Infectious protein</text>
+    <text x="542" y="493" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">Zero DNA or RNA</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="234,204 204.1,200 188,200"/>
+    <circle id="dot_01" class="pin" cx="234" cy="204" r="3.6" fill="#34D399"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="200" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="200">1</text></g>
+    <polyline class="leader" points="218,326 198.5,322 188,322"/>
+    <circle id="dot_02" class="pin" cx="218" cy="326" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="322" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="322">2</text></g>
+    <polyline class="leader" points="246,444 206,440 188,440"/>
+    <circle id="dot_03" class="pin" cx="246" cy="444" r="3.6" fill="#FFFFFF"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="440" r="8" stroke="#FFFFFF"/><text class="pin-num" x="180" y="440">3</text></g>
+    <line class="leader" x1="400" y1="174" x2="408" y2="94"/>
+    <circle id="dot_04" class="pin" cx="400" cy="174" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="327.37" cy="86" r="8" stroke="#FBBF24"/><text class="pin-num" x="327.37" y="86">4</text></g>
+    <line class="leader" x1="400" y1="408" x2="408" y2="530"/>
+    <circle id="dot_05" class="pin" cx="400" cy="408" r="3.6" fill="#FDE047"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="327.57" cy="540" r="8" stroke="#FDE047"/><text class="pin-num" x="327.57" y="540">5</text></g>
+    <polyline class="leader" points="576,214 599.4,210 612,210"/>
+    <circle id="dot_06" class="pin" cx="576" cy="214" r="3.6" fill="#60A5FA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="210" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="210">6</text></g>
+    <polyline class="leader" points="544,316 594,312 612,312"/>
+    <circle id="dot_07" class="pin" cx="544" cy="316" r="3.6" fill="#FB923C"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="312" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="312">7</text></g>
+    <polyline class="leader" points="586,400 602.9,396 612,396"/>
+    <circle id="dot_08" class="pin" cx="586" cy="400" r="3.6" fill="#F87171"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="396" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="396">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="204" text-anchor="end" fill="#FFFFFF">Spiral ssRNA core</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="326" text-anchor="end" fill="#FFFFFF">Helical capsomeres</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="444" text-anchor="end" fill="#FFFFFF">Central hollow canal</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="408" y="90" text-anchor="middle" fill="#FFFFFF">Naked circular viroid</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="408" y="544" text-anchor="middle" fill="#FFFFFF">Base-paired hairpins</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="214" text-anchor="start" fill="#FFFFFF">Normal PrPᶜ (α-helix)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="316" text-anchor="start" fill="#FFFFFF">Template conversion</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="400" text-anchor="start" fill="#FFFFFF">PrPˢᶜ β-sheet prion</text>
+  </g>
+</svg>

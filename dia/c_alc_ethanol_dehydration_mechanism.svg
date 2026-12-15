@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-170" data-subject="Chemistry" data-topic="c_alc">
+  <title id="svg_title">Acid Dehydration of Ethanol to Ethene</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Acid Dehydration of Ethanol to Ethene. Three-step elimination with conc. H₂SO₄ at 170–180 °C (vs 140 °C ether) Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-170 · c_alc</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Acid Dehydration of Ethanol to Ethene</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Three-step elimination with conc. H₂SO₄ at 170–180 °C (vs 140 °C ether)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Alcohols and Phenols · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="200" y="74" width="400" height="124" rx="10" stroke="#38BDF8" stroke-width="1.15" fill="#38BDF8" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="80" width="192.85" height="16.5" rx="8" stroke="#38BDF8" stroke-width="0.9" fill="#38BDF8" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <line x1="246" y1="142" x2="266" y2="142" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="298" y1="142" x2="316" y2="142" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="323.8" cy="130" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="328.2" cy="130" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="323.8" cy="155" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="328.2" cy="155" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="333" y1="142" x2="344" y2="142" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 330 127 Q 356 108 378 132" stroke="#FBBF24" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 398 139 L 428 139 L 423 135.9" stroke="#CBD5E1" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 428 145 L 398 145 L 403 148.1" stroke="#CBD5E1" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="434" y="112" width="154" height="62" rx="9" stroke="#FBBF24" stroke-width="1.6" fill="#FBBF24" fill-opacity="0.13"/>
+    <circle cx="550" cy="128" r="5.3" stroke="#F87171" stroke-width="1.1" fill="#F87171" fill-opacity="0.22"/>
+    <rect x="200" y="210" width="400" height="128" rx="10" stroke="#F87171" stroke-width="1.15" fill="#F87171" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="216" width="192.85" height="16.5" rx="8" stroke="#F87171" stroke-width="0.9" fill="#F87171" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <line x1="246" y1="272" x2="266" y2="272" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="298" y1="272" x2="326" y2="272" stroke="#F87171" stroke-width="2.3" stroke-linecap="round"/>
+    <circle cx="345" cy="258" r="5.2" stroke="#F87171" stroke-width="1.1" fill="#F87171" fill-opacity="0.22"/>
+    <path d="M 312 268 Q 324 248 336 260" stroke="#FBBF24" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <line x1="372" y1="272" x2="418" y2="272" stroke="#F87171" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="424" y="244" width="96" height="58" rx="8" stroke="#F472B6" stroke-width="1.6" fill="#F472B6" fill-opacity="0.14"/>
+    <circle cx="496" cy="258" r="5.2" stroke="#F472B6" stroke-width="1.1" fill="#F472B6" fill-opacity="0.22"/>
+    <rect x="538" y="253" width="50" height="38" rx="7" stroke="#60A5FA" stroke-width="1.4" fill="#60A5FA" fill-opacity="0.14"/>
+    <circle cx="560.9" cy="262" r="1.3" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="565.1" cy="262" r="1.3" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <rect x="200" y="350" width="400" height="134" rx="10" stroke="#34D399" stroke-width="1.15" fill="#34D399" fill-opacity="0.04" stroke-opacity="0.52"/>
+    <rect x="208" y="356" width="219.05" height="16.5" rx="8" stroke="#34D399" stroke-width="0.9" fill="#34D399" fill-opacity="0.18" stroke-opacity="0.8"/>
+    <circle cx="253" cy="391.9" r="1.4" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="253" cy="396.1" r="1.4" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="286" y1="404" x2="286" y2="428" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="302" y1="438" x2="330" y2="438" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="346" cy="422" r="5.2" stroke="#F472B6" stroke-width="1.1" fill="#F472B6" fill-opacity="0.22"/>
+    <path d="M 250 390 Q 264 376 279 389" stroke="#FBBF24" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_amber)"/>
+    <path d="M 289 415 Q 306 412 316 433" stroke="#34D399" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_emerald)"/>
+    <line x1="372" y1="434" x2="412" y2="434" stroke="#34D399" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <rect x="418" y="398" width="102" height="68" rx="9" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.17"/>
+    <line x1="456" y1="430.1" x2="482" y2="430.1" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="456" y1="433.9" x2="482" y2="433.9" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="536" y="413" width="52" height="42" rx="7" stroke="#FBBF24" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.15"/>
+    <rect x="200" y="496" width="400" height="46" rx="9" stroke="#A78BFA" stroke-width="1.35" fill="#A78BFA" fill-opacity="0.1"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="304.43" y="91.3" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.1px" style="font-size:8.1px">STEP 1 · PROTONATION (FAST)</text>
+    <text x="590" y="91.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">Converts poor –OH into good LG</text>
+    <text x="230" y="146" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.6px" style="font-size:10.6px">CH₃</text>
+    <text x="282" y="146" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.6px" style="font-size:10.6px">CH₂</text>
+    <text x="326" y="146" class="sym" text-anchor="middle" fill="#F87171" font-size="11px" style="font-size:11px">O</text>
+    <text x="350" y="146" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.4px" style="font-size:10.4px">H</text>
+    <text x="366" y="146" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="10.5px" style="font-size:10.5px">+</text>
+    <text x="382" y="146" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.8px" style="font-size:10.8px">H⁺</text>
+    <text x="288" y="174" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">ethanol</text>
+    <text x="382" y="162" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.6px" style="font-size:7.6px">H₂SO₄</text>
+    <text x="413" y="132" class="tick" text-anchor="middle" fill="#34D399" font-size="8px" style="font-size:8px">fast</text>
+    <text x="511" y="146" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.4px" style="font-size:10.4px">CH₃–CH₂–OH₂</text>
+    <text x="550" y="131" class="sym" text-anchor="middle" fill="#F87171" font-size="8.9px" style="font-size:8.9px">+</text>
+    <text x="511" y="164" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.1px" style="font-size:8.1px">good leaving group</text>
+    <text x="304.43" y="227.3" class="sym" text-anchor="middle" fill="#F87171" font-size="8.1px" style="font-size:8.1px">STEP 2 · LOSS OF H₂O (SLOW)</text>
+    <text x="590" y="227.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">RDS · C–O heterolytic cleavage</text>
+    <text x="230" y="276" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.4px" style="font-size:10.4px">CH₃</text>
+    <text x="282" y="276" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.4px" style="font-size:10.4px">CH₂</text>
+    <text x="345" y="276" class="sym" text-anchor="middle" fill="#F87171" font-size="10.6px" style="font-size:10.6px">OH₂</text>
+    <text x="345" y="261" class="sym" text-anchor="middle" fill="#F87171" font-size="8.9px" style="font-size:8.9px">+</text>
+    <text x="395" y="262" class="sym" text-anchor="middle" fill="#F87171" font-size="8.4px" style="font-size:8.4px">slow</text>
+    <text x="395" y="285" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="6.7px" style="font-size:6.7px">170–180 °C</text>
+    <text x="472" y="276" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" style="font-size:9.6px">H–CH₂–CH₂</text>
+    <text x="496" y="261" class="sym" text-anchor="middle" fill="#F472B6" font-size="8.9px" style="font-size:8.9px">+</text>
+    <text x="472" y="293" class="tick" text-anchor="middle" fill="#F472B6" font-size="7.9px" style="font-size:7.9px">ethyl cation</text>
+    <text x="529" y="276" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="563" y="276" class="sym" text-anchor="middle" fill="#60A5FA" font-size="10px" style="font-size:10px">H₂O</text>
+    <text x="400" y="326" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">Ease of alcohol dehydration:  3°  &gt;  2°  &gt;  1°   (cation stability)</text>
+    <text x="317.52" y="367.3" class="sym" text-anchor="middle" fill="#34D399" font-size="8.1px" style="font-size:8.1px">STEP 3 · β-DEPROTONATION (FAST)</text>
+    <text x="590" y="367.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">Restores H⁺ acid catalyst</text>
+    <text x="233" y="398" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.3px" style="font-size:9.3px">HSO₄⁻</text>
+    <text x="286" y="398" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.4px" style="font-size:10.4px">H</text>
+    <text x="286" y="442" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.6px" style="font-size:10.6px">CH₂</text>
+    <text x="286" y="456" class="tick" text-anchor="middle" fill="#38BDF8" font-size="7.6px" style="font-size:7.6px">β-C</text>
+    <text x="346" y="442" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.6px" style="font-size:10.6px">CH₂</text>
+    <text x="346" y="425" class="sym" text-anchor="middle" fill="#F472B6" font-size="8.9px" style="font-size:8.9px">+</text>
+    <text x="392" y="425" class="sym" text-anchor="middle" fill="#34D399" font-size="8.4px" style="font-size:8.4px">fast</text>
+    <text x="440" y="436" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.4px" style="font-size:10.4px">H₂C</text>
+    <text x="499" y="436" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.4px" style="font-size:10.4px">CH₂</text>
+    <text x="469" y="456" class="tick" text-anchor="middle" fill="#34D399" font-size="8.2px" style="font-size:8.2px">Ethene (alkene)</text>
+    <text x="528" y="436" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="10.6px" style="font-size:10.6px">+</text>
+    <text x="562" y="434" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.2px" style="font-size:9.2px">H₂SO₄</text>
+    <text x="562" y="447" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.2px" style="font-size:7.2px">catalyst</text>
+    <text x="400" y="514" class="sym" text-anchor="middle" fill="#A78BFA" font-size="8.8px" style="font-size:8.8px">SIDE PATH AT 140 °C (excess ethanol, intermolecular):</text>
+    <text x="400" y="531" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.2px" style="font-size:9.2px">2 C₂H₅OH  →  C₂H₅–O–C₂H₅ (diethyl ether)  +  H₂O</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="214,142 197.1,138 188,138"/>
+    <circle id="dot_01" class="pin" cx="214" cy="142" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="138" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="138">1</text></g>
+    <polyline class="leader" points="214,272 197.1,268 188,268"/>
+    <circle id="dot_02" class="pin" cx="214" cy="272" r="3.6" fill="#F87171"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="268" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="268">2</text></g>
+    <polyline class="leader" points="206,396 194.3,392 188,392"/>
+    <circle id="dot_03" class="pin" cx="206" cy="396" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="392" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="392">3</text></g>
+    <line class="leader" x1="202" y1="520" x2="188" y2="516"/>
+    <circle id="dot_04" class="pin" cx="202" cy="520" r="3.6" fill="#A78BFA"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="516" r="8" stroke="#A78BFA"/><text class="pin-num" x="180" y="516">4</text></g>
+    <polyline class="leader" points="588,142 603.6,138 612,138"/>
+    <circle id="dot_05" class="pin" cx="588" cy="142" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="138" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="138">5</text></g>
+    <polyline class="leader" points="588,272 603.6,264 612,264"/>
+    <circle id="dot_06" class="pin" cx="588" cy="272" r="3.6" fill="#60A5FA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="264" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="264">6</text></g>
+    <polyline class="leader" points="496,302 594,312 612,312"/>
+    <circle id="dot_07" class="pin" cx="496" cy="302" r="3.6" fill="#F472B6"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="312" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="312">7</text></g>
+    <polyline class="leader" points="588,434 603.6,424 612,424"/>
+    <circle id="dot_08" class="pin" cx="588" cy="434" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="424" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="424">8</text></g>
+    <polyline class="leader" points="498,466 594,470 612,470"/>
+    <circle id="dot_09" class="pin" cx="498" cy="466" r="3.6" fill="#34D399"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="470" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="470">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="142" text-anchor="end" fill="#FFFFFF">Ethanol Substrate</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="272" text-anchor="end" fill="#FFFFFF">Protonated Alcohol</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="396" text-anchor="end" fill="#FFFFFF">HSO₄⁻ Base</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="520" text-anchor="end" fill="#FFFFFF">140 °C Ether Path</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="142" text-anchor="start" fill="#FFFFFF">Ethyl Oxonium Ion</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="268" text-anchor="start" fill="#FFFFFF">Departed H₂O</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="316" text-anchor="start" fill="#FFFFFF">Ethyl Carbocation</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="428" text-anchor="start" fill="#FFFFFF">Regenerated H₂SO₄</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="474" text-anchor="start" fill="#FFFFFF">Ethene Product</text>
+  </g>
+</svg>

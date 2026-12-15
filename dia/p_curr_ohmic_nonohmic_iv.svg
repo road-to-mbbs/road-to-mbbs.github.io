@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-221" data-subject="Physics" data-topic="p_curr">
+  <title id="svg_title">Ohmic vs Non-Ohmic I–V Graphs</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Ohmic vs Non-Ohmic I–V Graphs. Current–voltage behavior of a metallic wire, tungsten filament, and Si diode Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-221 · p_curr</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Ohmic vs Non-Ohmic I–V Graphs</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Current–voltage behavior of a metallic wire, tungsten filament, and Si diode</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Current Electricity · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="186" y="86" width="134" height="300" rx="12" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="253" y="148" width="56" height="102" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="253" y1="250" x2="319" y2="250" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="253" y1="250" x2="253" y2="138" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="253" y1="250" x2="194" y2="250" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="253" y1="250" x2="253" y2="355" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="204" y1="336" x2="302" y2="164" stroke="#34D399" stroke-width="2.7" stroke-linecap="round"/>
+    <line x1="268" y1="224" x2="290" y2="224" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3,2" stroke-linecap="round"/>
+    <line x1="290" y1="224" x2="290" y2="185" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3,2" stroke-linecap="round"/>
+    <rect x="333" y="86" width="134" height="300" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="400" y1="250" x2="458" y2="250" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="400" y1="250" x2="342" y2="250" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="400" y1="250" x2="400" y2="142" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="400" y1="250" x2="400" y2="355" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <polyline points="350,329.58 351.67,329.22 353.33,328.81 355,328.34 356.67,327.8 358.33,327.19 360,326.49 361.67,325.7 363.33,324.79 365,323.77 366.67,322.6 368.33,321.28 370,319.79 371.67,318.11 373.33,316.22 375,314.11 376.67,311.75 378.33,309.13 380,306.24 381.67,303.05 383.33,299.56 385,295.76 386.67,291.65 388.33,287.25 390,282.55 391.67,277.58 393.33,272.38 395,266.97 396.67,261.41 398.33,255.73 400,250 401.67,244.27 403.33,238.59 405,233.03 406.67,227.62 408.33,222.42 410,217.45 411.67,212.75 413.33,208.35 415,204.24 416.67,200.44 418.33,196.95 420,193.76 421.67,190.87 423.33,188.25 425,185.89 426.67,183.78 428.33,181.89 430,180.21 431.67,178.72 433.33,177.4 435,176.23 436.67,175.21 438.33,174.3 440,173.51 441.67,172.81 443.33,172.2 445,171.66 446.67,171.19 448.33,170.78 450,170.42" stroke="#FBBF24" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="480" y="86" width="134" height="300" rx="12" stroke="#F87171" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="542" y1="266" x2="605" y2="266" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="542" y1="266" x2="488" y2="266" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="542" y1="266" x2="542" y2="142" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="542" y1="266" x2="542" y2="355" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <polyline points="542,265.98 543.4,265.9 544.8,265.8 546.2,265.68 547.6,265.55 549,265.41 550.4,265.24 551.8,265.05 553.2,264.83 554.6,264.58 556,264.3 557.4,263.98 558.8,263.61 560.2,263.19 561.6,262.72 563,262.18 564.4,261.56 565.8,260.86 567.2,260.06 568.6,259.15 570,258.12 571.4,256.94 572.8,255.59 574.2,254.06 575.6,252.32 577,250.33 578.4,248.07 579.8,245.5 581.2,242.57 582.6,239.23 584,235.43 585.4,231.1 586.8,226.17 588.2,220.55 589.6,214.15 591,206.87 592.4,198.58 593.8,189.13 595.2,178.37 596.6,166.12 598,152.17" stroke="#F87171" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="542,266 528,269 508,271 501,276 496,305 493,344" stroke="#38BDF8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="565" cy="264" r="3.5" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="0.8"/>
+    <rect x="186" y="410" width="428" height="124" rx="12" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="210" y1="505" x2="315" y2="452" stroke="#34D399" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="210" y1="505" x2="315" y2="486" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="253" y="106" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Metallic Wire</text>
+    <text x="309" y="265" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.5px" style="font-size:9.5px">+V</text>
+    <text x="266" y="146" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.5px" style="font-size:9.5px">+I</text>
+    <text x="253" y="374" class="tick" text-anchor="middle" fill="#34D399" font-size="9.8px" style="font-size:9.8px">R = const (T fixed)</text>
+    <text x="400" y="106" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Filament Lamp</text>
+    <text x="454" y="265" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.5px" style="font-size:9.5px">+V</text>
+    <text x="413" y="146" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.5px" style="font-size:9.5px">+I</text>
+    <text x="400" y="374" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9.8px" style="font-size:9.8px">T rises → R rises</text>
+    <text x="547" y="106" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Si p–n Diode</text>
+    <text x="601" y="281" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.5px" style="font-size:9.5px">+V</text>
+    <text x="555" y="146" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.5px" style="font-size:9.5px">+I</text>
+    <text x="400" y="430" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Key Slope Reminder:  G = I / V = 1 / R  (or V–I slope = R)</text>
+    <text x="324" y="456" class="tick" text-anchor="start" fill="#34D399" font-size="10px" style="font-size:10px">Low R (steep I–V)</text>
+    <text x="324" y="490" class="tick" text-anchor="start" fill="#38BDF8" font-size="10px" style="font-size:10px">High R (flat I–V)</text>
+    <text x="496" y="468" class="note" text-anchor="middle" fill="#F87171" font-size="10.8px" style="font-size:10.8px">Si barrier ≈ 0.7 V</text>
+    <text x="496" y="492" class="note" text-anchor="middle" fill="#FBBF24" font-size="10.8px" style="font-size:10.8px">Ge barrier ≈ 0.3 V</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="290,185 204,171 186,171"/>
+    <circle id="dot_01" class="pin" cx="290" cy="185" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="171" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="171">1</text></g>
+    <polyline class="leader" points="282,224 204,236 186,236"/>
+    <circle id="dot_02" class="pin" cx="282" cy="224" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="236" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="236">2</text></g>
+    <polyline class="leader" points="253,250 204,304 186,304"/>
+    <circle id="dot_03" class="pin" cx="253" cy="250" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="304" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="304">3</text></g>
+    <polyline class="leader" points="262,478 204,462 186,462"/>
+    <circle id="dot_04" class="pin" cx="262" cy="478" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="178" cy="462" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="462">4</text></g>
+    <polyline class="leader" points="438,172 596,166 614,166"/>
+    <circle id="dot_05" class="pin" cx="438" cy="172" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="622" cy="166" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="166">5</text></g>
+    <polyline class="leader" points="588,194 604.9,218 614,218"/>
+    <circle id="dot_06" class="pin" cx="588" cy="194" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="622" cy="218" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="218">6</text></g>
+    <polyline class="leader" points="565,264 596.85,270 614,270"/>
+    <circle id="dot_07" class="pin" cx="565" cy="264" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="622" cy="270" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="270">7</text></g>
+    <polyline class="leader" points="495,326 596,332 614,332"/>
+    <circle id="dot_08" class="pin" cx="495" cy="326" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="622" cy="332" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="332">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="175" text-anchor="end" fill="#FFFFFF">Linear Ohmic graph</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="240" text-anchor="end" fill="#FFFFFF">Constant slope (1/R)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="308" text-anchor="end" fill="#FFFFFF">Origin symmetry</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="166" y="466" text-anchor="end" fill="#FFFFFF">Steeper = smaller R</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="634" y="170" text-anchor="start" fill="#FFFFFF">Flattening curve</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="634" y="222" text-anchor="start" fill="#FFFFFF">Forward surge</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="634" y="274" text-anchor="start" fill="#FFFFFF">Knee voltage (~0.7 V)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="634" y="336" text-anchor="start" fill="#FFFFFF">Reverse breakdown</text>
+  </g>
+</svg>

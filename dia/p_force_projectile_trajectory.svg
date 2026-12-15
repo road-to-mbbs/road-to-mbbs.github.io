@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-188" data-subject="Physics" data-topic="p_force">
+  <title id="svg_title">Projectile Motion &amp; Velocity Vectors</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Projectile Motion &amp; Velocity Vectors. Symmetric parabolic path showing constant vₓ and varying vᵧ under g Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_s_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+    <marker id="arr_s_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-188 · p_force</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Projectile Motion &amp; Velocity Vectors</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Symmetric parabolic path showing constant vₓ and varying vᵧ under g</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Force and Motion · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="196" y="86" width="408" height="420" rx="14" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="230" y1="404" x2="594" y2="404" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="230" y1="404" x2="230" y2="134" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="214" y1="404" x2="209.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="228" y1="404" x2="223.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="242" y1="404" x2="237.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="256" y1="404" x2="251.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="270" y1="404" x2="265.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="284" y1="404" x2="279.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="298" y1="404" x2="293.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="312" y1="404" x2="307.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="326" y1="404" x2="321.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="340" y1="404" x2="335.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="354" y1="404" x2="349.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="368" y1="404" x2="363.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="382" y1="404" x2="377.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="396" y1="404" x2="391.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="410" y1="404" x2="405.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="424" y1="404" x2="419.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="438" y1="404" x2="433.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="452" y1="404" x2="447.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="466" y1="404" x2="461.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="480" y1="404" x2="475.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="494" y1="404" x2="489.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="508" y1="404" x2="503.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="522" y1="404" x2="517.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="536" y1="404" x2="531.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="550" y1="404" x2="545.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="564" y1="404" x2="559.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="578" y1="404" x2="573.97" y2="409.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.45" stroke-linecap="round"/>
+    <rect x="254" y="102" width="292" height="24" rx="12" stroke="#FBBF24" stroke-width="0.95" fill="#FBBF24" fill-opacity="0.08"/>
+    <polygon points="230,404 230,404 233.12,398.65 236.24,393.41 239.36,388.27 242.48,383.25 245.6,378.33 248.72,373.52 251.84,368.82 254.96,364.23 258.08,359.74 261.2,355.36 264.32,351.09 267.44,346.93 270.56,342.88 273.68,338.94 276.8,335.1 279.92,331.37 283.04,327.75 286.16,324.24 289.28,320.83 292.4,317.54 295.52,314.35 298.64,311.27 301.76,308.3 304.88,305.43 308,302.68 311.12,300.03 314.24,297.49 317.36,295.06 320.48,292.73 323.6,290.52 326.72,288.41 329.84,286.41 332.96,284.52 336.08,282.73 339.2,281.06 342.32,279.49 345.44,278.03 348.56,276.68 351.68,275.44 354.8,274.3 357.92,273.28 361.04,272.36 364.16,271.55 367.28,270.85 370.4,270.25 373.52,269.76 376.64,269.39 379.76,269.12 382.88,268.95 386,268.9 389.12,268.95 392.24,269.12 395.36,269.39 398.48,269.76 401.6,270.25 404.72,270.85 407.84,271.55 410.96,272.36 414.08,273.28 417.2,274.3 420.32,275.44 423.44,276.68 426.56,278.03 429.68,279.49 432.8,281.06 435.92,282.73 439.04,284.52 442.16,286.41 445.28,288.41 448.4,290.52 451.52,292.73 454.64,295.06 457.76,297.49 460.88,300.03 464,302.68 467.12,305.43 470.24,308.3 473.36,311.27 476.48,314.35 479.6,317.54 482.72,320.83 485.84,324.24 488.96,327.75 492.08,331.37 495.2,335.1 498.32,338.94 501.44,342.88 504.56,346.93 507.68,351.09 510.8,355.36 513.92,359.74 517.04,364.23 520.16,368.82 523.28,373.52 526.4,378.33 529.52,383.25 532.64,388.27 535.76,393.41 538.88,398.65 542,404 542,404" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.07" stroke-linejoin="round"/>
+    <path d="M 230 404 L 233.12 398.65 L 236.24 393.41 L 239.36 388.27 L 242.48 383.25 L 245.6 378.33 L 248.72 373.52 L 251.84 368.82 L 254.96 364.23 L 258.08 359.74 L 261.2 355.36 L 264.32 351.09 L 267.44 346.93 L 270.56 342.88 L 273.68 338.94 L 276.8 335.1 L 279.92 331.37 L 283.04 327.75 L 286.16 324.24 L 289.28 320.83 L 292.4 317.54 L 295.52 314.35 L 298.64 311.27 L 301.76 308.3 L 304.88 305.43 L 308 302.68 L 311.12 300.03 L 314.24 297.49 L 317.36 295.06 L 320.48 292.73 L 323.6 290.52 L 326.72 288.41 L 329.84 286.41 L 332.96 284.52 L 336.08 282.73 L 339.2 281.06 L 342.32 279.49 L 345.44 278.03 L 348.56 276.68 L 351.68 275.44 L 354.8 274.3 L 357.92 273.28 L 361.04 272.36 L 364.16 271.55 L 367.28 270.85 L 370.4 270.25 L 373.52 269.76 L 376.64 269.39 L 379.76 269.12 L 382.88 268.95 L 386 268.9 L 389.12 268.95 L 392.24 269.12 L 395.36 269.39 L 398.48 269.76 L 401.6 270.25 L 404.72 270.85 L 407.84 271.55 L 410.96 272.36 L 414.08 273.28 L 417.2 274.3 L 420.32 275.44 L 423.44 276.68 L 426.56 278.03 L 429.68 279.49 L 432.8 281.06 L 435.92 282.73 L 439.04 284.52 L 442.16 286.41 L 445.28 288.41 L 448.4 290.52 L 451.52 292.73 L 454.64 295.06 L 457.76 297.49 L 460.88 300.03 L 464 302.68 L 467.12 305.43 L 470.24 308.3 L 473.36 311.27 L 476.48 314.35 L 479.6 317.54 L 482.72 320.83 L 485.84 324.24 L 488.96 327.75 L 492.08 331.37 L 495.2 335.1 L 498.32 338.94 L 501.44 342.88 L 504.56 346.93 L 507.68 351.09 L 510.8 355.36 L 513.92 359.74 L 517.04 364.23 L 520.16 368.82 L 523.28 373.52 L 526.4 378.33 L 529.52 383.25 L 532.64 388.27 L 535.76 393.41 L 538.88 398.65 L 542 404" stroke="#FBBF24" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="370" y1="268.9" x2="402" y2="268.9" stroke="#F472B6" stroke-width="1.1" stroke-dasharray="3,3" stroke-opacity="0.7" stroke-linecap="round"/>
+    <line x1="363" y1="404" x2="373" y2="404" stroke="#F472B6" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="363" y1="268.9" x2="373" y2="268.9" stroke="#F472B6" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="368" y1="404" x2="368" y2="268.9" stroke="#F472B6" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_pink)" marker-start="url(#arr_s_pink)"/>
+    <line x1="230" y1="450" x2="230" y2="462" stroke="#A78BFA" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="542" y1="450" x2="542" y2="462" stroke="#A78BFA" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="230" y1="456" x2="542" y2="456" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr_violet)" marker-start="url(#arr_s_violet)"/>
+    <line x1="230" y1="408" x2="230" y2="460" stroke="#A78BFA" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7" stroke-linecap="round"/>
+    <line x1="542" y1="408" x2="542" y2="460" stroke="#A78BFA" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7" stroke-linecap="round"/>
+    <polygon points="230,404 264,404 263.98,402.73 263.9,401.46 263.79,400.19 263.62,398.93 263.41,397.68 263.15,396.43 262.84,395.2 262.49,393.98 262.09,392.77 261.65,391.58 261.16,390.4 260.63,389.25 260.06,388.11 259.44,387 258.79,385.91 258.09,384.85 257.36,383.81 256.58,382.8 255.77,381.82 254.92,380.87 254.04,379.96 253.13,379.08 252.18,378.23 251.2,377.42 250.19,376.64 249.15,375.91 248.09,375.21 247,374.56" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.24" stroke-linejoin="round"/>
+    <polyline points="264,404 263.98,402.73 263.9,401.46 263.79,400.19 263.62,398.93 263.41,397.68 263.15,396.43 262.84,395.2 262.49,393.98 262.09,392.77 261.65,391.58 261.16,390.4 260.63,389.25 260.06,388.11 259.44,387 258.79,385.91 258.09,384.85 257.36,383.81 256.58,382.8 255.77,381.82 254.92,380.87 254.04,379.96 253.13,379.08 252.18,378.23 251.2,377.42 250.19,376.64 249.15,375.91 248.09,375.21 247,374.56" stroke="#FDE047" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="542,404 558,431.71 559.03,431.1 560.03,430.44 561,429.75 561.95,429.02 562.87,428.26 563.77,427.46 564.63,426.63 565.46,425.77 566.26,424.87 567.02,423.95 567.75,423 568.44,422.03 569.1,421.03 569.71,420 570.29,418.95 570.83,417.88 571.33,416.8 571.79,415.69 572.2,414.57 572.58,413.43 572.91,412.28 573.2,411.12 573.44,409.95 573.64,408.77 573.8,407.58 573.91,406.39 573.98,405.2 574,404" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.22" stroke-linejoin="round"/>
+    <polyline points="558,431.71 559.03,431.1 560.03,430.44 561,429.75 561.95,429.02 562.87,428.26 563.77,427.46 564.63,426.63 565.46,425.77 566.26,424.87 567.02,423.95 567.75,423 568.44,422.03 569.1,421.03 569.71,420 570.29,418.95 570.83,417.88 571.33,416.8 571.79,415.69 572.2,414.57 572.58,413.43 572.91,412.28 573.2,411.12 573.44,409.95 573.64,408.77 573.8,407.58 573.91,406.39 573.98,405.2 574,404" stroke="#FDE047" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="273" y1="404" x2="273" y2="329.52" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="230" y1="329.52" x2="273" y2="329.52" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="230" y1="404" x2="230" y2="329.52" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="230" y1="404" x2="273" y2="404" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="230" y1="404" x2="273" y2="329.52" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="230" cy="404" r="4.6" stroke="#F1F5F9" stroke-width="1.2" fill="#FBBF24"/>
+    <line x1="351" y1="302.68" x2="351" y2="265.44" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="308" y1="265.44" x2="351" y2="265.44" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="308" y1="302.68" x2="308" y2="265.44" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="308" y1="302.68" x2="351" y2="302.68" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="308" y1="302.68" x2="351" y2="265.44" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="308" cy="302.68" r="4.6" stroke="#F1F5F9" stroke-width="1.2" fill="#FBBF24"/>
+    <line x1="386" y1="268.9" x2="429" y2="268.9" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="386" y1="268.9" x2="386" y2="330.9" stroke="#F87171" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <polyline points="394.5,268.9 394.5,277.4 386,277.4" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="386" cy="268.9" r="4.6" stroke="#F1F5F9" stroke-width="1.2" fill="#FFFFFF"/>
+    <line x1="507" y1="302.68" x2="507" y2="339.91" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="464" y1="339.91" x2="507" y2="339.91" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="464" y1="302.68" x2="464" y2="339.91" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="464" y1="302.68" x2="507" y2="302.68" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="464" y1="302.68" x2="507" y2="339.91" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="464" cy="302.68" r="4.6" stroke="#F1F5F9" stroke-width="1.2" fill="#FBBF24"/>
+    <line x1="585" y1="404" x2="585" y2="478.48" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="542" y1="478.48" x2="585" y2="478.48" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="542" y1="404" x2="542" y2="478.48" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="542" y1="404" x2="585" y2="404" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="542" y1="404" x2="585" y2="478.48" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <circle cx="542" cy="404" r="4.6" stroke="#F1F5F9" stroke-width="1.2" fill="#FBBF24"/>
+    <rect x="181" y="517" width="438" height="26" rx="13" stroke="#94A3B8" stroke-width="1.05" fill="#FFFFFF" fill-opacity="0.06" stroke-opacity="0.5"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="596" y="408" class="axis-label" text-anchor="start" fill="#CBD5E1" font-size="11px" style="font-size:11px">x</text>
+    <text x="230" y="125" class="axis-label" text-anchor="middle" fill="#CBD5E1" font-size="11px" style="font-size:11px">y</text>
+    <text x="400" y="118" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" style="font-size:9.6px">Apex: vᵧ = 0 · v_min = v₀ cos θ · KE_min = KE₀ cos²θ</text>
+    <text x="360" y="340.45" class="sym" text-anchor="end" fill="#F472B6" font-size="12.5px" style="font-size:12.5px">H</text>
+    <text x="386" y="474" class="sym" text-anchor="middle" fill="#A78BFA" font-size="10.5px" style="font-size:10.5px">Range R = v₀² sin(2θ) / g</text>
+    <text x="270" y="389" class="sym" text-anchor="middle" fill="#FDE047" font-size="10.8px" style="font-size:10.8px">θ</text>
+    <text x="578" y="422" class="sym" text-anchor="middle" fill="#FDE047" font-size="10.5px" style="font-size:10.5px">θ</text>
+    <text x="395" y="316.9" class="sym" text-anchor="start" fill="#F87171" font-size="12px" style="font-size:12px">g</text>
+    <text x="434" y="272.9" class="sym" text-anchor="start" fill="#38BDF8" font-size="10.8px" style="font-size:10.8px">vₓ</text>
+    <text x="386" y="256.9" class="tick" text-anchor="middle" fill="#34D399" font-size="9.6px" style="font-size:9.6px">vᵧ = 0</text>
+    <text x="224" y="357.82" class="sym" text-anchor="end" fill="#34D399" font-size="10.2px" style="font-size:10.2px">vᵧ₀</text>
+    <text x="252" y="348" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11px" style="font-size:11px">v₀</text>
+    <text x="258" y="418" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.5px" style="font-size:9.5px">vₓ</text>
+    <text x="302" y="278.68" class="tick" text-anchor="end" fill="#34D399" font-size="9.4px" style="font-size:9.4px">vᵧ</text>
+    <text x="458" y="326.68" class="tick" text-anchor="end" fill="#34D399" font-size="9.4px" style="font-size:9.4px">−vᵧ</text>
+    <text x="511" y="305.68" class="tick" text-anchor="start" fill="#38BDF8" font-size="9.4px" style="font-size:9.4px">vₓ</text>
+    <text x="579" y="490.48" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.8px" style="font-size:9.8px">v = v₀</text>
+    <text x="400" y="533.71" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.6px" style="font-size:10.6px">vₓ = v₀ cos θ (const)   ·   H = v₀² sin²θ / (2g)   ·   T = 2v₀ sin θ / g</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="308,278.68 206,220 188,220"/>
+    <circle id="dot_01" class="pin" cx="308" cy="278.68" r="3.6" fill="#34D399"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="220" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="220">1</text></g>
+    <polyline class="leader" points="368,326 206,290 188,290"/>
+    <circle id="dot_02" class="pin" cx="368" cy="326" r="3.6" fill="#F472B6"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="290" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="290">2</text></g>
+    <polyline class="leader" points="258,356 206,352 188,352"/>
+    <circle id="dot_03" class="pin" cx="258" cy="356" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="352" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="352">3</text></g>
+    <polyline class="leader" points="256,390 206,414 188,414"/>
+    <circle id="dot_04" class="pin" cx="256" cy="390" r="3.6" fill="#FDE047"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="414" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="414">4</text></g>
+    <polyline class="leader" points="386,268.9 594,182 612,182"/>
+    <circle id="dot_05" class="pin" cx="386" cy="268.9" r="3.6" fill="#FFFFFF"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="182" r="8" stroke="#FFFFFF"/><text class="pin-num" x="620" y="182">5</text></g>
+    <polyline class="leader" points="420,268.9 594,256 612,256"/>
+    <circle id="dot_06" class="pin" cx="420" cy="268.9" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="256" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="256">6</text></g>
+    <polyline class="leader" points="387,306.9 594,322 612,322"/>
+    <circle id="dot_07" class="pin" cx="387" cy="306.9" r="3.6" fill="#F87171"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="322" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="322">7</text></g>
+    <polyline class="leader" points="490,324.68 594,382 612,382"/>
+    <circle id="dot_08" class="pin" cx="490" cy="324.68" r="3.6" fill="#34D399"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="382" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="382">8</text></g>
+    <polyline class="leader" points="566,442 595.9,454 612,454"/>
+    <circle id="dot_09" class="pin" cx="566" cy="442" r="3.6" fill="#FDE047"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="454" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="454">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="224" text-anchor="end" fill="#FFFFFF">Ascending vᵧ (shrinks)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="294" text-anchor="end" fill="#FFFFFF">Max height H</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="356" text-anchor="end" fill="#FFFFFF">Initial velocity v₀</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="418" text-anchor="end" fill="#FFFFFF">Launch angle θ</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="186" text-anchor="start" fill="#FFFFFF">Apex (vᵧ = 0, min v)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="260" text-anchor="start" fill="#FFFFFF">Constant vₓ arrow</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="326" text-anchor="start" fill="#FFFFFF">Gravity g (downward)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="386" text-anchor="start" fill="#FFFFFF">Descending −vᵧ</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="458" text-anchor="start" fill="#FFFFFF">Symmetric landing θ</text>
+  </g>
+</svg>

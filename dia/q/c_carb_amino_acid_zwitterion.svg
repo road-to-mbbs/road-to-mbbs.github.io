@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-176" data-subject="Chemistry" data-topic="c_carb">
+  <title id="svg_title">Amino Acid Zwitterion vs pH Forms</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Amino Acid Zwitterion vs pH Forms. Amphoteric acid–base equilibria across pH 1 → 7 → 13 and isoelectric point Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#60A5FA"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <linearGradient id="ph_grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F87171" stop-opacity="0.72"/><stop offset="50%" stop-color="#34D399" stop-opacity="0.72"/><stop offset="100%" stop-color="#60A5FA" stop-opacity="0.72"/></linearGradient>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-176 · c_carb</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Amino Acid Zwitterion vs pH Forms</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Amphoteric acid–base equilibria across pH 1 → 7 → 13 and isoelectric point</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Carboxylic Acids · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="206" y="93" width="388" height="20" rx="10" stroke="#F1F5F9" stroke-width="1.2" fill="url(#ph_grad)" stroke-opacity="0.6"/>
+    <line x1="216" y1="113" x2="216" y2="118" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="277.33" y1="113" x2="277.33" y2="118" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="338.67" y1="113" x2="338.67" y2="118" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="400" y1="113" x2="400" y2="118" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="461.33" y1="113" x2="461.33" y2="118" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="522.67" y1="113" x2="522.67" y2="118" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="584" y1="113" x2="584" y2="118" stroke="#CBD5E1" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="202" y="148" width="114" height="240" rx="11" stroke="#F87171" stroke-width="1.55" fill="#F87171" fill-opacity="0.07"/>
+    <rect x="211" y="157" width="96" height="20" rx="9" stroke="#F87171" stroke-width="0.95" fill="#F87171" fill-opacity="0.22"/>
+    <ellipse cx="259" cy="210" rx="26" ry="14" stroke="#F87171" stroke-width="1.45" fill="#F87171" fill-opacity="0.18"/>
+    <circle cx="284" cy="201" r="5.4" stroke="#F87171" stroke-width="1.1" fill="#F87171" fill-opacity="0.22"/>
+    <line x1="259" y1="224" x2="259" y2="251" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="248" y1="262" x2="227" y2="262" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="219" cy="262" r="10.5" stroke="#FBBF24" stroke-width="1.35" fill="#FBBF24" fill-opacity="0.18"/>
+    <line x1="270" y1="262" x2="290" y2="262" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="259" cy="262" r="11.5" stroke="#F1F5F9" stroke-width="1.7" fill="#FFFFFF" fill-opacity="0.08"/>
+    <line x1="259" y1="273" x2="259" y2="300" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <ellipse cx="259" cy="314" rx="28" ry="14" stroke="#38BDF8" stroke-width="1.45" fill="#38BDF8" fill-opacity="0.18"/>
+    <rect x="214" y="342" width="90" height="21" rx="10" stroke="#F87171" stroke-width="1.2" fill="#F87171" fill-opacity="0.22"/>
+    <rect x="338" y="142" width="124" height="250" rx="11" stroke="#34D399" stroke-width="2.1" fill="#34D399" fill-opacity="0.07"/>
+    <rect x="347" y="151" width="106" height="20" rx="9" stroke="#34D399" stroke-width="0.95" fill="#34D399" fill-opacity="0.22"/>
+    <ellipse cx="400" cy="204" rx="26" ry="14" stroke="#F87171" stroke-width="1.45" fill="#F87171" fill-opacity="0.18"/>
+    <circle cx="425" cy="195" r="5.4" stroke="#F87171" stroke-width="1.1" fill="#F87171" fill-opacity="0.22"/>
+    <line x1="400" y1="218" x2="400" y2="245" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="389" y1="256" x2="368" y2="256" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="360" cy="256" r="10.5" stroke="#FBBF24" stroke-width="1.35" fill="#FBBF24" fill-opacity="0.18"/>
+    <line x1="411" y1="256" x2="431" y2="256" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="400" cy="256" r="11.5" stroke="#F1F5F9" stroke-width="1.7" fill="#FFFFFF" fill-opacity="0.08"/>
+    <line x1="400" y1="267" x2="400" y2="294" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <ellipse cx="400" cy="308" rx="28" ry="14" stroke="#60A5FA" stroke-width="1.45" fill="#60A5FA" fill-opacity="0.18"/>
+    <circle cx="427" cy="299" r="5.4" stroke="#60A5FA" stroke-width="1.1" fill="#60A5FA" fill-opacity="0.22"/>
+    <rect x="350" y="346" width="100" height="21" rx="10" stroke="#34D399" stroke-width="1.2" fill="#34D399" fill-opacity="0.22"/>
+    <rect x="484" y="148" width="114" height="240" rx="11" stroke="#60A5FA" stroke-width="1.55" fill="#60A5FA" fill-opacity="0.07"/>
+    <rect x="493" y="157" width="96" height="20" rx="9" stroke="#60A5FA" stroke-width="0.95" fill="#60A5FA" fill-opacity="0.22"/>
+    <ellipse cx="541" cy="210" rx="26" ry="14" stroke="#2DD4BF" stroke-width="1.45" fill="#2DD4BF" fill-opacity="0.18"/>
+    <circle cx="538.7" cy="194" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="543.3" cy="194" r="1.45" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="541" y1="224" x2="541" y2="251" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="530" y1="262" x2="509" y2="262" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="501" cy="262" r="10.5" stroke="#FBBF24" stroke-width="1.35" fill="#FBBF24" fill-opacity="0.18"/>
+    <line x1="552" y1="262" x2="572" y2="262" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="541" cy="262" r="11.5" stroke="#F1F5F9" stroke-width="1.7" fill="#FFFFFF" fill-opacity="0.08"/>
+    <line x1="541" y1="273" x2="541" y2="300" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <ellipse cx="541" cy="314" rx="28" ry="14" stroke="#60A5FA" stroke-width="1.45" fill="#60A5FA" fill-opacity="0.18"/>
+    <circle cx="568" cy="305" r="5.4" stroke="#60A5FA" stroke-width="1.1" fill="#60A5FA" fill-opacity="0.22"/>
+    <rect x="496" y="342" width="90" height="21" rx="10" stroke="#60A5FA" stroke-width="1.2" fill="#60A5FA" fill-opacity="0.22"/>
+    <path d="M 317 259 L 336 259 L 332.2 255.9" stroke="#F1F5F9" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 336 265 L 317 265 L 320.8 268.1" stroke="#F1F5F9" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 463 259 L 482 259 L 478.2 255.9" stroke="#F1F5F9" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 482 265 L 463 265 L 466.8 268.1" stroke="#F1F5F9" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="202" y="434" width="396" height="110" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="256" y="464" width="288" height="26" rx="5" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04"/>
+    <rect x="222" y="462" width="34" height="30" rx="4" stroke="#F87171" stroke-width="1.5" fill="#F87171" fill-opacity="0.22"/>
+    <rect x="544" y="462" width="34" height="30" rx="4" stroke="#60A5FA" stroke-width="1.5" fill="#60A5FA" fill-opacity="0.22"/>
+    <line x1="400" y1="463" x2="400" y2="491" stroke="#34D399" stroke-width="1.2" stroke-dasharray="3,2" stroke-linecap="round"/>
+    <line x1="382" y1="477" x2="292" y2="477" stroke="#F87171" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="418" y1="477" x2="508" y2="477" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_blue)"/>
+    <circle cx="400" cy="477" r="5.2" stroke="#FFFFFF" stroke-width="1.1" fill="#34D399"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="248" y="86" class="sym" text-anchor="middle" fill="#F87171" font-size="8.4px" style="font-size:8.4px">ACIDIC (pH &lt; pI)</text>
+    <text x="400" y="86" class="sym" text-anchor="middle" fill="#34D399" font-size="8.4px" style="font-size:8.4px">ISOELECTRIC (pH = pI)</text>
+    <text x="552" y="86" class="sym" text-anchor="middle" fill="#60A5FA" font-size="8.4px" style="font-size:8.4px">ALKALINE (pH &gt; pI)</text>
+    <text x="216" y="129" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">1</text>
+    <text x="277.33" y="129" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">3</text>
+    <text x="338.67" y="129" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">5</text>
+    <text x="400" y="129" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" style="font-size:8.6px">7</text>
+    <text x="461.33" y="129" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">9</text>
+    <text x="522.67" y="129" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">11</text>
+    <text x="584" y="129" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">13</text>
+    <text x="216" y="106.5" class="sym" text-anchor="start" fill="#FFFFFF" font-size="8px" style="font-size:8px">pH</text>
+    <text x="259" y="170.3" class="sym" text-anchor="middle" fill="#F87171" font-size="8.1px" style="font-size:8.1px">CATIONIC</text>
+    <text x="259" y="213.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.2px" style="font-size:10.2px">H₃N</text>
+    <text x="284" y="204" class="sym" text-anchor="middle" fill="#F87171" font-size="8.9px" style="font-size:8.9px">+</text>
+    <text x="219" y="265.6" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.6px" style="font-size:9.6px">R</text>
+    <text x="298" y="265.6" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">H</text>
+    <text x="259" y="265.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" style="font-size:9.6px">Cα</text>
+    <text x="259" y="317.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.8px" style="font-size:9.8px">COOH</text>
+    <text x="259" y="355.7" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.6px" style="font-size:8.6px">Net charge: +1</text>
+    <text x="259" y="378" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.6px" style="font-size:7.6px">→ cathode (−)</text>
+    <text x="400" y="164.3" class="sym" text-anchor="middle" fill="#34D399" font-size="8.1px" style="font-size:8.1px">ZWITTERION</text>
+    <text x="400" y="207.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.2px" style="font-size:10.2px">H₃N</text>
+    <text x="425" y="198" class="sym" text-anchor="middle" fill="#F87171" font-size="8.9px" style="font-size:8.9px">+</text>
+    <text x="360" y="259.6" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.6px" style="font-size:9.6px">R</text>
+    <text x="439" y="259.6" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">H</text>
+    <text x="400" y="259.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" style="font-size:9.6px">Cα</text>
+    <text x="400" y="311.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.8px" style="font-size:9.8px">COO</text>
+    <text x="427" y="302" class="sym" text-anchor="middle" fill="#60A5FA" font-size="8.9px" style="font-size:8.9px">−</text>
+    <text x="400" y="359.7" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.6px" style="font-size:8.6px">Net charge: 0</text>
+    <text x="400" y="382" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.6px" style="font-size:7.6px">stays at origin</text>
+    <text x="541" y="170.3" class="sym" text-anchor="middle" fill="#60A5FA" font-size="8.1px" style="font-size:8.1px">ANIONIC</text>
+    <text x="541" y="213.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.2px" style="font-size:10.2px">H₂N</text>
+    <text x="501" y="265.6" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.6px" style="font-size:9.6px">R</text>
+    <text x="580" y="265.6" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">H</text>
+    <text x="541" y="265.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.6px" style="font-size:9.6px">Cα</text>
+    <text x="541" y="317.8" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.8px" style="font-size:9.8px">COO</text>
+    <text x="568" y="308" class="sym" text-anchor="middle" fill="#60A5FA" font-size="8.9px" style="font-size:8.9px">−</text>
+    <text x="541" y="355.7" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.6px" style="font-size:8.6px">Net charge: −1</text>
+    <text x="541" y="378" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.6px" style="font-size:7.6px">→ anode (+)</text>
+    <text x="326.5" y="244" class="tick" text-anchor="middle" fill="#60A5FA" font-size="7px" style="font-size:7px">+HO⁻</text>
+    <text x="326.5" y="253" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="6.8px" style="font-size:6.8px">−H⁺</text>
+    <text x="326.5" y="277" class="tick" text-anchor="middle" fill="#F87171" font-size="7.1px" style="font-size:7.1px">+H⁺</text>
+    <text x="472.5" y="244" class="tick" text-anchor="middle" fill="#60A5FA" font-size="7px" style="font-size:7px">+HO⁻</text>
+    <text x="472.5" y="253" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="6.8px" style="font-size:6.8px">−H⁺</text>
+    <text x="472.5" y="277" class="tick" text-anchor="middle" fill="#F87171" font-size="7.1px" style="font-size:7.1px">+H⁺</text>
+    <text x="400" y="454" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Electrophoresis Track &amp; Key Properties</text>
+    <text x="239" y="481" class="sym" text-anchor="middle" fill="#F87171" font-size="14px" style="font-size:14px">−</text>
+    <text x="561" y="481" class="sym" text-anchor="middle" fill="#60A5FA" font-size="14px" style="font-size:14px">+</text>
+    <text x="337" y="473" class="tick" text-anchor="middle" fill="#F87171" font-size="7.6px" style="font-size:7.6px">cation (+1)</text>
+    <text x="463" y="473" class="tick" text-anchor="middle" fill="#60A5FA" font-size="7.6px" style="font-size:7.6px">anion (−1)</text>
+    <text x="400" y="513" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="8.8px" style="font-size:8.8px">pI = (pKₐ₁ + pKₐ₂) / 2   ·   Glycine pI ≈ (2.3 + 9.6) / 2 = 6.0</text>
+    <text x="400" y="530" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">Dipolar salt: high m.p. (&gt;200 °C), crystalline, water-soluble, amphoteric buffer</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="206,103 194.3,100 188,100"/>
+    <circle id="dot_01" class="pin" cx="206" cy="103" r="3.6" fill="#F87171"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="100" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="100">1</text></g>
+    <polyline class="leader" points="232,210 203.4,206 188,206"/>
+    <circle id="dot_02" class="pin" cx="232" cy="210" r="3.6" fill="#F87171"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="206" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="206">2</text></g>
+    <line class="leader" x1="202" y1="354" x2="188" y2="350"/>
+    <circle id="dot_03" class="pin" cx="202" cy="354" r="3.6" fill="#F87171"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="350" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="350">3</text></g>
+    <polyline class="leader" points="222,477 199.9,474 188,474"/>
+    <circle id="dot_04" class="pin" cx="222" cy="477" r="3.6" fill="#F87171"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="474" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="474">4</text></g>
+    <line class="leader" x1="400" y1="392" x2="400" y2="404"/>
+    <circle id="dot_05" class="pin" cx="400" cy="392" r="3.6" fill="#34D399"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="331.87" cy="414" r="8" stroke="#34D399"/><text class="pin-num" x="331.87" y="414">5</text></g>
+    <polyline class="leader" points="594,103 605.7,100 612,100"/>
+    <circle id="dot_06" class="pin" cx="594" cy="103" r="3.6" fill="#60A5FA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="100" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="100">6</text></g>
+    <polyline class="leader" points="568,210 596.6,206 612,206"/>
+    <circle id="dot_07" class="pin" cx="568" cy="210" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="206" r="8" stroke="#2DD4BF"/><text class="pin-num" x="620" y="206">7</text></g>
+    <line class="leader" x1="598" y1="354" x2="612" y2="350"/>
+    <circle id="dot_08" class="pin" cx="598" cy="354" r="3.6" fill="#60A5FA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="350" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="350">8</text></g>
+    <polyline class="leader" points="578,477 600.1,474 612,474"/>
+    <circle id="dot_09" class="pin" cx="578" cy="477" r="3.6" fill="#60A5FA"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="474" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="474">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="104" text-anchor="end" fill="#FFFFFF">Acidic Medium</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="210" text-anchor="end" fill="#FFFFFF">Protonated –NH₃⁺</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="354" text-anchor="end" fill="#FFFFFF">Cationic Form (+1)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="478" text-anchor="end" fill="#FFFFFF">Cathode (−)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="400" y="418" text-anchor="middle" font-size="11px" fill="#FFFFFF" style="font-size:11px">Dipolar Zwitterion</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="104" text-anchor="start" fill="#FFFFFF">Alkaline Medium</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="210" text-anchor="start" fill="#FFFFFF">Neutral –NH₂ Group</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="354" text-anchor="start" fill="#FFFFFF">Anionic Form (−1)</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="478" text-anchor="start" fill="#FFFFFF">Anode (+)</text>
+  </g>
+</svg>

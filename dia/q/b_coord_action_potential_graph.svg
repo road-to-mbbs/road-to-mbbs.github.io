@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-083" data-subject="Biology" data-topic="b_coord">
+  <title id="svg_title">Action Potential &amp; Ion Channels</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Action Potential &amp; Ion Channels. RMP −70 mV, threshold −55 mV, peak +30 to +40 mV (PTB notes +50 mV) Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-083 · b_coord</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Action Potential &amp; Ion Channels</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">RMP −70 mV, threshold −55 mV, peak +30 to +40 mV (PTB notes +50 mV)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Coordination &amp; Control · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="252" y="122" width="338" height="316" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="252" y1="438" x2="252" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="308.33" y1="438" x2="308.33" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="364.67" y1="438" x2="364.67" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="421" y1="438" x2="421" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="477.33" y1="438" x2="477.33" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="533.67" y1="438" x2="533.67" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="590" y1="438" x2="590" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="438" x2="590" y2="438" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="395.87" x2="590" y2="395.87" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="364.27" x2="590" y2="364.27" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="311.6" x2="590" y2="311.6" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="248.4" x2="590" y2="248.4" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="185.2" x2="590" y2="185.2" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="143.07" x2="590" y2="143.07" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="122" x2="590" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="438" x2="600" y2="438" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="252" y1="438" x2="252" y2="112" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="252" y1="435" x2="252" y2="442" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="308.33" y1="435" x2="308.33" y2="442" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="364.67" y1="435" x2="364.67" y2="442" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="421" y1="435" x2="421" y2="442" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="477.33" y1="435" x2="477.33" y2="442" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="533.67" y1="435" x2="533.67" y2="442" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="590" y1="435" x2="590" y2="442" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="438" x2="255" y2="438" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="395.87" x2="255" y2="395.87" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="364.27" x2="255" y2="364.27" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="311.6" x2="255" y2="311.6" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="248.4" x2="255" y2="248.4" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="185.2" x2="255" y2="185.2" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="143.07" x2="255" y2="143.07" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="122" x2="255" y2="122" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="336.5" y="122" width="81.68" height="316" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.07"/>
+    <rect x="418.18" y="122" width="73.23" height="316" stroke="none" stroke-width="0" fill="#A78BFA" fill-opacity="0.07"/>
+    <line x1="252" y1="248.4" x2="590" y2="248.4" stroke="#94A3B8" stroke-width="1" stroke-dasharray="2,3" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="252" y1="364.27" x2="590" y2="364.27" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="6,4" stroke-linecap="round"/>
+    <line x1="252" y1="143.07" x2="590" y2="143.07" stroke="#F472B6" stroke-width="1.1" stroke-dasharray="3,5" stroke-opacity="0.65" stroke-linecap="round"/>
+    <path d="M 282.98 395.87 L 283.9 395.74 L 284.81 395.38 L 285.73 394.78 L 286.64 393.96 L 287.56 392.94 L 288.48 391.74 L 289.39 390.4 L 290.31 388.95 L 291.22 387.43 L 292.14 385.86 L 293.05 384.29 L 293.97 382.77 L 294.88 381.32 L 295.8 379.98 L 296.71 378.78 L 297.63 377.76 L 298.55 376.94 L 299.46 376.34 L 300.38 375.98 L 301.29 375.85 L 302.21 375.98 L 303.12 376.34 L 304.04 376.94 L 304.95 377.76 L 305.87 378.78 L 306.78 379.98 L 307.7 381.32 L 308.62 382.77 L 309.53 384.29 L 310.45 385.86 L 311.36 387.43 L 312.28 388.95 L 313.19 390.4 L 314.11 391.74 L 315.02 392.94 L 315.94 393.96 L 316.85 394.78 L 317.77 395.38 L 318.68 395.74 L 319.6 395.87" stroke="#CBD5E1" stroke-width="1.9" fill="none" stroke-dasharray="4,3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 252 395.87 L 253.69 395.87 L 255.38 395.87 L 257.07 395.87 L 258.76 395.87 L 260.45 395.87 L 262.14 395.87 L 263.83 395.87 L 265.52 395.87 L 267.21 395.87 L 268.9 395.87 L 270.59 395.87 L 272.28 395.87 L 273.97 395.87 L 275.66 395.87 L 277.35 395.87 L 279.04 395.87 L 280.73 395.87 L 282.42 395.87 L 284.11 395.87 L 285.8 395.87 L 287.49 395.87 L 289.18 395.87 L 290.87 395.87 L 292.56 395.87 L 294.25 395.87 L 295.94 395.87 L 297.63 395.87 L 299.32 395.87 L 301.01 395.87 L 302.7 395.87 L 304.39 395.87 L 306.08 395.84 L 307.77 395.46 L 309.46 394.62 L 311.15 393.36 L 312.84 391.71 L 314.53 389.71 L 316.22 387.44 L 317.91 384.95 L 319.6 382.32 L 321.29 379.62 L 322.98 376.93 L 324.67 374.33 L 326.36 371.91 L 328.05 369.72 L 329.74 367.84 L 331.43 366.31 L 333.12 365.19 L 334.81 364.5 L 336.5 364.27" stroke="#38BDF8" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="336.5,364.27 336.5,364.27 337.29,364.08 338.08,363.52 338.87,362.59 339.65,361.29 340.44,359.63 341.23,357.61 342.02,355.24 342.81,352.54 343.6,349.51 344.39,346.16 345.18,342.51 345.96,338.57 346.75,334.36 347.54,329.89 348.33,325.19 349.12,320.26 349.91,315.14 350.7,309.83 351.48,304.36 352.27,298.76 353.06,293.04 353.85,287.23 354.64,281.35 355.43,275.42 356.22,269.47 357.01,263.51 357.79,257.59 358.58,251.7 359.37,245.89 360.16,240.17 360.95,234.57 361.74,229.1 362.53,223.8 363.31,218.67 364.1,213.74 364.89,209.04 365.68,204.57 366.47,200.36 367.26,196.42 368.05,192.77 368.84,189.42 369.62,186.39 370.41,183.69 371.2,181.32 371.99,179.31 372.78,177.64 373.57,176.35 374.36,175.41 375.14,174.85 375.93,174.67 375.93,364.27" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.14" stroke-linejoin="round"/>
+    <path d="M 336.5 364.27 L 337.29 364.08 L 338.08 363.52 L 338.87 362.59 L 339.65 361.29 L 340.44 359.63 L 341.23 357.61 L 342.02 355.24 L 342.81 352.54 L 343.6 349.51 L 344.39 346.16 L 345.18 342.51 L 345.96 338.57 L 346.75 334.36 L 347.54 329.89 L 348.33 325.19 L 349.12 320.26 L 349.91 315.14 L 350.7 309.83 L 351.48 304.36 L 352.27 298.76 L 353.06 293.04 L 353.85 287.23 L 354.64 281.35 L 355.43 275.42 L 356.22 269.47 L 357.01 263.51 L 357.79 257.59 L 358.58 251.7 L 359.37 245.89 L 360.16 240.17 L 360.95 234.57 L 361.74 229.1 L 362.53 223.8 L 363.31 218.67 L 364.1 213.74 L 364.89 209.04 L 365.68 204.57 L 366.47 200.36 L 367.26 196.42 L 368.05 192.77 L 368.84 189.42 L 369.62 186.39 L 370.41 183.69 L 371.2 181.32 L 371.99 179.31 L 372.78 177.64 L 373.57 176.35 L 374.36 175.41 L 375.14 174.85 L 375.93 174.67" stroke="#F87171" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="375.93,364.27 375.93,174.67 377.17,174.88 378.41,175.54 379.65,176.63 380.89,178.14 382.13,180.08 383.37,182.43 384.61,185.19 385.85,188.35 387.09,191.88 388.33,195.79 389.57,200.05 390.81,204.64 392.04,209.56 393.28,214.77 394.52,220.26 395.76,226 397,231.98 398.24,238.18 399.48,244.55 400.72,251.09 401.96,257.76 403.2,264.54 404.44,271.4 405.68,278.32 406.92,285.27 408.16,292.21 409.4,299.13 410.63,305.99 411.87,312.77 413.11,319.44 414.35,325.98 415.59,332.36 416.83,338.55 418.07,344.53 419.31,350.28 420.55,355.77 421.79,360.98 423.03,365.89 424.27,370.49 425.51,374.74 426.75,378.65 427.99,382.19 429.22,385.34 430.46,388.1 431.7,390.45 432.94,392.39 434.18,393.91 435.42,394.99 436.66,395.65 437.9,395.87 437.9,364.27" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.1" stroke-linejoin="round"/>
+    <path d="M 375.93 174.67 L 377.17 174.88 L 378.41 175.54 L 379.65 176.63 L 380.89 178.14 L 382.13 180.08 L 383.37 182.43 L 384.61 185.19 L 385.85 188.35 L 387.09 191.88 L 388.33 195.79 L 389.57 200.05 L 390.81 204.64 L 392.04 209.56 L 393.28 214.77 L 394.52 220.26 L 395.76 226 L 397 231.98 L 398.24 238.18 L 399.48 244.55 L 400.72 251.09 L 401.96 257.76 L 403.2 264.54 L 404.44 271.4 L 405.68 278.32 L 406.92 285.27 L 408.16 292.21 L 409.4 299.13 L 410.63 305.99 L 411.87 312.77 L 413.11 319.44 L 414.35 325.98 L 415.59 332.36 L 416.83 338.55 L 418.07 344.53 L 419.31 350.28 L 420.55 355.77 L 421.79 360.98 L 423.03 365.89 L 424.27 370.49 L 425.51 374.74 L 426.75 378.65 L 427.99 382.19 L 429.22 385.34 L 430.46 388.1 L 431.7 390.45 L 432.94 392.39 L 434.18 393.91 L 435.42 394.99 L 436.66 395.65 L 437.9 395.87" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 437.9 395.87 L 439.2 397.1 L 440.49 398.32 L 441.79 399.54 L 443.08 400.74 L 444.38 401.94 L 445.67 403.11 L 446.97 404.26 L 448.27 405.38 L 449.56 406.48 L 450.86 407.54 L 452.15 408.56 L 453.45 409.55 L 454.74 410.49 L 456.04 411.39 L 457.34 412.25 L 458.63 413.05 L 459.93 413.79 L 461.22 414.49 L 462.52 415.12 L 463.81 415.7 L 465.11 416.21 L 466.4 416.66 L 467.7 417.05 L 469 417.37 L 470.29 417.62 L 471.59 417.81 L 472.88 417.93 L 474.18 417.98 L 475.47 417.98 L 476.77 417.97 L 478.07 417.94 L 479.36 417.89 L 480.66 417.83 L 481.95 417.76 L 483.25 417.68 L 484.54 417.58 L 485.84 417.47 L 487.14 417.34 L 488.43 417.2 L 489.73 417.05 L 491.02 416.89 L 492.32 416.71 L 493.61 416.53 L 494.91 416.33 L 496.21 416.12 L 497.5 415.89 L 498.8 415.66 L 500.09 415.42 L 501.39 415.16 L 502.68 414.9" stroke="#A78BFA" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 502.68 414.9 L 504.43 414.52 L 506.18 414.13 L 507.92 413.73 L 509.67 413.3 L 511.42 412.87 L 513.16 412.42 L 514.91 411.96 L 516.65 411.48 L 518.4 411 L 520.15 410.51 L 521.89 410 L 523.64 409.5 L 525.39 408.98 L 527.13 408.46 L 528.88 407.94 L 530.62 407.42 L 532.37 406.89 L 534.12 406.37 L 535.86 405.84 L 537.61 405.32 L 539.36 404.8 L 541.1 404.29 L 542.85 403.78 L 544.6 403.28 L 546.34 402.79 L 548.09 402.31 L 549.83 401.84 L 551.58 401.38 L 553.33 400.93 L 555.07 400.49 L 556.82 400.07 L 558.57 399.67 L 560.31 399.28 L 562.06 398.91 L 563.81 398.56 L 565.55 398.22 L 567.3 397.91 L 569.04 397.62 L 570.79 397.34 L 572.54 397.09 L 574.28 396.86 L 576.03 396.66 L 577.78 396.47 L 579.52 396.31 L 581.27 396.18 L 583.01 396.07 L 584.76 395.98 L 586.51 395.92 L 588.25 395.88 L 590 395.87" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="375.93" cy="174.67" r="4.5" stroke="#FFFFFF" stroke-width="1.3" fill="#F87171"/>
+    <line x1="305.52" y1="417.87" x2="305.52" y2="399.87" stroke="#FDE047" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <rect x="336.5" y="498" width="81.68" height="22" rx="4" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.18"/>
+    <rect x="418.18" y="498" width="73.23" height="22" rx="4" stroke="#A78BFA" stroke-width="1.4" fill="#A78BFA" fill-opacity="0.18"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="252" y="455" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="308.33" y="455" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">1</text>
+    <text x="364.67" y="455" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">2</text>
+    <text x="421" y="455" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">3</text>
+    <text x="477.33" y="455" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">4</text>
+    <text x="533.67" y="455" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">5</text>
+    <text x="590" y="455" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">6</text>
+    <text x="244" y="441.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">−90</text>
+    <text x="244" y="399.37" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">−70</text>
+    <text x="244" y="367.77" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">−55</text>
+    <text x="244" y="315.1" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">−30</text>
+    <text x="244" y="251.9" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="244" y="188.7" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">+30</text>
+    <text x="244" y="146.57" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">+50</text>
+    <text x="244" y="125.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">+60</text>
+    <text x="421" y="474" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">Time (ms)</text>
+    <text x="208" y="280" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" transform="rotate(-90 208 280)" style="font-size:12px">Membrane potential (mV)</text>
+    <text x="586" y="138.07" class="tick" text-anchor="end" fill="#F472B6" font-size="8px" style="font-size:8px">PTB note: +50 mV</text>
+    <text x="375.93" y="164.67" class="sym" text-anchor="middle" fill="#F87171" font-size="9.2px" style="font-size:9.2px">+30 to +40 mV</text>
+    <text x="341.93" y="320.03" class="tick" text-anchor="end" fill="#F87171" font-size="8.2px" font-weight="700" style="font-size:8.2px">Na⁺ in ↑</text>
+    <text x="411.93" y="235.76" class="tick" text-anchor="start" fill="#34D399" font-size="8.2px" font-weight="700" style="font-size:8.2px">↓ K⁺ out</text>
+    <text x="474.52" y="429.99" class="tick" text-anchor="middle" fill="#A78BFA" font-size="8px" style="font-size:8px">−80 mV</text>
+    <text x="305.52" y="427.87" class="tick" text-anchor="middle" fill="#FDE047" font-size="7.8px" style="font-size:7.8px">Stim.</text>
+    <text x="377.34" y="512.5" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.2px" font-weight="700" style="font-size:8.2px">Absolute</text>
+    <text x="454.8" y="512.5" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.2px" font-weight="700" style="font-size:8.2px">Relative</text>
+    <text x="413.96" y="533" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.1px" style="font-size:8.1px">Ensures one-way impulse travel</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="375.93,174.67 206,164 188,164"/>
+    <circle id="dot_01" class="pin" cx="375.93" cy="174.67" r="3.6" fill="#F87171"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="164" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="164">1</text></g>
+    <polyline class="leader" points="356.78,265.21 206,248 188,248"/>
+    <circle id="dot_02" class="pin" cx="356.78" cy="265.21" r="3.6" fill="#F87171"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="248" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="248">2</text></g>
+    <polyline class="leader" points="336.5,364.27 206,332 188,332"/>
+    <circle id="dot_03" class="pin" cx="336.5" cy="364.27" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="332" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="332">3</text></g>
+    <polyline class="leader" points="270.03,395.87 206,400 188,400"/>
+    <circle id="dot_04" class="pin" cx="270.03" cy="395.87" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="400" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="400">4</text></g>
+    <polyline class="leader" points="301.01,375.87 206,470 188,470"/>
+    <circle id="dot_05" class="pin" cx="301.01" cy="375.87" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="470" r="8" stroke="#CBD5E1"/><text class="pin-num" x="180" y="470">5</text></g>
+    <polyline class="leader" points="406.35,282.11 594,242 612,242"/>
+    <circle id="dot_06" class="pin" cx="406.35" cy="282.11" r="3.6" fill="#34D399"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="242" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="242">6</text></g>
+    <polyline class="leader" points="550.57,401.64 594,368 612,368"/>
+    <circle id="dot_07" class="pin" cx="550.57" cy="401.64" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="368" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="368">7</text></g>
+    <polyline class="leader" points="474.52,417.99 594,434 612,434"/>
+    <circle id="dot_08" class="pin" cx="474.52" cy="417.99" r="3.6" fill="#A78BFA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="434" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="434">8</text></g>
+    <polyline class="leader" points="491.42,509 594,506 612,506"/>
+    <circle id="dot_09" class="pin" cx="491.42" cy="509" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="506" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="506">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="168" text-anchor="end" fill="#FFFFFF">Action potential peak</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="252" text-anchor="end" fill="#FFFFFF">Depolarization (Na⁺)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="336" text-anchor="end" fill="#FFFFFF">Threshold (−55 mV)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="404" text-anchor="end" fill="#FFFFFF">Resting potential</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="474" text-anchor="end" fill="#FFFFFF">Failed stimulus</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="246" text-anchor="start" fill="#FFFFFF">Repolarization (K⁺)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="372" text-anchor="start" fill="#FFFFFF">Na⁺/K⁺ pump recovery</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="438" text-anchor="start" fill="#FFFFFF">Hyperpolarization</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="510" text-anchor="start" fill="#FFFFFF">Refractory period</text>
+  </g>
+</svg>
