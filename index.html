@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.">
 <meta name="theme-color" content="#F6F9F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0B1414" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -348,6 +348,7 @@ header{position:sticky}
 .qt,.tile{background:var(--surface)!important;border:1px solid var(--bd)!important;box-shadow:var(--sh-card)}
 .welcome h1{font-family:var(--f-disp);font-size:26px;line-height:32px;background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--tx)}
 .btn.gold::after,.chip.pro::after{display:none}
+.pcards.p6{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 /* v7 design system (Dec 2026, shared: keep identical in Road to MBBS and Road to Sarkari Naukri).
    Everything reads the tokens set in each app's tokens7.css: light by default, dark by the phone's setting or the
    student's own choice. Calm surfaces, one strong colour, 4px spacing, motion under 300 ms and none when the phone
@@ -955,8 +956,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 29,000+ MCQs on the PMDC syllabus.',
-  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '29,000+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '28,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -966,8 +967,9 @@ const EXAM = {
   // passes: each opens a tier (like Claude's Pro / Max): the plan table shows ✓ and ✗ for every feature
   // Dec 2026 (the owner): every pass opens everything; the only choice is how long. Rs 999 / 3,499 / 4,999.
   // 10 Dec: 1 month is Rs 1,499 (id b1; a1 at Rs 999 is an old pass). The 3-month pass gave way to a year (Rs 4,999, shown as % off paying monthly); the year opens selected.
-  plans: [{ id: 'b1', n: '1 month', p: 1499, d: 30, tier: 4 }, { id: 'a6', n: '6 months', p: 3499, d: 183, tier: 4 },
-    { id: 'y1', n: '1 year', p: 4999, d: 365, tier: 4, tag: 'Best value', year: true }],
+  // 15 Dec (the owner approved): a 3-month pass at Rs 2,499 (id c3; a3 at Rs 1,999 is an old pass).
+  plans: [{ id: 'b1', n: '1 month', p: 1499, d: 30, tier: 4 }, { id: 'c3', n: '3 months', p: 2499, d: 90, tier: 4 },
+    { id: 'a6', n: '6 months', p: 3499, d: 183, tier: 4 }, { id: 'y1', n: '1 year', p: 4999, d: 365, tier: 4, tag: 'Best value', year: true }],
   defaultPlan: 'y1',
   // passes sold before: they keep the tier they were sold with (names for the status line, restore and approval)
   oldPlans: [{ id: 'w1', n: '7 days', p: 99, d: 7, tier: 1 }, { id: 'm1', n: '30 days', p: 399, d: 30, tier: 2 },
@@ -981,7 +983,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'Daily practice, notes & formula sheets', '30 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 29,000+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 28,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -4759,8 +4761,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":589,"p_work":515,"p_rot":60,"p_fluid":48,"p_wave":839,"p_thermo":8,"p_estat":297,"p_curr":867,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":234,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":875,"l_prob":1907,"c_thermo":1608,"c_elec":21,"e_punct":1087,"e_vocab":105,"e_tense":1268,"e_prep":78,"e_agree":1321,"e_correct":759,"l_deduct":1474,"l_crit":42,"b_inher":1570,"b_evo":32,"b_mol":1448,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":263,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18396; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 29000;
+EXAM.genCount = {"p_vec":5,"p_force":577,"p_work":528,"p_rot":60,"p_fluid":48,"p_wave":847,"p_thermo":8,"p_estat":289,"p_curr":840,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":246,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":827,"l_prob":1884,"c_thermo":1625,"c_elec":21,"e_punct":1074,"e_vocab":105,"e_tense":1273,"e_prep":78,"e_agree":1316,"e_correct":760,"l_deduct":1493,"l_crit":42,"b_inher":1565,"b_evo":32,"b_mol":1403,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18286; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 28000;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -7300,6 +7302,9 @@ function m7source(c) {
 const m7count = c => c.count === 'custom' ? Math.max(5, Math.min(200, +c.custom || 30)) : +c.count;
 function m7avail(c) { const s = m7source(c); return s.gen.length ? Infinity : s.list.length; }
 function m7limit() { return MA.pro() || !MA.gates.daily ? Infinity : MA.freeLeft(); }
+// optional gates (an app sets them in MARA_GATES): mist = mistake drills, big = [count, feature] for long Marathons
+const m7mistOk = () => !MA.gates.mist || MA.can(MA.gates.mist);
+const m7bigLocked = n => !!(MA.gates.big && n >= MA.gates.big[0] && !MA.pro() && !MA.can(MA.gates.big[1]));
 function m7draw(c, n) {
   const src = m7source(c);
   const split = c.split && c.source === 'all' ? c.split : null;
@@ -7340,7 +7345,7 @@ V.marathon = () => {
     (c.timing === 'total' ? '<div class="chips7 sm">' + [10, 20, 30, 45, 60, 90, 100, 120, 180, 200].map(v => '<button class="chip7' + (c.min == v ? ' on' : '') + '" data-act="m7set" data-arg="min:' + v + '">' + v + ' min</button>').join('') + '<button class="chip7" data-act="m7set" data-arg="min:' + n + '">1 min a Q</button></div>' : '') +
     (c.timing === 'perq' ? '<div class="chips7 sm">' + [30, 45, 60, 90].map(v => '<button class="chip7' + (c.perQ == v ? ' on' : '') + '" data-act="m7set" data-arg="perQ:' + v + '">' + v + ' s</button>').join('') + '</div>' : '');
   const src = '<div class="src7">' + [['all', 'All questions', 'layers'], ['past', 'Real past papers', 'file'], ['mist', 'My mistakes', 'redo'], ['unseen', 'Not seen yet', 'eye']].map(([k, l, ic]) =>
-    '<button class="sc7' + (c.source === k ? ' on' : '') + '" data-act="m7set" data-arg="source:' + k + '">' + ic7(ic) + '<span><b>' + l + '</b><small>' + (k === 'past' && !pastOk ? ic7('lock', 'lk7') + ' Pro' : srcN(k) + ' available') + '</small></span></button>').join('') + '</div>';
+    '<button class="sc7' + (c.source === k ? ' on' : '') + '" data-act="m7set" data-arg="source:' + k + '">' + ic7(ic) + '<span><b>' + l + '</b><small>' + ((k === 'past' && !pastOk) || (k === 'mist' && !m7mistOk()) ? ic7('lock', 'lk7') + ' Pro' : srcN(k) + ' available') + '</small></span></button>').join('') + '</div>';
   const subj = '<div class="chips7">' + subs.map(s => '<button class="chip7' + (!c.subj.length || c.subj.includes(s.id) ? ' on' : '') + '" data-act="m7subj" data-arg="' + s.id + '">' + m7e(s.n) + (s.few ? ' <span class="tag7">few Qs</span>' : '') + '</button>').join('') + '</div>' +
     '<details class="ch7"' + (c.ch.length ? ' open' : '') + '><summary>' + ic7('list') + ' Chapters' + (c.ch.length ? ' · ' + c.ch.length + ' picked' : ' · all') + '</summary>' +
     subs.filter(s => !c.subj.length || c.subj.includes(s.id)).map(s => '<div class="chg7"><small class="k7">' + m7e(s.n) + '</small><div class="chips7 sm">' + s.topics.map(([t, tn]) => '<button class="chip7' + (c.ch.includes(t) ? ' on' : '') + '" data-act="m7ch" data-arg="' + t + '">' + m7e(tn) + '</button>').join('') + '</div></div>').join('') + '</details>';
@@ -7348,6 +7353,7 @@ V.marathon = () => {
     '<div class="tgl7row"><span><b>Negative marking</b><small>' + (c.neg ? '−' + c.neg + ' for each wrong answer. Blanks cost nothing.' : 'Off: a wrong answer costs nothing.') + '</small></span>' + m7seg('neg', c.neg, [[0, 'Off'], [0.25, '−0.25']]) + '</div>';
   let cta, note = '';
   if (!avail) { cta = '<button class="btn7 pri" disabled>No questions here yet</button>'; note = '<button class="btn7 ghost sm" data-act="m7set" data-arg="source:all">Switch to All questions</button>'; }
+  else if (m7bigLocked(n)) { cta = '<button class="btn7 pri" data-act="m7big">' + ic7('lock') + ' ' + n + '-Q Marathons need Pro</button>'; note = '<small class="hint7">Free: up to ' + (MA.gates.big[0] - 1) + ' questions a Marathon.</small>'; }
   else if (lim <= 0) { cta = '<button class="btn7 pri" data-act="m7limit">' + ic7('lock') + ' Free questions done for today</button>'; }
   else { cta = '<button class="btn7 pri" data-act="m7start">' + (can < n ? 'Start ' + can + '-Q Marathon' : 'Start ' + n + '-Q Marathon') + '</button>';
     if (can < n) note = '<small class="hint7">' + (avail < n ? (avail === 1 ? 'Only 1 question matches. ' : 'Only ' + m7n(avail) + ' questions match. ') : '') + (lim < n && lim < avail ? 'Free today: ' + lim + ' questions left.' : '') + '</small>'; }
@@ -7362,7 +7368,8 @@ V.marathon = () => {
 function m7saveCfg() { m7put('cfg', M7.cfg); }
 ACT.m7set = a => {
   const [k, v] = String(a).split(':'), c = M7.cfg;
-  if (k === 'source' && v === 'past' && !MA.canPast()) { MA.needPro('past'); return; }
+  if (k === 'source' && v === 'past' && !MA.canPast()) { MA.needPro(MA.gates.past || 'past'); return; }
+  if (k === 'source' && v === 'mist' && !m7mistOk()) { MA.needPro(MA.gates.mist); return; }
   if (k === 'source' && v === 'past') MA.pastLoad(() => render());
   c[k] = ['count', 'min', 'perQ', 'neg'].includes(k) && v !== 'custom' ? +v : v;
   if (k === 'count' && v !== 'custom' && c.timing === 'total') c.min = Math.round(+v * MA.secPerQ / 60);
@@ -7380,9 +7387,12 @@ ACT.m7preset = id => {
   M7.cfg = c; m7saveCfg(); render();
 };
 ACT.m7limit = () => MA.needPro('daily');
+ACT.m7big = () => MA.needPro(MA.gates.big[1]);
 ACT.m7start = () => {
   const c = M7.cfg, n = Math.min(m7count(c), m7avail(c), m7limit());
   if (n <= 0) return;
+  if (m7bigLocked(m7count(c))) return ACT.m7big();
+  if (c.source === 'mist' && !m7mistOk()) return MA.needPro(MA.gates.mist);
   if (c.source === 'past' && !MA.past().length) { toast('Loading the real papers…'); MA.pastLoad(() => ACT.m7start()); return; }
   const items = m7draw(c, n); if (!items.length) { toast('No questions here yet'); return; }
   const p = MA.presets.find(x => x.id === c.preset);
@@ -7546,7 +7556,7 @@ V.m7res = () => {
     (dl != null ? '<span class="dl7 ' + (dl >= 0 ? 'up' : 'down') + '">' + ic7(dl >= 0 ? 'trend' : 'chart') + ' ' + (dl >= 0 ? '+' : '') + dl + ' vs your last ' + L.prev.length + '</span>' : '<span class="dl7">Your first Marathon is done.</span>') + '</div></div>' +
     '<div class="stats7"><div><b>' + L.acc + '%</b><small>accuracy</small></div><div><b>' + L.c + '/' + L.w + '/' + L.b + '</b><small>right / wrong / blank</small></div><div><b>' + L.spq + ' s</b><small>a question</small></div></div>';
   const wrongN = L.items.filter(x => x.p !== x.a).length;
-  const acts = '<div class="acts7"><button class="btn7 pri" data-act="m7retry"' + (wrongN ? '' : ' disabled') + '>' + ic7('redo') + ' Retry the ' + wrongN + ' I missed</button><div class="row7"><button class="btn7 sec" data-go="m7rev">' + ic7('eye') + ' Review answers</button>' +
+  const acts = '<div class="acts7"><button class="btn7 pri" data-act="m7retry"' + (wrongN ? '' : ' disabled') + '>' + ic7(m7mistOk() ? 'redo' : 'lock') + ' Retry the ' + wrongN + ' I missed</button><div class="row7"><button class="btn7 sec" data-go="m7rev">' + ic7('eye') + ' Review answers</button>' +
     '<a class="btn7 sec" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent('I scored ' + L.net + '/' + L.n + ' (' + L.acc + '% accuracy) in a ' + L.n + '-question ' + MA.short + ' Marathon on ' + MA.name + '. Try one: ' + MA.url) + '">' + ic7('share') + ' Share</a></div></div>';
   const negCard = L.neg && L.w ? '<div class="card7 note7 warn"><b>' + ic7('alert') + ' Guessing cost you ' + (L.w * L.neg) + ' marks</b><p>' + L.w + ' wrong answers × ' + L.neg + '. ' + (L.b ? 'Your ' + L.b + ' blanks cost nothing. ' : '') + 'Without those guesses your score would be ' + L.c + '. Guess only when you can rule out two options.</p></div>' : '';
   const sub = Object.entries(L.subj).map(([s, x]) => { const p = Math.round(x.c * 100 / x.n); return '<div class="sb7"><div class="row7 sp"><span>' + m7e(MA.subjName(s)) + '</span><b>' + x.c + '/' + x.n + '</b></div><div class="bar7l"><i class="' + (p >= 70 ? 'good' : p >= 45 ? 'mid' : 'low') + '" style="transform:scaleX(' + (p / 100).toFixed(3) + ')"></i></div></div>'; }).join('');
@@ -7572,6 +7582,7 @@ ACT.m7retry = () => {
   const L = m7get('last', null); if (!L) return;
   const items = L.items.filter(x => x.p !== x.a).map(x => { const ord = m7shuf(x.o.map((_, i) => i)); return { id: x.id, t: x.t, s: x.s, q: x.q, o: ord.map(i => x.o[i]), a: ord.indexOf(x.a), e: x.e, src: x.src }; });
   if (!items.length) return;
+  if (!m7mistOk()) return MA.needPro(MA.gates.mist);
   const lim = m7limit(); if (lim <= 0) return MA.needPro('daily');
   m7begin({ title: 'Retry my mistakes', preset: 'retry', items: items.slice(0, lim), mode: 'study', timing: 'none', neg: 0, source: 'mist' });
 };
