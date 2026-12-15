@@ -965,7 +965,7 @@ const EXAM = {
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
-  total: 180, minutes: 180, secPerQ: 60, mini: 50, diagN: 30, diagName: 'MDCAT check', freeDaily: 30, dailyGoal: 40, trialHours: 1,
+  total: 180, minutes: 180, secPerQ: 60, mini: 50, diagN: 30, diagName: 'MDCAT check', freeDaily: 15, dailyGoal: 40, trialHours: 1,
   defaultName: 'Doctor-to-be', papers: 20, paperSalt: 'v1', patternName: 'PMDC MDCAT pattern',
   format: [['bio', 81], ['chem', 45], ['phy', 36], ['eng', 9], ['lr', 9]],
   // passes: each opens a tier (like Claude's Pro / Max): the plan table shows ✓ and ✗ for every feature
@@ -981,12 +981,13 @@ const EXAM = {
     { id: 'a3', n: '3 months', p: 1999, d: 90, tier: 4 }, { id: 'a1', n: '1 month', p: 999, d: 30, tier: 4 }],
   // what the same preparation costs elsewhere: online MDCAT courses' own published prices (checked Dec 2026), never named
   fees: [['Online MDCAT courses', 'Rs 6,000–30,000'], ['Full online MDCAT bundles', 'Rs 50,000–70,000']],
+  // 15 Dec (the owner): the free tier is a taste. 15 MCQs a day, 10 new cards, Marathons up to 10, one formula sheet; the rest needs a pass.
   // Dec 2026 (v7): one paid label everywhere. Old passes keep their tier number; every paid tier reads 'Pro'.
   tiers: ['Free', 'Pro', 'Pro', 'Pro', 'Pro'],
   tierLine: ['', 'A focused week of unlimited practice', 'Real exam practice, real past papers', 'Everything to master the paper', 'Every feature, for good'],
   // [key, name, what it gives, lowest tier]
   features: [
-    ['free', 'Daily practice, notes & formula sheets', '30 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
+    ['free', 'A free taste every day', '15 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
     ['practice', 'Unlimited Practice', 'All 29,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
@@ -998,6 +999,9 @@ const EXAM = {
     ['college6', 'College Predictor', 'Every college’s last closing merit and the marks you need for each', 1],
     ['explain6', 'Explain this', 'A teacher-style explanation of any answer, in English or Roman Urdu', 1],
     ['vault', 'Mistake Vault', 'Every wrong answer saved, re-tested after 48 hours', 1],
+    ['marathon', 'Long Marathons', 'Marathons longer than 10 MCQs, up to the full 180-MCQ paper', 1],
+    ['formula', 'Formula sheets & quick reference', 'Every Physics and Chemistry formula, constants and units on one page each', 1],
+    ['fix4', 'Weak-topic fixer', 'Your weakest topics from your own answers, each with notes and 10 MCQs', 1],
     ['hall', 'Exam Hall', 'Full 180-MCQ papers laid out like the real paper, one page, one submit', 2],
     ['past', 'Real Past Papers', '4,464 real MCQs from 36 papers: every board, 2008–2026', 2],
     ['subject', 'Subject Tests', 'The exact MDCAT section sizes, timed', 2],
@@ -1009,7 +1013,7 @@ const EXAM = {
     ['custom', 'Custom Test Builder', 'Your subjects, your topics, your timer', 3],
     ['expected', '2027 Most-Expected Papers', '5 full forecast papers built from what real papers asked most', 4],
     ['final', 'Final-30-Days Battle Plan', 'A day-by-day plan for the last month', 4]],
-  freeNote: 'Free forever: 30 practice MCQs a day, the daily challenge, 20 new flashcards a day, one mini mock, a 15-MCQ taste of a real paper, all notes, formula sheets, the guide and the MDCAT check.',
+  freeNote: 'Free forever: 15 practice MCQs a day, the daily challenge, 10 new flashcards a day, Marathons of up to 10 MCQs, one mini mock, a 15-MCQ taste of a real paper, three full notes topics, one formula sheet, the guide and the MDCAT check.',
   // topics that MDCAT prep sites' analyses of past papers flag as tested most often - where to start, not a prediction
   highYield: ['b_cell', 'b_enz', 'b_energy', 'b_circ', 'b_coord', 'b_homeo', 'b_inher', 'c_eq', 'c_thermo', 'c_elec', 'c_org', 'c_hc', 'c_ald',
     'p_estat', 'p_curr', 'p_wave', 'p_emag', 'p_modern'],
@@ -4765,8 +4769,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":586,"p_work":526,"p_rot":60,"p_fluid":48,"p_wave":839,"p_thermo":8,"p_estat":302,"p_curr":839,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":240,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":850,"l_prob":1911,"c_thermo":1615,"c_elec":21,"e_punct":1064,"e_vocab":105,"e_tense":1269,"e_prep":78,"e_agree":1292,"e_correct":754,"l_deduct":1545,"l_crit":42,"b_inher":1580,"b_evo":32,"b_mol":1439,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":258,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18384; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 29000;
+EXAM.genCount = {"p_vec":5,"p_force":598,"p_work":518,"p_rot":60,"p_fluid":48,"p_wave":821,"p_thermo":8,"p_estat":308,"p_curr":844,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":238,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":855,"l_prob":1958,"c_thermo":1598,"c_elec":21,"e_punct":1073,"e_vocab":105,"e_tense":1275,"e_prep":78,"e_agree":1319,"e_correct":770,"l_deduct":1457,"l_crit":42,"b_inher":1549,"b_evo":32,"b_mol":1457,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":264,"p_elec":82};
+EXAM.qWritten = 6198; EXAM.qGen = 18375; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 29000;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -5271,7 +5275,7 @@ V.learn = () => ({ title: 'Learn', tab: 'learn', html:
   row(esc(EXAM.short) + ' guide', 'Format, passing marks, the steps and test-day strategy', 'data-go="guide"') +
   row('Aggregate calculator', 'Work out your merit', 'data-go="agg"') });
 // flashcards: a simple spaced-repetition schedule (again: 1 day, good: ×2.5, easy: ×3.5)
-const CARD_NEW_FREE = 20, CARD_NEW_PRO = 60;
+const CARD_NEW_FREE = 10, CARD_NEW_PRO = 60;
 function cardDay() { if (!S.cardDay || S.cardDay.d !== today()) S.cardDay = { d: today(), n: 0 }; return S.cardDay; }
 const newCardsLeft = () => Math.max(0, (isPro() ? CARD_NEW_PRO : CARD_NEW_FREE) - cardDay().n);
 const dueCards = t => CARDS.filter(c => S.cards[c.id] && S.cards[c.id].due <= today() && (!t || c.t === t));
@@ -5299,8 +5303,11 @@ ACT.rate = g => {
   CD.i++; CD.flip = false; save(); render();
 };
 V.notes = () => ({ title: 'Quick-revision notes', tab: 'learn', html: EXAM.subjects.map(s => '<div class="card"><h3><span class="dot" style="background:' + s.c + '"></span>' + esc(s.n) + '</h3>' + s.topics.map(([t, n]) => '<div class="trow tap" data-go="topicp" data-arg="' + t + '"><div><b>' + esc(n) + '</b><small>' + ((typeof NOTES !== 'undefined' && NOTES[t]) || []).length + ' key points</small></div><span class="chev">›</span></div>').join('') + '</div>').join('') });
-V.formulas = () => ({ title: 'Formula sheets', tab: 'learn', html: Object.keys(FORMULAS).map(s => '<div class="card"><h3><span class="dot" style="background:' + (SUBJ[s] || {}).c + '"></span>' + esc((SUBJ[s] || {}).n || s) + '</h3>' +
-  FORMULAS[s].map(([t, n, f]) => '<div class="frow"><small>' + esc(TOPIC[t] ? TOPIC[t].n : t) + '</small><b>' + esc(n) + '</b><code>' + esc(f) + '</code></div>').join('') + '</div>').join('') });
+// 15 Dec: the first sheet is free as a taste; the others open with a pass (feature formula)
+V.formulas = () => ({ title: 'Formula sheets', tab: 'learn', html: Object.keys(FORMULAS).map((s, i) => '<div class="card"><h3><span class="dot" style="background:' + (SUBJ[s] || {}).c + '"></span>' + esc((SUBJ[s] || {}).n || s) + (i && !has('formula') ? lock('formula') : '') + '</h3>' +
+  (i && !has('formula') ? '<p class="mute">' + FORMULAS[s].length + ' formulas on one page. Opens with any pass.</p><button class="btn gold" data-act="needF">See the passes</button>' :
+  FORMULAS[s].map(([t, n, f]) => '<div class="frow"><small>' + esc(TOPIC[t] ? TOPIC[t].n : t) + '</small><b>' + esc(n) + '</b><code>' + esc(f) + '</code></div>').join('')) + '</div>').join('') });
+ACT.needF = () => need('formula');
 V.guide = () => ({ title: EXAM.short + ' guide', tab: 'learn', html: (EXAM.guide || []).map(([h, items]) => '<div class="card"><h3>' + esc(h) + '</h3><ul>' + items.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div>').join('') + '<p class="fine">' + esc(EXAM.guideNote || '') + '</p>' });
 V.agg = () => ({ title: 'Aggregate calculator', tab: 'learn', html: '<div class="card"><label>' + esc(EXAM.short) + ' marks (out of ' + EXAM.total + ')<input id="ag_t" type="number" class="inp" inputmode="numeric" value="' + esc(S.ag ? S.ag.t : '') + '"></label>' +
   '<label>FSc / A-level marks<div class="row g"><input id="ag_f" type="number" class="inp" inputmode="numeric" placeholder="obtained" value="' + esc(S.ag ? S.ag.f : '') + '"><input id="ag_ft" type="number" class="inp" inputmode="numeric" placeholder="out of" value="' + esc(S.ag ? S.ag.ft : 1100) + '"></div></label>' +
@@ -6030,7 +6037,7 @@ const N4 = typeof NOTES4 !== 'undefined' ? NOTES4 : {};
     ['panic4', 'Panic Mode', 'The last 14 days, day by day', 3]];
   const at = EXAM.features.findIndex(f => f[3] >= 3);
   add.forEach(a => { if (!EXAM.features.some(f => f[0] === a[0])) { const i = EXAM.features.findIndex(f => f[3] > a[3]); EXAM.features.splice(i < 0 ? EXAM.features.length : i, 0, a); FEAT[a[0]] = a; } });
-  if (EXAM.features[0] && EXAM.features[0][0] === 'free') EXAM.features[0][1] = 'Daily practice, quick notes & formula sheets';
+  if (EXAM.features[0] && EXAM.features[0][0] === 'free') EXAM.features[0][1] = 'A free taste every day';
   void at;
 })();
 const N4_FREE = ['b_cell', 'c_eq', 'p_estat'];             // whole topics open to everyone, as a taste
@@ -6214,6 +6221,7 @@ V.cal4 = () => {
 
 /* ---------- 14. weak-topic fixer, 15. score predictor, 16. target planner ---------- */
 V.fix4 = () => {
+  if (need('fix4')) return V.learn();
   const w = weakTopics(5);
   return { title: 'Weak-topic fixer', tab: 'learn', html: '<p class="intro">Your weakest topics from your own answers. For each: read the notes, then 10 MCQs.</p>' + (w.length ? w.map(t => { const x = S.stats[t];
     return '<div class="card"><div class="row sp"><b>' + esc(TOPIC[t].n) + '</b><small>' + pct(x.c, x.n) + '% right</small></div>' + bar(pct(x.c, x.n)) + '<div class="row g"><button class="btn sm" data-go="n4t" data-arg="' + t + '">📘 Notes</button><button class="btn sm gold" data-act="topic" data-arg="' + t + '">✍️ 10 MCQs</button></div></div>'; }).join('')
@@ -6284,7 +6292,7 @@ const REF4 = {
 };
 const ELEM4 = 'H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr'.split(' ');
 const POS4 = [[1, 1], [1, 18], [2, 1], [2, 2], [2, 13], [2, 14], [2, 15], [2, 16], [2, 17], [2, 18], [3, 1], [3, 2], [3, 13], [3, 14], [3, 15], [3, 16], [3, 17], [3, 18]].concat(Array.from({ length: 18 }, (_, i) => [4, i + 1]));
-V.ref4 = () => ({ title: 'Quick reference', tab: 'learn', html: Object.entries(REF4).map(([h, rows]) => '<div class="card"><h3>' + esc(h) + '</h3><table class="tb4">' + rows.map(r => '<tr><td>' + esc(r[0]) + '</td><td><b>' + esc(r[1]) + '</b></td></tr>').join('') + '</table></div>').join('') +
+V.ref4 = () => need('formula') ? V.learn() : ({ title: 'Quick reference', tab: 'learn', html: Object.entries(REF4).map(([h, rows]) => '<div class="card"><h3>' + esc(h) + '</h3><table class="tb4">' + rows.map(r => '<tr><td>' + esc(r[0]) + '</td><td><b>' + esc(r[1]) + '</b></td></tr>').join('') + '</table></div>').join('') +
   '<div class="card"><h3>The first 36 elements</h3><div class="pt4">' + ELEM4.map((e, i) => '<i style="grid-row:' + POS4[i][0] + ';grid-column:' + POS4[i][1] + '"><small>' + (i + 1) + '</small>' + e + '</i>').join('') + '</div><small class="mute">Rows are periods, columns are groups 1–18. Sc–Zn are the first transition series.</small></div>' });
 
 /* ---------- 20. the sidebar ---------- */
@@ -7179,9 +7187,9 @@ function deEmoji7(root) {
 })();
 
 /* v7 (Dec 2026): what Marathon needs from Road to MBBS. Pro gates live in MARA_GATES only: today they follow the app's
-   existing rules (free: 30 practice questions a day; real past papers and the 180-MCQ hall need a pass), so nothing that
-   is free today is locked by Marathon. */
-const MARA_GATES = { daily: true, past: 'past', fullPaper: 'hall' };
+   rules (free: 15 practice questions a day; real past papers, the 180-MCQ hall, mistake drills and Marathons of more
+   than 10 MCQs need a pass, since 15 Dec). */
+const MARA_GATES = { daily: true, past: 'past', fullPaper: 'hall', mist: 'vault', big: [11, 'marathon'] };   // 15 Dec: free Marathons up to 10 MCQs
 const MA = {
   key: 'rtm', db: 'rtm_offline_v1', name: EXAM.name, short: EXAM.short, url: EXAM.url, stateKey: KEY,
   baseTab: 'home', marathonTab: 'practice', maxPaper: EXAM.total, secPerQ: EXAM.secPerQ, negDefault: 0, gates: MARA_GATES,
