@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
 <meta name="theme-color" content="#F6F9F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0B1414" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -1054,8 +1054,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 28,000+ MCQs on the PMDC syllabus.',
-  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '28,000+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '32,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -1082,7 +1082,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'A free taste every day', '15 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 28,000+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 32,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -4863,8 +4863,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":589,"p_work":518,"p_rot":60,"p_fluid":48,"p_wave":832,"p_thermo":8,"p_estat":303,"p_curr":840,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":243,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":871,"l_prob":1887,"c_thermo":1569,"c_elec":21,"e_punct":1037,"e_vocab":105,"e_tense":1281,"e_prep":78,"e_agree":1299,"e_correct":771,"l_deduct":1480,"l_crit":42,"b_inher":1559,"b_evo":32,"b_mol":1445,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":263,"p_elec":82};
-EXAM.qWritten = 6198; EXAM.qGen = 18261; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 28000;
+EXAM.genCount = {"p_vec":5,"p_force":602,"p_work":532,"p_rot":60,"p_fluid":48,"p_wave":848,"p_thermo":8,"p_estat":294,"p_curr":843,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":250,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":878,"l_prob":1917,"c_thermo":1596,"c_elec":21,"e_punct":1069,"e_vocab":105,"e_tense":1264,"e_prep":78,"e_agree":1304,"e_correct":780,"l_deduct":1491,"l_crit":42,"b_inher":1569,"b_evo":32,"b_mol":1426,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":262,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18399; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 32000; EXAM.moreV = "955e16e39e";
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -5005,7 +5005,7 @@ let HIDE = {}; (CFG.qhide || []).forEach(id => { HIDE[id] = 1; });
 indexBank();
 // questions the studio wrote and double-checked, published next to the app (they grow every night)
 function loadExtra() {
-  return fetch('bank/extra.json?t=' + Math.floor(Date.now() / 36e5), { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(o => {
+  return fetch('bank/extra.json?' + (EXAM.moreV ? 'v=' + EXAM.moreV : 't=' + Math.floor(Date.now() / 36e5)), EXAM.moreV ? {} : { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(o => {
     if (!o) return;
     (o.hide || []).forEach(id => { HIDE[id] = 1; });
     const have = new Set(ALL.map(q => q.id));
