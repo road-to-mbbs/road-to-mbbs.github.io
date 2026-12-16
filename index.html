@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
 <meta name="theme-color" content="#F6F9F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0B1414" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -860,6 +860,7 @@ main.enter,main{animation:in7 .2s ease both}
      call and every row, and the old 30-second refresh was most of them.
      Tabs: Today (live), This week (rolling, today included), All time. An older backend (no
      `live`) still works: the first tab is then yesterday's best, as before.
+   - v5: where the phone first came from (see SRC9 below).
    - Colours come from the app's own theme (--card, --fg/--ink, --mute, --line, --ac, --gold), light or dark.
    - Adverts come from the live pack (adverts.<app>, published by the studio from the official sites). Each shows
      whether it is open (days left from its last date) or closed; closed ones fade, then go after 10 days. */
@@ -873,6 +874,41 @@ main.enter,main{animation:in7 .2s ease both}
   const ls = { get(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } } };
   let B = null, P = null, tab = 'today', open = false, bAt = 0, pAt = 0;
+
+  /* v5 (backend 13.9, Dec 2026): where this phone FIRST came from, sent once (POST /src), so the studio can tell which
+     videos and posts bring students who pay. The link's ?src= (the studio tags its links: igdm, fbdm, ytlong, guide...)
+     or ?utm_source=, else the page that sent them (instagram, facebook, google, youtube...), else "direct". A phone that
+     already had the board before this version is "old" (where it came from is not known). Nothing personal is sent. */
+  const SRC9 = (function () {
+    let f = ls.get('src9');
+    if (f && f.s) return f;
+    let s = '';
+    try {
+      const q = new URLSearchParams(location.search);
+      s = (q.get('src') || q.get('utm_source') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 24);
+      if (!s && document.referrer) {
+        const h = new URL(document.referrer).hostname.toLowerCase();
+        const own = /roadtokakul|road-to-mbbs|road-to-sarkari/.test(h);
+        const R = [['instagram', /instagram/], ['facebook', /facebook|fb\.|messenger/], ['youtube', /youtube|youtu\.be/],
+          ['google', /google\./], ['whatsapp', /whatsapp|wa\.me/], ['tiktok', /tiktok/], ['x', /^t\.co$|twitter|x\.com/],
+          ['bing', /bing\./]];
+        if (!own) { const m = R.find(r => r[1].test(h)); s = m ? m[0] : 'web'; }
+      }
+    } catch (e) { }
+    let old = false;
+    try { old = Object.keys(localStorage).some(k => /^b9_board_/.test(k)); } catch (e) { }
+    f = { s: s || (old ? 'old' : 'direct'), at: Date.now(), sent: 0 };
+    ls.set('src9', f);
+    return f;
+  })();
+  function sendSrc() {
+    const c = C(), a = api(); if (!c || !a || SRC9.sent || Date.now() - (SRC9.tried || 0) < 12 * 3600e3) return;
+    let dev = ''; try { dev = (c.me() || {}).dev || ''; } catch (e) { }
+    if (!dev) return;
+    fetch(a + '/src', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ app: c.app, dev, src: SRC9.s }) })
+      .then(r => { if (r.ok) SRC9.sent = Date.now(); else SRC9.tried = Date.now(); ls.set('src9', SRC9); })
+      .catch(() => { SRC9.tried = Date.now(); ls.set('src9', SRC9); });   // an older backend: again in 12 hours
+  }
 
   const css = `.b9{--b9fg:var(--fg,var(--ink,#1b2420));--b9mu:var(--mute,#6b7a72);--b9ln:var(--line,rgba(127,127,127,.18));--b9ac:var(--ac,#2a9d5c);--b9ac2:var(--ac2,var(--ac,#2a9d5c));--b9tint:var(--acx,var(--acs,rgba(127,127,127,.12)));--b9gold:var(--gold,#c99a2e);--b9ok:var(--green,var(--good,var(--ac,#2a9d5c)));
 margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,#fff);color:var(--b9fg);border:1px solid var(--b9ln);box-shadow:var(--sh,0 4px 14px rgba(0,0,0,.08));font-size:14px}
@@ -1050,7 +1086,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
     if (el && !el.dataset.f) { fill(); load(); }
   }
   new MutationObserver(watch).observe(document.documentElement, { childList: true, subtree: true });
-  setTimeout(() => { send(); if (document.getElementById('b9')) load(0); watch(); }, 3000);
+  setTimeout(() => { send(); sendSrc(); if (document.getElementById('b9')) load(0); watch(); }, 3000);
+  setTimeout(sendSrc, 20000);   // the backend address can arrive with the live pack
   // every 4 s: note a new answer, send it when due, and redraw this phone's own row (nothing is fetched here)
   let lastN = -1;
   setInterval(() => {
@@ -1070,8 +1107,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.',
-  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '32,000+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '31,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -1098,7 +1135,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'A free taste every day', '15 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 32,000+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 31,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -4879,8 +4916,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":584,"p_work":522,"p_rot":60,"p_fluid":48,"p_wave":839,"p_thermo":8,"p_estat":299,"p_curr":849,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":237,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":851,"l_prob":1920,"c_thermo":1599,"c_elec":21,"e_punct":1103,"e_vocab":105,"e_tense":1242,"e_prep":78,"e_agree":1336,"e_correct":780,"l_deduct":1474,"l_crit":42,"b_inher":1555,"b_evo":32,"b_mol":1422,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":266,"p_elec":82};
-EXAM.qWritten = 9198; EXAM.qGen = 18352; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 32000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
+EXAM.genCount = {"p_vec":5,"p_force":593,"p_work":518,"p_rot":60,"p_fluid":48,"p_wave":807,"p_thermo":8,"p_estat":296,"p_curr":831,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":241,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":876,"l_prob":1889,"c_thermo":1616,"c_elec":21,"e_punct":1073,"e_vocab":105,"e_tense":1269,"e_prep":78,"e_agree":1310,"e_correct":755,"l_deduct":1499,"l_crit":42,"b_inher":1553,"b_evo":32,"b_mol":1423,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":265,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18287; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
