@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
 <meta name="theme-color" content="#F6F9F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0B1414" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -1273,7 +1273,11 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
       -> POST /win. Nothing is claimed beyond what students wrote.
    3. The parent pay link: a free student sends ?family=<their progress>; on the parent's phone this file shows the
       progress, the passes and the IBAN, then sends the Transaction ID with the CHILD's phone id (/pass/claim +
-      /family/note). The child's phone asks /family/check and shows the payment as its own waiting pass. */
+      /family/note). The child's phone asks /family/check and shows the payment as its own waiting pass.
+   4. Renewal and the Sunday report (same link, ?family=...&k=renew|week): a pass with 7 days or less left gets "Ask
+      family to renew" (the new days add on); on Sundays a student with 20+ answers that week gets one card to send the
+      week's numbers. The parent page shows the week first and folds the payment away while a long pass is still open.
+      The adapter also gives until() (S.pay.until) and dayMap() (S.days: {q, c} per day). */
 (function () {
   const C = () => window.CIRCLE9 || null;
   const get = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
@@ -1383,17 +1387,35 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
   }
 
   // ---------------------------------------------------------------- 3. the parent pay link (the student's side)
-  function famLink() {
-    const c = C(), p = c.progress() || {};
+  const pkDay = t => new Date(t + 5 * 3600e3).toISOString().slice(0, 10);
+  const weekId = () => { const d = new Date(Date.now() + 5 * 3600e3); d.setUTCDate(d.getUTCDate() - d.getUTCDay()); return d.toISOString().slice(0, 10); };
+  function week() {                                // the last 7 Pakistan days from the app's own day records
+    const c = C(), days = (c.dayMap && c.dayMap()) || {}, from = pkDay(Date.now() - 6 * 864e5);
+    let q = 0, ok = 0, d = 0;
+    Object.keys(days).forEach(k => { const r = days[k] || {}; if (k >= from && r.q) { q += r.q; ok += r.c || 0; d++; } });
+    return { q, a: q ? Math.round(ok / q * 100) : 0, d };
+  }
+  const until = () => { const c = C(); return (c.active() && c.until && +c.until()) || 0; };
+  const daysLeft = () => { const u = until(); return u ? Math.max(0, Math.ceil((u - Date.now()) / 864e5)) : -1; };
+  const day = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+  function famLink(kind) {
+    const c = C(), p = c.progress() || {}, w = week();
     const o = { d: c.dev(), n: String(c.studentName() || '').slice(0, 20), c: String(c.course() || '').slice(0, 20),
-      q: +p.q || 0, a: +p.acc || 0, s: +p.streak || 0, t: +p.days || 0, at: Date.now() };
+      q: +p.q || 0, a: +p.acc || 0, s: +p.streak || 0, t: +p.days || 0, at: Date.now(), k: kind || 'pay', w: [w.q, w.a, w.d], u: until() };
     return c.url + '?family=' + b64e(o) + '&src=family';
   }
-  function askFamily() {
+  function askFamily(kind) {
     const c = C(); if (!c) return;
-    const p = c.progress() || {}, l = famLink();
-    const t = 'Assalam o Alaikum! I am preparing with ' + c.name + '.' + (p.q ? ' I have practised ' + fmt(p.q) + ' questions' + (p.streak > 1 ? ' and kept a ' + p.streak + '-day streak' : '') + '.' : '') +
-      ' Please see my progress and help me with a pass here (it opens on my phone once you pay): ' + l;
+    kind = typeof kind === 'string' ? kind : 'pay';
+    const p = c.progress() || {}, w = week(), l = famLink(kind);
+    const wk = w.q ? 'This week I practised ' + fmt(w.q) + ' questions on ' + w.d + ' day' + (w.d === 1 ? '' : 's') + (w.q >= 20 ? ' and got ' + w.a + '% right' : '') + '.' : '';
+    const t = kind === 'renew'
+      ? 'Assalam o Alaikum! My ' + c.name + ' pass ends on ' + day(until()) + '. ' + wk + ' Please see my progress and help me renew it here (the days add on to my pass): ' + l
+      : kind === 'week'
+      ? 'Assalam o Alaikum! My week with ' + c.name + ': ' + (wk || 'I kept going.') + (p.streak > 1 ? ' I am on a ' + p.streak + '-day streak.' : '') + ' See my progress here: ' + l
+      : 'Assalam o Alaikum! I am preparing with ' + c.name + '.' + (p.q ? ' I have practised ' + fmt(p.q) + ' questions' + (p.streak > 1 ? ' and kept a ' + p.streak + '-day streak' : '') + '.' : '') +
+        ' Please see my progress and help me with a pass here (it opens on my phone once you pay): ' + l;
+    if (kind === 'week') { put('c9_wk', weekId()); draw(); }
     put('c9_fs', Date.now()); famLook(true);
     if (navigator.share) { navigator.share({ text: t }).catch(() => { }); return; }
     location.href = 'https://wa.me/?text=' + encodeURIComponent(t);
@@ -1424,16 +1446,22 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
     const plans = c.plans() || [], ib = c.iban() || {}, who = esc(f.n || 'Your child'), whoIn = esc(f.n || 'your child');
     let sel = plans.find(p => p.d === 365) || plans[plans.length - 1] || plans[0];
     const when = f.at ? new Date(f.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '';
-    const tiles = [[fmt(f.q), 'questions practised'], [(f.a || 0) + '%', 'answered right'], [f.s || 0, 'days in a row'], [f.t || 0, 'days of practice']]
-      .filter((x, i) => i === 0 || (i === 1 && f.q >= 20) || (i > 1 && +String(x[0]).replace(/\D/g, '') > 0));
+    const w = Array.isArray(f.w) ? f.w : [0, 0, 0], u = +f.u || 0, left = u ? Math.ceil((u - Date.now()) / 864e5) : -1;
+    const fold = u && left > 7;                    // a pass with more than a week left: the report first, paying folded away
+    const tiles = (w[0] ? [[fmt(w[0]), 'questions this week'], [w[2] + ' of 7', 'days practised this week']] : [])
+      .concat([[fmt(f.q), 'questions in all'], [(f.a || 0) + '%', 'answered right'], [f.s || 0, 'days in a row'], [f.t || 0, 'days of practice']]
+      .filter((x, i) => (i === 0 && f.q > 0) || (i === 1 && f.q >= 20) || (i === 2 && f.s > 1) || (i === 3 && !w[0] && f.t > 0)));
+    const head = f.k === 'renew' && u ? who + '’s pass ends ' + (left <= 0 ? 'today' : 'on ' + esc(day(u))) : f.k === 'week' ? who + '’s week' : who + ' is preparing';
     const o = document.createElement('div');
     o.className = 'c9p';
     const planRow = p => '<button type="button" class="c9pl' + (p === sel ? ' on' : '') + '" data-id="' + esc(p.id) + '"><b>' + esc(p.n) + '</b><span>Rs ' + fmt(p.p) + '</span>' +
       (p.d ? '<small>about Rs ' + Math.max(1, Math.round(p.p / p.d)) + ' a day</small>' : '') + '</button>';
     o.innerHTML = '<div class="c9pi">' +
-      '<div class="c9ph"><small>' + esc(c.name) + '</small><h2>' + who + ' is preparing</h2>' +
-      '<p>' + (f.q ? who + ' sent you this from their phone' + (when ? ' on ' + esc(when) : '') + '.' : who + ' has just started and asked for your help.') + '</p></div>' +
-      (tiles.length && f.q ? '<div class="c9pt">' + tiles.map(x => '<div><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>').join('') + '</div>' : '') +
+      '<div class="c9ph"><small>' + esc(c.name) + '</small><h2>' + head + '</h2>' +
+      '<p>' + (f.q || w[0] ? who + ' sent you this from their phone' + (when ? ' on ' + esc(when) : '') + '.' : who + ' has just started and asked for your help.') + '</p></div>' +
+      (tiles.length && (f.q || w[0]) ? '<div class="c9pt">' + tiles.map(x => '<div><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>').join('') + '</div>' : '') +
+      (u && left > 0 ? '<div class="c9pc"><b>✅ ' + who + '’s pass is open until ' + esc(day(u)) + '</b><p>' + (left <= 7 ? 'Renew now and the new days are added after ' + esc(day(u)) + ' - nothing is lost.' : 'Everything in the app is open. Ask for a report any week.') + '</p></div>' : '') +
+      (fold ? '<button type="button" class="c9go" id="c9more">Extend the pass early</button><div id="c9pay" hidden>' : '<div id="c9pay">') +
       '<div class="c9pc"><b>What a pass gives ' + whoIn + '</b><p>' + esc(c.what || 'Everything in the app, with no daily limits.') + '</p></div>' +
       '<div class="c9pc"><b>1. Choose a pass</b><div class="c9pls">' + plans.map(planRow).join('') + '</div></div>' +
       '<div class="c9pc"><b>2. Send <span id="c9amt">Rs ' + fmt(sel ? sel.p : 0) + '</span> to this IBAN</b><p>From Easypaisa, JazzCash, SadaPay, NayaPay or any bank app: Send money → Bank account / IBAN.</p>' +
@@ -1441,12 +1469,14 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
       (ib.bank ? '<small>' + esc(ib.bank) + '</small>' : '') + '</div>' +
       '<div class="c9pc"><b>3. Type the Transaction ID from the receipt</b>' +
       '<input class="c9i" id="c9tid" inputmode="numeric" maxlength="24" placeholder="Transaction ID (numbers)"><div class="c9e" id="c9err"></div>' +
-      '<button type="button" class="c9go" id="c9send">Send for ' + whoIn + '</button><p class="c9f">A person checks every payment by hand, usually within a few hours. Then ' + whoIn + '’s pass opens on their phone by itself.</p></div>' +
+      '<button type="button" class="c9go" id="c9send">Send for ' + whoIn + '</button><p class="c9f">A person checks every payment by hand, usually within a few hours. Then ' + whoIn + '’s pass opens on their phone by itself.</p></div></div>' +
       '<button type="button" class="c9no" id="c9close">Open the app myself</button></div>';
     document.body.appendChild(o);
     document.documentElement.classList.add('c9lock');
     const close = () => { o.remove(); document.documentElement.classList.remove('c9lock'); try { history.replaceState(null, '', location.pathname); } catch (e) { } };
     o.querySelector('#c9close').onclick = close;
+    const more = o.querySelector('#c9more');
+    if (more) more.onclick = () => { o.querySelector('#c9pay').hidden = false; more.remove(); };
     o.querySelectorAll('.c9pl').forEach(b => b.onclick = () => {
       sel = plans.find(p => p.id === b.dataset.id) || sel;
       o.querySelectorAll('.c9pl').forEach(x => x.classList.toggle('on', x === b));
@@ -1480,10 +1510,20 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
   // ---------------------------------------------------------------- the Home card
   function card() {
     const c = C(); if (!c) return '';
-    const on = c.active();
+    const on = c.active(), left = daysLeft(), w = week();
+    let top = '';
+    if (on && left >= 0 && left <= 7) {
+      top = '<div class="c9x"><b>⏳ Your pass ends ' + (left === 0 ? 'today' : left === 1 ? 'tomorrow' : 'in ' + left + ' days') + '</b>' +
+        '<small>Renew before it ends and the new days are added on - nothing is lost. Your family can pay from a link.</small>' +
+        '<div class="c9r"><button type="button" class="c9b c9go2 c9ren">👪 Ask family to renew</button></div></div>';
+    } else if (w.q >= 20 && new Date(Date.now() + 5 * 3600e3).getUTCDay() === 0 && get('c9_wk') !== weekId()) {
+      top = '<div class="c9x"><b>📊 Your week: ' + fmt(w.q) + ' questions · ' + w.a + '% right · ' + w.d + ' of 7 days</b>' +
+        '<small>Show your family what their support is doing. One tap sends this week\'s report.</small>' +
+        '<div class="c9r"><button type="button" class="c9b c9go2 c9rep">👪 Send to family</button><button type="button" class="c9b c9skip">Not this week</button></div></div>';
+    }
     const btns = (on ? '' : '<button type="button" class="c9b c9fam">👪 Ask family to pay</button><button type="button" class="c9b c9ac">🏫 Academy code</button>') +
       '<button type="button" class="c9b c9win">🎉 Got selected? Tell us</button>';
-    return wall() + '<div class="c9r">' + btns + '</div>';
+    return top + wall() + '<div class="c9r">' + btns + '</div>';
   }
   function draw() {
     const html = card();
@@ -1494,6 +1534,10 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
       if (f) f.onclick = askFamily;
       if (a) a.onclick = () => academy((get('c9_ac') || {}).c || '');
       if (w) w.onclick = tell;
+      const rn = el.querySelector('.c9ren'), rp = el.querySelector('.c9rep'), sk = el.querySelector('.c9skip');
+      if (rn) rn.onclick = () => askFamily('renew');
+      if (rp) rp.onclick = () => askFamily('week');
+      if (sk) sk.onclick = () => { put('c9_wk', weekId()); draw(); };
     });
     const pend = get('c9_ac'), c = C();
     if (pend && c && !c.active() && !draw.asked && document.querySelector('#c9')) { draw.asked = 1; setTimeout(() => academy(pend.c), 600); }
@@ -1504,6 +1548,9 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 .c9wc{flex:0 0 78%;max-width:300px;scroll-snap-align:start;padding:12px 14px;border-radius:var(--r,16px);background:var(--card,#fff);color:var(--fg,var(--ink,#1b2420));border:1px solid var(--line,rgba(127,127,127,.25));display:flex;flex-direction:column;gap:3px;font-size:13px;line-height:1.4}
 .c9wc strong{font-size:15px}.c9wc span{font-weight:700;color:var(--gold,#a9791c)}.c9wc q{color:var(--fg,var(--ink,#1b2420))}.c9wc small,.c9f{color:var(--mute,#6b7a72);font-size:12px}
 .c9r{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}.c9b{flex:1 1 140px;padding:10px 12px;border-radius:12px;border:1px solid var(--line,rgba(127,127,127,.3));background:var(--card,#fff);color:var(--fg,var(--ink,#1b2420));font:inherit;font-weight:700;font-size:13px;cursor:pointer}
+.c9x{margin:14px 0 4px;padding:14px 16px;border-radius:var(--r,18px);background:var(--card,#fff);color:var(--fg,var(--ink,#1b2420));border:1px solid var(--gold,#c99a2e);font-size:14px;line-height:1.45}
+.c9x>b{display:block;font-size:16px;margin-bottom:4px}.c9x small{display:block;color:var(--mute,#6b7a72);font-size:13px}.c9x .c9r{margin:10px 0 0}
+.c9b.c9go2{background:var(--gold,#c99a2e);border-color:var(--gold,#c99a2e);color:#1b1405}
 .c9o{position:fixed;inset:0;z-index:99998;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;padding:12px}
 .c9m{width:100%;max-width:420px;max-height:90vh;overflow:auto;background:var(--card,#fff);color:var(--fg,var(--ink,#1b2420));border-radius:18px;padding:18px;font-size:14px;line-height:1.5}
 .c9h{display:block;font-size:17px;margin-bottom:6px}.c9m p{margin:0 0 10px}
@@ -1532,7 +1579,7 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
     setInterval(() => { if (!document.hidden) famLook(); }, 160e3);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) { loadWins(); famLook(); } });
   }
-  window.circle9 = { draw, academy, tell, askFamily, famLink, famLook, parentView, card };
+  window.circle9 = { draw, academy, tell, askFamily, famLink, famLook, parentView, card, week, daysLeft };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
@@ -1541,8 +1588,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.',
-  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '31,000+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '32,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -1569,7 +1616,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'A free taste every day', '15 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 31,000+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 32,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -5350,8 +5397,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":583,"p_work":526,"p_rot":60,"p_fluid":48,"p_wave":797,"p_thermo":8,"p_estat":295,"p_curr":847,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":249,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":843,"l_prob":1893,"c_thermo":1594,"c_elec":21,"e_punct":1068,"e_vocab":105,"e_tense":1273,"e_prep":78,"e_agree":1296,"e_correct":768,"l_deduct":1473,"l_crit":42,"b_inher":1558,"b_evo":32,"b_mol":1444,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":266,"p_elec":82};
-EXAM.qWritten = 9198; EXAM.qGen = 18248; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
+EXAM.genCount = {"p_vec":5,"p_force":596,"p_work":533,"p_rot":60,"p_fluid":48,"p_wave":855,"p_thermo":8,"p_estat":292,"p_curr":835,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":251,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":841,"l_prob":1878,"c_thermo":1614,"c_elec":21,"e_punct":1057,"e_vocab":105,"e_tense":1273,"e_prep":78,"e_agree":1289,"e_correct":783,"l_deduct":1541,"l_crit":42,"b_inher":1577,"b_evo":32,"b_mol":1427,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":262,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18378; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 32000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -7613,6 +7660,7 @@ window.CIRCLE9 = {          // Dec 2026 (studio 13.11.0): academy codes, the res
   app: EXAM.key, name: 'Road to MBBS', url: 'https://road-to-mbbs.github.io/',
   api: () => (apiOn() ? CFG.api : ''), dev: () => S.dev, studentName: () => S.name || '', course: () => EXAM.key,
   active: () => payActive(),
+  until: () => (S.pay && S.pay.until) || 0, dayMap: () => S.days || {},
   progress: () => {
     const d = Object.values(S.days || {}), q = d.reduce((a, r) => a + (r.q || 0), 0), c = d.reduce((a, r) => a + (r.c || 0), 0);
     return { q, acc: q ? Math.round(c / q * 100) : 0, streak: streak(), days: d.filter(r => r.q).length };
