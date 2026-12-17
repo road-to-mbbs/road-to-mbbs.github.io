@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
+<title>Road to MBBS — MDCAT practice</title><meta name="description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
 <meta name="theme-color" content="#F6F9F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0B1414" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MBBS">
-<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.">
+<meta property="og:title" content="Road to MBBS"><meta property="og:description" content="Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.">
 <style>/* The exam apps' look: Road to Kakul's family — dark, brass and green. */
 @font-face{font-family:"InterV";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"BarlowC";src:url("../fonts/barlowc-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
@@ -1583,13 +1583,177 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
+<script>/* sell.js - the selling layer (Dec 2026, studio 13.12.0). Identical in Road to Kakul, Road to MBBS and Road to Sarkari
+   Naukri (copy it to the other two repos when it changes, like circle.js). Configured by window.SELL9 = {
+     app, api(), dev(), active() -> a pass is open, waiting() -> a payment waits for approval, tid() -> the open pass's ID,
+     until() -> its end (ms, 0 = none), plans() -> [{id, n, p, d}] (the app's own short ids), picked() -> the plan chosen
+     on the passes page, onPasses() -> the passes page is on screen, openPasses(id), offer() -> the live pack's
+     config.sites.<app>.offer, bonusHad() -> bonus days already added to this pass, addDays(n) -> add n days to it }.
+   Honest by rule: the deadline is the owner's real one, the prices never change, and nothing is invented.
+   1. Checkout rescue: a phone that opened the passes page and left without paying sees, for 3 days, the pass it looked
+      at with its price per day and "Finish my pass" on Home (slot #s9).
+   2. The owner's bonus offer ({id, days, months, until (PKT day), t}): a live countdown card on Home and a small pill on
+      the passes page; the backend adds the days when the owner approves a payment made before the deadline.
+   3. The bonus arrives: /pass/check answers "bonus"; the phone adds those days once (addDays) and says so. */
+(function () {
+  const C = () => window.SELL9 || null;
+  const get = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
+  const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } };
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const fmt = n => Number(n || 0).toLocaleString('en-US');
+  const H = 3600e3, DAY = 864e5;
+  const RESCUE_AFTER = 5 * 60e3, RESCUE_FOR = 72 * H;
+  const monthsOf = d => (d >= 360 ? 12 : Math.round(d / 30));
+  const lenWord = m => ({ 1: '1 month', 3: '3 months', 6: '6 months', 12: '1 year' })[m] || m + ' months';
+  const adj = m => ({ 1: '1-month', 3: '3-month', 6: '6-month', 12: '1-year' })[m] || m + '-month';
+  const join = a => a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' or ' + a[a.length - 1];
+
+  function base() { const c = C(); const b = c && c.api && c.api(); return b ? b.replace(/\/$/, '') : ''; }
+  const plans = () => { try { return (C().plans() || []).filter(p => p && p.p && p.d); } catch (e) { return []; } };
+  const planOf = id => plans().find(p => p.id === id) || null;
+  const perDay = p => Math.round(p.p / p.d);
+
+  // ---------------------------------------------------------------- the owner's offer
+  function endOf(day) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(day || ''); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3], 23, 59, 59, 999) - 5 * H : 0; }
+  function offer() {
+    const c = C(); let o = null; try { o = c.offer && c.offer(); } catch (e) { }
+    if (!o || !(+o.days > 0)) return null;
+    const end = endOf(o.until); if (!end || end <= Date.now()) return null;
+    const ms = (o.months || []).map(Number).filter(Boolean);
+    const fits = plans().filter(p => !ms.length || ms.indexOf(monthsOf(p.d)) >= 0);
+    if (!fits.length) return null;
+    return { days: +o.days, end, t: o.t || '', fits, best: fits.slice().sort((a, b) => b.d - a.d)[0], id: o.id || '' };
+  }
+  const fitsNames = o => join(o.fits.slice().sort((a, b) => a.d - b.d).map(p => adj(monthsOf(p.d))));
+  function left(end) {
+    const s = Math.max(0, Math.floor((end - Date.now()) / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600);
+    const m = Math.floor(s % 3600 / 60), x = s % 60, p = n => String(n).padStart(2, '0');
+    return (d ? d + 'd ' : '') + p(h) + ':' + p(m) + ':' + p(x);
+  }
+  // a pass holder with 14 days or less left can renew into the offer (days add on), so they see it too
+  function canBuy() {
+    const c = C(); if (!c) return false;
+    if (c.waiting && c.waiting()) return false;
+    if (!c.active()) return true;
+    const u = +(c.until && c.until()) || 0;
+    return u > 0 && u - Date.now() < 14 * DAY;
+  }
+
+  // ---------------------------------------------------------------- 1. what the passes page saw
+  function watch() {
+    const c = C(); if (!c) return;
+    if (c.active() || (c.waiting && c.waiting())) { if (get('sl9_seen')) put('sl9_seen', null); }
+    else if (c.onPasses()) {
+      const s = get('sl9_seen') || {}, now = Date.now();
+      put('sl9_seen', { at: s.last && now - s.last < 30 * 60e3 ? s.at : now, last: now, plan: c.picked() || s.plan || '' });
+    }
+    pill();
+  }
+  function rescue() {
+    const c = C(), s = get('sl9_seen'), now = Date.now();
+    if (!c || !s || c.active() || (c.waiting && c.waiting())) return null;
+    if (now - s.last < RESCUE_AFTER || now - s.last > RESCUE_FOR || (get('sl9_x') || 0) > now) return null;
+    const ps = plans();
+    return planOf(s.plan) || ps.slice().sort((a, b) => b.d - a.d)[1] || ps[0] || null;
+  }
+
+  // ---------------------------------------------------------------- the Home card
+  function card() {
+    const c = C(); if (!c) return '';
+    const o = canBuy() ? offer() : null, r = rescue();
+    if (r) {
+      const g = o && o.fits.some(p => p.id === r.id);
+      return '<div class="s9c s9r"><b>⏳ Your ' + adj(monthsOf(r.d)) + ' pass is one step away</b>' +
+        '<small>You opened the passes and stopped. Rs ' + fmt(r.p) + ' for ' + lenWord(monthsOf(r.d)) + ' is Rs ' + perDay(r) +
+        ' a day. Pay, type the Transaction ID - it takes 2 minutes, and your progress stays.</small>' +
+        (g ? '<span class="s9g">🎁 +' + o.days + ' free days if you finish before the offer ends · <i data-s9t>' + left(o.end) + '</i></span>'
+          : o ? '<span class="s9g">🎁 Choose the ' + fitsNames(o) + ' pass and get +' + o.days + ' free days · <i data-s9t>' + left(o.end) + '</i></span>' : '') +
+        '<div class="s9b"><button type="button" class="s9go" data-s9p="' + esc(g || !o ? r.id : o.best.id) + '">Finish my pass</button>' +
+        '<button type="button" class="s9no" data-s9n>Not now</button></div></div>';
+    }
+    if (o) {
+      return '<div class="s9c s9o"><b>🎁 ' + esc(o.t || ('+' + o.days + ' days free with the ' + fitsNames(o) + ' pass')) + '</b>' +
+        '<small>' + (o.t ? '+' + o.days + ' free days with the ' + fitsNames(o) + ' pass. ' : '') +
+        'Same price - the extra days are added when your payment is approved. Only for passes bought before the timer ends.</small>' +
+        '<span class="s9clock">Ends in <i data-s9t>' + left(o.end) + '</i></span>' +
+        '<div class="s9b"><button type="button" class="s9go" data-s9p="' + esc(o.best.id) + '">Get my free days</button></div></div>';
+    }
+    return '';
+  }
+  function draw() {
+    const html = card();
+    document.querySelectorAll('#s9').forEach(el => {
+      if (el.dataset.h === html) return;
+      el.dataset.h = html; el.innerHTML = html;
+      el.querySelectorAll('[data-s9p]').forEach(b => { b.onclick = () => C().openPasses(b.dataset.s9p); });
+      const n = el.querySelector('[data-s9n]'); if (n) n.onclick = () => { put('sl9_x', Date.now() + 20 * H); draw(); };
+    });
+  }
+
+  // ---------------------------------------------------------------- 2. the pill on the passes page
+  function pill() {
+    const c = C(); let el = document.getElementById('s9pill');
+    const o = c && c.onPasses() && canBuy() ? offer() : null;
+    if (!o) { if (el) el.remove(); return; }
+    const sel = planOf(c.picked()), ok = sel && o.fits.some(p => p.id === sel.id);
+    const html = '🎁 +' + o.days + ' free days ' + (ok ? 'with this pass' : 'with the ' + fitsNames(o) + ' pass') + ' · ends in <i data-s9t>' + left(o.end) + '</i>';
+    if (!el) { el = document.createElement('div'); el.id = 's9pill'; el.className = 's9pill'; document.body.appendChild(el); }
+    if (el.dataset.h !== html) { el.dataset.h = html; el.innerHTML = html; }
+  }
+  function tick() { document.querySelectorAll('[data-s9t]').forEach(i => { const o = offer(); if (o) i.textContent = left(o.end); }); }
+
+  // ---------------------------------------------------------------- 3. the bonus arrives
+  function bonusLook(force) {
+    const c = C(), b = base(); if (!c || !b || !c.active()) return;
+    const tid = c.tid && c.tid(); if (!tid) return;
+    const k = get('sl9_bk') || {};
+    if (!force && k.tid === tid && Date.now() - k.at < 6 * H) return;
+    put('sl9_bk', { tid, at: Date.now() });
+    fetch(b + '/pass/check?tid=' + encodeURIComponent(tid) + '&dev=' + encodeURIComponent(c.dev())).then(r => r.json()).then(o => {
+      const want = +(o && o.bonus) || 0, had = +c.bonusHad() || 0;
+      if (o.pass !== 'active' || want <= had || C().tid() !== tid) return;
+      c.addDays(want - had);
+      const u = +(c.until && c.until()) || 0;
+      const ov = document.createElement('div'); ov.className = 's9ov';
+      ov.innerHTML = '<div class="s9m"><b>🎁 ' + (want - had) + ' free days added</b><p>The offer was on when you paid, so your pass got the extra days' +
+        (u ? ' - it now runs until <b>' + new Date(u).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) + '</b>' : '') +
+        '.</p><button type="button" class="s9go">Keep going</button></div>';
+      ov.addEventListener('click', e => { if (e.target === ov || e.target.closest('button')) ov.remove(); });
+      document.body.appendChild(ov);
+    }).catch(() => { });
+  }
+
+  const css = `.s9c{margin:12px 0;padding:14px 16px;border-radius:var(--r,18px);background:var(--card,#fff);color:var(--fg,var(--ink,#1b2420));border:2px solid var(--gold,#c99a2e);font-size:14px;line-height:1.45;box-shadow:0 6px 22px rgba(201,154,46,.18)}
+.s9c>b{display:block;font-size:16px;margin-bottom:4px}.s9c small{display:block;color:var(--mute,#6b7a72);font-size:13px}
+.s9g{display:block;margin-top:8px;font-weight:700;font-size:13px;color:var(--gold,#a9791c)}.s9g i,.s9clock i,.s9pill i{font-style:normal;font-variant-numeric:tabular-nums}
+.s9clock{display:inline-block;margin-top:10px;padding:6px 12px;border-radius:999px;background:#b3261e;color:#fff;font-weight:800;font-size:14px;letter-spacing:.2px}
+.s9b{display:flex;gap:8px;margin-top:12px}.s9go{flex:1;padding:12px;border-radius:12px;border:0;background:var(--gold,#c99a2e);color:#1b1405;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
+.s9no{padding:12px 14px;border-radius:12px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.s9pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:9990;max-width:calc(100vw - 32px);box-sizing:border-box;padding:8px 14px;border-radius:999px;background:#b3261e;color:#fff;font-size:13px;font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.25);text-align:center;pointer-events:none}
+.s9ov{position:fixed;inset:0;z-index:99998;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;padding:12px}
+.s9m{width:100%;max-width:420px;background:var(--card,#fff);color:var(--fg,var(--ink,#1b2420));border-radius:18px;padding:18px;font-size:14px;line-height:1.5}.s9m>b{display:block;font-size:17px;margin-bottom:6px}.s9m p{margin:0 0 12px}`;
+
+  function start() {
+    if (!C()) return;
+    const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+    new MutationObserver(() => { const el = document.querySelector('#s9'); if (el && el.dataset.h === undefined) draw(); })
+      .observe(document.body, { childList: true, subtree: true });
+    setInterval(() => { if (!document.hidden) { watch(); tick(); } }, 1000);
+    setInterval(() => { if (!document.hidden) draw(); }, 30e3);
+    setTimeout(() => { draw(); bonusLook(); }, 2500);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) { draw(); bonusLook(); } });
+  }
+  window.sell9 = { draw, card, offer, rescue, bonusLook, pill };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
 <script>/* Road to MBBS — MDCAT practice (28 Nov 2026). The paper: 180 MCQs in 3 hours — Biology 81, Chemistry 45, Physics 36,
    English 9, Logical Reasoning 9 (PMDC MDCAT curriculum 2025, used for 2026). Prices as Road to Kakul's. */
 const EXAM = {
   key: 'mbbs', name: 'Road to MBBS', short: 'MDCAT', url: 'https://road-to-mbbs.github.io/', packUrl: 'https://roadtokakul.github.io/pack.json',     // Dec 2026: its own address
   tagline: 'Your seat in medical college starts here',
-  hook: 'Real past papers, a real exam hall and 32,000+ MCQs on the PMDC syllabus.',
-  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '32,000+ MCQs with explanations'],
+  hook: 'Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.',
+  promise: ['4,464 real past-paper MCQs with keys', 'Full 180-MCQ Exam Hall, like the real paper', 'Score X-Ray after every paper', '31,000+ MCQs with explanations'],
   disclaimer: 'Independent practice app. Not affiliated with PMDC, NUMS, any university or any academy. Questions follow the PMDC MDCAT curriculum.',
   syllabusNote: 'the PMDC MDCAT curriculum (2025, used for 2026)',
   shareText: 'Free MDCAT practice that follows the PMDC syllabus:',
@@ -1616,7 +1780,7 @@ const EXAM = {
   // [key, name, what it gives, lowest tier]
   features: [
     ['free', 'A free taste every day', '15 MCQs a day, the daily challenge, the MDCAT check, the full guide', 0],
-    ['practice', 'Unlimited Practice', 'All 32,000+ MCQs with explanations, no daily limit', 1],
+    ['practice', 'Unlimited Practice', 'All 31,000+ MCQs with explanations, no daily limit', 1],
     ['chapter', 'Chapter Tests', '25 MCQs in 25 minutes on any of the 64 topics', 1],
     ['cards', 'Smart Flashcards', '60 new cards a day with spaced repetition', 1],
     ['merit6', 'My Merit Plan', 'The exact MDCAT score you need for your college, your gap and your daily plan', 1],
@@ -5397,8 +5561,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":596,"p_work":533,"p_rot":60,"p_fluid":48,"p_wave":855,"p_thermo":8,"p_estat":292,"p_curr":835,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":243,"c_gas":251,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":841,"l_prob":1878,"c_thermo":1614,"c_elec":21,"e_punct":1057,"e_vocab":105,"e_tense":1273,"e_prep":78,"e_agree":1289,"e_correct":783,"l_deduct":1541,"l_crit":42,"b_inher":1577,"b_evo":32,"b_mol":1427,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":262,"p_elec":82};
-EXAM.qWritten = 9198; EXAM.qGen = 18378; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 32000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
+EXAM.genCount = {"p_vec":5,"p_force":590,"p_work":523,"p_rot":60,"p_fluid":48,"p_wave":833,"p_thermo":8,"p_estat":295,"p_curr":849,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":248,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":861,"l_prob":1889,"c_thermo":1568,"c_elec":21,"e_punct":1055,"e_vocab":105,"e_tense":1255,"e_prep":78,"e_agree":1318,"e_correct":785,"l_deduct":1508,"l_crit":42,"b_inher":1538,"b_evo":32,"b_mol":1465,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":261,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18316; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -7682,6 +7846,18 @@ window.CIRCLE9 = {          // Dec 2026 (studio 13.11.0): academy codes, the res
   },
   save: () => saveNow(), redraw: () => render()
 };
+window.SELL9 = {            // 13.12.0: checkout rescue, the owner's bonus-days offer, the bonus arriving (src/web/sell.js)
+  app: EXAM.key, api: () => (apiOn() ? CFG.api : ''), dev: () => S.dev,
+  active: () => payActive(), waiting: () => !!S.payWait,
+  tid: () => (S.pay && S.pay.tid) || '', until: () => (S.pay && S.pay.until) || 0,
+  plans: () => EXAM.plans.filter(p => p.p && p.d).map(p => ({ id: p.id, n: p.n, p: p.p, d: p.d })),
+  picked: () => S.payPlan || '',
+  onPasses: () => stack[stack.length - 1][0] === 'passes',
+  openPasses: id => { if (id) S.payPlan = id; saveNow(); go('passes'); },
+  offer: () => siteCfg().offer || null,
+  bonusHad: () => (S.pay && S.pay.bonus9) || 0,
+  addDays: n => { if (!S.pay || !S.pay.until) return; S.pay.until += n * 864e5; S.pay.bonus9 = (S.pay.bonus9 || 0) + n; saveNow(); render(); }
+};
 window.BOARD9 = {
   app: EXAM.key, pack: EXAM.packUrl, api: () => (apiOn() ? CFG.api : ''),
   me: () => { const d = S.days[today()] || {}; return { dev: S.dev, name: S.name || '', tier: payActive() ? tierNow() : 0, inst: installedMB() ? 1 : 0, n: d.q || 0, ok: d.c || 0 }; },
@@ -7691,7 +7867,7 @@ window.BOARD9 = {
   const r = _home9(p); if (!r || !r.html) return r;
   const k = r.html.indexOf('<div id="live6"');
   const j = k >= 0 ? r.html.indexOf('<div class="card', k + 10) : -1;
-  r.html = j >= 0 ? r.html.slice(0, j) + '<div id="r9"></div><div id="c9"></div><div id="b9"></div>' + r.html.slice(j) : r.html + '<div id="r9"></div><div id="c9"></div><div id="b9"></div>';
+  r.html = j >= 0 ? r.html.slice(0, j) + '<div id="s9"></div><div id="r9"></div><div id="c9"></div><div id="b9"></div>' + r.html.slice(j) : r.html + '<div id="r9"></div><div id="c9"></div><div id="b9"></div>';
   return r;
 }; }
 
@@ -8385,7 +8561,7 @@ V.home = () => {
   const up = !t && !trialLeft() ? '<div class="tip7 pro tap" data-go="passes"><b>One Pro pass opens everything</b> · real past papers, the Exam Hall, notes and unlimited practice ›</div>' : '';
   const foot = '<a class="foot7" href="https://road-to-sarkari-naukri.github.io/" target="_blank" rel="noopener"><span class="pi7">' + ic7('briefcase') + '</span><div class="grow7"><b>Road to Sarkari Naukri</b><small>Our free app for FPSC, PPSC and Police tests</small></div>' + ic7('right') + '</a>';
   const html = banner + (typeof waitCard === 'function' ? waitCard() : '') + (typeof installCard === 'function' ? installCard() : '') + trial + resume + panic + hero + grid + start +
-    (typeof live6Html === 'function' ? live6Html() : '') + '<div id="r9"></div><div id="c9"></div>' + planCard + subs + utils + '<div id="b9"></div>' + up + (typeof revs6Html === 'function' ? revs6Html() : '') + foot +
+    '<div id="s9"></div>' + (typeof live6Html === 'function' ? live6Html() : '') + '<div id="r9"></div><div id="c9"></div>' + planCard + subs + utils + '<div id="b9"></div>' + up + (typeof revs6Html === 'function' ? revs6Html() : '') + foot +
     '<p class="fine c">' + esc(EXAM.disclaimer) + '</p>';
   return { title: EXAM.name, tab: 'home', html };
 };
