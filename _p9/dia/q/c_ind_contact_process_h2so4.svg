@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-178" data-subject="Chemistry" data-topic="c_ind">
+  <title id="svg_title">Contact Process for H₂SO₄ Manufacture</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Contact Process for H₂SO₄ Manufacture. Industrial sulfuric acid plant: SO₂ → V₂O₅ converter → oleum → 98% H₂SO₄ Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#60A5FA"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-178 · c_ind</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Contact Process for H₂SO₄ Manufacture</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Industrial sulfuric acid plant: SO₂ → V₂O₅ converter → oleum → 98% H₂SO₄</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Industrial Chemistry · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="210" y="128" width="86" height="118" rx="10" stroke="#FB923C" stroke-width="1.8" fill="#FB923C" fill-opacity="0.1"/>
+    <path d="M 253 196 C 236 188, 236 168, 248 156 C 248 164, 254 162, 254 148 C 266 160, 270 184, 253 196 Z" stroke="#FDE047" stroke-width="1.4" fill="#FB923C" fill-opacity="0.38" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="197" y1="178" x2="210" y2="178" stroke="#FDE047" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="296" y1="168" x2="325" y2="168" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <rect x="326" y="108" width="48" height="138" rx="7" stroke="#60A5FA" stroke-width="1.55" fill="#60A5FA" fill-opacity="0.09"/>
+    <line x1="338" y1="132" x2="338" y2="204" stroke="#60A5FA" stroke-width="1.3" stroke-dasharray="4,3" stroke-linecap="round"/>
+    <line x1="350" y1="132" x2="350" y2="204" stroke="#60A5FA" stroke-width="1.3" stroke-dasharray="4,3" stroke-linecap="round"/>
+    <line x1="362" y1="132" x2="362" y2="204" stroke="#60A5FA" stroke-width="1.3" stroke-dasharray="4,3" stroke-linecap="round"/>
+    <line x1="374" y1="180" x2="383" y2="180" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <rect x="384" y="108" width="48" height="138" rx="7" stroke="#38BDF8" stroke-width="1.55" fill="#38BDF8" fill-opacity="0.09"/>
+    <line x1="392" y1="126" x2="424" y2="126" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="397" y1="129" x2="397" y2="144" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="408" y1="129" x2="408" y2="144" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="419" y1="129" x2="419" y2="144" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="388" y1="156" x2="428" y2="168" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="428" y1="156" x2="388" y2="168" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="388" y1="174" x2="428" y2="186" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="428" y1="174" x2="388" y2="186" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="388" y1="192" x2="428" y2="204" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="428" y1="192" x2="388" y2="204" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="432" y1="144" x2="464" y2="144" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <rect x="466" y="98" width="122" height="152" rx="18" stroke="#FBBF24" stroke-width="1.9" fill="#FBBF24" fill-opacity="0.09"/>
+    <rect x="478" y="132" width="98" height="12" rx="3" stroke="#FDE047" stroke-width="1" fill="#FBBF24" fill-opacity="0.28"/>
+    <circle cx="486" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="498" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="510" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="522" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="534" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="546" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="558" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="570" cy="138" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <rect x="478" y="158" width="98" height="12" rx="3" stroke="#FDE047" stroke-width="1" fill="#FBBF24" fill-opacity="0.28"/>
+    <circle cx="486" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="498" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="510" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="522" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="534" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="546" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="558" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="570" cy="164" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <rect x="478" y="184" width="98" height="12" rx="3" stroke="#FDE047" stroke-width="1" fill="#FBBF24" fill-opacity="0.28"/>
+    <circle cx="486" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="498" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="510" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="522" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="534" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="546" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="558" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="570" cy="190" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <rect x="478" y="210" width="98" height="12" rx="3" stroke="#FDE047" stroke-width="1" fill="#FBBF24" fill-opacity="0.28"/>
+    <circle cx="486" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="498" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="510" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="522" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="534" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="546" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="558" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <circle cx="570" cy="216" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.85"/>
+    <path d="M 527 250 L 527 294 L 582 294 L 582 418 L 567 418" stroke="#F87171" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="576" y1="418" x2="565" y2="418" stroke="#F87171" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="438" y="314" width="126" height="154" rx="10" stroke="#A78BFA" stroke-width="1.85" fill="#A78BFA" fill-opacity="0.1"/>
+    <line x1="501" y1="294" x2="501" y2="326" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="456" y1="330" x2="546" y2="330" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="464" y1="333" x2="464" y2="346" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="482" y1="333" x2="482" y2="346" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="501" y1="333" x2="501" y2="346" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="520" y1="333" x2="520" y2="346" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="538" y1="333" x2="538" y2="346" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="446" y1="354" x2="556" y2="370" stroke="#A78BFA" stroke-width="0.85" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="556" y1="354" x2="446" y2="370" stroke="#A78BFA" stroke-width="0.85" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="446" y1="376" x2="556" y2="392" stroke="#A78BFA" stroke-width="0.85" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="556" y1="376" x2="446" y2="392" stroke="#A78BFA" stroke-width="0.85" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="446" y1="398" x2="556" y2="414" stroke="#A78BFA" stroke-width="0.85" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="556" y1="398" x2="446" y2="414" stroke="#A78BFA" stroke-width="0.85" stroke-opacity="0.38" stroke-linecap="round"/>
+    <rect x="440" y="434" width="122" height="32" rx="6" stroke="none" stroke-width="0" fill="#A78BFA" fill-opacity="0.25"/>
+    <line x1="438" y1="448" x2="366" y2="448" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <rect x="226" y="342" width="138" height="126" rx="10" stroke="#34D399" stroke-width="1.85" fill="#34D399" fill-opacity="0.09"/>
+    <line x1="295" y1="310" x2="295" y2="356" stroke="#60A5FA" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_blue)"/>
+    <rect x="228" y="396" width="134" height="70" rx="6" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.2"/>
+    <line x1="262" y1="344" x2="262" y2="430" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="248" y1="430" x2="276" y2="430" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+    <rect x="239" y="436" width="112" height="22" rx="8" stroke="#34D399" stroke-width="1.3" fill="#34D399" fill-opacity="0.28"/>
+    <rect x="202" y="498" width="396" height="44" rx="9" stroke="#F87171" stroke-width="1.3" fill="#F87171" fill-opacity="0.09"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="253" y="144" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="8.5px" style="font-size:8.5px">S + O₂</text>
+    <text x="253" y="214" class="sym" text-anchor="middle" fill="#FBBF24" font-size="8.8px" style="font-size:8.8px">→ SO₂(g)</text>
+    <text x="253" y="231" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.2px" style="font-size:7.2px">dry air · ~1000 °C</text>
+    <text x="253" y="261" class="sym" text-anchor="middle" fill="#FB923C" font-size="8.6px" style="font-size:8.6px">1. Sulfur Burner</text>
+    <text x="204" y="171" class="tick" text-anchor="middle" fill="#FDE047" font-size="7.5px" style="font-size:7.5px">S</text>
+    <text x="310" y="160" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.6px" style="font-size:7.6px">SO₂</text>
+    <text x="350" y="123" class="sym" text-anchor="middle" fill="#60A5FA" font-size="7.8px" style="font-size:7.8px">ESP</text>
+    <text x="350" y="220" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="6.9px" style="font-size:6.9px">−dust</text>
+    <text x="350" y="231" class="tick" text-anchor="middle" fill="#F87171" font-size="6.9px" style="font-size:6.9px">−As₂O₃</text>
+    <text x="408" y="121" class="tick" text-anchor="middle" fill="#38BDF8" font-size="6.7px" style="font-size:6.7px">H₂SO₄</text>
+    <text x="408" y="224" class="sym" text-anchor="middle" fill="#38BDF8" font-size="7.5px" style="font-size:7.5px">Drier</text>
+    <text x="408" y="235" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="6.9px" style="font-size:6.9px">−H₂O</text>
+    <text x="379" y="261" class="sym" text-anchor="middle" fill="#38BDF8" font-size="8.6px" style="font-size:8.6px">2. Purify &amp; Dry</text>
+    <text x="448" y="134" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="7.2px" style="font-size:7.2px">pure</text>
+    <text x="527" y="117" class="sym" text-anchor="middle" fill="#FBBF24" font-size="8.4px" style="font-size:8.4px">V₂O₅ (4 beds)</text>
+    <text x="527" y="236" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="7.3px" style="font-size:7.3px">400–450 °C · 1–2 atm</text>
+    <text x="527" y="263" class="sym" text-anchor="middle" fill="#FBBF24" font-size="8.5px" style="font-size:8.5px">3. Converter (~98%)</text>
+    <text x="556" y="288" class="sym" text-anchor="middle" fill="#F87171" font-size="8px" style="font-size:8px">SO₃(g)</text>
+    <text x="476" y="304" class="tick" text-anchor="middle" fill="#38BDF8" font-size="7.2px" style="font-size:7.2px">98% H₂SO₄</text>
+    <text x="501" y="386" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.6px" style="font-size:8.6px">SO₃ + H₂SO₄</text>
+    <text x="501" y="454" class="sym" text-anchor="middle" fill="#F472B6" font-size="8.8px" style="font-size:8.8px">H₂S₂O₇ (oleum)</text>
+    <text x="501" y="483" class="sym" text-anchor="middle" fill="#A78BFA" font-size="8.5px" style="font-size:8.5px">4. Absorption Tower</text>
+    <text x="402" y="439" class="sym" text-anchor="middle" fill="#F472B6" font-size="8px" style="font-size:8px">oleum</text>
+    <text x="295" y="304" class="tick" text-anchor="middle" fill="#60A5FA" font-size="7.8px" style="font-size:7.8px">measured H₂O</text>
+    <text x="302" y="384" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="8.1px" style="font-size:8.1px">H₂S₂O₇ + H₂O</text>
+    <text x="302" y="420" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">→ 2 H₂SO₄</text>
+    <text x="295" y="450.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="7.5px" style="font-size:7.5px">98% H₂SO₄ (conc.)</text>
+    <text x="295" y="483" class="sym" text-anchor="middle" fill="#34D399" font-size="8.5px" style="font-size:8.5px">5. Dilution Tank</text>
+    <text x="400" y="515" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9px" style="font-size:9px">2SO₂(g) + O₂(g)  ⇌  2SO₃(g)   (ΔH = −196 kJ/mol, exothermic)</text>
+    <text x="400" y="532" class="tick" text-anchor="middle" fill="#F87171" font-size="7.9px" style="font-size:7.9px">Direct SO₃ + H₂O is avoided — produces corrosive, hard-to-condense acid mist</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="326,126 206,118 188,118"/>
+    <circle id="dot_01" class="pin" cx="326" cy="126" r="3.6" fill="#60A5FA"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="118" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="118">1</text></g>
+    <polyline class="leader" points="210,186 195.7,182 188,182"/>
+    <circle id="dot_02" class="pin" cx="210" cy="186" r="3.6" fill="#FB923C"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="182" r="8" stroke="#FB923C"/><text class="pin-num" x="180" y="182">2</text></g>
+    <polyline class="leader" points="226,392 201.3,388 188,388"/>
+    <circle id="dot_03" class="pin" cx="226" cy="392" r="3.6" fill="#34D399"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="388" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="388">3</text></g>
+    <polyline class="leader" points="239,448 205.85,444 188,444"/>
+    <circle id="dot_04" class="pin" cx="239" cy="448" r="3.6" fill="#34D399"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="444" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="444">4</text></g>
+    <polyline class="leader" points="578,142 600.1,142 612,142"/>
+    <circle id="dot_05" class="pin" cx="578" cy="142" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="142" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="142">5</text></g>
+    <polyline class="leader" points="588,232 603.6,224 612,224"/>
+    <circle id="dot_06" class="pin" cx="588" cy="232" r="3.6" fill="#FDE047"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="224" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="224">6</text></g>
+    <polyline class="leader" points="564,368 595.2,364 612,364"/>
+    <circle id="dot_07" class="pin" cx="564" cy="368" r="3.6" fill="#A78BFA"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="364" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="364">7</text></g>
+    <polyline class="leader" points="562,452 594.5,448 612,448"/>
+    <circle id="dot_08" class="pin" cx="562" cy="452" r="3.6" fill="#F472B6"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="448" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="448">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="122" text-anchor="end" fill="#FFFFFF">Dust &amp; As₂O₃ Removal</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="186" text-anchor="end" fill="#FFFFFF">Sulfur Burner</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="392" text-anchor="end" fill="#FFFFFF">Dilution Tank</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="448" text-anchor="end" fill="#FFFFFF">98% H₂SO₄ Product</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="146" text-anchor="start" fill="#FFFFFF">V₂O₅ Catalyst Beds</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="228" text-anchor="start" fill="#FFFFFF">Converter Conditions</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="368" text-anchor="start" fill="#FFFFFF">Absorption Tower</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="452" text-anchor="start" fill="#FFFFFF">Oleum (H₂S₂O₇)</text>
+  </g>
+</svg>

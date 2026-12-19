@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-239" data-subject="Physics" data-topic="p_nuc">
+  <title id="svg_title">Binding Energy per Nucleon Curve</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Binding Energy per Nucleon Curve. Iron-56 sits at the peak (~8.8 MeV/nucleon), driving light fusion and heavy fission Contains 7 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-239 · p_nuc</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Binding Energy per Nucleon Curve</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Iron-56 sits at the peak (~8.8 MeV/nucleon), driving light fusion and heavy fission</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Nuclear Physics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="252" y="122" width="346" height="344" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="252" y1="466" x2="252" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="329.5" y1="466" x2="329.5" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="390.4" y1="466" x2="390.4" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="459.6" y1="466" x2="459.6" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="528.8" y1="466" x2="528.8" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="577.24" y1="466" x2="577.24" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="466" x2="598" y2="466" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="397.2" x2="598" y2="397.2" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="328.4" x2="598" y2="328.4" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="259.6" x2="598" y2="259.6" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="190.8" x2="598" y2="190.8" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="122" x2="598" y2="122" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="466" x2="608" y2="466" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="252" y1="466" x2="252" y2="112" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="252" y1="463" x2="252" y2="470" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="329.5" y1="463" x2="329.5" y2="470" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="390.4" y1="463" x2="390.4" y2="470" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="459.6" y1="463" x2="459.6" y2="470" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="528.8" y1="463" x2="528.8" y2="470" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="577.24" y1="463" x2="577.24" y2="470" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="466" x2="255" y2="466" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="397.2" x2="255" y2="397.2" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="328.4" x2="255" y2="328.4" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="259.6" x2="255" y2="259.6" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="190.8" x2="255" y2="190.8" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="122" x2="255" y2="122" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="252" y="122" width="58.13" height="344" stroke="none" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.06"/>
+    <rect x="310.13" y="122" width="55.36" height="344" stroke="none" stroke-width="1.8" fill="#34D399" fill-opacity="0.06"/>
+    <rect x="473.44" y="122" width="124.56" height="344" stroke="none" stroke-width="1.8" fill="#F87171" fill-opacity="0.06"/>
+    <polyline points="254.77,427.82 256.15,368.65 257.54,222.79 260.3,282.65 261.69,273.02 264.46,243.78 268.61,201.81 271.38,208.69 274.14,191.49 279.68,189.77 290.75,175.32 307.36,171.88 329.5,163.62 337.81,163.62 368.26,166.03 401.47,172.22 427.77,175.32 459.6,181.86 501.12,190.11 539.87,195.27 577.24,204.9 581.39,205.59" stroke="#FBBF24" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="254.77,466 254.77,427.82 256.15,368.65 257.54,222.79 260.3,282.65 261.69,273.02 264.46,243.78 268.61,201.81 271.38,208.69 274.14,191.49 279.68,189.77 290.75,175.32 307.36,171.88 329.5,163.62 337.81,163.62 368.26,166.03 401.47,172.22 427.77,175.32 459.6,181.86 501.12,190.11 539.87,195.27 577.24,204.9 581.39,205.59 581.39,466" stroke="none" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.11" stroke-linejoin="round"/>
+    <circle cx="254.77" cy="427.82" r="4.3" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="1"/>
+    <circle cx="257.54" cy="222.79" r="4.3" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="1"/>
+    <circle cx="268.61" cy="201.81" r="4.3" stroke="#CBD5E1" stroke-width="1.8" fill="#CBD5E1" fill-opacity="1"/>
+    <circle cx="274.14" cy="191.49" r="4.3" stroke="#CBD5E1" stroke-width="1.8" fill="#CBD5E1" fill-opacity="1"/>
+    <circle cx="329.5" cy="163.62" r="4.3" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="1"/>
+    <circle cx="577.24" cy="204.9" r="4.3" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="1"/>
+    <line x1="268" y1="368" x2="304" y2="206" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="560" y1="238" x2="420" y2="198" stroke="#F87171" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="252" y="483" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="329.5" y="483" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">56</text>
+    <text x="390.4" y="483" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">100</text>
+    <text x="459.6" y="483" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">150</text>
+    <text x="528.8" y="483" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">200</text>
+    <text x="577.24" y="483" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">235</text>
+    <text x="244" y="469.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="244" y="400.7" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">2</text>
+    <text x="244" y="331.9" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">4</text>
+    <text x="244" y="263.1" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">6</text>
+    <text x="244" y="194.3" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">8</text>
+    <text x="244" y="125.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">10</text>
+    <text x="425" y="502" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">Mass Number  A  (Nucleons)</text>
+    <text x="208" y="294" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" transform="rotate(-90 208 294)" style="font-size:12px">Binding Energy / Nucleon  (MeV)</text>
+    <text x="262.77" y="440.82" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.6px" style="font-size:9.6px">²H</text>
+    <text x="257.54" y="212.79" class="tick" text-anchor="middle" fill="#FDE047" font-size="9.6px" style="font-size:9.6px">⁴He</text>
+    <text x="268.61" y="215.81" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">¹²C</text>
+    <text x="274.14" y="181.49" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">¹⁶O</text>
+    <text x="329.5" y="152.62" class="tick" text-anchor="middle" fill="#34D399" font-size="9.6px" style="font-size:9.6px">⁵⁶Fe</text>
+    <text x="577.24" y="219.9" class="tick" text-anchor="middle" fill="#F87171" font-size="9.6px" style="font-size:9.6px">²³⁵U</text>
+    <text x="402" y="532" class="note" text-anchor="middle" fill="#F1F5F9" font-size="10.5px" style="font-size:10.5px">BE = Δm · c²   (1 u ≈ 931.5 MeV/c²)   |   Higher BE/A = tighter nucleus</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="329.5,163.62 204,156 186,156"/>
+    <circle id="dot_01" class="pin" cx="329.5" cy="163.62" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="156" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="156">1</text></g>
+    <polyline class="leader" points="257.54,222.79 204,220 186,220"/>
+    <circle id="dot_02" class="pin" cx="257.54" cy="222.79" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="220" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="220">2</text></g>
+    <polyline class="leader" points="286,286 204,312 186,312"/>
+    <circle id="dot_03" class="pin" cx="286" cy="286" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="312" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="312">3</text></g>
+    <polyline class="leader" points="254.77,427.82 204,424 186,424"/>
+    <circle id="dot_04" class="pin" cx="254.77" cy="427.82" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="178" cy="424" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="424">4</text></g>
+    <polyline class="leader" points="415.31,173.6 596,174 614,174"/>
+    <circle id="dot_05" class="pin" cx="415.31" cy="173.6" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="622" cy="174" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="174">5</text></g>
+    <polyline class="leader" points="488,218 596,238 614,238"/>
+    <circle id="dot_06" class="pin" cx="488" cy="218" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="622" cy="238" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="238">6</text></g>
+    <polyline class="leader" points="577.24,204.9 601.13,302 614,302"/>
+    <circle id="dot_07" class="pin" cx="577.24" cy="204.9" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="622" cy="302" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="302">7</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="160" text-anchor="end" fill="#FFFFFF">Peak stability ⁵⁶Fe</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="224" text-anchor="end" fill="#FFFFFF">Sharp ⁴He spike</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="316" text-anchor="end" fill="#FFFFFF">Nuclear fusion zone</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="166" y="428" text-anchor="end" fill="#FFFFFF">Lightest deuteron ²H</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="634" y="178" text-anchor="start" fill="#FFFFFF" style="font-size:11.6px">Broad stability plateau</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="634" y="242" text-anchor="start" fill="#FFFFFF">Nuclear fission arrow</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="634" y="306" text-anchor="start" fill="#FFFFFF">Heavy fissile ²³⁵U</text>
+  </g>
+</svg>

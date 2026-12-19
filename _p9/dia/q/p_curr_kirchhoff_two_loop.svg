@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-223" data-subject="Physics" data-topic="p_curr">
+  <title id="svg_title">Kirchhoff&#39;s Rules (KCL &amp; KVL)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Kirchhoff&#39;s Rules (KCL &amp; KVL). Two-loop network illustrating charge conservation at a node and loop voltages Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-223 · p_curr</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Kirchhoff&#39;s Rules (KCL &amp; KVL)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Two-loop network illustrating charge conservation at a node and loop voltages</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Current Electricity · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="186" y="86" width="428" height="284" rx="12" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="224" y1="136" x2="244" y2="136" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="356" y1="136" x2="444" y2="136" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="556" y1="136" x2="576" y2="136" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="224" y1="326" x2="576" y2="326" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="224" y1="136" x2="224" y2="170" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="224" y1="240" x2="224" y2="246" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="224" y1="308" x2="224" y2="326" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="400" y1="136" x2="400" y2="178" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="400" y1="286" x2="400" y2="326" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="576" y1="136" x2="576" y2="170" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="576" y1="240" x2="576" y2="246" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="576" y1="308" x2="576" y2="326" stroke="#F1F5F9" stroke-width="2.1" stroke-linecap="round"/>
+    <polyline points="244,136 268.64,136 271.78,143 278.05,129 284.32,129 290.59,143 296.86,143 303.14,129 309.41,129 315.68,143 321.95,143 328.22,129 331.36,136 356,136" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="444,136 468.64,136 471.78,143 478.05,129 484.32,129 490.59,143 496.86,143 503.14,129 509.41,129 515.68,143 521.95,143 528.22,129 531.36,136 556,136" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="400,178 400,201.76 393,204.78 407,210.83 407,216.88 393,222.93 393,228.98 407,235.02 407,241.07 393,247.12 393,253.17 407,259.22 400,262.24 400,286" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="224,170 224,201" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="239,201 209,201" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="232,207 216,207" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="224,209 224,240" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="224,246 224,259.64 218.5,262.53 229.5,268.32 229.5,274.11 218.5,279.89 218.5,285.68 229.5,291.47 224,294.36 224,308" stroke="#FB923C" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="576,170 576,201" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="591,201 561,201" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="584,207 568,207" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="576,209 576,240" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="576,246 576,259.64 570.5,262.53 581.5,268.32 581.5,274.11 570.5,279.89 570.5,285.68 581.5,291.47 576,294.36 576,308" stroke="#FB923C" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="364" y1="136" x2="386" y2="136" stroke="#FDE047" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="436" y1="136" x2="414" y2="136" stroke="#FDE047" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="400" y1="148" x2="400" y2="170" stroke="#F472B6" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <circle cx="400" cy="136" r="8" stroke="#F472B6" stroke-width="2.2" fill="#F472B6" fill-opacity="0.22"/>
+    <circle cx="400" cy="136" r="3.3" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="1"/>
+    <circle cx="400" cy="326" r="3.3" stroke="#CBD5E1" stroke-width="1" fill="#CBD5E1" fill-opacity="1"/>
+    <path d="M 284 232 A 28 28 0 1 1 312 260" stroke="#38BDF8" stroke-width="2" fill="none" stroke-dasharray="4,3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_cyan)"/>
+    <path d="M 462 232 A 28 28 0 1 1 490 260" stroke="#A78BFA" stroke-width="2" fill="none" stroke-dasharray="4,3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_violet)"/>
+    <rect x="186" y="392" width="428" height="148" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="248" y="430" width="175" height="84" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="248" y1="514" x2="433" y2="514" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="248" y1="514" x2="248" y2="420" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="248" y1="511" x2="248" y2="518" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="423" y1="511" x2="423" y2="518" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="244" y1="514" x2="251" y2="514" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="244" y1="444" x2="251" y2="444" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 248 444 L 249.46 444.58 L 250.92 445.17 L 252.38 445.75 L 253.83 446.33 L 255.29 446.92 L 256.75 447.5 L 258.21 448.08 L 259.67 448.67 L 261.12 449.25 L 262.58 449.83 L 264.04 450.42 L 265.5 451 L 266.96 451.58 L 268.42 452.17 L 269.88 452.75 L 271.33 453.33 L 272.79 453.92 L 274.25 454.5 L 275.71 455.08 L 277.17 455.67 L 278.62 456.25 L 280.08 456.83 L 281.54 457.42 L 283 458 L 284.46 458.58 L 285.92 459.17 L 287.38 459.75 L 288.83 460.33 L 290.29 460.92 L 291.75 461.5 L 293.21 462.08 L 294.67 462.67 L 296.12 463.25 L 297.58 463.83 L 299.04 464.42 L 300.5 465 L 301.96 465.58 L 303.42 466.17 L 304.88 466.75 L 306.33 467.33 L 307.79 467.92 L 309.25 468.5 L 310.71 469.08 L 312.17 469.67 L 313.62 470.25 L 315.08 470.83 L 316.54 471.42 L 318 472 L 319.46 472.58 L 320.92 473.17 L 322.38 473.75 L 323.83 474.33 L 325.29 474.92 L 326.75 475.5 L 328.21 476.08 L 329.67 476.67 L 331.12 477.25 L 332.58 477.83 L 334.04 478.42 L 335.5 479 L 336.96 479.58 L 338.42 480.17 L 339.88 480.75 L 341.33 481.33 L 342.79 481.92 L 344.25 482.5 L 345.71 483.08 L 347.17 483.67 L 348.62 484.25 L 350.08 484.83 L 351.54 485.42 L 353 486 L 354.46 486.58 L 355.92 487.17 L 357.38 487.75 L 358.83 488.33 L 360.29 488.92 L 361.75 489.5 L 363.21 490.08 L 364.67 490.67 L 366.12 491.25 L 367.58 491.83 L 369.04 492.42 L 370.5 493 L 371.96 493.58 L 373.42 494.17 L 374.88 494.75 L 376.33 495.33 L 377.79 495.92 L 379.25 496.5 L 380.71 497.08 L 382.17 497.67 L 383.62 498.25 L 385.08 498.83 L 386.54 499.42 L 388 500 L 389.46 500.58 L 390.92 501.17 L 392.38 501.75 L 393.83 502.33 L 395.29 502.92 L 396.75 503.5 L 398.21 504.08 L 399.67 504.67 L 401.12 505.25 L 402.58 505.83 L 404.04 506.42 L 405.5 507 L 406.96 507.58 L 408.42 508.17 L 409.88 508.75 L 411.33 509.33 L 412.79 509.92 L 414.25 510.5 L 415.71 511.08 L 417.17 511.67 L 418.62 512.25 L 420.08 512.83 L 421.54 513.42 L 423 514" stroke="#FBBF24" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="248" cy="444" r="4" stroke="#FDE047" stroke-width="1.8" fill="#FDE047" fill-opacity="1"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="106" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Two-Loop Circuit Network</text>
+    <text x="300" y="122" class="sym" text-anchor="middle" fill="#34D399" font-size="11px" style="font-size:11px">R₁</text>
+    <text x="500" y="122" class="sym" text-anchor="middle" fill="#34D399" font-size="11px" style="font-size:11px">R₂</text>
+    <text x="418" y="234" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11px" style="font-size:11px">R₃</text>
+    <text x="206" y="206" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11px" style="font-size:11px">ε₁</text>
+    <text x="206" y="279" class="tick" text-anchor="middle" fill="#FB923C" font-size="10.5px" style="font-size:10.5px">r₁</text>
+    <text x="594" y="206" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11px" style="font-size:11px">ε₂</text>
+    <text x="594" y="279" class="tick" text-anchor="middle" fill="#FB923C" font-size="10.5px" style="font-size:10.5px">r₂</text>
+    <text x="372" y="124" class="tick" text-anchor="middle" fill="#FDE047">I₁</text>
+    <text x="428" y="124" class="tick" text-anchor="middle" fill="#FDE047">I₂</text>
+    <text x="385" y="165" class="tick" text-anchor="middle" fill="#F472B6">I₃</text>
+    <text x="400" y="121" class="sym" text-anchor="middle" fill="#F472B6" font-size="12px" style="font-size:12px">A</text>
+    <text x="400" y="342" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="11.5px" style="font-size:11.5px">B</text>
+    <text x="312" y="236" class="tick" text-anchor="middle" fill="#38BDF8" font-size="10.2px" style="font-size:10.2px">Loop 1</text>
+    <text x="490" y="236" class="tick" text-anchor="middle" fill="#A78BFA" font-size="10.2px" style="font-size:10.2px">Loop 2</text>
+    <text x="400" y="412" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Terminal Voltage of a Real Cell:  V_t = ε − I r</text>
+    <text x="248" y="531" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="423" y="531" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">ε/r</text>
+    <text x="240" y="517.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="240" y="447.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">ε</text>
+    <text x="335.5" y="550" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">Current I (A)</text>
+    <text x="204" y="472" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" transform="rotate(-90 204 472)" style="font-size:12px">V_t (V)</text>
+    <text x="520" y="456" class="note" text-anchor="middle" fill="#F472B6" font-size="11px" style="font-size:11px">KCL at A:  I₁ + I₂ = I₃</text>
+    <text x="520" y="480" class="tick" text-anchor="middle" fill="#38BDF8" font-size="10px" style="font-size:10px">Loop 1:  ε₁ − I₁(R₁+r₁) − I₃R₃ = 0</text>
+    <text x="520" y="502" class="tick" text-anchor="middle" fill="#FBBF24" font-size="10px" style="font-size:10px">Slope of V_t–I graph = −r</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="222,200 198.6,196 186,196"/>
+    <circle id="dot_01" class="pin" cx="222" cy="200" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="196" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="196">1</text></g>
+    <polyline class="leader" points="222,276 198.6,272 186,272"/>
+    <circle id="dot_02" class="pin" cx="222" cy="276" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="272" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="272">2</text></g>
+    <polyline class="leader" points="290,248 204,328 186,328"/>
+    <circle id="dot_03" class="pin" cx="290" cy="248" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="328" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="328">3</text></g>
+    <polyline class="leader" points="248,444 204,440 186,440"/>
+    <circle id="dot_04" class="pin" cx="248" cy="444" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="178" cy="440" r="8" stroke="#FBBF24"/><text class="pin-num" x="178" y="440">4</text></g>
+    <polyline class="leader" points="407,136 596,130 614,130"/>
+    <circle id="dot_05" class="pin" cx="407" cy="136" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="622" cy="130" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="130">5</text></g>
+    <polyline class="leader" points="407,232 596,208 614,208"/>
+    <circle id="dot_06" class="pin" cx="407" cy="232" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="622" cy="208" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="208">6</text></g>
+    <polyline class="leader" points="423,514 596,504 614,504"/>
+    <circle id="dot_07" class="pin" cx="423" cy="514" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="622" cy="504" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="504">7</text></g>
+    <polyline class="leader" points="335.5,479 596,454 614,454"/>
+    <circle id="dot_08" class="pin" cx="335.5" cy="479" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="622" cy="454" r="8" stroke="#FBBF24"/><text class="pin-num" x="622" y="454">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="200" text-anchor="end" fill="#FFFFFF">Cell EMF (ε₁)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="276" text-anchor="end" fill="#FFFFFF">Internal resistance r₁</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="332" text-anchor="end" fill="#FFFFFF">Clockwise KVL loop</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="166" y="444" text-anchor="end" fill="#FFFFFF">y-intercept = EMF ε</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="634" y="134" text-anchor="start" fill="#FFFFFF">Junction node (KCL)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="634" y="212" text-anchor="start" fill="#FFFFFF">Shared branch R₃</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="634" y="508" text-anchor="start" fill="#FFFFFF">Short-circuit current</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="634" y="458" text-anchor="start" fill="#FFFFFF">Slope = −r</text>
+  </g>
+</svg>

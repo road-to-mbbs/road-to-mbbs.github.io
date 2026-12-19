@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-220" data-subject="Physics" data-topic="p_estat">
+  <title id="svg_title">RC Circuit Charging &amp; Discharging</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: RC Circuit Charging &amp; Discharging. Exponential voltage curves across capacitor: 63.2% and 36.8% at t = τ = RC Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-220 · p_estat</text>
+    <text class="title" x="400" y="29" text-anchor="middle">RC Circuit Charging &amp; Discharging</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Exponential voltage curves across capacitor: 63.2% and 36.8% at t = τ = RC</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Electrostatics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="196" y="74" width="408" height="122" rx="10" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <polyline points="242,114 242,140" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="257,140 227,140" stroke="#FBBF24" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="250,146 234,146" stroke="#FBBF24" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="242,148 242,174" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="242" y1="114" x2="304" y2="114" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="304" cy="114" r="3.2" stroke="#38BDF8" stroke-width="1.6" fill="#38BDF8"/>
+    <line x1="304" y1="140" x2="304" y2="174" stroke="#F87171" stroke-width="1.8" stroke-opacity="0.85" stroke-linecap="round"/>
+    <circle cx="304" cy="140" r="3.2" stroke="#F87171" stroke-width="1.6" fill="#F87171"/>
+    <circle cx="344" cy="122" r="3.4" stroke="#FFFFFF" stroke-width="1.6" fill="#FFFFFF"/>
+    <line x1="344" y1="122" x2="307" y2="115" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="344" y1="122" x2="307" y2="139" stroke="#F87171" stroke-width="1.3" stroke-dasharray="3,2" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="344" y1="122" x2="362" y2="122" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <polyline points="362,122 378.64,122 381.59,129 387.48,115 393.37,115 399.27,129 405.16,129 411.05,115 416.95,115 422.84,129 428.73,129 434.63,115 440.52,115 446.41,129 449.36,122 466,122" stroke="#34D399" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="466" y1="122" x2="504" y2="122" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <polyline points="504,122 504,144" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="504,152 504,174" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="519,144 489,144" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="519,152 489,152" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="504,132 568,132 568,144" stroke="#A78BFA" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <polyline points="504,174 568,174 568,166" stroke="#A78BFA" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <circle cx="568" cy="155" r="11" stroke="#A78BFA" stroke-width="2.1" fill="#0F172A" fill-opacity="0"/>
+    <circle cx="568" cy="155" r="11" stroke="#A78BFA" stroke-width="2.1" fill="#A78BFA" fill-opacity="0.14"/>
+    <line x1="242" y1="174" x2="504" y2="174" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <rect x="218" y="234" width="368" height="264" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="218" y1="498" x2="218" y2="234" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="288.77" y1="498" x2="288.77" y2="234" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="359.54" y1="498" x2="359.54" y2="234" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="430.31" y1="498" x2="430.31" y2="234" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="501.08" y1="498" x2="501.08" y2="234" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="571.85" y1="498" x2="571.85" y2="234" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="218" y1="498" x2="586" y2="498" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="218" y1="380.14" x2="586" y2="380.14" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="218" y1="262.29" x2="586" y2="262.29" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="218" y1="498" x2="596" y2="498" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="218" y1="498" x2="218" y2="224" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="218" y1="495" x2="218" y2="502" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="288.77" y1="495" x2="288.77" y2="502" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="359.54" y1="495" x2="359.54" y2="502" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="430.31" y1="495" x2="430.31" y2="502" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="501.08" y1="495" x2="501.08" y2="502" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="571.85" y1="495" x2="571.85" y2="502" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="214" y1="498" x2="221" y2="498" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="214" y1="380.14" x2="221" y2="380.14" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="214" y1="262.29" x2="221" y2="262.29" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="218" y1="262.29" x2="582.46" y2="262.29" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="5,4" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="288.77" y1="498" x2="288.77" y2="262.29" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="4,3" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="218" y1="349" x2="288.77" y2="349" stroke="#38BDF8" stroke-width="1.15" stroke-dasharray="3,3" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="218" y1="411.29" x2="288.77" y2="411.29" stroke="#F87171" stroke-width="1.15" stroke-dasharray="3,3" stroke-opacity="0.75" stroke-linecap="round"/>
+    <polygon points="218,498 218,498 220.26,490.61 222.51,483.44 224.77,476.5 227.02,469.78 229.28,463.27 231.53,456.97 233.79,450.86 236.05,444.94 238.3,439.21 240.56,433.66 242.81,428.29 245.07,423.08 247.32,418.03 249.58,413.15 251.84,408.42 254.09,403.83 256.35,399.39 258.6,395.09 260.86,390.92 263.12,386.89 265.37,382.98 267.63,379.19 269.88,375.52 272.14,371.97 274.39,368.53 276.65,365.2 278.91,361.97 281.16,358.84 283.42,355.81 285.67,352.88 287.93,350.04 290.18,347.28 292.44,344.62 294.7,342.03 296.95,339.53 299.21,337.11 301.46,334.76 303.72,332.49 305.97,330.28 308.23,328.15 310.49,326.09 312.74,324.08 315,322.14 317.25,320.27 319.51,318.45 321.77,316.69 324.02,314.98 326.28,313.33 328.53,311.73 330.79,310.17 333.04,308.67 335.3,307.22 337.56,305.81 339.81,304.44 342.07,303.12 344.32,301.84 346.58,300.6 348.83,299.4 351.09,298.23 353.35,297.1 355.6,296.01 357.86,294.95 360.11,293.93 362.37,292.94 364.62,291.97 366.88,291.04 369.14,290.14 371.39,289.27 373.65,288.42 375.9,287.6 378.16,286.81 380.42,286.04 382.67,285.29 384.93,284.57 387.18,283.87 389.44,283.19 391.69,282.54 393.95,281.9 396.21,281.29 398.46,280.69 400.72,280.11 402.97,279.55 405.23,279.01 407.48,278.49 409.74,277.98 412,277.49 414.25,277.01 416.51,276.55 418.76,276.1 421.02,275.67 423.27,275.25 425.53,274.84 427.79,274.45 430.04,274.07 432.3,273.7 434.55,273.34 436.81,272.99 439.07,272.66 441.32,272.33 443.58,272.01 445.83,271.71 448.09,271.41 450.34,271.13 452.6,270.85 454.86,270.58 457.11,270.32 459.37,270.07 461.62,269.82 463.88,269.59 466.13,269.36 468.39,269.14 470.65,268.92 472.9,268.71 475.16,268.51 477.41,268.32 479.67,268.13 481.92,267.94 484.18,267.77 486.44,267.6 488.69,267.43 490.95,267.27 493.2,267.11 495.46,266.96 497.72,266.81 499.97,266.67 502.23,266.53 504.48,266.4 506.74,266.27 508.99,266.15 511.25,266.02 513.51,265.91 515.76,265.79 518.02,265.68 520.27,265.58 522.53,265.47 524.78,265.37 527.04,265.28 529.3,265.18 531.55,265.09 533.81,265 536.06,264.92 538.32,264.84 540.58,264.76 542.83,264.68 545.09,264.6 547.34,264.53 549.6,264.46 551.85,264.39 554.11,264.33 556.37,264.26 558.62,264.2 560.88,264.14 563.13,264.08 565.39,264.03 567.64,263.97 569.9,263.92 572.16,263.87 574.41,263.82 576.67,263.77 578.92,263.72 578.92,498" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.08" stroke-linejoin="round"/>
+    <path d="M 218 498 L 220.26 490.61 L 222.51 483.44 L 224.77 476.5 L 227.02 469.78 L 229.28 463.27 L 231.53 456.97 L 233.79 450.86 L 236.05 444.94 L 238.3 439.21 L 240.56 433.66 L 242.81 428.29 L 245.07 423.08 L 247.32 418.03 L 249.58 413.15 L 251.84 408.42 L 254.09 403.83 L 256.35 399.39 L 258.6 395.09 L 260.86 390.92 L 263.12 386.89 L 265.37 382.98 L 267.63 379.19 L 269.88 375.52 L 272.14 371.97 L 274.39 368.53 L 276.65 365.2 L 278.91 361.97 L 281.16 358.84 L 283.42 355.81 L 285.67 352.88 L 287.93 350.04 L 290.18 347.28 L 292.44 344.62 L 294.7 342.03 L 296.95 339.53 L 299.21 337.11 L 301.46 334.76 L 303.72 332.49 L 305.97 330.28 L 308.23 328.15 L 310.49 326.09 L 312.74 324.08 L 315 322.14 L 317.25 320.27 L 319.51 318.45 L 321.77 316.69 L 324.02 314.98 L 326.28 313.33 L 328.53 311.73 L 330.79 310.17 L 333.04 308.67 L 335.3 307.22 L 337.56 305.81 L 339.81 304.44 L 342.07 303.12 L 344.32 301.84 L 346.58 300.6 L 348.83 299.4 L 351.09 298.23 L 353.35 297.1 L 355.6 296.01 L 357.86 294.95 L 360.11 293.93 L 362.37 292.94 L 364.62 291.97 L 366.88 291.04 L 369.14 290.14 L 371.39 289.27 L 373.65 288.42 L 375.9 287.6 L 378.16 286.81 L 380.42 286.04 L 382.67 285.29 L 384.93 284.57 L 387.18 283.87 L 389.44 283.19 L 391.69 282.54 L 393.95 281.9 L 396.21 281.29 L 398.46 280.69 L 400.72 280.11 L 402.97 279.55 L 405.23 279.01 L 407.48 278.49 L 409.74 277.98 L 412 277.49 L 414.25 277.01 L 416.51 276.55 L 418.76 276.1 L 421.02 275.67 L 423.27 275.25 L 425.53 274.84 L 427.79 274.45 L 430.04 274.07 L 432.3 273.7 L 434.55 273.34 L 436.81 272.99 L 439.07 272.66 L 441.32 272.33 L 443.58 272.01 L 445.83 271.71 L 448.09 271.41 L 450.34 271.13 L 452.6 270.85 L 454.86 270.58 L 457.11 270.32 L 459.37 270.07 L 461.62 269.82 L 463.88 269.59 L 466.13 269.36 L 468.39 269.14 L 470.65 268.92 L 472.9 268.71 L 475.16 268.51 L 477.41 268.32 L 479.67 268.13 L 481.92 267.94 L 484.18 267.77 L 486.44 267.6 L 488.69 267.43 L 490.95 267.27 L 493.2 267.11 L 495.46 266.96 L 497.72 266.81 L 499.97 266.67 L 502.23 266.53 L 504.48 266.4 L 506.74 266.27 L 508.99 266.15 L 511.25 266.02 L 513.51 265.91 L 515.76 265.79 L 518.02 265.68 L 520.27 265.58 L 522.53 265.47 L 524.78 265.37 L 527.04 265.28 L 529.3 265.18 L 531.55 265.09 L 533.81 265 L 536.06 264.92 L 538.32 264.84 L 540.58 264.76 L 542.83 264.68 L 545.09 264.6 L 547.34 264.53 L 549.6 264.46 L 551.85 264.39 L 554.11 264.33 L 556.37 264.26 L 558.62 264.2 L 560.88 264.14 L 563.13 264.08 L 565.39 264.03 L 567.64 263.97 L 569.9 263.92 L 572.16 263.87 L 574.41 263.82 L 576.67 263.77 L 578.92 263.72" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="218,498 218,262.29 220.26,269.68 222.51,276.84 224.77,283.78 227.02,290.5 229.28,297.01 231.53,303.32 233.79,309.43 236.05,315.34 238.3,321.07 240.56,326.62 242.81,332 245.07,337.21 247.32,342.25 249.58,347.14 251.84,351.87 254.09,356.45 256.35,360.9 258.6,365.2 260.86,369.36 263.12,373.4 265.37,377.31 267.63,381.09 269.88,384.76 272.14,388.31 274.39,391.76 276.65,395.09 278.91,398.32 281.16,401.44 283.42,404.47 285.67,407.41 287.93,410.25 290.18,413 292.44,415.67 294.7,418.25 296.95,420.75 299.21,423.18 301.46,425.52 303.72,427.8 305.97,430 308.23,432.13 310.49,434.2 312.74,436.2 315,438.14 317.25,440.02 319.51,441.84 321.77,443.6 324.02,445.31 326.28,446.96 328.53,448.56 330.79,450.11 333.04,451.61 335.3,453.07 337.56,454.48 339.81,455.84 342.07,457.17 344.32,458.45 346.58,459.69 348.83,460.89 351.09,462.05 353.35,463.18 355.6,464.27 357.86,465.33 360.11,466.36 362.37,467.35 364.62,468.31 366.88,469.24 369.14,470.15 371.39,471.02 373.65,471.87 375.9,472.69 378.16,473.48 380.42,474.25 382.67,474.99 384.93,475.72 387.18,476.42 389.44,477.09 391.69,477.75 393.95,478.38 396.21,479 398.46,479.6 400.72,480.17 402.97,480.73 405.23,481.27 407.48,481.8 409.74,482.31 412,482.8 414.25,483.28 416.51,483.74 418.76,484.19 421.02,484.62 423.27,485.04 425.53,485.44 427.79,485.84 430.04,486.22 432.3,486.59 434.55,486.95 436.81,487.29 439.07,487.63 441.32,487.96 443.58,488.27 445.83,488.58 448.09,488.87 450.34,489.16 452.6,489.44 454.86,489.7 457.11,489.96 459.37,490.22 461.62,490.46 463.88,490.7 466.13,490.93 468.39,491.15 470.65,491.36 472.9,491.57 475.16,491.77 477.41,491.97 479.67,492.16 481.92,492.34 484.18,492.52 486.44,492.69 488.69,492.86 490.95,493.02 493.2,493.17 495.46,493.33 497.72,493.47 499.97,493.61 502.23,493.75 504.48,493.89 506.74,494.01 508.99,494.14 511.25,494.26 513.51,494.38 515.76,494.49 518.02,494.6 520.27,494.71 522.53,494.81 524.78,494.91 527.04,495.01 529.3,495.1 531.55,495.19 533.81,495.28 536.06,495.37 538.32,495.45 540.58,495.53 542.83,495.61 545.09,495.68 547.34,495.75 549.6,495.83 551.85,495.89 554.11,495.96 556.37,496.02 558.62,496.09 560.88,496.15 563.13,496.2 565.39,496.26 567.64,496.31 569.9,496.37 572.16,496.42 574.41,496.47 576.67,496.52 578.92,496.56 578.92,498" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.08" stroke-linejoin="round"/>
+    <path d="M 218 262.29 L 220.26 269.68 L 222.51 276.84 L 224.77 283.78 L 227.02 290.5 L 229.28 297.01 L 231.53 303.32 L 233.79 309.43 L 236.05 315.34 L 238.3 321.07 L 240.56 326.62 L 242.81 332 L 245.07 337.21 L 247.32 342.25 L 249.58 347.14 L 251.84 351.87 L 254.09 356.45 L 256.35 360.9 L 258.6 365.2 L 260.86 369.36 L 263.12 373.4 L 265.37 377.31 L 267.63 381.09 L 269.88 384.76 L 272.14 388.31 L 274.39 391.76 L 276.65 395.09 L 278.91 398.32 L 281.16 401.44 L 283.42 404.47 L 285.67 407.41 L 287.93 410.25 L 290.18 413 L 292.44 415.67 L 294.7 418.25 L 296.95 420.75 L 299.21 423.18 L 301.46 425.52 L 303.72 427.8 L 305.97 430 L 308.23 432.13 L 310.49 434.2 L 312.74 436.2 L 315 438.14 L 317.25 440.02 L 319.51 441.84 L 321.77 443.6 L 324.02 445.31 L 326.28 446.96 L 328.53 448.56 L 330.79 450.11 L 333.04 451.61 L 335.3 453.07 L 337.56 454.48 L 339.81 455.84 L 342.07 457.17 L 344.32 458.45 L 346.58 459.69 L 348.83 460.89 L 351.09 462.05 L 353.35 463.18 L 355.6 464.27 L 357.86 465.33 L 360.11 466.36 L 362.37 467.35 L 364.62 468.31 L 366.88 469.24 L 369.14 470.15 L 371.39 471.02 L 373.65 471.87 L 375.9 472.69 L 378.16 473.48 L 380.42 474.25 L 382.67 474.99 L 384.93 475.72 L 387.18 476.42 L 389.44 477.09 L 391.69 477.75 L 393.95 478.38 L 396.21 479 L 398.46 479.6 L 400.72 480.17 L 402.97 480.73 L 405.23 481.27 L 407.48 481.8 L 409.74 482.31 L 412 482.8 L 414.25 483.28 L 416.51 483.74 L 418.76 484.19 L 421.02 484.62 L 423.27 485.04 L 425.53 485.44 L 427.79 485.84 L 430.04 486.22 L 432.3 486.59 L 434.55 486.95 L 436.81 487.29 L 439.07 487.63 L 441.32 487.96 L 443.58 488.27 L 445.83 488.58 L 448.09 488.87 L 450.34 489.16 L 452.6 489.44 L 454.86 489.7 L 457.11 489.96 L 459.37 490.22 L 461.62 490.46 L 463.88 490.7 L 466.13 490.93 L 468.39 491.15 L 470.65 491.36 L 472.9 491.57 L 475.16 491.77 L 477.41 491.97 L 479.67 492.16 L 481.92 492.34 L 484.18 492.52 L 486.44 492.69 L 488.69 492.86 L 490.95 493.02 L 493.2 493.17 L 495.46 493.33 L 497.72 493.47 L 499.97 493.61 L 502.23 493.75 L 504.48 493.89 L 506.74 494.01 L 508.99 494.14 L 511.25 494.26 L 513.51 494.38 L 515.76 494.49 L 518.02 494.6 L 520.27 494.71 L 522.53 494.81 L 524.78 494.91 L 527.04 495.01 L 529.3 495.1 L 531.55 495.19 L 533.81 495.28 L 536.06 495.37 L 538.32 495.45 L 540.58 495.53 L 542.83 495.61 L 545.09 495.68 L 547.34 495.75 L 549.6 495.83 L 551.85 495.89 L 554.11 495.96 L 556.37 496.02 L 558.62 496.09 L 560.88 496.15 L 563.13 496.2 L 565.39 496.26 L 567.64 496.31 L 569.9 496.37 L 572.16 496.42 L 574.41 496.47 L 576.67 496.52 L 578.92 496.56" stroke="#F87171" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="288.77" cy="349" r="4.8" stroke="#FFFFFF" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.98"/>
+    <circle cx="288.77" cy="411.29" r="4.8" stroke="#FFFFFF" stroke-width="1.4" fill="#F87171" fill-opacity="0.98"/>
+    <circle cx="267.05" cy="380.14" r="4.2" stroke="#FFFFFF" stroke-width="1.2" fill="#34D399" fill-opacity="0.98"/>
+    <circle cx="571.85" cy="263.87" r="3.6" stroke="#FFFFFF" stroke-width="1" fill="#38BDF8"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="90" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" font-weight="600" style="font-size:9.2px">SERIES RC CIRCUIT  (Position 1: Charge · Position 2: Discharge)</text>
+    <text x="224" y="130" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11px" style="font-size:11px">+</text>
+    <text x="224" y="160" class="sym" text-anchor="middle" fill="#FBBF24" font-size="11px" style="font-size:11px">−</text>
+    <text x="259" y="147" class="sym" text-anchor="start" fill="#FFFFFF" font-size="10.4px" style="font-size:10.4px">V₀</text>
+    <text x="304" y="106" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.2px" font-weight="700" style="font-size:9.2px">1</text>
+    <text x="294" y="143" class="tick" text-anchor="end" fill="#F87171" font-size="9.2px" font-weight="700" style="font-size:9.2px">2</text>
+    <text x="328" y="106" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10px" style="font-size:10px">S</text>
+    <text x="414" y="108" class="sym" text-anchor="middle" fill="#34D399" font-size="10.8px" style="font-size:10.8px">R</text>
+    <text x="484" y="140" class="tick" text-anchor="end" fill="#38BDF8" font-size="8.5px" style="font-size:8.5px">+q</text>
+    <text x="484" y="162" class="tick" text-anchor="end" fill="#38BDF8" font-size="8.5px" style="font-size:8.5px">−q</text>
+    <text x="525" y="137" class="sym" text-anchor="start" fill="#38BDF8" font-size="10.4px" style="font-size:10.4px">C</text>
+    <text x="568" y="159.5" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="13px" style="font-size:13px">V</text>
+    <text x="218" y="515" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="288.77" y="515" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">1τ</text>
+    <text x="359.54" y="515" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">2τ</text>
+    <text x="430.31" y="515" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">3τ</text>
+    <text x="501.08" y="515" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">4τ</text>
+    <text x="571.85" y="515" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">5τ</text>
+    <text x="210" y="501.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="210" y="383.64" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0.50</text>
+    <text x="210" y="265.79" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">1.00</text>
+    <text x="402" y="534" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">Time (t / τ),   where  τ = RC</text>
+    <text x="225" y="229" class="axis-label" text-anchor="start" fill="#F1F5F9" font-size="10.0px" style="font-size:10.0px">Voltage Ratio (Vc / V₀)</text>
+    <text x="297.77" y="360" class="tick" text-anchor="start" fill="#38BDF8" font-size="9.4px" font-weight="700" style="font-size:9.4px">0.632 V₀</text>
+    <text x="297.77" y="407.29" class="tick" text-anchor="start" fill="#F87171" font-size="9.4px" font-weight="700" style="font-size:9.4px">0.368 V₀</text>
+    <text x="263.05" y="394.14" class="tick" text-anchor="end" fill="#34D399" font-size="8.6px" font-weight="600" style="font-size:8.6px">0.69τ</text>
+    <text x="476.31" y="328.29" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.6px" style="font-size:9.6px">Vc = V₀(1 − exp(−t/τ))</text>
+    <text x="469.23" y="441.43" class="sym" text-anchor="middle" fill="#F87171" font-size="9.6px" style="font-size:9.6px">Vc = V₀ exp(−t/τ)</text>
+    <text x="566.18" y="252.86" class="tick" text-anchor="end" fill="#FBBF24" font-size="8.7px" style="font-size:8.7px">99.3% at 5τ</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="322,114 184,100 166,100"/>
+    <circle id="dot_01" class="pin" cx="322" cy="114" r="3.6" fill="#F1F5F9"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="158" cy="100" r="8" stroke="#F1F5F9"/><text class="pin-num" x="158" y="100">1</text></g>
+    <polyline class="leader" points="242,146 184,148 166,148"/>
+    <circle id="dot_02" class="pin" cx="242" cy="146" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="158" cy="148" r="8" stroke="#FBBF24"/><text class="pin-num" x="158" y="148">2</text></g>
+    <polyline class="leader" points="284.77,349 184,314 166,314"/>
+    <circle id="dot_03" class="pin" cx="284.77" cy="349" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="158" cy="314" r="8" stroke="#38BDF8"/><text class="pin-num" x="158" y="314">3</text></g>
+    <polyline class="leader" points="284.77,411.29 184,432 166,432"/>
+    <circle id="dot_04" class="pin" cx="284.77" cy="411.29" r="3.6" fill="#F87171"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="158" cy="432" r="8" stroke="#F87171"/><text class="pin-num" x="158" y="432">4</text></g>
+    <polyline class="leader" points="420,118 598,100 616,100"/>
+    <circle id="dot_05" class="pin" cx="420" cy="118" r="3.6" fill="#34D399"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="624" cy="100" r="8" stroke="#34D399"/><text class="pin-num" x="624" y="100">5</text></g>
+    <polyline class="leader" points="518,126 598,132 616,132"/>
+    <circle id="dot_06" class="pin" cx="518" cy="126" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="624" cy="132" r="8" stroke="#38BDF8"/><text class="pin-num" x="624" y="132">6</text></g>
+    <polyline class="leader" points="571.85,262.29 600.55,254 616,254"/>
+    <circle id="dot_07" class="pin" cx="571.85" cy="262.29" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="624" cy="254" r="8" stroke="#FBBF24"/><text class="pin-num" x="624" y="254">7</text></g>
+    <polyline class="leader" points="402,279.79 598,292 616,292"/>
+    <circle id="dot_08" class="pin" cx="402" cy="279.79" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="624" cy="292" r="8" stroke="#38BDF8"/><text class="pin-num" x="624" y="292">8</text></g>
+    <polyline class="leader" points="387.85,476.62 598,464 616,464"/>
+    <circle id="dot_09" class="pin" cx="387.85" cy="476.62" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="624" cy="464" r="8" stroke="#F87171"/><text class="pin-num" x="624" y="464">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="146" y="104" text-anchor="end" fill="#FFFFFF">Two-Way Switch (S)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="146" y="152" text-anchor="end" fill="#FFFFFF">DC Supply (V₀)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="146" y="318" text-anchor="end" fill="#FFFFFF">63.2% Level (t = τ)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="146" y="436" text-anchor="end" fill="#FFFFFF">36.8% Level (t = τ)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="636" y="104" text-anchor="start" fill="#FFFFFF">Series Resistor (R)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="636" y="136" text-anchor="start" fill="#FFFFFF">Capacitor (C)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="636" y="258" text-anchor="start" fill="#FFFFFF">Asymptote (V₀)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="636" y="296" text-anchor="start" fill="#FFFFFF">Charging Curve</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="636" y="468" text-anchor="start" fill="#FFFFFF">Discharging Curve</text>
+  </g>
+</svg>

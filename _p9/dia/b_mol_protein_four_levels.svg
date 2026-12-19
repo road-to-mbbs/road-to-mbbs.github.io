@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-009" data-subject="Biology" data-topic="b_mol">
+  <title id="svg_title">Four Levels of Protein Structure</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Four Levels of Protein Structure. Hierarchy from linear amino acid sequence to quaternary tetramer Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-009 · b_mol</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Four Levels of Protein Structure</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Hierarchy from linear amino acid sequence to quaternary tetramer</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Biological Molecules · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="88" width="200" height="218" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="406" y="88" width="200" height="218" rx="12" stroke="#A78BFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="194" y="322" width="200" height="218" rx="12" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="406" y="322" width="200" height="218" rx="12" stroke="#F87171" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="227.09" y1="176.07" x2="232.91" y2="167.93" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="251.39" y1="153.62" x2="254.61" y2="152.38" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="276.03" y1="154.94" x2="281.97" y2="159.06" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="294.96" y1="177.84" x2="297.04" y2="186.16" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="292.12" y1="207.31" x2="285.88" y2="214.69" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="268.33" y1="231.44" x2="261.67" y2="236.56" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="262.63" y1="249.98" x2="273.37" y2="256.02" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="295.5" y1="257.94" x2="306.5" y2="254.06" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="327.22" y1="242.01" x2="338.78" y2="231.99" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="355.21" y1="214.16" x2="362.79" y2="203.84" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="220" cy="186" r="12.2" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.28"/>
+    <circle cx="240" cy="158" r="12.2" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.28"/>
+    <circle cx="266" cy="148" r="12.2" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.28"/>
+    <circle cx="292" cy="166" r="12.2" stroke="#F472B6" stroke-width="1.8" fill="#F472B6" fill-opacity="0.28"/>
+    <circle cx="300" cy="198" r="12.2" stroke="#A78BFA" stroke-width="1.8" fill="#A78BFA" fill-opacity="0.28"/>
+    <circle cx="278" cy="224" r="12.2" stroke="#60A5FA" stroke-width="1.8" fill="#60A5FA" fill-opacity="0.28"/>
+    <circle cx="252" cy="244" r="12.2" stroke="#FB923C" stroke-width="1.8" fill="#FB923C" fill-opacity="0.28"/>
+    <circle cx="284" cy="262" r="12.2" stroke="#2DD4BF" stroke-width="1.8" fill="#2DD4BF" fill-opacity="0.28"/>
+    <circle cx="318" cy="250" r="12.2" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.28"/>
+    <circle cx="348" cy="224" r="12.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.28"/>
+    <circle cx="370" cy="194" r="12.2" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.28"/>
+    <path d="M 438.0 146 C 438.0 133, 478.0 133, 478.0 146" stroke="#60A5FA" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M 438.0 146 C 438.0 159, 478.0 159, 478.0 146" stroke="#38BDF8" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <line x1="447" y1="154" x2="447" y2="168" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="469" y1="154" x2="469" y2="168" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <path d="M 438.0 171 C 438.0 158, 478.0 158, 478.0 171" stroke="#60A5FA" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M 438.0 171 C 438.0 184, 478.0 184, 478.0 171" stroke="#38BDF8" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <line x1="447" y1="179" x2="447" y2="193" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="469" y1="179" x2="469" y2="193" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <path d="M 438.0 196 C 438.0 183, 478.0 183, 478.0 196" stroke="#60A5FA" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M 438.0 196 C 438.0 209, 478.0 209, 478.0 196" stroke="#38BDF8" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <line x1="447" y1="204" x2="447" y2="218" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="469" y1="204" x2="469" y2="218" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <path d="M 438.0 221 C 438.0 208, 478.0 208, 478.0 221" stroke="#60A5FA" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M 438.0 221 C 438.0 234, 478.0 234, 478.0 221" stroke="#38BDF8" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <line x1="447" y1="229" x2="447" y2="243" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="469" y1="229" x2="469" y2="243" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <path d="M 438.0 246 C 438.0 233, 478.0 233, 478.0 246" stroke="#60A5FA" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M 438.0 246 C 438.0 259, 478.0 259, 478.0 246" stroke="#38BDF8" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <polygon points="515,138 529,138 529,240 534,240 522,260 510,240 515,240" stroke="#A78BFA" stroke-width="1.6" fill="#A78BFA" fill-opacity="0.28" stroke-linejoin="round"/>
+    <line x1="530" y1="166" x2="546" y2="166" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2.5,2.5" stroke-linecap="round"/>
+    <line x1="530" y1="196" x2="546" y2="196" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2.5,2.5" stroke-linecap="round"/>
+    <line x1="530" y1="226" x2="546" y2="226" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2.5,2.5" stroke-linecap="round"/>
+    <polygon points="547,258 561,258 561,156 566,156 554,136 542,156 547,156" stroke="#A78BFA" stroke-width="1.6" fill="#F472B6" fill-opacity="0.28" stroke-linejoin="round"/>
+    <line x1="562" y1="166" x2="578" y2="166" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2.5,2.5" stroke-linecap="round"/>
+    <line x1="562" y1="196" x2="578" y2="196" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2.5,2.5" stroke-linecap="round"/>
+    <line x1="562" y1="226" x2="578" y2="226" stroke="#FDE047" stroke-width="1.3" stroke-dasharray="2.5,2.5" stroke-linecap="round"/>
+    <polygon points="579,138 593,138 593,240 598,240 586,260 574,240 579,240" stroke="#A78BFA" stroke-width="1.6" fill="#A78BFA" fill-opacity="0.28" stroke-linejoin="round"/>
+    <path d="M 216 420 C 217.67 411, 217.67 376.67, 226 366 C 234.33 355.33, 255.67 351.67, 266 356 C 276.33 360.33, 290 380, 288 392 C 286 404, 263.33 415.67, 254 428 C 244.67 440.33, 230 453.67, 232 466 C 234 478.33, 252.33 497.67, 266 502 C 279.67 506.33, 303.67 500.33, 314 492 C 324.33 483.67, 329.33 465.33, 328 452 C 326.67 438.67, 304.33 425.67, 306 412 C 307.67 398.33, 327 374.33, 338 370 C 349 365.67, 367 373.67, 372 386 C 377 398.33, 371.67 426.33, 368 444 C 364.33 461.67, 353 484, 350 492" stroke="#2DD4BF" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+    <path d="M 216 420 C 217.67 411, 217.67 376.67, 226 366 C 234.33 355.33, 255.67 351.67, 266 356 C 276.33 360.33, 290 380, 288 392 C 286 404, 263.33 415.67, 254 428 C 244.67 440.33, 230 453.67, 232 466 C 234 478.33, 252.33 497.67, 266 502 C 279.67 506.33, 303.67 500.33, 314 492 C 324.33 483.67, 329.33 465.33, 328 452 C 326.67 438.67, 304.33 425.67, 306 412 C 307.67 398.33, 327 374.33, 338 370 C 349 365.67, 367 373.67, 372 386 C 377 398.33, 371.67 426.33, 368 444 C 364.33 461.67, 353 484, 350 492" stroke="#34D399" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="240" y1="442" x2="282" y2="442" stroke="#FDE047" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="324" cy="418" r="7.5" stroke="#F87171" stroke-width="1.2" fill="#F87171" fill-opacity="0.32"/>
+    <circle cx="358" cy="418" r="7.5" stroke="#60A5FA" stroke-width="1.2" fill="#60A5FA" fill-opacity="0.32"/>
+    <line x1="332" y1="418" x2="350" y2="418" stroke="#F472B6" stroke-width="1.6" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="276" y1="378" x2="326" y2="378" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="3,2" stroke-linecap="round"/>
+    <ellipse cx="294" cy="476" rx="20" ry="12" stroke="#FB923C" stroke-width="1.2" fill="#FB923C" fill-opacity="0.2" stroke-dasharray="2,2"/>
+    <path d="M 432 378 C 436 371.5, 445 361.67, 454 359 C 463 356.33, 478.17 357.83, 486 362 C 493.83 366.17, 499.17 375.33, 501 384 C 502.83 392.67, 501.83 407, 497 414 C 492.17 421, 481.17 425, 472 426 C 462.83 427, 449 424.67, 442 420 C 435 415.33, 431.67 405, 430 398 C 428.33 391, 428 384.5, 432 378 Z" stroke="#60A5FA" stroke-width="2.2" fill="#60A5FA" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 448 380 Q 466 368 482 384" stroke="#60A5FA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <polygon points="477.5,397 466,408.5 454.5,397 466,385.5" stroke="#FDE047" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.28" stroke-linejoin="round"/>
+    <circle cx="466" cy="397" r="4.2" stroke="#FFFFFF" stroke-width="1" fill="#F87171"/>
+    <path d="M 510 378 C 514 371.5, 523 361.67, 532 359 C 541 356.33, 556.17 357.83, 564 362 C 571.83 366.17, 577.17 375.33, 579 384 C 580.83 392.67, 579.83 407, 575 414 C 570.17 421, 559.17 425, 550 426 C 540.83 427, 527 424.67, 520 420 C 513 415.33, 509.67 405, 508 398 C 506.33 391, 506 384.5, 510 378 Z" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 526 380 Q 544 368 560 384" stroke="#F87171" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <polygon points="555.5,397 544,408.5 532.5,397 544,385.5" stroke="#FDE047" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.28" stroke-linejoin="round"/>
+    <circle cx="544" cy="397" r="4.2" stroke="#FFFFFF" stroke-width="1" fill="#F87171"/>
+    <path d="M 432 450 C 436 443.5, 445 433.67, 454 431 C 463 428.33, 478.17 429.83, 486 434 C 493.83 438.17, 499.17 447.33, 501 456 C 502.83 464.67, 501.83 479, 497 486 C 492.17 493, 481.17 497, 472 498 C 462.83 499, 449 496.67, 442 492 C 435 487.33, 431.67 477, 430 470 C 428.33 463, 428 456.5, 432 450 Z" stroke="#FB923C" stroke-width="2.2" fill="#FB923C" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 448 452 Q 466 440 482 456" stroke="#FB923C" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <polygon points="477.5,469 466,480.5 454.5,469 466,457.5" stroke="#FDE047" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.28" stroke-linejoin="round"/>
+    <circle cx="466" cy="469" r="4.2" stroke="#FFFFFF" stroke-width="1" fill="#F87171"/>
+    <path d="M 510 450 C 514 443.5, 523 433.67, 532 431 C 541 428.33, 556.17 429.83, 564 434 C 571.83 438.17, 577.17 447.33, 579 456 C 580.83 464.67, 579.83 479, 575 486 C 570.17 493, 559.17 497, 550 498 C 540.83 499, 527 496.67, 520 492 C 513 487.33, 509.67 477, 508 470 C 506.33 463, 506 456.5, 510 450 Z" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 526 452 Q 544 440 560 456" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <polygon points="555.5,469 544,480.5 532.5,469 544,457.5" stroke="#FDE047" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.28" stroke-linejoin="round"/>
+    <circle cx="544" cy="469" r="4.2" stroke="#FFFFFF" stroke-width="1" fill="#F87171"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="294" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Level I (1°)</text>
+    <text x="506" y="108" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Level II (2°)</text>
+    <text x="294" y="342" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Level III (3°)</text>
+    <text x="506" y="342" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Level IV (4°)</text>
+    <text x="220" y="189.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Gly</text>
+    <text x="240" y="161.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Ala</text>
+    <text x="266" y="151.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Val</text>
+    <text x="292" y="169.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Ser</text>
+    <text x="300" y="201.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Cys</text>
+    <text x="278" y="227.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Leu</text>
+    <text x="252" y="247.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Asp</text>
+    <text x="284" y="265.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Lys</text>
+    <text x="318" y="253.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Phe</text>
+    <text x="348" y="227.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Tyr</text>
+    <text x="370" y="197.2" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.6px" font-weight="700" style="font-size:7.6px">Glu</text>
+    <text x="220" y="212" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.4px" style="font-size:8.4px">N-end</text>
+    <text x="370" y="174" class="tick" text-anchor="middle" fill="#F87171" font-size="8.4px" style="font-size:8.4px">C-end</text>
+    <text x="294" y="293" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">Linear sequence (covalent)</text>
+    <text x="506" y="293" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">Backbone H-bonds (dashed)</text>
+    <text x="261" y="437" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.8px" font-weight="700" style="font-size:8.8px">S–S</text>
+    <text x="324" y="421" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" font-weight="700" style="font-size:9px">+</text>
+    <text x="358" y="421" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" font-weight="700" style="font-size:9px">−</text>
+    <text x="301" y="372" class="tick" text-anchor="middle" fill="#38BDF8" font-size="7.8px" style="font-size:7.8px">H-bond</text>
+    <text x="294" y="479" class="tick" text-anchor="middle" fill="#FB923C" font-size="7px" style="font-size:7px">nonpolar</text>
+    <text x="294" y="526" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">Single 3D globular chain</text>
+    <text x="446" y="377" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" font-weight="700" style="font-size:9px">α₁</text>
+    <text x="524" y="377" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" font-weight="700" style="font-size:9px">β₁</text>
+    <text x="446" y="449" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" font-weight="700" style="font-size:9px">β₂</text>
+    <text x="524" y="449" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" font-weight="700" style="font-size:9px">α₂</text>
+    <text x="506" y="526" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">4 subunits (α₂β₂) · 4 O₂ sites</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="228,166 202,162 188,162"/>
+    <circle id="dot_01" class="pin" cx="228" cy="166" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="162" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="162">1</text></g>
+    <polyline class="leader" points="266,252 206,242 188,242"/>
+    <circle id="dot_02" class="pin" cx="266" cy="252" r="3.6" fill="#FFFFFF"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="242" r="8" stroke="#FFFFFF"/><text class="pin-num" x="180" y="242">2</text></g>
+    <polyline class="leader" points="226,378 201.3,374 188,374"/>
+    <circle id="dot_03" class="pin" cx="226" cy="378" r="3.6" fill="#34D399"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="374" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="374">3</text></g>
+    <polyline class="leader" points="252,444 206,452 188,452"/>
+    <circle id="dot_04" class="pin" cx="252" cy="444" r="3.6" fill="#FDE047"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="452" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="452">4</text></g>
+    <polyline class="leader" points="476,140 594,126 612,126"/>
+    <circle id="dot_05" class="pin" cx="476" cy="140" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="126" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="126">5</text></g>
+    <polyline class="leader" points="594,214 605.7,220 612,220"/>
+    <circle id="dot_06" class="pin" cx="594" cy="214" r="3.6" fill="#A78BFA"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="220" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="220">6</text></g>
+    <polyline class="leader" points="578,392 600.1,388 612,388"/>
+    <circle id="dot_07" class="pin" cx="578" cy="392" r="3.6" fill="#F87171"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="388" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="388">7</text></g>
+    <polyline class="leader" points="555,469 594,466 612,466"/>
+    <circle id="dot_08" class="pin" cx="555" cy="469" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="466" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="466">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="166" text-anchor="end" fill="#FFFFFF">1° amino acid chain</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="246" text-anchor="end" fill="#FFFFFF">Peptide bond (C–N)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="378" text-anchor="end" fill="#FFFFFF">3° globular fold</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="456" text-anchor="end" fill="#FFFFFF">Disulfide bridge</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="130" text-anchor="start" fill="#FFFFFF">2° α-helix ribbon</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="224" text-anchor="start" fill="#FFFFFF">2° β-pleated sheet</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="392" text-anchor="start" fill="#FFFFFF">4° haemoglobin (α₂β₂)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="470" text-anchor="start" fill="#FFFFFF">Haem group (Fe²⁺)</text>
+  </g>
+</svg>

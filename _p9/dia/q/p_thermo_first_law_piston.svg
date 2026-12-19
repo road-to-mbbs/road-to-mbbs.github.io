@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-204" data-subject="Physics" data-topic="p_thermo">
+  <title id="svg_title">First Law of Thermodynamics &amp; Cp &gt; Cv</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: First Law of Thermodynamics &amp; Cp &gt; Cv. Heat splits into ΔU and work W = PΔV, explaining why Cp − Cv = R Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-204 · p_thermo</text>
+    <text class="title" x="400" y="29" text-anchor="middle">First Law of Thermodynamics &amp; Cp &gt; Cv</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Heat splits into ΔU and work W = PΔV, explaining why Cp − Cv = R</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Thermodynamics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="184" y="80" width="206" height="422" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="240" y="246" width="100" height="146" stroke="none" stroke-width="0" fill="#FB923C" fill-opacity="0.17"/>
+    <rect x="240" y="246" width="100" height="62" stroke="#FBBF24" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.14" stroke-dasharray="3,3"/>
+    <rect x="240" y="294" width="100" height="12" stroke="#94A3B8" stroke-width="1.4" fill="#94A3B8" fill-opacity="0.12" stroke-dasharray="4,3"/>
+    <rect x="240" y="232" width="100" height="14" rx="2" stroke="#F1F5F9" stroke-width="2" fill="#38BDF8" fill-opacity="0.28"/>
+    <rect x="284" y="162" width="12" height="70" stroke="#CBD5E1" stroke-width="1.6" fill="#CBD5E1" fill-opacity="0.24"/>
+    <line x1="312" y1="222" x2="312" y2="174" stroke="#34D399" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="256" y1="172" x2="256" y2="204" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <polyline points="236,186 236,394 344,394 344,186" stroke="#F1F5F9" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="238" y1="394" x2="342" y2="394" stroke="#F87171" stroke-width="4" stroke-linecap="round"/>
+    <line x1="214" y1="294" x2="226" y2="294" stroke="#34D399" stroke-width="1" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="214" y1="232" x2="226" y2="232" stroke="#34D399" stroke-width="1" stroke-dasharray="2,2" stroke-linecap="round"/>
+    <line x1="218" y1="292" x2="218" y2="234" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="256" y1="330" x2="268" y2="320" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="256" cy="330" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="288" y1="318" x2="277" y2="306" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="288" cy="318" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="318" y1="336" x2="328" y2="345" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="318" cy="336" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="264" y1="362" x2="254" y2="373" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="264" cy="362" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="296" y1="354" x2="309" y2="347" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="296" cy="354" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="324" y1="372" x2="312" y2="363" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="324" cy="372" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="278" y1="380" x2="287" y2="368" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="278" cy="380" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="254" y1="276" x2="265" y2="284" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="254" cy="276" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="292" y1="268" x2="283" y2="257" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="292" cy="268" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <line x1="314" y1="279" x2="322" y2="289" stroke="#FDE047" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round"/>
+    <circle cx="314" cy="279" r="3.6" stroke="#FFFFFF" stroke-width="0.8" fill="#F87171" fill-opacity="0.9"/>
+    <polyline points="260,444 261.53,442.76 262.83,441.53 263.7,440.29 264,439.06 263.7,437.82 262.83,436.58 261.53,435.35 260,434.11 258.47,432.87 257.17,431.64 256.3,430.4 256,429.17 256.3,427.93 257.17,426.69 258.47,425.46 260,424.22 261.53,422.98 262.83,421.75 263.7,420.51 264,419.27 263.7,418.04 262.83,416.8 261.53,415.57 260,414.33 258.47,413.09 257.17,411.86 256.3,410.62 256,409.38 256.3,408.15 257.17,406.91 258.47,405.68 260,404.44" stroke="#F87171" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="260,396.84 263.28,405.42 256.72,405.42" stroke="none" stroke-width="0" fill="#F87171" stroke-linejoin="round"/>
+    <polyline points="290,444 291.53,442.76 292.83,441.53 293.7,440.29 294,439.06 293.7,437.82 292.83,436.58 291.53,435.35 290,434.11 288.47,432.87 287.17,431.64 286.3,430.4 286,429.17 286.3,427.93 287.17,426.69 288.47,425.46 290,424.22 291.53,422.98 292.83,421.75 293.7,420.51 294,419.27 293.7,418.04 292.83,416.8 291.53,415.57 290,414.33 288.47,413.09 287.17,411.86 286.3,410.62 286,409.38 286.3,408.15 287.17,406.91 288.47,405.68 290,404.44" stroke="#F87171" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="290,396.84 293.28,405.42 286.72,405.42" stroke="none" stroke-width="0" fill="#F87171" stroke-linejoin="round"/>
+    <polyline points="320,444 321.53,442.76 322.83,441.53 323.7,440.29 324,439.06 323.7,437.82 322.83,436.58 321.53,435.35 320,434.11 318.47,432.87 317.17,431.64 316.3,430.4 316,429.17 316.3,427.93 317.17,426.69 318.47,425.46 320,424.22 321.53,422.98 322.83,421.75 323.7,420.51 324,419.27 323.7,418.04 322.83,416.8 321.53,415.57 320,414.33 318.47,413.09 317.17,411.86 316.3,410.62 316,409.38 316.3,408.15 317.17,406.91 318.47,405.68 320,404.44" stroke="#F87171" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="320,396.84 323.28,405.42 316.72,405.42" stroke="none" stroke-width="0" fill="#F87171" stroke-linejoin="round"/>
+    <rect x="198" y="464" width="178" height="30" rx="6" stroke="#FBBF24" stroke-width="1.2" fill="#FBBF24" fill-opacity="0.12"/>
+    <rect x="406" y="108" width="210" height="394" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="427" y="258" width="66" height="106" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.18"/>
+    <rect x="427" y="246" width="66" height="12" stroke="#F1F5F9" stroke-width="1.7" fill="#CBD5E1" fill-opacity="0.35"/>
+    <polygon points="426,245 438,245 426,233" stroke="#34D399" stroke-width="1.3" fill="#34D399" fill-opacity="0.65" stroke-linejoin="round"/>
+    <polygon points="494,245 482,245 494,233" stroke="#34D399" stroke-width="1.3" fill="#34D399" fill-opacity="0.65" stroke-linejoin="round"/>
+    <polyline points="424,186 424,366 496,366 496,186" stroke="#F1F5F9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="426" y1="366" x2="494" y2="366" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="442" cy="290" r="3" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.9"/>
+    <circle cx="464" cy="310" r="3" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.9"/>
+    <circle cx="480" cy="286" r="3" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.9"/>
+    <circle cx="446" cy="336" r="3" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.9"/>
+    <circle cx="474" cy="344" r="3" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.9"/>
+    <polyline points="460,408 461.34,406.98 462.47,405.96 463.23,404.94 463.5,403.92 463.23,402.89 462.47,401.87 461.34,400.85 460,399.83 458.66,398.81 457.53,397.79 456.77,396.77 456.5,395.75 456.77,394.72 457.53,393.7 458.66,392.68 460,391.66 461.34,390.64 462.47,389.62 463.23,388.6 463.5,387.57 463.23,386.55 462.47,385.53 461.34,384.51 460,383.49 458.66,382.47 457.53,381.45 456.77,380.43 456.5,379.4 456.77,378.38 457.53,377.36 458.66,376.34 460,375.32" stroke="#38BDF8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="460,368.2 463.28,376.78 456.72,376.78" stroke="none" stroke-width="0" fill="#38BDF8" stroke-linejoin="round"/>
+    <rect x="527" y="218" width="66" height="146" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.18"/>
+    <rect x="527" y="246" width="66" height="10" stroke="#94A3B8" stroke-width="1.1" fill="none" stroke-dasharray="3,2"/>
+    <rect x="527" y="206" width="66" height="12" stroke="#F1F5F9" stroke-width="1.7" fill="#FBBF24" fill-opacity="0.35"/>
+    <line x1="560" y1="202" x2="560" y2="178" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <polyline points="524,186 524,366 596,366 596,186" stroke="#F1F5F9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="526" y1="366" x2="594" y2="366" stroke="#F87171" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="542" cy="260" r="3" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.9"/>
+    <circle cx="566" cy="284" r="3" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.9"/>
+    <circle cx="580" cy="248" r="3" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.9"/>
+    <circle cx="546" cy="316" r="3" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.9"/>
+    <circle cx="574" cy="336" r="3" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.9"/>
+    <polyline points="546,408 547.34,406.98 548.47,405.96 549.23,404.94 549.5,403.92 549.23,402.89 548.47,401.87 547.34,400.85 546,399.83 544.66,398.81 543.53,397.79 542.77,396.77 542.5,395.75 542.77,394.72 543.53,393.7 544.66,392.68 546,391.66 547.34,390.64 548.47,389.62 549.23,388.6 549.5,387.57 549.23,386.55 548.47,385.53 547.34,384.51 546,383.49 544.66,382.47 543.53,381.45 542.77,380.43 542.5,379.4 542.77,378.38 543.53,377.36 544.66,376.34 546,375.32" stroke="#F87171" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="546,368.2 549.28,376.78 542.72,376.78" stroke="none" stroke-width="0" fill="#F87171" stroke-linejoin="round"/>
+    <polyline points="574,408 575.34,406.98 576.47,405.96 577.23,404.94 577.5,403.92 577.23,402.89 576.47,401.87 575.34,400.85 574,399.83 572.66,398.81 571.53,397.79 570.77,396.77 570.5,395.75 570.77,394.72 571.53,393.7 572.66,392.68 574,391.66 575.34,390.64 576.47,389.62 577.23,388.6 577.5,387.57 577.23,386.55 576.47,385.53 575.34,384.51 574,383.49 572.66,382.47 571.53,381.45 570.77,380.43 570.5,379.4 570.77,378.38 571.53,377.36 572.66,376.34 574,375.32" stroke="#F87171" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="574,368.2 577.28,376.78 570.72,376.78" stroke="none" stroke-width="0" fill="#F87171" stroke-linejoin="round"/>
+    <rect x="422" y="452" width="178" height="40" rx="8" stroke="#38BDF8" stroke-width="1.5" fill="#38BDF8" fill-opacity="0.14"/>
+    <rect x="184" y="514" width="218" height="28" rx="7" stroke="#94A3B8" stroke-width="0.9" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.38"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="287" y="100" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">FIRST LAW  (MOVABLE PISTON)</text>
+    <text x="335" y="318" class="tick" text-anchor="end" fill="#94A3B8" font-size="9.2px" style="font-size:9.2px">V₁</text>
+    <text x="335" y="258" class="tick" text-anchor="end" fill="#FBBF24" font-size="9.2px" style="font-size:9.2px">V₂</text>
+    <text x="320" y="198" class="sym" text-anchor="start" fill="#34D399" font-size="11.5px" style="font-size:11.5px">W</text>
+    <text x="256" y="165" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9px" style="font-size:9px">P (ext)</text>
+    <text x="204" y="267" class="tick" text-anchor="middle" fill="#34D399" font-size="9.6px" font-weight="700" style="font-size:9.6px">Δy</text>
+    <text x="290" y="348" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12px" style="font-size:12px">ΔU</text>
+    <text x="290" y="456" class="tick" text-anchor="middle" fill="#F87171" font-size="9.8px" font-weight="600" style="font-size:9.8px">Heat  +Q  supplied</text>
+    <text x="287" y="483" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">PTB: Q = ΔU + W</text>
+    <text x="558" y="126" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="11.5px" style="font-size:11.5px">WHY Cp &gt; Cv</text>
+    <text x="454" y="156" class="sym" text-anchor="middle" fill="#34D399" font-size="10px" style="font-size:10px">Constant V</text>
+    <text x="454" y="170" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">ΔV = 0, W = 0</text>
+    <text x="460" y="424" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.2px" style="font-size:10.2px">Qv = ΔU</text>
+    <text x="460" y="437" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">= nCvΔT</text>
+    <text x="560" y="152" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.4px" style="font-size:10.4px">Constant P</text>
+    <text x="560" y="166" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9px" style="font-size:9px">W = PΔV &gt; 0</text>
+    <text x="560" y="424" class="sym" text-anchor="middle" fill="#F87171" font-size="10.2px" style="font-size:10.2px">Qp = ΔU + W</text>
+    <text x="560" y="437" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">= nCpΔT</text>
+    <text x="511" y="466" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Cp − Cv = R</text>
+    <text x="511" y="482" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">γ = Cp / Cv &gt; 1</text>
+    <text x="293" y="532" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.8px" style="font-size:9.8px">Note — IUPAC: ΔU = Q + W (on gas)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="242,238 204,222 186,222"/>
+    <circle id="dot_01" class="pin" cx="242" cy="238" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="178" cy="222" r="8" stroke="#38BDF8"/><text class="pin-num" x="178" y="222">1</text></g>
+    <polyline class="leader" points="218,266 197.2,282 186,282"/>
+    <circle id="dot_02" class="pin" cx="218" cy="266" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="178" cy="282" r="8" stroke="#34D399"/><text class="pin-num" x="178" y="282">2</text></g>
+    <polyline class="leader" points="262,354 204,352 186,352"/>
+    <circle id="dot_03" class="pin" cx="262" cy="354" r="3.6" fill="#FDE047"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="178" cy="352" r="8" stroke="#FDE047"/><text class="pin-num" x="178" y="352">3</text></g>
+    <polyline class="leader" points="258,422 204,422 186,422"/>
+    <circle id="dot_04" class="pin" cx="258" cy="422" r="3.6" fill="#F87171"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="178" cy="422" r="8" stroke="#F87171"/><text class="pin-num" x="178" y="422">4</text></g>
+    <polyline class="leader" points="590,212 604.3,208 612,208"/>
+    <circle id="dot_05" class="pin" cx="590" cy="212" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="208" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="208">5</text></g>
+    <polyline class="leader" points="578,390 600.1,386 612,386"/>
+    <circle id="dot_06" class="pin" cx="578" cy="390" r="3.6" fill="#F87171"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="386" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="386">6</text></g>
+    <line class="leader" x1="600" y1="472" x2="612" y2="468"/>
+    <circle id="dot_07" class="pin" cx="600" cy="472" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="468" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="468">7</text></g>
+    <line class="leader" x1="489" y1="239" x2="504" y2="90"/>
+    <circle id="dot_08" class="pin" cx="489" cy="239" r="3.6" fill="#34D399"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="432.66" cy="82" r="8" stroke="#34D399"/><text class="pin-num" x="432.66" y="82">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="166" y="226" text-anchor="end" fill="#FFFFFF">Movable Piston</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="166" y="286" text-anchor="end" fill="#FFFFFF">Expansion Work (PΔV)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="166" y="356" text-anchor="end" fill="#FFFFFF">Internal Energy (ΔU)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="166" y="426" text-anchor="end" fill="#FFFFFF">Heat Supplied (+Q)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="212" text-anchor="start" fill="#FFFFFF">Free Piston (ΔP = 0)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="390" text-anchor="start" fill="#FFFFFF">Extra Heat for Work</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="472" text-anchor="start" fill="#FFFFFF" font-size="11.2px" style="font-size:11.2px">Mayer&#39;s Law (Cp−Cv=R)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="504" y="86" text-anchor="middle" fill="#FFFFFF">Locked Stops (Cv)</text>
+  </g>
+</svg>

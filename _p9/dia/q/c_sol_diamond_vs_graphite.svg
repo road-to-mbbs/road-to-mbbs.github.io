@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-131" data-subject="Chemistry" data-topic="c_sol">
+  <title id="svg_title">Diamond vs Graphite Crystal Lattices</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Diamond vs Graphite Crystal Lattices. Covalent network allotropes of carbon: rigid 3D sp³ vs layered 2D sp² Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_s_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-131 · c_sol</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Diamond vs Graphite Crystal Lattices</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Covalent network allotropes of carbon: rigid 3D sp³ vs layered 2D sp²</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Solids · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="198" y="92" width="194" height="446" rx="11" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="295" y1="325.29" x2="279.29" y2="342.97" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="279.29" y1="224.39" x2="320.22" y2="249.44" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="238.36" y1="258.63" x2="222.65" y2="217.02" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.53" stroke-linecap="round"/>
+    <line x1="335.93" y1="291.05" x2="320.22" y2="249.44" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.53" stroke-linecap="round"/>
+    <line x1="279.29" y1="224.39" x2="238.36" y2="258.63" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.58" stroke-linecap="round"/>
+    <line x1="335.93" y1="291.05" x2="295" y2="325.29" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="295" y1="266" x2="279.29" y2="224.39" stroke="#FDE047" stroke-width="2.6" stroke-opacity="0.95" stroke-linecap="round"/>
+    <line x1="295" y1="266" x2="335.93" y2="291.05" stroke="#FDE047" stroke-width="2.6" stroke-opacity="0.95" stroke-linecap="round"/>
+    <line x1="254.07" y1="300.24" x2="238.36" y2="258.63" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.64" stroke-linecap="round"/>
+    <line x1="254.07" y1="300.24" x2="295" y2="325.29" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.66" stroke-linecap="round"/>
+    <line x1="279.29" y1="224.39" x2="295" y2="206.71" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.66" stroke-linecap="round"/>
+    <line x1="295" y1="325.29" x2="310.71" y2="366.9" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.67" stroke-linecap="round"/>
+    <line x1="335.93" y1="291.05" x2="351.64" y2="273.37" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.68" stroke-linecap="round"/>
+    <line x1="295" y1="266" x2="254.07" y2="300.24" stroke="#FDE047" stroke-width="2.6" stroke-opacity="0.95" stroke-linecap="round"/>
+    <line x1="295" y1="206.71" x2="279.29" y2="165.1" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.69" stroke-linecap="round"/>
+    <line x1="351.64" y1="273.37" x2="392.57" y2="298.42" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.73" stroke-linecap="round"/>
+    <line x1="295" y1="266" x2="310.71" y2="248.32" stroke="#FDE047" stroke-width="2.6" stroke-opacity="0.95" stroke-linecap="round"/>
+    <line x1="254.07" y1="300.24" x2="269.78" y2="282.56" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.8" stroke-linecap="round"/>
+    <line x1="310.71" y1="248.32" x2="295" y2="206.71" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.81" stroke-linecap="round"/>
+    <line x1="310.71" y1="248.32" x2="351.64" y2="273.37" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="295" y1="206.71" x2="310.71" y2="189.03" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.84" stroke-linecap="round"/>
+    <line x1="310.71" y1="248.32" x2="269.78" y2="282.56" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.88" stroke-linecap="round"/>
+    <circle cx="279.29" cy="342.97" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.49"/>
+    <circle cx="222.65" cy="217.02" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.53"/>
+    <circle cx="320.22" cy="249.44" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.53"/>
+    <circle cx="279.29" cy="224.39" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.6"/>
+    <circle cx="238.36" cy="258.63" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.62"/>
+    <circle cx="335.93" cy="291.05" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.62"/>
+    <circle cx="295" cy="325.29" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.64"/>
+    <circle cx="279.29" cy="165.1" r="5.2" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.66"/>
+    <circle cx="295" cy="266" r="7.4" stroke="#FFFFFF" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.92"/>
+    <circle cx="392.57" cy="298.42" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.7"/>
+    <circle cx="254.07" cy="300.24" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.72"/>
+    <circle cx="310.71" cy="366.9" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.74"/>
+    <circle cx="295" cy="206.71" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.76"/>
+    <circle cx="351.64" cy="273.37" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.78"/>
+    <circle cx="310.71" cy="248.32" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.86"/>
+    <circle cx="269.78" cy="282.56" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.87"/>
+    <circle cx="310.71" cy="189.03" r="6.3" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.88"/>
+    <path d="M 281 257 A 16 16 0 0 1 308 256" stroke="#FDE047" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="210" y="434" width="170" height="23" rx="6" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="0.09"/>
+    <rect x="210" y="464" width="170" height="23" rx="6" stroke="#F87171" stroke-width="1" fill="#F87171" fill-opacity="0.09"/>
+    <rect x="210" y="494" width="170" height="23" rx="6" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.09"/>
+    <rect x="408" y="92" width="194" height="446" rx="11" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <polygon points="492.75,192 489.16,202.18 464.66,202.18 443.75,192 447.34,181.82 471.84,181.82" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="468.25" cy="192" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <polygon points="520.84,181.82 517.25,192 492.75,192 471.84,181.82 475.43,171.63 499.93,171.63" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="496.34" cy="181.82" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <polygon points="538.16,202.18 534.57,212.37 510.07,212.37 489.16,202.18 492.75,192 517.25,192" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="513.66" cy="202.18" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <polygon points="566.25,192 562.66,202.18 538.16,202.18 517.25,192 520.84,181.82 545.34,181.82" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="541.75" cy="192" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <polygon points="492.75,348 489.16,358.18 464.66,358.18 443.75,348 447.34,337.82 471.84,337.82" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="468.25" cy="348" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <polygon points="520.84,337.82 517.25,348 492.75,348 471.84,337.82 475.43,327.63 499.93,327.63" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="496.34" cy="337.82" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <polygon points="538.16,358.18 534.57,368.37 510.07,368.37 489.16,358.18 492.75,348 517.25,348" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="513.66" cy="358.18" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <polygon points="566.25,348 562.66,358.18 538.16,358.18 517.25,348 520.84,337.82 545.34,337.82" stroke="none" stroke-width="0" fill="#2DD4BF" fill-opacity="0.14" stroke-linejoin="round"/>
+    <ellipse cx="541.75" cy="348" rx="12.25" ry="5.88" stroke="#A3E635" stroke-width="1" fill="none" stroke-dasharray="3,2" opacity="0.72"/>
+    <line x1="492.75" y1="192" x2="492.75" y2="348" stroke="#F472B6" stroke-width="1.4" stroke-dasharray="4,4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="464.66" y1="202.18" x2="464.66" y2="358.18" stroke="#F472B6" stroke-width="1.4" stroke-dasharray="4,4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="447.34" y1="181.82" x2="447.34" y2="337.82" stroke="#F472B6" stroke-width="1.4" stroke-dasharray="4,4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="517.25" y1="192" x2="517.25" y2="348" stroke="#F472B6" stroke-width="1.4" stroke-dasharray="4,4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="538.16" y1="202.18" x2="538.16" y2="358.18" stroke="#F472B6" stroke-width="1.4" stroke-dasharray="4,4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="566.25" y1="192" x2="566.25" y2="348" stroke="#F472B6" stroke-width="1.4" stroke-dasharray="4,4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="430" y1="210" x2="430" y2="336" stroke="#F472B6" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_pink)" marker-start="url(#arr_s_pink)"/>
+    <line x1="492.75" y1="348" x2="489.16" y2="358.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="492.75" y1="348" x2="471.84" y2="337.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="492.75" y1="348" x2="517.25" y2="348" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="489.16" y1="358.18" x2="464.66" y2="358.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="489.16" y1="358.18" x2="510.07" y2="368.37" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="464.66" y1="358.18" x2="443.75" y2="348" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="443.75" y1="348" x2="447.34" y2="337.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="447.34" y1="337.82" x2="471.84" y2="337.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="471.84" y1="337.82" x2="475.43" y2="327.63" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="520.84" y1="337.82" x2="517.25" y2="348" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="520.84" y1="337.82" x2="499.93" y2="327.63" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="520.84" y1="337.82" x2="545.34" y2="337.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="517.25" y1="348" x2="538.16" y2="358.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="475.43" y1="327.63" x2="499.93" y2="327.63" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="538.16" y1="358.18" x2="534.57" y2="368.37" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="538.16" y1="358.18" x2="562.66" y2="358.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="534.57" y1="368.37" x2="510.07" y2="368.37" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="566.25" y1="348" x2="562.66" y2="358.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="566.25" y1="348" x2="545.34" y2="337.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="492.75" cy="348" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="489.16" cy="358.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="464.66" cy="358.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="443.75" cy="348" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="447.34" cy="337.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="471.84" cy="337.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="520.84" cy="337.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="517.25" cy="348" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="475.43" cy="327.63" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="499.93" cy="327.63" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="538.16" cy="358.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="534.57" cy="368.37" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="510.07" cy="368.37" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="566.25" cy="348" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="562.66" cy="358.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="545.34" cy="337.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <line x1="492.75" y1="192" x2="489.16" y2="202.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="492.75" y1="192" x2="471.84" y2="181.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="492.75" y1="192" x2="517.25" y2="192" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="489.16" y1="202.18" x2="464.66" y2="202.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="489.16" y1="202.18" x2="510.07" y2="212.37" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="464.66" y1="202.18" x2="443.75" y2="192" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="443.75" y1="192" x2="447.34" y2="181.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="447.34" y1="181.82" x2="471.84" y2="181.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="471.84" y1="181.82" x2="475.43" y2="171.63" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="520.84" y1="181.82" x2="517.25" y2="192" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="520.84" y1="181.82" x2="499.93" y2="171.63" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="520.84" y1="181.82" x2="545.34" y2="181.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="517.25" y1="192" x2="538.16" y2="202.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="475.43" y1="171.63" x2="499.93" y2="171.63" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="538.16" y1="202.18" x2="534.57" y2="212.37" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="538.16" y1="202.18" x2="562.66" y2="202.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="534.57" y1="212.37" x2="510.07" y2="212.37" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="566.25" y1="192" x2="562.66" y2="202.18" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <line x1="566.25" y1="192" x2="545.34" y2="181.82" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="492.75" cy="192" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="489.16" cy="202.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="464.66" cy="202.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="443.75" cy="192" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="447.34" cy="181.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="471.84" cy="181.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="520.84" cy="181.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="517.25" cy="192" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="475.43" cy="171.63" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="499.93" cy="171.63" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="538.16" cy="202.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="534.57" cy="212.37" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="510.07" cy="212.37" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="566.25" cy="192" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="562.66" cy="202.18" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <circle cx="545.34" cy="181.82" r="4.3" stroke="#FFFFFF" stroke-width="0.8" fill="#34D399" fill-opacity="0.92"/>
+    <rect x="420" y="434" width="170" height="23" rx="6" stroke="#F1F5F9" stroke-width="1" fill="#F1F5F9" fill-opacity="0.09"/>
+    <rect x="420" y="464" width="170" height="23" rx="6" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.09"/>
+    <rect x="420" y="494" width="170" height="23" rx="6" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="0.09"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="295" y="112" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Diamond  (sp³ · 3D)</text>
+    <text x="295" y="246" class="sym" text-anchor="middle" fill="#FDE047" font-size="8.4px" style="font-size:8.4px">109.5°</text>
+    <text x="244" y="240" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8px" style="font-size:8px">154 pm</text>
+    <text x="295" y="449" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" style="font-size:8.6px">4 σ-bonds / C (rigid 3D)</text>
+    <text x="295" y="479" class="tick" text-anchor="middle" fill="#F87171" font-size="8.6px" style="font-size:8.6px">0 free e⁻ → insulator</text>
+    <text x="295" y="509" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.6px" style="font-size:8.6px">MP ~3550 °C · hardest</text>
+    <text x="505" y="112" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Graphite  (sp² · 2D Layers)</text>
+    <text x="448" y="276" class="sym" text-anchor="middle" fill="#F472B6" font-size="8.4px" style="font-size:8.4px">335 pm</text>
+    <text x="508" y="272" class="tick" text-anchor="middle" fill="#F472B6" font-size="7.8px" style="font-size:7.8px">Weak van der Waals</text>
+    <text x="508" y="283" class="tick" text-anchor="middle" fill="#94A3B8" font-size="7.4px" style="font-size:7.4px">(layers slide easily)</text>
+    <text x="505" y="146" class="tick" text-anchor="middle" fill="#34D399" font-size="8.2px" style="font-size:8.2px">C–C = 142 pm  ·  angle = 120°</text>
+    <text x="505" y="449" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" style="font-size:8.6px">3 σ-bonds + 1 free π e⁻</text>
+    <text x="505" y="479" class="tick" text-anchor="middle" fill="#34D399" font-size="8.6px" style="font-size:8.6px">Good electrical conductor</text>
+    <text x="505" y="509" class="tick" text-anchor="middle" fill="#F472B6" font-size="8.6px" style="font-size:8.6px">Soft, flaky solid lubricant</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="217.65,217.02 198.38,168 188,168"/>
+    <circle id="dot_01" class="pin" cx="217.65" cy="217.02" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="168" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="168">1</text></g>
+    <polyline class="leader" points="246.22,279.43 206,236 188,236"/>
+    <circle id="dot_02" class="pin" cx="246.22" cy="279.43" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="236" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="236">2</text></g>
+    <polyline class="leader" points="289,264 206,312 188,312"/>
+    <circle id="dot_03" class="pin" cx="289" cy="264" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="312" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="312">3</text></g>
+    <polyline class="leader" points="212,476 196.4,472 188,472"/>
+    <circle id="dot_04" class="pin" cx="212" cy="476" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="472" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="472">4</text></g>
+    <polyline class="leader" points="570.25,192 597.39,182 612,182"/>
+    <circle id="dot_05" class="pin" cx="570.25" cy="192" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="182" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="182">5</text></g>
+    <polyline class="leader" points="542,192 594,230 612,230"/>
+    <circle id="dot_06" class="pin" cx="542" cy="192" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="230" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="230">6</text></g>
+    <polyline class="leader" points="548.25,286 594,290 612,290"/>
+    <circle id="dot_07" class="pin" cx="548.25" cy="286" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="290" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="290">7</text></g>
+    <polyline class="leader" points="588,476 603.6,472 612,472"/>
+    <circle id="dot_08" class="pin" cx="588" cy="476" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="472" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="472">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="172" text-anchor="end" fill="#FFFFFF">sp³ carbon network</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="240" text-anchor="end" fill="#FFFFFF">C–C bond (154 pm)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="316" text-anchor="end" fill="#FFFFFF">Tetrahedral 109.5°</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="476" text-anchor="end" fill="#FFFFFF">Insulator (0 free e⁻)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="186" text-anchor="start" fill="#FFFFFF">sp² graphene sheet</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="234" text-anchor="start" fill="#FFFFFF">Delocalized π-cloud</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="294" text-anchor="start" fill="#FFFFFF" font-size="11.3px" style="font-size:11.3px">van der Waals (335 pm)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="476" text-anchor="start" fill="#FFFFFF">Soft &amp; conductive</text>
+  </g>
+</svg>

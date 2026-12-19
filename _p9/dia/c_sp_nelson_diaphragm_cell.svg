@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-157" data-subject="Chemistry" data-topic="c_sp">
+  <title id="svg_title">Nelson Diaphragm Cell (NaOH Production)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Nelson Diaphragm Cell (NaOH Production). Chlor-alkali brine electrolysis using perforated U-cathode &amp; steam heating Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_lime" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A3E635"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-157 · c_sp</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Nelson Diaphragm Cell (NaOH Production)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Chlor-alkali brine electrolysis using perforated U-cathode &amp; steam heating</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · s- and p-Block Elements · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="228" y="178" width="344" height="298" rx="8" stroke="#F1F5F9" stroke-width="2.6" fill="#94A3B8" fill-opacity="0.07"/>
+    <rect x="290" y="152" width="220" height="28" rx="6" stroke="#A3E635" stroke-width="2.1" fill="#A3E635" fill-opacity="0.12"/>
+    <rect x="424" y="108" width="28" height="44" stroke="#A3E635" stroke-width="1.9" fill="#A3E635" fill-opacity="0.14"/>
+    <line x1="438" y1="144" x2="438" y2="96" stroke="#A3E635" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_lime)"/>
+    <rect x="318" y="112" width="24" height="68" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.16"/>
+    <line x1="330" y1="96" x2="330" y2="162" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <path d="M 304 218 L 496 218 L 496 312 A 96 76 0 0 1 304 312 Z" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="304" y1="218" x2="496" y2="218" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="4,2" stroke-linecap="round"/>
+    <path d="M 302 180 L 302 312 A 98 78 0 0 0 498 312 L 498 180" stroke="#FBBF24" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.78"/>
+    <path d="M 302 180 L 302 312 A 98 78 0 0 0 498 312 L 498 180" stroke="#FFFFFF" stroke-width="1.2" fill="none" stroke-dasharray="2,3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
+    <path d="M 294 180 L 294 314 A 106 86 0 0 0 506 314 L 506 180" stroke="#60A5FA" stroke-width="4.6" fill="none" stroke-dasharray="8,5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="506" y1="200" x2="540" y2="200" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="548" cy="200" r="9" stroke="#60A5FA" stroke-width="1.5" fill="#60A5FA" fill-opacity="0.25"/>
+    <rect x="382" y="108" width="36" height="224" rx="4" stroke="#F1F5F9" stroke-width="2.2" fill="#94A3B8" fill-opacity="0.46"/>
+    <circle cx="400" cy="128" r="8.5" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.25"/>
+    <circle cx="371" cy="294" r="3.2" stroke="#A3E635" stroke-width="1.2" fill="#A3E635" fill-opacity="0.28"/>
+    <circle cx="374" cy="260" r="3.6" stroke="#A3E635" stroke-width="1.2" fill="#A3E635" fill-opacity="0.28"/>
+    <circle cx="370" cy="228" r="3" stroke="#A3E635" stroke-width="1.2" fill="#A3E635" fill-opacity="0.28"/>
+    <circle cx="429" cy="290" r="3.4" stroke="#A3E635" stroke-width="1.2" fill="#A3E635" fill-opacity="0.28"/>
+    <circle cx="426" cy="256" r="3.8" stroke="#A3E635" stroke-width="1.2" fill="#A3E635" fill-opacity="0.28"/>
+    <circle cx="432" cy="226" r="3.2" stroke="#A3E635" stroke-width="1.2" fill="#A3E635" fill-opacity="0.28"/>
+    <circle cx="436" cy="192" r="3.6" stroke="#A3E635" stroke-width="1.2" fill="#A3E635" fill-opacity="0.28"/>
+    <rect x="198" y="298" width="30" height="22" stroke="#F472B6" stroke-width="1.9" fill="#F472B6" fill-opacity="0.18"/>
+    <line x1="200" y1="309" x2="274" y2="309" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <rect x="572" y="268" width="30" height="22" stroke="#FDE047" stroke-width="1.9" fill="#FDE047" fill-opacity="0.18"/>
+    <line x1="526" y1="279" x2="599" y2="279" stroke="#FDE047" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <circle cx="518" cy="326" r="2.8" stroke="#FDE047" stroke-width="1.1" fill="#FDE047" fill-opacity="0.24"/>
+    <circle cx="528" cy="304" r="2.8" stroke="#FDE047" stroke-width="1.1" fill="#FDE047" fill-opacity="0.24"/>
+    <circle cx="536" cy="290" r="2.8" stroke="#FDE047" stroke-width="1.1" fill="#FDE047" fill-opacity="0.24"/>
+    <circle cx="514" cy="350" r="2.8" stroke="#FDE047" stroke-width="1.1" fill="#FDE047" fill-opacity="0.24"/>
+    <ellipse cx="350" cy="406" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="350" cy="424" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="375" cy="412" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="375" cy="430" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="400" cy="406" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="400" cy="424" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="425" cy="412" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="425" cy="430" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="450" cy="406" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <ellipse cx="450" cy="424" rx="2.5" ry="4.2" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.72"/>
+    <rect x="231" y="434" width="338" height="40" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.24"/>
+    <line x1="231" y1="434" x2="569" y2="434" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="388" y="476" width="24" height="22" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.22"/>
+    <line x1="400" y1="478" x2="400" y2="504" stroke="#34D399" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <rect x="200" y="512" width="400" height="32" rx="8" stroke="#94A3B8" stroke-width="1" fill="#FFFFFF" fill-opacity="0.04"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="262" y="384" class="tick" text-anchor="middle" fill="#F472B6" font-size="8.4px" font-weight="600" style="font-size:8.4px">Steam</text>
+    <text x="262" y="396" class="tick" text-anchor="middle" fill="#94A3B8" font-size="7.8px" style="font-size:7.8px">chamber</text>
+    <text x="438" y="89" class="sym" text-anchor="middle" fill="#A3E635" font-size="9.8px" style="font-size:9.8px">Cl₂(g) out</text>
+    <text x="330" y="89" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.4px" style="font-size:9.4px">Brine in</text>
+    <text x="340" y="292" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.8px" font-weight="600" style="font-size:8.8px">NaCl(aq)</text>
+    <text x="340" y="304" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">brine</text>
+    <text x="548" y="204" class="sym" text-anchor="middle" fill="#60A5FA" font-size="12.5px" style="font-size:12.5px">−</text>
+    <text x="400" y="248" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12px" style="font-size:12px">C</text>
+    <text x="400" y="266" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.5px" font-weight="600" style="font-size:8.5px">Anode</text>
+    <text x="400" y="132" class="sym" text-anchor="middle" fill="#F87171" font-size="12px" style="font-size:12px">+</text>
+    <text x="258" y="291" class="sym" text-anchor="middle" fill="#F472B6" font-size="8.9px" style="font-size:8.9px">Steam</text>
+    <text x="544" y="260" class="sym" text-anchor="middle" fill="#FDE047" font-size="9.2px" style="font-size:9.2px">H₂(g) ↑</text>
+    <text x="400" y="458" class="sym" text-anchor="middle" fill="#34D399" font-size="9.6px" style="font-size:9.6px">Catch Basin:  NaOH(aq) ~11% + NaCl ~16%</text>
+    <text x="400" y="525" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" font-weight="600" style="font-size:8.6px">Anode: 2Cl⁻ → Cl₂↑ + 2e⁻    ·    Cathode: 2H₂O + 2e⁻ → H₂↑ + 2OH⁻</text>
+    <text x="400" y="538" class="tick" text-anchor="middle" fill="#34D399" font-size="8.4px" style="font-size:8.4px">Overall:  2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="318,138 206,134 188,134"/>
+    <circle id="dot_01" class="pin" cx="318" cy="138" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="134" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="134">1</text></g>
+    <polyline class="leader" points="302,238 206,234 188,234"/>
+    <circle id="dot_02" class="pin" cx="302" cy="238" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="234" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="234">2</text></g>
+    <line class="leader" x1="202" y1="309" x2="188" y2="305"/>
+    <circle id="dot_03" class="pin" cx="202" cy="309" r="3.6" fill="#F472B6"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="305" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="305">3</text></g>
+    <polyline class="leader" points="228,412 202,408 188,408"/>
+    <circle id="dot_04" class="pin" cx="228" cy="412" r="3.6" fill="#F1F5F9"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="408" r="8" stroke="#F1F5F9"/><text class="pin-num" x="180" y="408">4</text></g>
+    <polyline class="leader" points="452,132 594,128 612,128"/>
+    <circle id="dot_05" class="pin" cx="452" cy="132" r="3.6" fill="#A3E635"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="128" r="8" stroke="#A3E635"/><text class="pin-num" x="620" y="128">5</text></g>
+    <polyline class="leader" points="418,222 594,198 612,198"/>
+    <circle id="dot_06" class="pin" cx="418" cy="222" r="3.6" fill="#F87171"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="198" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="198">6</text></g>
+    <line class="leader" x1="598" y1="279" x2="612" y2="275"/>
+    <circle id="dot_07" class="pin" cx="598" cy="279" r="3.6" fill="#FDE047"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="275" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="275">7</text></g>
+    <polyline class="leader" points="488,354 594,356 612,356"/>
+    <circle id="dot_08" class="pin" cx="488" cy="354" r="3.6" fill="#60A5FA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="356" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="356">8</text></g>
+    <polyline class="leader" points="562,454 594.5,450 612,450"/>
+    <circle id="dot_09" class="pin" cx="562" cy="454" r="3.6" fill="#34D399"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="450" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="450">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="138" text-anchor="end" fill="#FFFFFF">Brine Inlet (NaCl)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="238" text-anchor="end" fill="#FFFFFF">Asbestos Diaphragm</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="309" text-anchor="end" fill="#FFFFFF">Steam Inlet</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="412" text-anchor="end" fill="#FFFFFF">Outer Steel Tank</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="132" text-anchor="start" fill="#FFFFFF">Cl₂(g) Outlet</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="202" text-anchor="start" fill="#FFFFFF">Carbon Anode (+)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="279" text-anchor="start" fill="#FFFFFF">H₂(g) Side Outlet</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="360" text-anchor="start" fill="#FFFFFF">Perforated U-Cathode</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="454" text-anchor="start" fill="#FFFFFF">NaOH(aq) Basin</text>
+  </g>
+</svg>

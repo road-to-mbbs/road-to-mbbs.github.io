@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-205" data-subject="Physics" data-topic="p_extra_meas">
+  <title id="svg_title">Vernier Caliper &amp; Micrometer Scales</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Vernier Caliper &amp; Micrometer Scales. Reading a Vernier caliper (LC = 0.01 cm) and screw gauge (LC = 0.01 mm) Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="126.8" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="83.4" y="30" text-anchor="middle">PHYSICS · BRIDGE</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-205 · p_extra_meas</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Vernier Caliper &amp; Micrometer Scales</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Reading a Vernier caliper (LC = 0.01 cm) and screw gauge (LC = 0.01 mm)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · FSc Bridge: Measurements · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="174" y="80" width="452" height="204" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="194" y="118" width="412" height="54" rx="3" stroke="#CBD5E1" stroke-width="1.6" fill="#38BDF8" fill-opacity="0.09"/>
+    <rect x="395" y="134" width="10" height="74" rx="2" stroke="#FBBF24" stroke-width="1" fill="#FBBF24" fill-opacity="0.25"/>
+    <line x1="202" y1="172" x2="202" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="224" y1="172" x2="224" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="246" y1="172" x2="246" y2="148" stroke="#F1F5F9" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="268" y1="172" x2="268" y2="161" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="290" y1="172" x2="290" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="312" y1="172" x2="312" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="334" y1="172" x2="334" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="356" y1="172" x2="356" y2="155" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="378" y1="172" x2="378" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="400" y1="172" x2="400" y2="161" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="422" y1="172" x2="422" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="444" y1="172" x2="444" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="466" y1="172" x2="466" y2="148" stroke="#F1F5F9" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="488" y1="172" x2="488" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="510" y1="172" x2="510" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="532" y1="172" x2="532" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="554" y1="172" x2="554" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="576" y1="172" x2="576" y2="155" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="598" y1="172" x2="598" y2="161" stroke="#F1F5F9" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="265.2" y="172" width="230" height="46" rx="3" stroke="#38BDF8" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.11"/>
+    <line x1="281.2" y1="172" x2="281.2" y2="192" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="301" y1="172" x2="301" y2="185" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="320.8" y1="172" x2="320.8" y2="185" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="340.6" y1="172" x2="340.6" y2="185" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="360.4" y1="172" x2="360.4" y2="185" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="380.2" y1="172" x2="380.2" y2="192" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="400" y1="172" x2="400" y2="185" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="419.8" y1="172" x2="419.8" y2="185" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="439.6" y1="172" x2="439.6" y2="185" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="459.4" y1="172" x2="459.4" y2="185" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="479.2" y1="172" x2="479.2" y2="192" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <rect x="200" y="248" width="400" height="24" rx="6" stroke="#94A3B8" stroke-width="0.8" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.4"/>
+    <rect x="174" y="306" width="452" height="224" rx="12" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="198" y="392" width="32" height="40" rx="2" stroke="#94A3B8" stroke-width="1.6" fill="#CBD5E1" fill-opacity="0.18"/>
+    <rect x="230" y="372" width="178.44" height="80" stroke="#F1F5F9" stroke-width="1.8" fill="#34D399" fill-opacity="0.1"/>
+    <line x1="232" y1="412" x2="408.44" y2="412" stroke="#FBBF24" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="248" y1="412" x2="248" y2="392" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="276" y1="412" x2="276" y2="399" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="304" y1="412" x2="304" y2="399" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="332" y1="412" x2="332" y2="399" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="360" y1="412" x2="360" y2="399" stroke="#F1F5F9" stroke-width="1.25" stroke-linecap="round"/>
+    <line x1="388" y1="412" x2="388" y2="392" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="262" y1="412" x2="262" y2="426" stroke="#CBD5E1" stroke-width="1.15" stroke-linecap="round"/>
+    <line x1="290" y1="412" x2="290" y2="426" stroke="#CBD5E1" stroke-width="1.15" stroke-linecap="round"/>
+    <line x1="318" y1="412" x2="318" y2="426" stroke="#CBD5E1" stroke-width="1.15" stroke-linecap="round"/>
+    <line x1="346" y1="412" x2="346" y2="426" stroke="#CBD5E1" stroke-width="1.15" stroke-linecap="round"/>
+    <line x1="374" y1="412" x2="374" y2="426" stroke="#CBD5E1" stroke-width="1.15" stroke-linecap="round"/>
+    <line x1="402" y1="412" x2="402" y2="426" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="408.44,370 456.44,350 456.44,474 408.44,454" stroke="#F1F5F9" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.16" stroke-linejoin="round"/>
+    <rect x="456.44" y="350" width="98" height="124" rx="3" stroke="#F1F5F9" stroke-width="1.8" fill="#60A5FA" fill-opacity="0.12"/>
+    <line x1="504.44" y1="358" x2="548.44" y2="358" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="368" x2="548.44" y2="368" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="378" x2="548.44" y2="378" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="388" x2="548.44" y2="388" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="398" x2="548.44" y2="398" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="408" x2="548.44" y2="408" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="418" x2="548.44" y2="418" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="428" x2="548.44" y2="428" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="438" x2="548.44" y2="438" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="448" x2="548.44" y2="448" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.44" y1="458" x2="548.44" y2="458" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504" y1="356" x2="504" y2="468" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="515" y1="356" x2="515" y2="468" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="526" y1="356" x2="526" y2="468" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="537" y1="356" x2="537" y2="468" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="548" y1="356" x2="548" y2="468" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.42" stroke-linecap="round"/>
+    <rect x="554.44" y="382" width="32" height="60" rx="5" stroke="#34D399" stroke-width="1.7" fill="#34D399" fill-opacity="0.18"/>
+    <line x1="561.44" y1="390" x2="580.44" y2="390" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="561.44" y1="397" x2="580.44" y2="397" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="561.44" y1="404" x2="580.44" y2="404" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="561.44" y1="411" x2="580.44" y2="411" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="561.44" y1="418" x2="580.44" y2="418" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="561.44" y1="425" x2="580.44" y2="425" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="561.44" y1="432" x2="580.44" y2="432" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="408.44" y1="450.4" x2="420.44" y2="450.4" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="444" x2="420.44" y2="444" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="437.6" x2="420.44" y2="437.6" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="431.2" x2="430.44" y2="431.2" stroke="#F1F5F9" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="408.44" y1="424.8" x2="420.44" y2="424.8" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="418.4" x2="420.44" y2="418.4" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="412" x2="428.44" y2="412" stroke="#FBBF24" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="408.44" y1="405.6" x2="420.44" y2="405.6" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="399.2" x2="430.44" y2="399.2" stroke="#F1F5F9" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="408.44" y1="392.8" x2="420.44" y2="392.8" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="386.4" x2="420.44" y2="386.4" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="380" x2="420.44" y2="380" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <line x1="408.44" y1="373.6" x2="420.44" y2="373.6" stroke="#F1F5F9" stroke-width="1.05" stroke-linecap="round"/>
+    <circle cx="408.44" cy="412" r="4" stroke="#FFFFFF" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.95"/>
+    <rect x="198" y="494" width="404" height="24" rx="6" stroke="#94A3B8" stroke-width="0.8" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.4"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="100" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">VERNIER CALIPER  (Reading = 2.16 cm)</text>
+    <text x="246" y="141" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.8px" style="font-size:10.8px">2 cm</text>
+    <text x="356" y="148" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">2.5</text>
+    <text x="466" y="141" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.8px" style="font-size:10.8px">3 cm</text>
+    <text x="576" y="148" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.8px" style="font-size:8.8px">3.5</text>
+    <text x="281.2" y="206" class="tick" text-anchor="middle" fill="#34D399" font-size="9.6px" font-weight="700" style="font-size:9.6px">0</text>
+    <text x="320.8" y="206" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" font-weight="400" style="font-size:9.6px">2</text>
+    <text x="360.4" y="206" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" font-weight="400" style="font-size:9.6px">4</text>
+    <text x="400" y="206" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9.6px" font-weight="700" style="font-size:9.6px">6</text>
+    <text x="439.6" y="206" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" font-weight="400" style="font-size:9.6px">8</text>
+    <text x="479.2" y="206" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" font-weight="400" style="font-size:9.6px">10</text>
+    <text x="268" y="238" class="tick" text-anchor="middle" fill="#34D399" font-size="9.8px" font-weight="700" style="font-size:9.8px">MSR = 2.1 cm</text>
+    <text x="400" y="238" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9.8px" font-weight="700" style="font-size:9.8px">VSR = 6 × 0.01 = 0.06 cm</text>
+    <text x="400" y="264" class="note" text-anchor="middle" fill="#F1F5F9" font-size="10.1px" style="font-size:10.1px">LC = 1 MSD − 1 VSD = 0.01 cm   ·   Total = 2.10 + 0.06 = 2.16 cm</text>
+    <text x="400" y="326" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">MICROMETER SCREW GAUGE  (Reading = 5.73 mm)</text>
+    <text x="248" y="388" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.4px" style="font-size:10.4px">0</text>
+    <text x="388" y="388" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.4px" style="font-size:10.4px">5</text>
+    <text x="400" y="440" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9.2px" font-weight="700" style="font-size:9.2px">5.5</text>
+    <text x="434.44" y="434.6" class="tick" text-anchor="start" fill="#F1F5F9" font-size="9px" font-weight="400" style="font-size:9px">20</text>
+    <text x="434.44" y="415.4" class="tick" text-anchor="start" fill="#FBBF24" font-size="9.6px" font-weight="700" style="font-size:9.6px">23</text>
+    <text x="434.44" y="402.6" class="tick" text-anchor="start" fill="#F1F5F9" font-size="9px" font-weight="400" style="font-size:9px">25</text>
+    <text x="400" y="510" class="note" text-anchor="middle" fill="#F1F5F9" font-size="10px" style="font-size:10px">LC = Pitch / 50 = 0.5 / 50 = 0.01 mm   ·   Total = 5.50 + 0.23 = 5.73 mm</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="196,142 183,138 176,138"/>
+    <circle id="dot_01" class="pin" cx="196" cy="142" r="3.6" fill="#F1F5F9"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="168" cy="138" r="8" stroke="#F1F5F9"/><text class="pin-num" x="168" y="138">1</text></g>
+    <polyline class="leader" points="281.2,192 194,200 176,200"/>
+    <circle id="dot_02" class="pin" cx="281.2" cy="192" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="168" cy="200" r="8" stroke="#34D399"/><text class="pin-num" x="168" y="200">2</text></g>
+    <polyline class="leader" points="276,401 194,378 176,378"/>
+    <circle id="dot_03" class="pin" cx="276" cy="401" r="3.6" fill="#F1F5F9"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="168" cy="378" r="8" stroke="#F1F5F9"/><text class="pin-num" x="168" y="378">3</text></g>
+    <polyline class="leader" points="262,420 194,440 176,440"/>
+    <circle id="dot_04" class="pin" cx="262" cy="420" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="168" cy="440" r="8" stroke="#38BDF8"/><text class="pin-num" x="168" y="440">4</text></g>
+    <polyline class="leader" points="400,154 606,138 624,138"/>
+    <circle id="dot_05" class="pin" cx="400" cy="154" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="632" cy="138" r="8" stroke="#FBBF24"/><text class="pin-num" x="632" y="138">5</text></g>
+    <polyline class="leader" points="489.2,196 606,200 624,200"/>
+    <circle id="dot_06" class="pin" cx="489.2" cy="196" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="632" cy="200" r="8" stroke="#38BDF8"/><text class="pin-num" x="632" y="200">6</text></g>
+    <polyline class="leader" points="452.44,386 606,362 624,362"/>
+    <circle id="dot_07" class="pin" cx="452.44" cy="386" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="632" cy="362" r="8" stroke="#FBBF24"/><text class="pin-num" x="632" y="362">7</text></g>
+    <polyline class="leader" points="582.44,412 609.45,424 624,424"/>
+    <circle id="dot_08" class="pin" cx="582.44" cy="412" r="3.6" fill="#34D399"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="632" cy="424" r="8" stroke="#34D399"/><text class="pin-num" x="632" y="424">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="156" y="142" text-anchor="end" fill="#FFFFFF" font-size="11.5px" style="font-size:11.5px">Main Scale (mm / cm)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="156" y="204" text-anchor="end" fill="#FFFFFF">Vernier Zero (MSR)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="156" y="382" text-anchor="end" fill="#FFFFFF">Sleeve Scale (1 mm)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="156" y="444" text-anchor="end" fill="#FFFFFF" font-size="11.0px" style="font-size:11.0px">Datum &amp; 0.5 mm Ticks</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="644" y="142" text-anchor="start" fill="#FFFFFF">Coinciding Div (6th)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="644" y="204" text-anchor="start" fill="#FFFFFF">10-Div Vernier Scale</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="644" y="366" text-anchor="start" fill="#FFFFFF" font-size="11.0px" style="font-size:11.0px">Thimble Scale (50 Div)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="644" y="428" text-anchor="start" fill="#FFFFFF">Ratchet Stop</text>
+  </g>
+</svg>

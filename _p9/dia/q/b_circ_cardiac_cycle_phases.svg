@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-059" data-subject="Biology" data-topic="b_circ">
+  <title id="svg_title">Cardiac Cycle Wheel (0.8 s at 72 bpm)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Cardiac Cycle Wheel (0.8 s at 72 bpm). Exact angular timing of atrial (outer) &amp; ventricular (inner) phases Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-059 · b_circ</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Cardiac Cycle Wheel (0.8 s at 72 bpm)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Exact angular timing of atrial (outer) &amp; ventricular (inner) phases</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Circulation · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 400 154 A 162 162 0 0 1 514.55 201.45 L 483.44 232.56 A 118 118 0 0 0 400 198 Z" stroke="#FB923C" stroke-width="2.2" fill="#FB923C" fill-opacity="0.38" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 514.55 201.45 A 162 162 0 1 1 400 154 L 400 198 A 118 118 0 1 0 483.44 232.56 Z" stroke="#38BDF8" stroke-width="1.9" fill="#38BDF8" fill-opacity="0.17" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 478.49 237.51 A 111 111 0 0 1 400 427 L 400 384 A 68 68 0 0 0 448.08 267.92 Z" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.38" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 427 A 111 111 0 0 1 400 205 L 400 248 A 68 68 0 0 0 400 384 Z" stroke="#60A5FA" stroke-width="1.9" fill="#60A5FA" fill-opacity="0.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 205 A 111 111 0 0 1 478.49 237.51 L 448.08 267.92 A 68 68 0 0 0 400 248 Z" stroke="#60A5FA" stroke-width="1.8" fill="#60A5FA" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="462.82" y1="289.98" x2="502.55" y2="273.52" stroke="#F472B6" stroke-width="1.1" stroke-dasharray="3,2" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="431.31" y1="158.58" x2="432.19" y2="154.17" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="460.46" y1="170.03" x2="463.14" y2="163.56" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="489.17" y1="182.55" x2="491.67" y2="178.81" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="533.45" y1="226.83" x2="537.19" y2="224.33" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="545.97" y1="255.54" x2="552.44" y2="252.86" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="557.42" y1="284.69" x2="561.83" y2="283.81" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="557.42" y1="347.31" x2="561.83" y2="348.19" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="545.97" y1="376.46" x2="552.44" y2="379.14" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="533.45" y1="405.17" x2="537.19" y2="407.67" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="489.17" y1="449.45" x2="491.67" y2="453.19" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="460.46" y1="461.97" x2="463.14" y2="468.44" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="431.31" y1="473.42" x2="432.19" y2="477.83" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="368.69" y1="473.42" x2="367.81" y2="477.83" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="339.54" y1="461.97" x2="336.86" y2="468.44" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="310.83" y1="449.45" x2="308.33" y2="453.19" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="266.55" y1="405.17" x2="262.81" y2="407.67" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="254.03" y1="376.46" x2="247.56" y2="379.14" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="242.58" y1="347.31" x2="238.17" y2="348.19" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="242.58" y1="284.69" x2="238.17" y2="283.81" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="254.03" y1="255.54" x2="247.56" y2="252.86" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="266.55" y1="226.83" x2="262.81" y2="224.33" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="310.83" y1="182.55" x2="308.33" y2="178.81" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="339.54" y1="170.03" x2="336.86" y2="163.56" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="368.69" y1="158.58" x2="367.81" y2="154.17" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="400" y1="252" x2="400" y2="149" stroke="#F1F5F9" stroke-width="1.8" stroke-opacity="0.85" stroke-linecap="round"/>
+    <line x1="445.25" y1="270.75" x2="518.09" y2="197.91" stroke="#F1F5F9" stroke-width="1.8" stroke-opacity="0.85" stroke-linecap="round"/>
+    <line x1="464" y1="316" x2="567" y2="316" stroke="#F1F5F9" stroke-width="1" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="445.25" y1="361.25" x2="518.09" y2="434.09" stroke="#F1F5F9" stroke-width="1" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="400" y1="380" x2="400" y2="483" stroke="#F1F5F9" stroke-width="1.8" stroke-opacity="0.85" stroke-linecap="round"/>
+    <line x1="354.75" y1="361.25" x2="281.91" y2="434.09" stroke="#F1F5F9" stroke-width="1" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="336" y1="316" x2="233" y2="316" stroke="#F1F5F9" stroke-width="1" stroke-opacity="0.38" stroke-linecap="round"/>
+    <line x1="354.75" y1="270.75" x2="281.91" y2="197.91" stroke="#F1F5F9" stroke-width="1" stroke-opacity="0.38" stroke-linecap="round"/>
+    <path d="M 400 486 A 170 170 0 0 1 400 146" stroke="#34D399" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M 434 116 Q 488 128 526 166" stroke="#CBD5E1" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_muted)"/>
+    <circle cx="481.32" cy="234.68" r="14" stroke="#FDE047" stroke-width="2.2" fill="#FBBF24" fill-opacity="0.45"/>
+    <circle cx="400" cy="431" r="14" stroke="#A78BFA" stroke-width="2.2" fill="#A78BFA" fill-opacity="0.48"/>
+    <circle cx="400" cy="316" r="58" stroke="#34D399" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.05"/>
+    <rect x="256" y="530" width="12" height="10" rx="2" stroke="#FB923C" stroke-width="1.2" fill="#FB923C" fill-opacity="0.42"/>
+    <rect x="386" y="530" width="12" height="10" rx="2" stroke="#38BDF8" stroke-width="1.2" fill="#38BDF8" fill-opacity="0.22"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="135.5" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" style="font-size:9.6px">0.0 s</text>
+    <text x="530.11" y="189.39" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" style="font-size:9.6px">0.1 s</text>
+    <text x="584" y="319.5" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">0.2 s</text>
+    <text x="530.11" y="449.61" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">0.3 s</text>
+    <text x="400" y="503.5" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.6px" style="font-size:9.6px">0.4 s</text>
+    <text x="269.89" y="449.61" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">0.5 s</text>
+    <text x="216" y="319.5" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">0.6 s</text>
+    <text x="269.89" y="189.39" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">0.7 s</text>
+    <text x="496" y="128" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">CW</text>
+    <text x="453.58" y="189.66" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">AS</text>
+    <text x="526.88" y="378.17" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9px" style="font-size:9px">Atrial</text>
+    <text x="507.25" y="408.99" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9px" style="font-size:9px">relax.</text>
+    <text x="285.32" y="238.7" class="tick" text-anchor="middle" fill="#38BDF8" font-size="9px" style="font-size:9px">0.7 s</text>
+    <text x="434.44" y="235.85" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9px" style="font-size:9px">VD</text>
+    <text x="483.15" y="353.44" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">0.3 s</text>
+    <text x="471.88" y="373.16" class="tick" text-anchor="middle" fill="#F472B6" font-size="9px" style="font-size:9px">135°</text>
+    <text x="310" y="319" class="tick" text-anchor="middle" fill="#60A5FA" font-size="9px" style="font-size:9px">0.5 s</text>
+    <text x="313.49" y="294.19" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9px" style="font-size:9px">225°</text>
+    <text x="481.32" y="238.18" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.2px" style="font-size:10.2px">S1</text>
+    <text x="400" y="434.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="10.2px" style="font-size:10.2px">S2</text>
+    <text x="400" y="304" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="17.5px" style="font-size:17.5px">0.8 s</text>
+    <text x="400" y="323" class="tick" text-anchor="middle" fill="#34D399" font-size="10.2px" style="font-size:10.2px">1 full beat</text>
+    <text x="400" y="339" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">Outer: Atria</text>
+    <text x="400" y="350" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">Inner: Ventricles</text>
+    <text x="273" y="539" class="tick" text-anchor="start" fill="#CBD5E1" font-size="9.4px" style="font-size:9.4px">Systole (contract)</text>
+    <text x="403" y="539" class="tick" text-anchor="start" fill="#CBD5E1" font-size="9.4px" style="font-size:9.4px">Diastole (relax)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="304,212 206,144 188,144"/>
+    <circle id="dot_01" class="pin" cx="304" cy="212" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="144" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="144">1</text></g>
+    <polyline class="leader" points="232,300 203.4,256 188,256"/>
+    <circle id="dot_02" class="pin" cx="232" cy="300" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="256" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="256">2</text></g>
+    <polyline class="leader" points="322,362 206,364 188,364"/>
+    <circle id="dot_03" class="pin" cx="322" cy="362" r="3.6" fill="#60A5FA"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="364" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="364">3</text></g>
+    <polyline class="leader" points="352,396 206,462 188,462"/>
+    <circle id="dot_04" class="pin" cx="352" cy="396" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="462" r="8" stroke="#2DD4BF"/><text class="pin-num" x="180" y="462">4</text></g>
+    <polyline class="leader" points="454,186 594,138 612,138"/>
+    <circle id="dot_05" class="pin" cx="454" cy="186" r="3.6" fill="#FB923C"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="138" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="138">5</text></g>
+    <polyline class="leader" points="493.32,234.68 594,238 612,238"/>
+    <circle id="dot_06" class="pin" cx="493.32" cy="234.68" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="238" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="238">6</text></g>
+    <polyline class="leader" points="483,350 594,352 612,352"/>
+    <circle id="dot_07" class="pin" cx="483" cy="350" r="3.6" fill="#F87171"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="352" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="352">7</text></g>
+    <polyline class="leader" points="412,435 594,464 612,464"/>
+    <circle id="dot_08" class="pin" cx="412" cy="435" r="3.6" fill="#A78BFA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="464" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="464">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="148" text-anchor="end" fill="#FFFFFF">Atrial diastole (0.7 s)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="260" text-anchor="end" fill="#FFFFFF">Joint diastole (0.4 s)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="368" text-anchor="end" fill="#FFFFFF">Ventricular diastole</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="466" text-anchor="end" fill="#FFFFFF">Passive filling (~70%)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="142" text-anchor="start" fill="#FFFFFF">Atrial systole (0.1 s)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="242" text-anchor="start" fill="#FFFFFF">S1 &quot;Lub&quot; (AV closure)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="356" text-anchor="start" fill="#FFFFFF">Ventricular systole</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="468" text-anchor="start" fill="#FFFFFF">S2 &quot;Dub&quot; (SL closure)</text>
+  </g>
+</svg>

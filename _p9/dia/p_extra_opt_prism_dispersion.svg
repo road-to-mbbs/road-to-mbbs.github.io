@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-212" data-subject="Physics" data-topic="p_extra_opt">
+  <title id="svg_title">Glass Prism Dispersion &amp; Deviation</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Glass Prism Dispersion &amp; Deviation. Equilateral prism (A = 60°) separates white light; violet deviates most Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="126.8" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="83.4" y="30" text-anchor="middle">PHYSICS · BRIDGE</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-212 · p_extra_opt</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Glass Prism Dispersion &amp; Deviation</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Equilateral prism (A = 60°) separates white light; violet deviates most</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · FSc Bridge: Physical Optics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <polygon points="400,148 278,359.31 522,359.31" stroke="#38BDF8" stroke-width="2.6" fill="#38BDF8" fill-opacity="0.14" stroke-linejoin="round"/>
+    <polygon points="400,160 288,353.31 512,353.31" stroke="#FFFFFF" stroke-width="0.8" fill="none" stroke-linejoin="round" opacity="0.22"/>
+    <path d="M 415 173.98 A 30 30 0 0 1 385 173.98" stroke="#FBBF24" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="339,253.66 460.19,252.26 465.43,261.33" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.1" stroke-linejoin="round"/>
+    <polygon points="460.19,252.26 594,291.86 594,364.62 465.43,261.33" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.06" stroke-linejoin="round"/>
+    <line x1="290.5" y1="225.66" x2="380.57" y2="277.66" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,3" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="509.72" y1="230.04" x2="424.85" y2="279.04" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,3" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="196" y1="302.89" x2="339" y2="253.66" stroke="#FFFFFF" stroke-width="7.5" stroke-opacity="0.18" stroke-linecap="round"/>
+    <line x1="196" y1="302.89" x2="339" y2="253.66" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="272.19,276.66 264.96,282.7 262.78,276.35" stroke="none" stroke-width="0" fill="#FFFFFF" stroke-linejoin="round"/>
+    <rect x="594" y="277.86" width="13" height="100.77" rx="3" stroke="#CBD5E1" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.06"/>
+    <line x1="339" y1="253.66" x2="460.19" y2="252.26" stroke="#F87171" stroke-width="1.9" stroke-opacity="0.92" stroke-linecap="round"/>
+    <line x1="460.19" y1="252.26" x2="594" y2="291.86" stroke="#F87171" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="541.49,276.32 534.21,276.88 535.69,271.88" stroke="none" stroke-width="0" fill="#F87171" stroke-linejoin="round"/>
+    <circle cx="600.5" cy="291.86" r="3.3" stroke="none" stroke-width="0" fill="#F87171" fill-opacity="0.95"/>
+    <line x1="339" y1="253.66" x2="461.15" y2="253.91" stroke="#FB923C" stroke-width="1.9" stroke-opacity="0.92" stroke-linecap="round"/>
+    <line x1="461.15" y1="253.91" x2="594" y2="300.93" stroke="#FB923C" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="600.5" cy="300.93" r="3.3" stroke="none" stroke-width="0" fill="#FB923C" fill-opacity="0.95"/>
+    <line x1="339" y1="253.66" x2="462.07" y2="255.51" stroke="#FDE047" stroke-width="1.9" stroke-opacity="0.92" stroke-linecap="round"/>
+    <line x1="462.07" y1="255.51" x2="594" y2="310.6" stroke="#FDE047" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="600.5" cy="310.6" r="3.3" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="339" y1="253.66" x2="462.96" y2="257.04" stroke="#34D399" stroke-width="1.9" stroke-opacity="0.92" stroke-linecap="round"/>
+    <line x1="462.96" y1="257.04" x2="594" y2="321.15" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="542.41,295.91 535.14,295.26 537.43,290.58" stroke="none" stroke-width="0" fill="#34D399" stroke-linejoin="round"/>
+    <circle cx="600.5" cy="321.15" r="3.3" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.95"/>
+    <line x1="339" y1="253.66" x2="463.81" y2="258.52" stroke="#60A5FA" stroke-width="1.9" stroke-opacity="0.92" stroke-linecap="round"/>
+    <line x1="463.81" y1="258.52" x2="594" y2="333.01" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="600.5" cy="333.01" r="3.3" stroke="none" stroke-width="0" fill="#60A5FA" fill-opacity="0.95"/>
+    <line x1="339" y1="253.66" x2="464.64" y2="259.95" stroke="#818CF8" stroke-width="1.9" stroke-opacity="0.92" stroke-linecap="round"/>
+    <line x1="464.64" y1="259.95" x2="594" y2="346.96" stroke="#818CF8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="600.5" cy="346.96" r="3.3" stroke="none" stroke-width="0" fill="#818CF8" fill-opacity="0.95"/>
+    <line x1="339" y1="253.66" x2="465.43" y2="261.33" stroke="#A78BFA" stroke-width="1.9" stroke-opacity="0.92" stroke-linecap="round"/>
+    <line x1="465.43" y1="261.33" x2="594" y2="364.62" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="543,323.65 536.05,321.41 539.31,317.35" stroke="none" stroke-width="0" fill="#A78BFA" stroke-linejoin="round"/>
+    <circle cx="600.5" cy="364.62" r="3.3" stroke="none" stroke-width="0" fill="#A78BFA" fill-opacity="0.95"/>
+    <line x1="339" y1="253.66" x2="481.44" y2="204.61" stroke="#FFFFFF" stroke-width="1.35" stroke-dasharray="5,4" stroke-opacity="0.72" stroke-linecap="round"/>
+    <line x1="407.69" y1="230" x2="462.96" y2="257.04" stroke="#FDE047" stroke-width="1.35" stroke-dasharray="5,4" stroke-opacity="0.78" stroke-linecap="round"/>
+    <path d="M 437.94 219.59 A 32 32 0 0 1 436.43 244.07" stroke="#FDE047" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="144" y="492" width="512" height="46" rx="8" stroke="#94A3B8" stroke-width="0.9" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.4"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="192" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9.6px" font-weight="700" style="font-size:9.6px">A = 60°</text>
+    <text x="287.04" y="219.66" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">N₁</text>
+    <text x="513.19" y="224.04" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">N₂</text>
+    <text x="307" y="258.66" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="10.2px" font-weight="700" style="font-size:10.2px">i</text>
+    <text x="610" y="295.26" class="sym" text-anchor="start" fill="#F87171" font-size="9.2px" style="font-size:9.2px">R</text>
+    <text x="610" y="304.33" class="sym" text-anchor="start" fill="#FB923C" font-size="9.2px" style="font-size:9.2px">O</text>
+    <text x="610" y="314" class="sym" text-anchor="start" fill="#FDE047" font-size="9.2px" style="font-size:9.2px">Y</text>
+    <text x="610" y="324.55" class="sym" text-anchor="start" fill="#34D399" font-size="9.2px" style="font-size:9.2px">G</text>
+    <text x="610" y="336.41" class="sym" text-anchor="start" fill="#60A5FA" font-size="9.2px" style="font-size:9.2px">B</text>
+    <text x="610" y="350.36" class="sym" text-anchor="start" fill="#818CF8" font-size="9.2px" style="font-size:9.2px">I</text>
+    <text x="610" y="368.02" class="sym" text-anchor="start" fill="#A78BFA" font-size="9.2px" style="font-size:9.2px">V</text>
+    <text x="449.69" y="234" class="sym" text-anchor="middle" fill="#FDE047" font-size="11.5px" style="font-size:11.5px">D</text>
+    <text x="400" y="511" class="note" text-anchor="middle" fill="#F1F5F9" font-size="10.1px" style="font-size:10.1px">λ(red) 700 nm &gt; λ(violet) 400 nm   →   n(violet) &gt; n(red)   →   D(violet) &gt; D(red)</text>
+    <text x="400" y="529" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">Deviation: D = i + e − A   ·   Minimum deviation: n = sin((A + Dmin)/2) / sin(A/2)</text>
+  </g>
+  <g id="layer_leaders">
+    <line class="leader" x1="400" y1="152" x2="400" y2="100"/>
+    <circle id="dot_01" class="pin" cx="400" cy="152" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="318.61" cy="92" r="8" stroke="#FBBF24"/><text class="pin-num" x="318.61" y="92">1</text></g>
+    <polyline class="leader" points="304.36,233.66 210,222 192,222"/>
+    <circle id="dot_02" class="pin" cx="304.36" cy="233.66" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="184" cy="222" r="8" stroke="#CBD5E1"/><text class="pin-num" x="184" y="222">2</text></g>
+    <polyline class="leader" points="267.5,278.27 210,300 192,300"/>
+    <circle id="dot_03" class="pin" cx="267.5" cy="278.27" r="3.6" fill="#FFFFFF"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="184" cy="300" r="8" stroke="#FFFFFF"/><text class="pin-num" x="184" y="300">3</text></g>
+    <polyline class="leader" points="336,359.31 210,378 192,378"/>
+    <circle id="dot_04" class="pin" cx="336" cy="359.31" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="184" cy="378" r="8" stroke="#38BDF8"/><text class="pin-num" x="184" y="378">4</text></g>
+    <polyline class="leader" points="431.69,228 598,172 616,172"/>
+    <circle id="dot_05" class="pin" cx="431.69" cy="228" r="3.6" fill="#FDE047"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="624" cy="172" r="8" stroke="#FDE047"/><text class="pin-num" x="624" y="172">5</text></g>
+    <polyline class="leader" points="497.6,237.04 598,238 616,238"/>
+    <circle id="dot_06" class="pin" cx="497.6" cy="237.04" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="624" cy="238" r="8" stroke="#CBD5E1"/><text class="pin-num" x="624" y="238">6</text></g>
+    <line class="leader" x1="623" y1="291.86" x2="628" y2="287.86"/>
+    <circle id="dot_07" class="pin" cx="623" cy="291.86" r="3.6" fill="#F87171"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="636" cy="287.86" r="8" stroke="#F87171"/><text class="pin-num" x="636" y="287.86">7</text></g>
+    <line class="leader" x1="623" y1="364.62" x2="628" y2="360.62"/>
+    <circle id="dot_08" class="pin" cx="623" cy="364.62" r="3.6" fill="#A78BFA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="636" cy="360.62" r="8" stroke="#A78BFA"/><text class="pin-num" x="636" y="360.62">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="400" y="96" text-anchor="middle" fill="#FFFFFF">Apex Angle (A = 60°)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="172" y="226" text-anchor="end" fill="#FFFFFF">Normal N₁ (Face 1)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="172" y="304" text-anchor="end" fill="#FFFFFF">Incident White Beam</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="172" y="382" text-anchor="end" fill="#FFFFFF">Glass Prism (Base)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="636" y="176" text-anchor="start" fill="#FFFFFF">Angle of Deviation (D)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="636" y="242" text-anchor="start" fill="#FFFFFF">Normal N₂ (Face 2)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="648" y="291.86" text-anchor="start" fill="#FFFFFF">Red (Min Deviation)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="648" y="364.62" text-anchor="start" fill="#FFFFFF" font-size="10.8px" style="font-size:10.8px">Violet (Max Deviation)</text>
+  </g>
+</svg>

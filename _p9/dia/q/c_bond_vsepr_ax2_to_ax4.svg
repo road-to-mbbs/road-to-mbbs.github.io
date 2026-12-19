@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-149" data-subject="Chemistry" data-topic="c_bond">
+  <title id="svg_title">VSEPR Geometries (AX₂ to AX₂E₂)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: VSEPR Geometries (AX₂ to AX₂E₂). Molecular shapes with 3D wedge/dash bonds and lone-pair angle compression Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-149 · c_bond</text>
+    <text class="title" x="400" y="29" text-anchor="middle">VSEPR Geometries (AX₂ to AX₂E₂)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Molecular shapes with 3D wedge/dash bonds and lone-pair angle compression</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Chemical Bonding · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="96" width="128" height="198" rx="10" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="216" y="265" width="84" height="20" rx="6" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.14"/>
+    <rect x="336" y="96" width="128" height="198" rx="10" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="358" y="265" width="84" height="20" rx="6" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.14"/>
+    <rect x="478" y="96" width="128" height="198" rx="10" stroke="#A78BFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="500" y="265" width="84" height="20" rx="6" stroke="#A78BFA" stroke-width="1" fill="#A78BFA" fill-opacity="0.14"/>
+    <rect x="194" y="308" width="128" height="198" rx="10" stroke="#60A5FA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="216" y="477" width="84" height="20" rx="6" stroke="#60A5FA" stroke-width="1" fill="#60A5FA" fill-opacity="0.14"/>
+    <rect x="336" y="308" width="128" height="198" rx="10" stroke="#2DD4BF" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="358" y="477" width="84" height="20" rx="6" stroke="#2DD4BF" stroke-width="1" fill="#2DD4BF" fill-opacity="0.14"/>
+    <rect x="478" y="308" width="128" height="198" rx="10" stroke="#F472B6" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="500" y="477" width="84" height="20" rx="6" stroke="#F472B6" stroke-width="1" fill="#F472B6" fill-opacity="0.14"/>
+    <line x1="216" y1="198" x2="300" y2="198" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 240 195 A 18 18 0 0 1 276 195" stroke="#38BDF8" stroke-width="1.5" fill="none" stroke-dasharray="3,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="258" cy="198" r="12" stroke="#38BDF8" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="258" cy="198" r="12" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.24"/>
+    <circle cx="215" cy="198" r="11" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="215" cy="198" r="11" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.24"/>
+    <circle cx="301" cy="198" r="11" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="301" cy="198" r="11" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.24"/>
+    <polygon points="400,161 364.49,222.5 435.51,222.5" stroke="#34D399" stroke-width="0.9" fill="#34D399" fill-opacity="0.07" stroke-linejoin="round" stroke-dasharray="3,3"/>
+    <line x1="400" y1="202" x2="400" y2="161" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="400" y1="202" x2="364.49" y2="222.5" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="400" y1="202" x2="435.51" y2="222.5" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 401 182 A 20 20 0 0 1 418 212" stroke="#34D399" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="400" cy="202" r="11.5" stroke="#34D399" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="400" cy="202" r="11.5" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.24"/>
+    <circle cx="400" cy="161" r="10.5" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="400" cy="161" r="10.5" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.24"/>
+    <circle cx="364.49" cy="222.5" r="10.5" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="364.49" cy="222.5" r="10.5" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.24"/>
+    <circle cx="435.51" cy="222.5" r="10.5" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="435.51" cy="222.5" r="10.5" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.24"/>
+    <path d="M 542 202 L 542.04 202 L 542.23 201.97 L 542.64 201.87 L 543.32 201.65 L 544.28 201.23 L 545.5 200.55 L 546.95 199.56 L 548.57 198.21 L 550.3 196.46 L 552.04 194.3 L 553.71 191.73 L 555.21 188.79 L 556.45 185.53 L 557.34 182.01 L 557.82 178.33 L 557.82 174.59 L 557.33 170.91 L 556.33 167.41 L 554.83 164.2 L 552.88 161.4 L 550.53 159.1 L 547.87 157.4 L 544.99 156.35 L 542 156 L 539.01 156.35 L 536.13 157.4 L 533.47 159.1 L 531.12 161.4 L 529.17 164.2 L 527.67 167.41 L 526.67 170.91 L 526.18 174.59 L 526.18 178.33 L 526.66 182.01 L 527.55 185.53 L 528.79 188.79 L 530.29 191.73 L 531.96 194.3 L 533.7 196.46 L 535.43 198.21 L 537.05 199.56 L 538.5 200.55 L 539.72 201.23 L 540.68 201.65 L 541.36 201.87 L 541.77 201.97 L 541.96 202 L 542 202 Z" stroke="#A78BFA" stroke-width="1.5" fill="#A78BFA" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="537.8" cy="171.64" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="546.2" cy="171.64" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="543.31" y1="204.25" x2="507.89" y2="224.9" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="540.69" y1="199.75" x2="505.27" y2="220.41" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="506.58" cy="222.65" r="10.8" stroke="#F87171" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="506.58" cy="222.65" r="10.8" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.24"/>
+    <line x1="543.31" y1="199.75" x2="578.73" y2="220.41" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <line x1="540.69" y1="204.25" x2="576.11" y2="224.9" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="577.42" cy="222.65" r="10.8" stroke="#F87171" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="577.42" cy="222.65" r="10.8" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.24"/>
+    <path d="M 525 212 A 19 19 0 0 0 559 212" stroke="#FBBF24" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="542" cy="202" r="12" stroke="#FBBF24" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="542" cy="202" r="12" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.24"/>
+    <line x1="258" y1="412" x2="258" y2="368" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="258" y1="412" x2="218" y2="428" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="265.67" y1="412.09" x2="264.77" y2="415.61" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="273.04" y1="413.37" x2="271.85" y2="418.03" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="280.41" y1="414.66" x2="278.92" y2="420.45" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="287.78" y1="415.94" x2="286" y2="422.87" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="295.15" y1="417.22" x2="293.08" y2="425.29" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="258,412 269.58,451.86 278.42,448.14" stroke="#F1F5F9" stroke-width="0.8" fill="#F1F5F9" fill-opacity="0.88" stroke-linejoin="round"/>
+    <path d="M 257 392 A 20 20 0 0 0 239 420" stroke="#60A5FA" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="258" cy="412" r="11.8" stroke="#60A5FA" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="258" cy="412" r="11.8" stroke="#60A5FA" stroke-width="1.8" fill="#60A5FA" fill-opacity="0.24"/>
+    <circle cx="258" cy="368" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="258" cy="368" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <circle cx="218" cy="428" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="218" cy="428" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <circle cx="274" cy="450" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="274" cy="450" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <circle cx="297" cy="422" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="297" cy="422" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <path d="M 400 412 L 400.04 412 L 400.23 411.97 L 400.64 411.87 L 401.32 411.65 L 402.28 411.23 L 403.5 410.55 L 404.95 409.56 L 406.57 408.21 L 408.3 406.46 L 410.04 404.3 L 411.71 401.73 L 413.21 398.79 L 414.45 395.53 L 415.34 392.01 L 415.82 388.33 L 415.82 384.59 L 415.33 380.91 L 414.33 377.41 L 412.83 374.2 L 410.88 371.4 L 408.53 369.1 L 405.87 367.4 L 402.99 366.35 L 400 366 L 397.01 366.35 L 394.13 367.4 L 391.47 369.1 L 389.12 371.4 L 387.17 374.2 L 385.67 377.41 L 384.67 380.91 L 384.18 384.59 L 384.18 388.33 L 384.66 392.01 L 385.55 395.53 L 386.79 398.79 L 388.29 401.73 L 389.96 404.3 L 391.7 406.46 L 393.43 408.21 L 395.05 409.56 L 396.5 410.55 L 397.72 411.23 L 398.68 411.65 L 399.36 411.87 L 399.77 411.97 L 399.96 412 L 400 412 Z" stroke="#A78BFA" stroke-width="1.5" fill="#A78BFA" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="395.8" cy="381.64" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="404.2" cy="381.64" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="400" y1="412" x2="362" y2="432" stroke="#F1F5F9" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="407.61" y1="413.77" x2="406.09" y2="416.89" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="414.71" y1="416.6" x2="412.7" y2="420.73" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="421.8" y1="419.43" x2="419.31" y2="424.57" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="428.9" y1="422.26" x2="425.91" y2="428.41" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="436" y1="425.09" x2="432.52" y2="432.24" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="400,412 398.41,452.34 407.59,451.66" stroke="#F1F5F9" stroke-width="0.8" fill="#F1F5F9" fill-opacity="0.88" stroke-linejoin="round"/>
+    <polygon points="362,432 403,452 437,430" stroke="#2DD4BF" stroke-width="0.8" fill="#2DD4BF" fill-opacity="0.08" stroke-linejoin="round" stroke-dasharray="2,2"/>
+    <circle cx="400" cy="412" r="11.8" stroke="#2DD4BF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="400" cy="412" r="11.8" stroke="#2DD4BF" stroke-width="1.8" fill="#2DD4BF" fill-opacity="0.24"/>
+    <circle cx="362" cy="432" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="362" cy="432" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <circle cx="403" cy="452" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="403" cy="452" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <circle cx="437" cy="430" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="437" cy="430" r="9.4" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <path d="M 542 414 L 542.03 413.98 L 542.16 413.84 L 542.42 413.51 L 542.81 412.93 L 543.29 412.03 L 543.82 410.78 L 544.34 409.14 L 544.78 407.12 L 545.06 404.73 L 545.1 402.01 L 544.84 399.03 L 544.23 395.86 L 543.22 392.6 L 541.78 389.35 L 539.94 386.23 L 537.69 383.34 L 535.09 380.8 L 532.21 378.7 L 529.13 377.13 L 525.93 376.15 L 522.74 375.79 L 519.67 376.08 L 516.81 377.01 L 514.3 378.54 L 512.2 380.61 L 510.61 383.16 L 509.59 386.07 L 509.16 389.25 L 509.34 392.59 L 510.12 395.96 L 511.46 399.27 L 513.29 402.4 L 515.55 405.28 L 518.13 407.83 L 520.94 410 L 523.86 411.77 L 526.79 413.14 L 529.62 414.11 L 532.26 414.72 L 534.65 415.03 L 536.72 415.1 L 538.43 414.99 L 539.78 414.78 L 540.77 414.52 L 541.43 414.29 L 541.81 414.11 L 541.97 414.02 L 542 414 Z" stroke="#A78BFA" stroke-width="1.5" fill="#A78BFA" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="520.41" cy="393.18" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="527.02" cy="388.01" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <path d="M 542 414 L 542.03 414.02 L 542.19 414.11 L 542.57 414.29 L 543.23 414.52 L 544.22 414.78 L 545.57 414.99 L 547.28 415.1 L 549.35 415.03 L 551.74 414.72 L 554.38 414.11 L 557.21 413.14 L 560.14 411.77 L 563.06 410 L 565.87 407.83 L 568.45 405.28 L 570.71 402.4 L 572.54 399.27 L 573.88 395.96 L 574.66 392.59 L 574.84 389.25 L 574.41 386.07 L 573.39 383.16 L 571.8 380.61 L 569.7 378.54 L 567.19 377.01 L 564.33 376.08 L 561.26 375.79 L 558.07 376.15 L 554.87 377.13 L 551.79 378.7 L 548.91 380.8 L 546.31 383.34 L 544.06 386.23 L 542.22 389.35 L 540.78 392.6 L 539.77 395.86 L 539.16 399.03 L 538.9 402.01 L 538.94 404.73 L 539.22 407.12 L 539.66 409.14 L 540.18 410.78 L 540.71 412.03 L 541.19 412.93 L 541.58 413.51 L 541.84 413.84 L 541.97 413.98 L 542 414 Z" stroke="#A78BFA" stroke-width="1.5" fill="#A78BFA" fill-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="556.98" cy="388.01" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <circle cx="563.59" cy="393.18" r="2.3" stroke="#FFFFFF" stroke-width="0.5" fill="#FDE047" fill-opacity="0.95"/>
+    <line x1="542" y1="414" x2="510.37" y2="438.49" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="510.37" cy="438.49" r="9.6" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="510.37" cy="438.49" r="9.6" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <line x1="542" y1="414" x2="573.63" y2="438.49" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="573.63" cy="438.49" r="9.6" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="573.63" cy="438.49" r="9.6" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <path d="M 526 426 A 19 19 0 0 0 558 426" stroke="#F472B6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="542" cy="414" r="12" stroke="#F87171" stroke-width="1.8" fill="#0F172A" fill-opacity="0.82"/>
+    <circle cx="542" cy="414" r="12" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.24"/>
+    <rect x="206" y="518" width="388" height="28" rx="8" stroke="#A78BFA" stroke-width="1.1" fill="#A78BFA" fill-opacity="0.09"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="258" y="113" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.7px" font-weight="600" style="font-size:8.7px">AX₂ · 2 BP, 0 LP</text>
+    <text x="258" y="278.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">BeCl₂  ·  180°</text>
+    <text x="400" y="113" class="tick" text-anchor="middle" fill="#34D399" font-size="8.7px" font-weight="600" style="font-size:8.7px">AX₃ · 3 BP, 0 LP</text>
+    <text x="400" y="278.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">BF₃  ·  120°</text>
+    <text x="542" y="113" class="tick" text-anchor="middle" fill="#A78BFA" font-size="8.7px" font-weight="600" style="font-size:8.7px">AX₂E · 2 BP, 1 LP</text>
+    <text x="542" y="278.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">SO₂  ·  ~119.5°</text>
+    <text x="258" y="325" class="tick" text-anchor="middle" fill="#60A5FA" font-size="8.7px" font-weight="600" style="font-size:8.7px">AX₄ · 4 BP, 0 LP</text>
+    <text x="258" y="490.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">CH₄  ·  109.5°</text>
+    <text x="400" y="325" class="tick" text-anchor="middle" fill="#2DD4BF" font-size="8.7px" font-weight="600" style="font-size:8.7px">AX₃E · 3 BP, 1 LP</text>
+    <text x="400" y="490.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">NH₃  ·  107.5°</text>
+    <text x="542" y="325" class="tick" text-anchor="middle" fill="#F472B6" font-size="8.7px" font-weight="600" style="font-size:8.7px">AX₂E₂ · 2 BP, 2 LP</text>
+    <text x="542" y="490.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H₂O  ·  104.5°</text>
+    <text x="258" y="173" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.8px" style="font-size:9.8px">180°</text>
+    <text x="258" y="201.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.1px" style="font-size:8.1px">Be</text>
+    <text x="215" y="201.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.1px" style="font-size:8.1px">Cl</text>
+    <text x="301" y="201.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8.1px" style="font-size:8.1px">Cl</text>
+    <text x="426" y="191" class="tick" text-anchor="middle" fill="#34D399" font-size="8.6px" font-weight="600" style="font-size:8.6px">120°</text>
+    <text x="400" y="205.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">B</text>
+    <text x="400" y="164.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">F</text>
+    <text x="364.49" y="226.1" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">F</text>
+    <text x="435.51" y="226.1" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">F</text>
+    <text x="506.58" y="226.25" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">O</text>
+    <text x="577.42" y="226.25" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">O</text>
+    <text x="542" y="235" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.5px" font-weight="600" style="font-size:8.5px">~119.5°</text>
+    <text x="542" y="205.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">S</text>
+    <text x="230" y="398" class="tick" text-anchor="middle" fill="#60A5FA" font-size="8.2px" font-weight="600" style="font-size:8.2px">109.5°</text>
+    <text x="258" y="415.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">C</text>
+    <text x="258" y="371.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="218" y="431.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="274" y="453.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="297" y="425.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="422" y="451" class="tick" text-anchor="middle" fill="#2DD4BF" font-size="8.2px" font-weight="600" style="font-size:8.2px">107.5°</text>
+    <text x="400" y="415.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">N</text>
+    <text x="362" y="435.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="403" y="455.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="437" y="433.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="510.37" y="442.09" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="573.63" y="442.09" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">H</text>
+    <text x="542" y="451" class="tick" text-anchor="middle" fill="#F472B6" font-size="8.5px" font-weight="600" style="font-size:8.5px">104.5°</text>
+    <text x="542" y="417.6" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9.2px" style="font-size:9.2px">O</text>
+    <text x="400" y="536" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.3px" style="font-size:10.3px">Repulsion strength:   LP–LP  &gt;  LP–BP  &gt;  BP–BP</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="215,198 197.45,170 188,170"/>
+    <circle id="dot_01" class="pin" cx="215" cy="198" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="170" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="170">1</text></g>
+    <polyline class="leader" points="360,224 206,248 188,248"/>
+    <circle id="dot_02" class="pin" cx="360" cy="224" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="248" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="248">2</text></g>
+    <polyline class="leader" points="218,424 198.5,388 188,388"/>
+    <circle id="dot_03" class="pin" cx="218" cy="424" r="3.6" fill="#60A5FA"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="388" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="388">3</text></g>
+    <polyline class="leader" points="268,434 206,452 188,452"/>
+    <circle id="dot_04" class="pin" cx="268" cy="434" r="3.6" fill="#F1F5F9"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="452" r="8" stroke="#F1F5F9"/><text class="pin-num" x="180" y="452">4</text></g>
+    <polyline class="leader" points="542,168 594,164 612,164"/>
+    <circle id="dot_05" class="pin" cx="542" cy="168" r="3.6" fill="#A78BFA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="164" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="164">5</text></g>
+    <polyline class="leader" points="578,222 600.1,236 612,236"/>
+    <circle id="dot_06" class="pin" cx="578" cy="222" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="236" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="236">6</text></g>
+    <polyline class="leader" points="424,422 594,340 612,340"/>
+    <circle id="dot_07" class="pin" cx="424" cy="422" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="340" r="8" stroke="#CBD5E1"/><text class="pin-num" x="620" y="340">7</text></g>
+    <polyline class="leader" points="436,432 594,408 612,408"/>
+    <circle id="dot_08" class="pin" cx="436" cy="432" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="408" r="8" stroke="#2DD4BF"/><text class="pin-num" x="620" y="408">8</text></g>
+    <polyline class="leader" points="574,438 598.7,470 612,470"/>
+    <circle id="dot_09" class="pin" cx="574" cy="438" r="3.6" fill="#F472B6"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="470" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="470">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="174" text-anchor="end" fill="#FFFFFF">Linear (180°)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="252" text-anchor="end" fill="#FFFFFF">Trigonal Planar (120°)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="392" text-anchor="end" fill="#FFFFFF">Tetrahedral (109.5°)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="456" text-anchor="end" fill="#FFFFFF">3D Wedge Bond</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="168" text-anchor="start" fill="#FFFFFF">Lone-Pair Lobe</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="240" text-anchor="start" fill="#FFFFFF">Bent AX₂E (~119.5°)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="344" text-anchor="start" fill="#FFFFFF">3D Dashed Bond</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="412" text-anchor="start" fill="#FFFFFF">Trigonal Pyramidal</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="474" text-anchor="start" fill="#FFFFFF">Bent AX₂E₂ (104.5°)</text>
+  </g>
+</svg>

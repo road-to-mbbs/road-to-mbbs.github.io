@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-150" data-subject="Chemistry" data-topic="c_bond">
+  <title id="svg_title">Expanded Octet VSEPR &amp; Dipole Moment</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Expanded Octet VSEPR &amp; Dipole Moment. PCl₅ (AX₅) and SF₆ (AX₆) geometries with dipole cancellation vs addition Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-150 · c_bond</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Expanded Octet VSEPR &amp; Dipole Moment</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">PCl₅ (AX₅) and SF₆ (AX₆) geometries with dipole cancellation vs addition</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Chemical Bonding · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="194" y="90" width="200" height="224" rx="11" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="406" y="90" width="200" height="224" rx="11" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <polygon points="230,212 334,236 334,188" stroke="#38BDF8" stroke-width="1.2" fill="#38BDF8" fill-opacity="0.14" stroke-linejoin="round"/>
+    <line x1="292" y1="144" x2="230" y2="212" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="292" y1="144" x2="334" y2="236" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="292" y1="144" x2="334" y2="188" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="292" y1="280" x2="230" y2="212" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="292" y1="280" x2="334" y2="236" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="292" y1="280" x2="334" y2="188" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="292" y1="212" x2="292" y2="144" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="292" y1="212" x2="292" y2="280" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="292" y1="212" x2="230" y2="212" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="298.88" y1="205.98" x2="300.68" y2="209.13" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="306.36" y1="201.02" x2="308.75" y2="205.2" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="313.85" y1="196.07" x2="316.82" y2="201.26" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="321.34" y1="191.12" x2="324.89" y2="197.33" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="328.82" y1="186.16" x2="332.96" y2="193.39" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="292,212 331.62,240.17 336.38,231.83" stroke="#38BDF8" stroke-width="0.8" fill="#38BDF8" fill-opacity="0.88" stroke-linejoin="round"/>
+    <polyline points="281,212 281,201 292,201" stroke="#FBBF24" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="292" cy="212" r="12" stroke="#A78BFA" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="292" cy="212" r="12" stroke="#A78BFA" stroke-width="1.8" fill="#A78BFA" fill-opacity="0.25"/>
+    <circle cx="292" cy="144" r="10.5" stroke="#FBBF24" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="292" cy="144" r="10.5" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.25"/>
+    <circle cx="292" cy="280" r="10.5" stroke="#FBBF24" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="292" cy="280" r="10.5" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.25"/>
+    <circle cx="230" cy="212" r="10.5" stroke="#38BDF8" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="230" cy="212" r="10.5" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.25"/>
+    <circle cx="334" cy="236" r="10.5" stroke="#38BDF8" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="334" cy="236" r="10.5" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.25"/>
+    <circle cx="334" cy="188" r="10.5" stroke="#38BDF8" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="334" cy="188" r="10.5" stroke="#38BDF8" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.25"/>
+    <polygon points="460,192 554,192 552,232 458,232" stroke="#34D399" stroke-width="1.2" fill="#34D399" fill-opacity="0.14" stroke-linejoin="round"/>
+    <line x1="506" y1="144" x2="460" y2="192" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="144" x2="554" y2="192" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="144" x2="552" y2="232" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="144" x2="458" y2="232" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="280" x2="460" y2="192" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="280" x2="554" y2="192" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="280" x2="552" y2="232" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="280" x2="458" y2="232" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.4" stroke-linecap="round"/>
+    <line x1="506" y1="212" x2="506" y2="144" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="506" y1="212" x2="506" y2="280" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="496.79" y1="209.89" x2="498.17" y2="206.7" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="488.05" y1="206.7" x2="489.88" y2="202.49" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="479.31" y1="203.51" x2="481.58" y2="198.27" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="470.56" y1="200.32" x2="473.29" y2="194.05" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="461.82" y1="197.13" x2="464.99" y2="189.84" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="514.22" y1="206.69" x2="515.56" y2="209.9" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="522.89" y1="202.47" x2="524.66" y2="206.71" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="531.57" y1="198.25" x2="533.77" y2="203.53" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="540.24" y1="194.03" x2="542.87" y2="200.34" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="548.92" y1="189.81" x2="551.97" y2="197.15" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="506,212 456.23,227.75 459.77,236.25" stroke="#F1F5F9" stroke-width="0.8" fill="#F1F5F9" fill-opacity="0.88" stroke-linejoin="round"/>
+    <polygon points="506,212 550.17,236.22 553.83,227.78" stroke="#F1F5F9" stroke-width="0.8" fill="#F1F5F9" fill-opacity="0.88" stroke-linejoin="round"/>
+    <polyline points="516,212 516,202 506,202" stroke="#34D399" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="506" cy="212" r="12" stroke="#FBBF24" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="506" cy="212" r="12" stroke="#FBBF24" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.25"/>
+    <circle cx="506" cy="144" r="10" stroke="#34D399" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="506" cy="144" r="10" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.25"/>
+    <circle cx="506" cy="280" r="10" stroke="#34D399" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="506" cy="280" r="10" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.25"/>
+    <circle cx="460" cy="192" r="10" stroke="#34D399" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="460" cy="192" r="10" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.25"/>
+    <circle cx="554" cy="192" r="10" stroke="#34D399" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="554" cy="192" r="10" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.25"/>
+    <circle cx="552" cy="232" r="10" stroke="#34D399" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="552" cy="232" r="10" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.25"/>
+    <circle cx="458" cy="232" r="10" stroke="#34D399" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="458" cy="232" r="10" stroke="#34D399" stroke-width="1.8" fill="#34D399" fill-opacity="0.25"/>
+    <rect x="194" y="330" width="200" height="210" rx="11" stroke="#60A5FA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="238" y1="403.5" x2="350" y2="403.5" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="238" y1="408.5" x2="350" y2="408.5" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="294" cy="406" r="10.2" stroke="#CBD5E1" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="294" cy="406" r="10.2" stroke="#CBD5E1" stroke-width="1.8" fill="#CBD5E1" fill-opacity="0.25"/>
+    <circle cx="236" cy="406" r="10.2" stroke="#F87171" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="236" cy="406" r="10.2" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.25"/>
+    <circle cx="352" cy="406" r="10.2" stroke="#F87171" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="352" cy="406" r="10.2" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.25"/>
+    <line x1="280" y1="387" x2="240" y2="387" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="274" y1="391.2" x2="274" y2="382.8" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="308" y1="387" x2="348" y2="387" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="314" y1="382.8" x2="314" y2="391.2" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="294" y1="482" x2="294" y2="448" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="294" y1="470" x2="294" y2="458" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="289.8" y1="464" x2="298.2" y2="464" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="294" cy="448" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="294" cy="448" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.25"/>
+    <line x1="294" y1="482" x2="262.82" y2="500" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="283.61" y1="488" x2="271.48" y2="495" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="280.51" y1="494.64" x2="276.31" y2="487.36" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="262.82" cy="500" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="262.82" cy="500" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.25"/>
+    <line x1="294" y1="482" x2="325.18" y2="500" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="304.39" y1="488" x2="316.52" y2="495" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="311.69" y1="487.36" x2="307.49" y2="494.64" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="325.18" cy="500" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="325.18" cy="500" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.25"/>
+    <line x1="294" y1="482" x2="319.11" y2="467.5" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="304.39" y1="476" x2="310.45" y2="472.5" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="307.49" y1="469.36" x2="311.69" y2="476.64" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="319.11" cy="467.5" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="319.11" cy="467.5" r="8.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.25"/>
+    <circle cx="294" cy="482" r="9" stroke="#60A5FA" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="294" cy="482" r="9" stroke="#60A5FA" stroke-width="1.8" fill="#60A5FA" fill-opacity="0.25"/>
+    <rect x="406" y="330" width="200" height="210" rx="11" stroke="#F87171" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="456" y1="444" x2="428" y2="468" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="456" y1="444" x2="484" y2="468" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="424" y1="457" x2="445" y2="441" stroke="#FBBF24" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="426.23" y1="450.02" x2="431.32" y2="456.7" stroke="#FBBF24" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="488" y1="457" x2="467" y2="441" stroke="#FBBF24" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="480.68" y1="456.7" x2="485.77" y2="450.02" stroke="#FBBF24" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="456" y1="430" x2="456" y2="394" stroke="#F87171" stroke-width="2.8" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <circle cx="456" cy="444" r="10.2" stroke="#F87171" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="456" cy="444" r="10.2" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.25"/>
+    <circle cx="428" cy="468" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="428" cy="468" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.25"/>
+    <circle cx="484" cy="468" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="484" cy="468" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.25"/>
+    <line x1="556" y1="444" x2="527" y2="466" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="556,444 552.4,476 559.6,476" stroke="#F1F5F9" stroke-width="0.8" fill="#F1F5F9" fill-opacity="0.88" stroke-linejoin="round"/>
+    <line x1="563.5" y1="447.8" x2="561.68" y2="450.2" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="570.43" y1="452.36" x2="567.93" y2="455.64" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="577.36" y1="456.91" x2="574.19" y2="461.09" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="584.28" y1="461.47" x2="580.44" y2="466.53" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="524" y1="455" x2="545" y2="441" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="526.66" y1="448.18" x2="531.32" y2="455.17" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="588" y1="455" x2="567" y2="441" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <line x1="580.68" y1="455.17" x2="585.34" y2="448.18" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="556" y1="430" x2="556" y2="398" stroke="#F472B6" stroke-width="2.7" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <circle cx="556" cy="444" r="10.2" stroke="#2DD4BF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="556" cy="444" r="10.2" stroke="#2DD4BF" stroke-width="1.8" fill="#2DD4BF" fill-opacity="0.25"/>
+    <circle cx="527" cy="466" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="527" cy="466" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.25"/>
+    <circle cx="556" cy="476" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="556" cy="476" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.25"/>
+    <circle cx="585" cy="466" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#0F172A" fill-opacity="0.86"/>
+    <circle cx="585" cy="466" r="8" stroke="#FFFFFF" stroke-width="1.8" fill="#FFFFFF" fill-opacity="0.25"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="294" y="110" class="sym" text-anchor="middle" fill="#38BDF8" font-size="10.6px" style="font-size:10.6px">PCl₅  (AX₅ · sp³d)</text>
+    <text x="294" y="123" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">Axial 90°  ·  Equatorial 120°</text>
+    <text x="506" y="110" class="sym" text-anchor="middle" fill="#34D399" font-size="10.6px" style="font-size:10.6px">SF₆  (AX₆ · sp³d²)</text>
+    <text x="506" y="123" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.5px" style="font-size:8.5px">All adjacent angles = 90°</text>
+    <text x="270" y="199" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.1px" font-weight="600" style="font-size:8.1px">90°</text>
+    <text x="313" y="216" class="tick" text-anchor="middle" fill="#38BDF8" font-size="7.9px" font-weight="600" style="font-size:7.9px">120°</text>
+    <text x="312" y="148" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.1px" font-weight="600" style="font-size:8.1px">ax</text>
+    <text x="353" y="240" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.1px" font-weight="600" style="font-size:8.1px">eq</text>
+    <text x="292" y="215.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">P</text>
+    <text x="292" y="147.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="292" y="283.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="230" y="215.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="334" y="239.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="334" y="191.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="294" y="303" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8px" style="font-size:8px">Axial bonds slightly longer</text>
+    <text x="527" y="182" class="tick" text-anchor="middle" fill="#34D399" font-size="8.2px" font-weight="600" style="font-size:8.2px">90°</text>
+    <text x="506" y="215.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">S</text>
+    <text x="506" y="147.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">F</text>
+    <text x="506" y="283.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">F</text>
+    <text x="460" y="195.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">F</text>
+    <text x="554" y="195.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">F</text>
+    <text x="552" y="235.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">F</text>
+    <text x="458" y="235.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">F</text>
+    <text x="506" y="303" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8px" style="font-size:8px">All 6 S–F bonds identical</text>
+    <text x="294" y="350" class="sym" text-anchor="middle" fill="#60A5FA" font-size="10.3px" style="font-size:10.3px">NON-POLAR  (μ = 0 D)</text>
+    <text x="294" y="363" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.3px" style="font-size:8.3px">Symmetrical dipoles cancel</text>
+    <text x="294" y="409.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">C</text>
+    <text x="236" y="409.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">O</text>
+    <text x="352" y="409.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">O</text>
+    <text x="294" y="427" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" font-weight="600" style="font-size:8.6px">CO₂  (μ = 0)</text>
+    <text x="294" y="451.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="262.82" y="503.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="325.18" y="503.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="319.11" y="471" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="8px" style="font-size:8px">Cl</text>
+    <text x="294" y="485.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">C</text>
+    <text x="294" y="529" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" font-weight="600" style="font-size:8.6px">CCl₄  (3D sum = 0)</text>
+    <text x="506" y="350" class="sym" text-anchor="middle" fill="#F87171" font-size="10.3px" style="font-size:10.3px">POLAR  (μ &gt; 0 D)</text>
+    <text x="506" y="363" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.3px" style="font-size:8.3px">Asymmetric dipoles add up</text>
+    <text x="456" y="389" class="tick" text-anchor="middle" fill="#F87171" font-size="8.2px" font-weight="600" style="font-size:8.2px">μ = 1.85 D</text>
+    <text x="456" y="447.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">O</text>
+    <text x="428" y="471.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">H</text>
+    <text x="484" y="471.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">H</text>
+    <text x="456" y="492" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.2px" style="font-size:9.2px">H₂O</text>
+    <text x="456" y="505" class="tick" text-anchor="middle" fill="#F87171" font-size="7.8px" style="font-size:7.8px">δ⁻ on O</text>
+    <text x="556" y="392" class="tick" text-anchor="middle" fill="#F472B6" font-size="8.2px" font-weight="600" style="font-size:8.2px">μ = 1.47 D</text>
+    <text x="556" y="447.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">N</text>
+    <text x="527" y="469.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">H</text>
+    <text x="556" y="479.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">H</text>
+    <text x="585" y="469.5" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="9px" style="font-size:9px">H</text>
+    <text x="556" y="494" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.2px" style="font-size:9.2px">NH₃</text>
+    <text x="556" y="507" class="tick" text-anchor="middle" fill="#F472B6" font-size="7.8px" style="font-size:7.8px">δ⁻ on N</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="284,156 206,148 188,148"/>
+    <circle id="dot_01" class="pin" cx="284" cy="156" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="148" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="148">1</text></g>
+    <polyline class="leader" points="222,212 199.9,220 188,220"/>
+    <circle id="dot_02" class="pin" cx="222" cy="212" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="220" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="220">2</text></g>
+    <polyline class="leader" points="244,387 206,392 188,392"/>
+    <circle id="dot_03" class="pin" cx="244" cy="387" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="392" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="392">3</text></g>
+    <polyline class="leader" points="262,496 206,482 188,482"/>
+    <circle id="dot_04" class="pin" cx="262" cy="496" r="3.6" fill="#60A5FA"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="482" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="482">4</text></g>
+    <polyline class="leader" points="516,160 594,162 612,162"/>
+    <circle id="dot_05" class="pin" cx="516" cy="160" r="3.6" fill="#34D399"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="162" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="162">5</text></g>
+    <polyline class="leader" points="562,232 594.5,228 612,228"/>
+    <circle id="dot_06" class="pin" cx="562" cy="232" r="3.6" fill="#34D399"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="228" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="228">6</text></g>
+    <polyline class="leader" points="558,410 594,400 612,400"/>
+    <circle id="dot_07" class="pin" cx="558" cy="410" r="3.6" fill="#F472B6"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="400" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="400">7</text></g>
+    <polyline class="leader" points="484,466 594,472 612,472"/>
+    <circle id="dot_08" class="pin" cx="484" cy="466" r="3.6" fill="#F87171"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="472" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="472">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="152" text-anchor="end" fill="#FFFFFF">Axial Bond (90°)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="224" text-anchor="end" fill="#FFFFFF">Equatorial Plane</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="396" text-anchor="end" fill="#FFFFFF">Opposing Dipoles</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="486" text-anchor="end" fill="#FFFFFF">Non-Polar CCl₄</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="166" text-anchor="start" fill="#FFFFFF">Octahedral SF₆</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="232" text-anchor="start" fill="#FFFFFF">Square Plane (4 F)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="404" text-anchor="start" fill="#FFFFFF">Net Dipole Vector</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="476" text-anchor="start" fill="#FFFFFF">Polar H₂O (1.85 D)</text>
+  </g>
+</svg>

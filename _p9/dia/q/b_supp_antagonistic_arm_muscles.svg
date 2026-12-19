@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-080" data-subject="Biology" data-topic="b_supp">
+  <title id="svg_title">Antagonistic Muscles: Biceps &amp; Triceps</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Antagonistic Muscles: Biceps &amp; Triceps. Elbow flexion: contracted biceps pulls radius up while triceps relaxes Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-080 · b_supp</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Antagonistic Muscles: Biceps &amp; Triceps</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Elbow flexion: contracted biceps pulls radius up while triceps relaxes</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Support &amp; Movement · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 218 128 C 204 149.67, 212.33 196, 212 232 C 211.67 268, 211 310.33, 216 344 C 221 377.67, 229 413.67, 242 434 C 255 454.33, 273.33 464.33, 294 466 C 314.67 467.67, 337.67 456, 366 444 C 394.33 432, 436 408.33, 464 394 C 492 379.67, 515.67 367.67, 534 358 C 552.33 348.33, 565.33 345, 574 336 C 582.67 327, 587.33 314.67, 586 304 C 584.67 293.33, 575.33 277, 566 272 C 556.67 267, 541 270.33, 530 274 C 519 277.67, 518.33 285.33, 500 294 C 481.67 302.67, 442 318.33, 420 326 C 398 333.67, 373 348, 368 340 C 363 332, 387 300.33, 390 278 C 393 255.67, 393.67 230, 386 206 C 378.33 182, 359 151.33, 344 134 C 329 116.67, 317 103, 296 102 C 275 101, 232 106.33, 218 128 Z" stroke="#94A3B8" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.04" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+    <path d="M 218 114 C 227.67 102.67, 257.33 98.33, 274 100 C 290.67 101.67, 311 116, 318 124 C 325 132, 319.67 143, 316 148 C 312.33 153, 303 147.33, 296 154 C 289 160.67, 284 180, 274 188 C 264 196, 245.67 205.33, 236 202 C 226.33 198.67, 219 182.67, 216 168 C 213 153.33, 208.33 125.33, 218 114 Z" stroke="#FBBF24" stroke-width="2.2" fill="#FBBF24" fill-opacity="0.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 304 134 C 308.33 133, 323 139, 326 142 C 329 145, 326.33 151, 322 152 C 317.67 153, 303 151, 300 148 C 297 145, 299.67 135, 304 134 Z" stroke="#FBBF24" stroke-width="1.6" fill="#FBBF24" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 264 152 C 265.67 144, 276 138.33, 282 138 C 288 137.67, 297.33 142.67, 300 150 C 302.67 157.33, 297.33 157.67, 298 182 C 298.67 206.33, 300.67 262.33, 304 296 C 307.33 329.67, 315 365.33, 318 384 C 321 402.67, 324.33 402, 322 408 C 319.67 414, 310 420, 304 420 C 298 420, 289.67 414.33, 286 408 C 282.33 401.67, 283.67 400.67, 282 382 C 280.33 363.33, 277.67 328.67, 276 296 C 274.33 263.33, 274 210, 272 186 C 270 162, 262.33 160, 264 152 Z" stroke="#FBBF24" stroke-width="2.3" fill="#FBBF24" fill-opacity="0.24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 274 404 C 276.67 399, 284 394.67, 288 396 C 292 397.33, 292.67 409, 298 412 C 303.33 415, 300.67 421, 320 414 C 339.33 407, 382.67 384.67, 414 370 C 445.33 355.33, 489.67 334, 508 326 C 526.33 318, 521 320.33, 524 322 C 527 323.67, 528.33 332.67, 526 336 C 523.67 339.33, 528 333.33, 510 342 C 492 350.67, 448.67 372.67, 418 388 C 387.33 403.33, 346.67 425.33, 326 434 C 305.33 442.67, 303 441.33, 294 440 C 285 438.67, 275.33 432, 272 426 C 268.67 420, 271.33 409, 274 404 Z" stroke="#FDE047" stroke-width="2.1" fill="#FBBF24" fill-opacity="0.19" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 316 390 C 318.67 387.33, 325.33 384.33, 332 382 C 338.67 379.67, 349.33 378.67, 356 376 C 362.67 373.33, 357.33 373.67, 372 366 C 386.67 358.33, 421.67 341.33, 444 330 C 466.33 318.67, 493 304, 506 298 C 519 292, 519 292, 522 294 C 525 296, 526.33 306.33, 524 310 C 521.67 313.67, 521 309.67, 508 316 C 495 322.33, 469.33 336.33, 446 348 C 422.67 359.67, 386.33 377.67, 368 386 C 349.67 394.33, 344.67 396, 336 398 C 327.33 400, 319.33 399.33, 316 398 C 312.67 396.67, 313.33 392.67, 316 390 Z" stroke="#FBBF24" stroke-width="2.2" fill="#FBBF24" fill-opacity="0.27" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="538" cy="294" rx="11" ry="5.2" stroke="#FBBF24" stroke-width="1.2" fill="#FBBF24" fill-opacity="0.18" transform="rotate(-22 538 294)"/>
+    <ellipse cx="546" cy="304" rx="11" ry="5.2" stroke="#FBBF24" stroke-width="1.2" fill="#FBBF24" fill-opacity="0.18" transform="rotate(-16 546 304)"/>
+    <ellipse cx="548" cy="316" rx="11" ry="5.2" stroke="#FBBF24" stroke-width="1.2" fill="#FBBF24" fill-opacity="0.18" transform="rotate(-10 548 316)"/>
+    <ellipse cx="542" cy="328" rx="11" ry="5.2" stroke="#FBBF24" stroke-width="1.2" fill="#FBBF24" fill-opacity="0.18" transform="rotate(-4 542 328)"/>
+    <path d="M 292 146 C 295.33 148.33, 299 157.67, 304 166 C 309 174.33, 320.33 190.33, 322 196 C 323.67 201.67, 318.67 204.33, 314 200 C 309.33 195.67, 299 178, 294 170 C 289 162, 284.33 156, 284 152 C 283.67 148, 288.67 143.67, 292 146 Z" stroke="#F1F5F9" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 320 148 C 323.33 150.67, 328 160, 332 168 C 336 176, 343.67 190.67, 344 196 C 344.33 201.33, 337.67 204.33, 334 200 C 330.33 195.67, 325.67 178, 322 170 C 318.33 162, 312.33 155.67, 312 152 C 311.67 148.33, 316.67 145.33, 320 148 Z" stroke="#F1F5F9" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 314 196 C 319.67 187.33, 332.67 189.33, 342 194 C 351.33 198.67, 364 212, 370 224 C 376 236, 378.67 251, 378 266 C 377.33 281, 371.33 301.33, 366 314 C 360.67 326.67, 353 338, 346 342 C 339 346, 330 345.67, 324 338 C 318 330.33, 312.67 311.33, 310 296 C 307.33 280.67, 307.33 262.67, 308 246 C 308.67 229.33, 308.33 204.67, 314 196 Z" stroke="#F87171" stroke-width="2.4" fill="#F87171" fill-opacity="0.34" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 319.9 202 C 320.58 212.67, 322.68 244, 324 266 C 325.32 288, 327.17 322.67, 327.8 334" stroke="#F472B6" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <path d="M 325.3 202 C 327.08 212.67, 334.78 244, 336 266 C 337.22 288, 333.17 322.67, 332.6 334" stroke="#F472B6" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <path d="M 330.7 202 C 333.58 212.67, 346.88 244, 348 266 C 349.12 288, 339.17 322.67, 337.4 334" stroke="#F472B6" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <path d="M 336.1 202 C 340.08 212.67, 358.98 244, 360 266 C 361.02 288, 345.17 322.67, 342.2 334" stroke="#F472B6" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <path d="M 330 338 C 329.67 333.33, 340.67 334, 346 338 C 351.33 342, 358 356.33, 362 362 C 366 367.67, 370.67 369.33, 370 372 C 369.33 374.67, 361.67 379, 358 378 C 354.33 377, 352.67 372.67, 348 366 C 343.33 359.33, 330.33 342.67, 330 338 Z" stroke="#F1F5F9" stroke-width="1.5" fill="#38BDF8" fill-opacity="0.34" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="378" y1="348" x2="392" y2="296" stroke="#FDE047" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <path d="M 254 182 C 257 178, 264 179.67, 266 184 C 268 188.33, 269 204, 266 208 C 263 212, 250 212.33, 248 208 C 246 203.67, 251 186, 254 182 Z" stroke="#F1F5F9" stroke-width="1.2" fill="#60A5FA" fill-opacity="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 246 204 C 251.33 195, 261.67 192, 266 204 C 270.33 216, 270.67 252, 272 276 C 273.33 300, 275 331.33, 274 348 C 273 364.67, 270 371.67, 266 376 C 262 380.33, 255 383.33, 250 374 C 245 364.67, 238.67 339.33, 236 320 C 233.33 300.67, 232.33 277.33, 234 258 C 235.67 238.67, 240.67 213, 246 204 Z" stroke="#60A5FA" stroke-width="2.1" fill="#60A5FA" fill-opacity="0.24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 244 212 C 244.33 224.33, 245.17 260, 246 286 C 246.83 312, 248.5 354.33, 249 368" stroke="#38BDF8" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <path d="M 254 212 C 254.33 224.33, 255.17 260, 256 286 C 256.83 312, 258.5 354.33, 259 368" stroke="#38BDF8" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <path d="M 263 212 C 263.33 224.33, 264.17 260, 265 286 C 265.83 312, 267.5 354.33, 268 368" stroke="#38BDF8" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <path d="M 252 374 C 251.33 367.67, 262.67 369, 268 374 C 273.33 379, 283.33 397.67, 284 404 C 284.67 410.33, 277.33 417, 272 412 C 266.67 407, 252.67 380.33, 252 374 Z" stroke="#F1F5F9" stroke-width="1.3" fill="#60A5FA" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="304" cy="408" r="12" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.18" stroke-dasharray="3,2"/>
+    <circle cx="304" cy="408" r="3.6" stroke="#FFFFFF" stroke-width="1.2" fill="#34D399"/>
+    <path d="M 536 260 Q 512 212 456 194" stroke="#34D399" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_emerald)"/>
+    <rect x="226" y="496" width="348" height="36" rx="10" stroke="#94A3B8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.48"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="566" y="354" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.3px" style="font-size:8.3px">Load</text>
+    <text x="344" y="262" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8px" font-weight="700" style="font-size:8px">Short,</text>
+    <text x="344" y="273" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8px" font-weight="700" style="font-size:8px">thick</text>
+    <text x="406" y="306" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.4px" font-weight="700" style="font-size:8.4px">Effort ↑</text>
+    <text x="252" y="292" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="7.6px" transform="rotate(-90 252 292)" style="font-size:7.6px">Stretched</text>
+    <text x="508" y="204" class="sym" text-anchor="middle" fill="#34D399" font-size="10.2px" style="font-size:10.2px">Flexion</text>
+    <text x="400" y="512" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.6px" style="font-size:8.6px">3RD-CLASS LEVER:   Fulcrum (elbow)  –  Effort (biceps)  –  Load (hand)</text>
+    <text x="400" y="524" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">Extension reverses roles: triceps contracts, biceps relaxes</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="246,140 206,134 188,134"/>
+    <circle id="dot_01" class="pin" cx="246" cy="140" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="134" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="134">1</text></g>
+    <polyline class="leader" points="240,268 206,262 188,262"/>
+    <circle id="dot_02" class="pin" cx="240" cy="268" r="3.6" fill="#60A5FA"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="262" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="262">2</text></g>
+    <polyline class="leader" points="286,354 206,354 188,354"/>
+    <circle id="dot_03" class="pin" cx="286" cy="354" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="354" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="354">3</text></g>
+    <polyline class="leader" points="300,412 206,446 188,446"/>
+    <circle id="dot_04" class="pin" cx="300" cy="412" r="3.6" fill="#34D399"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="446" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="446">4</text></g>
+    <polyline class="leader" points="326,162 594,142 612,142"/>
+    <circle id="dot_05" class="pin" cx="326" cy="162" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="142" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="142">5</text></g>
+    <polyline class="leader" points="372,254 594,228 612,228"/>
+    <circle id="dot_06" class="pin" cx="372" cy="254" r="3.6" fill="#F87171"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="228" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="228">6</text></g>
+    <polyline class="leader" points="476,322 594,312 612,312"/>
+    <circle id="dot_07" class="pin" cx="476" cy="322" r="3.6" fill="#FBBF24"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="312" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="312">7</text></g>
+    <polyline class="leader" points="362,374 594,388 612,388"/>
+    <circle id="dot_08" class="pin" cx="362" cy="374" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="388" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="388">8</text></g>
+    <polyline class="leader" points="344,416 594,462 612,462"/>
+    <circle id="dot_09" class="pin" cx="344" cy="416" r="3.6" fill="#FDE047"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="462" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="462">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="138" text-anchor="end" fill="#FFFFFF">Scapula (origin)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="266" text-anchor="end" fill="#FFFFFF">Triceps (relaxed)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="358" text-anchor="end" fill="#FFFFFF">Humerus</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="450" text-anchor="end" fill="#FFFFFF">Elbow hinge (fulcrum)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="146" text-anchor="start" fill="#FFFFFF">Origin tendons</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="232" text-anchor="start" fill="#FFFFFF">Biceps (contracted)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="316" text-anchor="start" fill="#FFFFFF">Radius</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="392" text-anchor="start" fill="#FFFFFF">Insertion tendon</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="466" text-anchor="start" fill="#FFFFFF">Ulna (olecranon)</text>
+  </g>
+</svg>

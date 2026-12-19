@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-152" data-subject="Chemistry" data-topic="c_bond">
+  <title id="svg_title">MO Energy Diagram of N₂ (14 e⁻)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: MO Energy Diagram of N₂ (14 e⁻). s–p mixing places π2p below σ2p; all electrons paired (diamagnetic, BO = 3) Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-152 · c_bond</text>
+    <text class="title" x="400" y="29" text-anchor="middle">MO Energy Diagram of N₂ (14 e⁻)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">s–p mixing places π2p below σ2p; all electrons paired (diamagnetic, BO = 3)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Chemical Bonding · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <line x1="204" y1="502" x2="204" y2="102" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="300" y1="258" x2="382" y2="148" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="500" y1="258" x2="418" y2="148" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="300" y1="258" x2="361" y2="204" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="500" y1="258" x2="439" y2="204" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="300" y1="258" x2="382" y2="298" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="500" y1="258" x2="418" y2="298" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="300" y1="258" x2="361" y2="348" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="500" y1="258" x2="439" y2="348" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="274" y1="442" x2="382" y2="404" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="526" y1="442" x2="418" y2="404" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="274" y1="442" x2="382" y2="480" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <line x1="526" y1="442" x2="418" y2="480" stroke="#94A3B8" stroke-width="0.95" stroke-dasharray="3,3" stroke-opacity="0.52" stroke-linecap="round"/>
+    <rect x="215.5" y="246.5" width="25" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="228" y1="266.5" x2="228" y2="249.5" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="228" y1="249.5" x2="232" y2="254.3" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="243.5" y="246.5" width="25" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="256" y1="266.5" x2="256" y2="249.5" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="256" y1="249.5" x2="260" y2="254.3" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="271.5" y="246.5" width="25" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="284" y1="266.5" x2="284" y2="249.5" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="284" y1="249.5" x2="288" y2="254.3" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="240" y="430.5" width="32" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="250" y1="450" x2="250" y2="434" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="250" y1="434" x2="254" y2="438.8" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="262" y1="450" x2="262" y2="434" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="262" y1="450" x2="258" y2="445.2" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="503.5" y="246.5" width="25" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="516" y1="266.5" x2="516" y2="249.5" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="516" y1="249.5" x2="520" y2="254.3" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="531.5" y="246.5" width="25" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="544" y1="266.5" x2="544" y2="249.5" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="544" y1="249.5" x2="548" y2="254.3" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="559.5" y="246.5" width="25" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="572" y1="266.5" x2="572" y2="249.5" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="572" y1="249.5" x2="576" y2="254.3" stroke="#F1F5F9" stroke-width="2.3" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="528" y="430.5" width="32" height="23" rx="4" stroke="#CBD5E1" stroke-width="2" fill="#CBD5E1" fill-opacity="0.1"/>
+    <line x1="538" y1="450" x2="538" y2="434" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="538" y1="434" x2="542" y2="438.8" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="550" y1="450" x2="550" y2="434" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="550" y1="450" x2="546" y2="445.2" stroke="#F1F5F9" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="344" y="278" width="112" height="92" rx="9" stroke="#34D399" stroke-width="1.1" fill="#34D399" fill-opacity="0.06" stroke-dasharray="4,2"/>
+    <rect x="383" y="136.5" width="34" height="23" rx="4" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.1"/>
+    <rect x="364" y="192.5" width="32" height="23" rx="4" stroke="#FB923C" stroke-width="2" fill="#FB923C" fill-opacity="0.1"/>
+    <rect x="404" y="192.5" width="32" height="23" rx="4" stroke="#FB923C" stroke-width="2" fill="#FB923C" fill-opacity="0.1"/>
+    <rect x="383" y="286.5" width="34" height="23" rx="4" stroke="#38BDF8" stroke-width="2" fill="#38BDF8" fill-opacity="0.2"/>
+    <line x1="394" y1="306" x2="394" y2="290" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="394" y1="290" x2="398" y2="294.8" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="406" y1="306" x2="406" y2="290" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="406" y1="306" x2="402" y2="301.2" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="364" y="336.5" width="32" height="23" rx="4" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.22"/>
+    <line x1="374" y1="356" x2="374" y2="340" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="374" y1="340" x2="378" y2="344.8" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="386" y1="356" x2="386" y2="340" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="386" y1="356" x2="382" y2="351.2" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="404" y="336.5" width="32" height="23" rx="4" stroke="#34D399" stroke-width="2" fill="#34D399" fill-opacity="0.22"/>
+    <line x1="414" y1="356" x2="414" y2="340" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="414" y1="340" x2="418" y2="344.8" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="426" y1="356" x2="426" y2="340" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="426" y1="356" x2="422" y2="351.2" stroke="#FDE047" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="383" y="392.5" width="34" height="23" rx="4" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.16"/>
+    <line x1="394" y1="412" x2="394" y2="396" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="394" y1="396" x2="398" y2="400.8" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="406" y1="412" x2="406" y2="396" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="406" y1="412" x2="402" y2="407.2" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="383" y="468.5" width="34" height="23" rx="4" stroke="#60A5FA" stroke-width="2" fill="#60A5FA" fill-opacity="0.2"/>
+    <line x1="394" y1="488" x2="394" y2="472" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="394" y1="472" x2="398" y2="476.8" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="406" y1="488" x2="406" y2="472" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <line x1="406" y1="488" x2="402" y2="483.2" stroke="#38BDF8" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+    <rect x="206" y="512" width="388" height="34" rx="8" stroke="#34D399" stroke-width="1.3" fill="#34D399" fill-opacity="0.09"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="204" y="92" class="tick" text-anchor="middle" fill="#F1F5F9" font-weight="600" style="font-size:9.5px">Energy</text>
+    <text x="256" y="102" class="sym" text-anchor="middle" fill="#CBD5E1" style="font-size:10.4px">N atom</text>
+    <text x="256" y="114" class="tick" text-anchor="middle" fill="#94A3B8" style="font-size:8.6px">2s² 2p³</text>
+    <text x="400" y="102" class="sym" text-anchor="middle" fill="#38BDF8" style="font-size:11px">N₂ Molecule</text>
+    <text x="400" y="114" class="tick" text-anchor="middle" fill="#38BDF8" style="font-size:8.4px">Valence MOs (10 e⁻)</text>
+    <text x="544" y="102" class="sym" text-anchor="middle" fill="#CBD5E1" style="font-size:10.4px">N atom</text>
+    <text x="544" y="114" class="tick" text-anchor="middle" fill="#94A3B8" style="font-size:8.6px">2s² 2p³</text>
+    <text x="256" y="281" class="tick" text-anchor="middle" fill="#CBD5E1" font-weight="600" style="font-size:9.2px">2p</text>
+    <text x="256" y="464" class="tick" text-anchor="middle" fill="#CBD5E1" font-weight="600" style="font-size:9.2px">2s</text>
+    <text x="544" y="281" class="tick" text-anchor="middle" fill="#CBD5E1" font-weight="600" style="font-size:9.2px">2p</text>
+    <text x="544" y="464" class="tick" text-anchor="middle" fill="#CBD5E1" font-weight="600" style="font-size:9.2px">2s</text>
+    <text x="400" y="326" class="tick" text-anchor="middle" fill="#34D399" font-weight="600" style="font-size:7.8px">s–p mixed (π &lt; σ)</text>
+    <text x="400" y="132" class="tick" text-anchor="middle" fill="#F87171" font-weight="600" style="font-size:8.8px">σ*2pₓ</text>
+    <text x="400" y="188" class="tick" text-anchor="middle" fill="#FB923C" font-weight="600" style="font-size:8.4px">π*2pᵧ   π*2p_z</text>
+    <text x="424" y="301" class="tick" text-anchor="start" fill="#38BDF8" font-weight="600" style="font-size:8.4px">σ2pₓ</text>
+    <text x="400" y="368" class="tick" text-anchor="middle" fill="#34D399" font-weight="600" style="font-size:8.2px">π2pᵧ    π2p_z</text>
+    <text x="400" y="389" class="tick" text-anchor="middle" fill="#F87171" font-weight="600" style="font-size:8.6px">σ*2s</text>
+    <text x="400" y="501" class="tick" text-anchor="middle" fill="#60A5FA" font-weight="600" style="font-size:8.2px">σ2s   (core: KK = 4 e⁻)</text>
+    <text x="400" y="526" class="sym" text-anchor="middle" fill="#FFFFFF" style="font-size:9.8px">BO = ½ (N_b − N_a) = ½ (8 − 2) = 3   (N≡N triple bond)</text>
+    <text x="400" y="539" class="tick" text-anchor="middle" fill="#34D399" font-weight="600" style="font-size:8.6px">0 unpaired electrons  ⇒  DIAMAGNETIC (weakly repelled by magnet)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="382,148 206,144 188,144"/>
+    <circle id="dot_01" class="pin" cx="382" cy="148" r="3.6" fill="#F87171"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="144" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="144">1</text></g>
+    <polyline class="leader" points="216,258 197.8,254 188,254"/>
+    <circle id="dot_02" class="pin" cx="216" cy="258" r="3.6" fill="#CBD5E1"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="254" r="8" stroke="#CBD5E1"/><text class="pin-num" x="180" y="254">2</text></g>
+    <polyline class="leader" points="363,348 206,344 188,344"/>
+    <circle id="dot_03" class="pin" cx="363" cy="348" r="3.6" fill="#34D399"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="344" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="344">3</text></g>
+    <polyline class="leader" points="382,480 206,470 188,470"/>
+    <circle id="dot_04" class="pin" cx="382" cy="480" r="3.6" fill="#60A5FA"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="470" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="470">4</text></g>
+    <polyline class="leader" points="437,204 594,200 612,200"/>
+    <circle id="dot_05" class="pin" cx="437" cy="204" r="3.6" fill="#FB923C"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="200" r="8" stroke="#FB923C"/><text class="pin-num" x="620" y="200">5</text></g>
+    <polyline class="leader" points="418,298 594,294 612,294"/>
+    <circle id="dot_06" class="pin" cx="418" cy="298" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="294" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="294">6</text></g>
+    <polyline class="leader" points="418,404 594,400 612,400"/>
+    <circle id="dot_07" class="pin" cx="418" cy="404" r="3.6" fill="#F87171"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="400" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="400">7</text></g>
+    <polyline class="leader" points="590,526 604.3,522 612,522"/>
+    <circle id="dot_08" class="pin" cx="590" cy="526" r="3.6" fill="#34D399"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="522" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="522">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="148" text-anchor="end" fill="#FFFFFF">Empty σ*2pₓ MO</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="258" text-anchor="end" fill="#FFFFFF">N Atomic 2p³</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="348" text-anchor="end" fill="#FFFFFF">Degenerate π2p (4 e⁻)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="474" text-anchor="end" fill="#FFFFFF">Bonding σ2s (2 e⁻)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="204" text-anchor="start" fill="#FFFFFF">Empty π*2p MOs</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="298" text-anchor="start" fill="#FFFFFF">HOMO: σ2pₓ (2 e⁻)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="404" text-anchor="start" fill="#FFFFFF">Antibonding σ*2s</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="526" text-anchor="start" fill="#FFFFFF">Diamagnetic (BO = 3)</text>
+  </g>
+</svg>
