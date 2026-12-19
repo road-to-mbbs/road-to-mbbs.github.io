@@ -1,0 +1,36 @@
+{
+ "name": "Road to MBBS",
+ "short_name": "MBBS",
+ "description": "Real past papers, a real exam hall and 31,000+ MCQs on the PMDC syllabus.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F6F9F8",
+ "theme_color": "#0B6B6B",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ],
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://road-to-mbbs.github.io/manifest.webmanifest"
+  }
+ ]
+}
