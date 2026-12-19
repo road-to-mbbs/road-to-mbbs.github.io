@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-196" data-subject="Physics" data-topic="p_fluid">
+  <title id="svg_title">Aerofoil Lift &amp; Torricelli Efflux</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Aerofoil Lift &amp; Torricelli Efflux. Two Bernoulli applications: wing dynamic lift and tank efflux speed Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_s_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FB923C"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_s_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+    <marker id="arr_s_violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A78BFA"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-196 · p_fluid</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Aerofoil Lift &amp; Torricelli Efflux</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Two Bernoulli applications: wing dynamic lift and tank efflux speed</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Fluid Dynamics · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="196" y="90" width="198" height="406" rx="12" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <polygon points="230.49,289.96 234.47,284.65 238.08,282.35 241.61,280.65 245.1,279.31 248.55,278.25 251.98,277.41 255.38,276.78 258.76,276.32 262.13,276.02 265.47,275.88 268.79,275.88 272.1,276.02 275.39,276.29 278.67,276.69 281.93,277.2 285.18,277.77 288.43,278.41 291.67,279.1 294.9,279.85 298.13,280.64 301.35,281.49 304.57,282.39 307.78,283.33 310.98,284.32 314.18,285.35 317.37,286.43 320.56,287.54 323.74,288.7 326.92,289.91 330.09,291.15 333.26,292.43 336.42,293.75 339.58,295.12 342.73,296.52 345.88,297.97 349.02,299.45 352.16,300.98 355.29,302.55 358.41,304.17 361.54,305.82 361.48,306.26 358.21,305.81 354.94,305.37 351.67,304.94 348.4,304.51 345.12,304.1 341.85,303.69 338.57,303.3 335.29,302.92 332.01,302.55 328.73,302.19 325.45,301.84 322.17,301.51 318.88,301.18 315.6,300.86 312.31,300.56 309.02,300.26 305.73,299.97 302.44,299.69 299.15,299.41 295.86,299.14 292.57,298.87 289.28,298.6 285.99,298.32 282.7,298.05 279.41,297.76 276.12,297.47 272.82,297.21 269.53,296.99 266.22,296.8 262.92,296.64 259.61,296.49 256.3,296.36 252.99,296.23 249.69,296.09 246.38,295.91 243.09,295.67 239.81,295.32 236.55,294.77 233.35,293.78 230.49,289.96" stroke="#F1F5F9" stroke-width="2.2" fill="#60A5FA" fill-opacity="0.3" stroke-linejoin="round"/>
+    <line x1="230.49" y1="289.96" x2="361.54" y2="305.82" stroke="#94A3B8" stroke-width="0.9" stroke-dasharray="3,3" stroke-opacity="0.6" stroke-linecap="round"/>
+    <polyline points="205,268.5 208.75,268.4 212.5,268.23 216.25,267.98 220,267.65 223.75,267.24 227.5,266.73 231.25,266.13 235,265.44 238.75,264.66 242.5,263.81 246.25,262.9 250,261.95 253.75,260.99 257.5,260.04 261.25,259.13 265,258.3 268.75,257.57 272.5,256.98 276.25,256.56 280,256.32 283.75,256.28 287.5,256.44 291.25,256.82 295,257.39 298.75,258.16 302.5,259.09 306.25,260.17 310,261.35 313.75,262.62 317.5,263.94 321.25,265.28 325,266.61 328.75,267.91 332.5,269.15 336.25,270.31 340,271.4 343.75,272.39 347.5,273.29 351.25,274.1 355,274.82 358.75,275.46 362.5,276.02 366.25,276.51 370,276.95 373.75,277.33 377.5,277.67 381.25,277.98 385,278.26" stroke="#38BDF8" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <line x1="298.75" y1="258.16" x2="306.25" y2="260.17" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <polyline points="205,256.99 208.75,257.03 212.5,257.03 216.25,257 220,256.92 223.75,256.8 227.5,256.63 231.25,256.42 235,256.15 238.75,255.85 242.5,255.5 246.25,255.13 250,254.74 253.75,254.33 257.5,253.94 261.25,253.57 265,253.23 268.75,252.95 272.5,252.74 276.25,252.62 280,252.59 283.75,252.66 287.5,252.83 291.25,253.12 295,253.5 298.75,253.99 302.5,254.56 306.25,255.2 310,255.9 313.75,256.64 317.5,257.4 321.25,258.18 325,258.95 328.75,259.71 332.5,260.43 336.25,261.12 340,261.77 343.75,262.37 347.5,262.92 351.25,263.43 355,263.89 358.75,264.3 362.5,264.68 366.25,265.02 370,265.34 373.75,265.63 377.5,265.89 381.25,266.14 385,266.37" stroke="#38BDF8" stroke-width="1.53" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <line x1="298.75" y1="253.99" x2="306.25" y2="255.2" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <polyline points="205,244.5 208.75,244.68 212.5,244.87 216.25,245.06 220,245.24 223.75,245.43 227.5,245.61 231.25,245.8 235,245.98 238.75,246.16 242.5,246.35 246.25,246.53 250,246.72 253.75,246.9 257.5,247.08 261.25,247.27 265,247.45 268.75,247.63 272.5,247.82 276.25,248 280,248.19 283.75,248.38 287.5,248.57 291.25,248.75 295,248.94 298.75,249.13 302.5,249.32 306.25,249.51 310,249.7 313.75,249.89 317.5,250.09 321.25,250.28 325,250.47 328.75,250.66 332.5,250.85 336.25,251.04 340,251.23 343.75,251.42 347.5,251.61 351.25,251.8 355,251.99 358.75,252.18 362.5,252.37 366.25,252.56 370,252.75 373.75,252.94 377.5,253.12 381.25,253.31 385,253.5" stroke="#38BDF8" stroke-width="1.41" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <line x1="298.75" y1="249.13" x2="306.25" y2="249.51" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <polyline points="205,230.04 208.75,230.39 212.5,230.77 216.25,231.2 220,231.66 223.75,232.18 227.5,232.74 231.25,233.36 235,234.03 238.75,234.74 242.5,235.49 246.25,236.28 250,237.08 253.75,237.9 257.5,238.7 261.25,239.49 265,240.23 268.75,240.91 272.5,241.52 276.25,242.04 280,242.46 283.75,242.78 287.5,242.98 291.25,243.06 295,243.04 298.75,242.91 302.5,242.69 306.25,242.4 310,242.04 313.75,241.64 317.5,241.21 321.25,240.77 325,240.34 328.75,239.92 332.5,239.54 336.25,239.19 340,238.89 343.75,238.64 347.5,238.44 351.25,238.29 355,238.19 358.75,238.13 362.5,238.11 366.25,238.13 370,238.19 373.75,238.27 377.5,238.37 381.25,238.49 385,238.63" stroke="#38BDF8" stroke-width="1.29" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <line x1="298.75" y1="242.91" x2="306.25" y2="242.4" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <polyline points="205,316.13 208.75,316.49 212.5,316.88 216.25,317.31 220,317.78 223.75,318.29 227.5,318.86 231.25,319.47 235,320.13 238.75,320.83 242.5,321.58 246.25,322.36 250,323.17 253.75,323.99 257.5,324.82 261.25,325.64 265,326.44 268.75,327.2 272.5,327.91 276.25,328.55 280,329.11 283.75,329.58 287.5,329.95 291.25,330.21 295,330.37 298.75,330.41 302.5,330.36 306.25,330.21 310,329.98 313.75,329.67 317.5,329.3 321.25,328.89 325,328.45 328.75,328 332.5,327.55 336.25,327.1 340,326.69 343.75,326.3 347.5,325.95 351.25,325.65 355,325.4 358.75,325.19 362.5,325.03 366.25,324.92 370,324.85 373.75,324.82 377.5,324.82 381.25,324.86 385,324.92" stroke="#FB923C" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.78"/>
+    <line x1="287.5" y1="329.95" x2="295" y2="330.37" stroke="#FB923C" stroke-width="1.45" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <polyline points="205,340.16 208.75,340.52 212.5,340.92 216.25,341.36 220,341.84 223.75,342.37 227.5,342.94 231.25,343.57 235,344.25 238.75,344.97 242.5,345.74 246.25,346.54 250,347.37 253.75,348.22 257.5,349.08 261.25,349.93 265,350.75 268.75,351.53 272.5,352.26 276.25,352.92 280,353.49 283.75,353.97 287.5,354.34 291.25,354.61 295,354.76 298.75,354.81 302.5,354.74 306.25,354.58 310,354.33 313.75,354 317.5,353.62 321.25,353.18 325,352.72 328.75,352.24 332.5,351.76 336.25,351.3 340,350.86 343.75,350.45 347.5,350.08 351.25,349.76 355,349.49 358.75,349.27 362.5,349.09 366.25,348.97 370,348.89 373.75,348.85 377.5,348.85 381.25,348.88 385,348.94" stroke="#FB923C" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.78"/>
+    <line x1="287.5" y1="354.34" x2="295" y2="354.76" stroke="#FB923C" stroke-width="1.45" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <polyline points="205,364.18 208.75,364.55 212.5,364.96 216.25,365.4 220,365.9 223.75,366.44 227.5,367.03 231.25,367.67 235,368.37 238.75,369.11 242.5,369.9 246.25,370.73 250,371.58 253.75,372.46 257.5,373.34 261.25,374.21 265,375.05 268.75,375.86 272.5,376.61 276.25,377.28 280,377.87 283.75,378.36 287.5,378.74 291.25,379.01 295,379.16 298.75,379.2 302.5,379.13 306.25,378.95 310,378.69 313.75,378.34 317.5,377.93 321.25,377.47 325,376.99 328.75,376.48 332.5,375.98 336.25,375.49 340,375.03 343.75,374.6 347.5,374.21 351.25,373.87 355,373.58 358.75,373.34 362.5,373.16 366.25,373.02 370,372.93 373.75,372.88 377.5,372.88 381.25,372.9 385,372.96" stroke="#FB923C" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.78"/>
+    <line x1="287.5" y1="378.74" x2="295" y2="379.16" stroke="#FB923C" stroke-width="1.45" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <line x1="286" y1="266" x2="286" y2="186" stroke="#34D399" stroke-width="8.5" stroke-opacity="0.25" stroke-linecap="round"/>
+    <line x1="286" y1="266" x2="286" y2="178" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+    <line x1="260" y1="326" x2="260" y2="311" stroke="#FB923C" stroke-width="1.4" stroke-opacity="0.8" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <line x1="288" y1="326" x2="288" y2="311" stroke="#FB923C" stroke-width="1.4" stroke-opacity="0.8" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <line x1="316" y1="326" x2="316" y2="311" stroke="#FB923C" stroke-width="1.4" stroke-opacity="0.8" stroke-linecap="round" marker-end="url(#arr_orange)"/>
+    <rect x="406" y="90" width="198" height="406" rx="12" stroke="#FBBF24" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="425.5" y="184" width="65" height="249" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.2"/>
+    <polyline points="426,184 430,185.78 434,185.62 438,183.68 442,182.1 446,182.59 450,184.62 454,185.98 458,185.17 462,183.08 466,182 470,183.1 474,185.18 478,185.97 482,184.61 486,182.58 490,182.1" stroke="#38BDF8" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="444" y1="156" x2="444" y2="176" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="472" y1="156" x2="472" y2="176" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <polyline points="424,148 424,434 492,434 492,301.5" stroke="#F1F5F9" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="492" y1="148" x2="492" y2="290.5" stroke="#F1F5F9" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="492" y1="290.5" x2="498" y2="290.5" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="492" y1="301.5" x2="498" y2="301.5" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="414" y1="434" x2="594" y2="434" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="418" y1="434" x2="413.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="429" y1="434" x2="424.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="440" y1="434" x2="435.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="451" y1="434" x2="446.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="462" y1="434" x2="457.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="473" y1="434" x2="468.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="484" y1="434" x2="479.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="495" y1="434" x2="490.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="506" y1="434" x2="501.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="517" y1="434" x2="512.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="528" y1="434" x2="523.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="539" y1="434" x2="534.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="550" y1="434" x2="545.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="561" y1="434" x2="556.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="572" y1="434" x2="567.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="583" y1="434" x2="578.97" y2="439.07" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.65" stroke-linecap="round"/>
+    <line x1="428" y1="296" x2="490" y2="296" stroke="#FBBF24" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="463" y1="187" x2="453" y2="187" stroke="#FBBF24" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="463" y1="296" x2="453" y2="296" stroke="#FBBF24" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="458" y1="187" x2="458" y2="296" stroke="#FBBF24" stroke-width="1.7" stroke-linecap="round" marker-end="url(#arr_amber)" marker-start="url(#arr_s_amber)"/>
+    <line x1="463" y1="298" x2="453" y2="298" stroke="#A78BFA" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="463" y1="432" x2="453" y2="432" stroke="#A78BFA" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="458" y1="298" x2="458" y2="432" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_violet)" marker-start="url(#arr_s_violet)"/>
+    <polyline points="496,296 498.15,296.09 500.3,296.35 502.45,296.78 504.6,297.38 506.75,298.16 508.9,299.11 511.05,300.23 513.2,301.52 515.35,302.99 517.5,304.62 519.65,306.44 521.8,308.42 523.95,310.58 526.1,312.9 528.25,315.41 530.4,318.08 532.55,320.93 534.7,323.94 536.85,327.14 539,330.5 541.15,334.04 543.3,337.75 545.45,341.63 547.6,345.68 549.75,349.91 551.9,354.31 554.05,358.88 556.2,363.62 558.35,368.54 560.5,373.62 562.65,378.89 564.8,384.32 566.95,389.93 569.1,395.7 571.25,401.66 573.4,407.78 575.55,414.08 577.7,420.55 579.85,427.19 582,434" stroke="#38BDF8" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <polyline points="496,296 498.15,296.09 500.3,296.35 502.45,296.78 504.6,297.38 506.75,298.16 508.9,299.11 511.05,300.23 513.2,301.52 515.35,302.99 517.5,304.62 519.65,306.44 521.8,308.42 523.95,310.58 526.1,312.9 528.25,315.41 530.4,318.08 532.55,320.93 534.7,323.94 536.85,327.14 539,330.5 541.15,334.04 543.3,337.75 545.45,341.63 547.6,345.68 549.75,349.91 551.9,354.31 554.05,358.88 556.2,363.62 558.35,368.54 560.5,373.62 562.65,378.89 564.8,384.32 566.95,389.93 569.1,395.7 571.25,401.66 573.4,407.78 575.55,414.08 577.7,420.55 579.85,427.19 582,434" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="577" cy="428" r="1.8" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.85"/>
+    <circle cx="586" cy="426" r="1.8" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.85"/>
+    <circle cx="590" cy="430" r="1.8" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.85"/>
+    <line x1="498" y1="296" x2="544" y2="296" stroke="#FDE047" stroke-width="6" stroke-opacity="0.2" stroke-linecap="round"/>
+    <line x1="498" y1="296" x2="552" y2="296" stroke="#FDE047" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="496" y1="447.5" x2="496" y2="456.5" stroke="#F472B6" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="582" y1="447.5" x2="582" y2="456.5" stroke="#F472B6" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="496" y1="452" x2="582" y2="452" stroke="#F472B6" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_pink)" marker-start="url(#arr_s_pink)"/>
+    <rect x="166" y="517.5" width="468" height="25" rx="12.5" stroke="#94A3B8" stroke-width="1.05" fill="#FFFFFF" fill-opacity="0.06" stroke-opacity="0.5"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="295" y="110" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">A. Aerofoil Lift</text>
+    <text x="294" y="196" class="sym" text-anchor="start" fill="#34D399" font-size="11px" style="font-size:11px">Lift F_L</text>
+    <text x="295" y="152" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.3px" style="font-size:9.3px">Dense lines: Fast v ↑</text>
+    <text x="295" y="165" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.8px" style="font-size:8.8px">Low pressure (P ↓)</text>
+    <text x="295" y="404" class="sym" text-anchor="middle" fill="#FB923C" font-size="9.3px" style="font-size:9.3px">Wide lines: Slow v ↓</text>
+    <text x="295" y="417" class="tick" text-anchor="middle" fill="#FB923C" font-size="8.8px" style="font-size:8.8px">High pressure (P ↑)</text>
+    <text x="295" y="474" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.3px" style="font-size:9.3px">ΔP = ½ρ(v_top² − v_bot²)</text>
+    <text x="505" y="110" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">B. Torricelli Efflux</text>
+    <text x="458" y="150" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">P_atm</text>
+    <text x="458" y="236" class="sym" text-anchor="middle" fill="#FBBF24" font-size="10.6px" style="font-size:10.6px">Δh</text>
+    <text x="458" y="249" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.4px" style="font-size:8.4px">h₁−h₂</text>
+    <text x="458" y="369" class="sym" text-anchor="middle" fill="#A78BFA" font-size="10.2px" style="font-size:10.2px">h₂</text>
+    <text x="536" y="286" class="sym" text-anchor="middle" fill="#FDE047" font-size="9.2px" style="font-size:9.2px">v = √(2gΔh)</text>
+    <text x="539" y="466" class="tick" text-anchor="middle" fill="#F472B6" font-size="8.8px" style="font-size:8.8px">Range R = 2√(h₂Δh)</text>
+    <text x="505" y="480" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.1px" style="font-size:8.1px">Jet path (x-compressed)</text>
+    <text x="400" y="533.61" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.3px" style="font-size:10.3px">Same v as free fall through Δh   ·   Max range when orifice is at mid-depth (½h₁)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="284,206 206,194 188,194"/>
+    <circle id="dot_01" class="pin" cx="284" cy="206" r="3.6" fill="#34D399"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="194" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="194">1</text></g>
+    <polyline class="leader" points="244,248 206,252 188,252"/>
+    <circle id="dot_02" class="pin" cx="244" cy="248" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="252" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="252">2</text></g>
+    <polyline class="leader" points="232,300 203.4,300 188,300"/>
+    <circle id="dot_03" class="pin" cx="232" cy="300" r="3.6" fill="#60A5FA"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="300" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="300">3</text></g>
+    <polyline class="leader" points="248,358 206,364 188,364"/>
+    <circle id="dot_04" class="pin" cx="248" cy="358" r="3.6" fill="#FB923C"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="364" r="8" stroke="#FB923C"/><text class="pin-num" x="180" y="364">4</text></g>
+    <polyline class="leader" points="490,184 594,180 612,180"/>
+    <circle id="dot_05" class="pin" cx="490" cy="184" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="180" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="180">5</text></g>
+    <polyline class="leader" points="462,240 594,240 612,240"/>
+    <circle id="dot_06" class="pin" cx="462" cy="240" r="3.6" fill="#FBBF24"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="240" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="240">6</text></g>
+    <polyline class="leader" points="546,296 594,294 612,294"/>
+    <circle id="dot_07" class="pin" cx="546" cy="296" r="3.6" fill="#FDE047"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="294" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="294">7</text></g>
+    <polyline class="leader" points="572,412 598,410 612,410"/>
+    <circle id="dot_08" class="pin" cx="572" cy="412" r="3.6" fill="#F472B6"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="410" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="410">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="198" text-anchor="end" fill="#FFFFFF">Dynamic lift force</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="256" text-anchor="end" fill="#FFFFFF">Fast airflow (low P)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="304" text-anchor="end" fill="#FFFFFF">Cambered aerofoil</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="368" text-anchor="end" fill="#FFFFFF">Slow airflow (high P)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="184" text-anchor="start" fill="#FFFFFF">Open top (P_atm)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="244" text-anchor="start" fill="#FFFFFF" font-size="11.6px" style="font-size:11.6px">Depth head Δh = h₁−h₂</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="298" text-anchor="start" fill="#FFFFFF">Orifice jet v=√(2gΔh)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="414" text-anchor="start" fill="#FFFFFF">Parabolic range R</text>
+  </g>
+</svg>

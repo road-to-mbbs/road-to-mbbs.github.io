@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-097" data-subject="Biology" data-topic="b_inher">
+  <title id="svg_title">DNA Packaging: Helix to Chromosome</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: DNA Packaging: Helix to Chromosome. Hierarchical compaction from 2 nm naked DNA to 1400 nm metaphase body Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-097 · b_inher</text>
+    <text class="title" x="400" y="29" text-anchor="middle">DNA Packaging: Helix to Chromosome</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Hierarchical compaction from 2 nm naked DNA to 1400 nm metaphase body</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Inheritance · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="198" y="140" width="50" height="302" rx="8" stroke="#38BDF8" stroke-width="0.9" fill="#38BDF8" fill-opacity="0.04" stroke-opacity="0.38"/>
+    <rect x="200" y="456" width="46" height="24" rx="6" stroke="#38BDF8" stroke-width="1.1" fill="#38BDF8" fill-opacity="0.14"/>
+    <rect x="264" y="140" width="82" height="302" rx="8" stroke="#FBBF24" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.04" stroke-opacity="0.38"/>
+    <rect x="266" y="456" width="78" height="24" rx="6" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.14"/>
+    <rect x="362" y="140" width="60" height="302" rx="8" stroke="#FB923C" stroke-width="0.9" fill="#FB923C" fill-opacity="0.04" stroke-opacity="0.38"/>
+    <rect x="364" y="456" width="56" height="24" rx="6" stroke="#FB923C" stroke-width="1.1" fill="#FB923C" fill-opacity="0.14"/>
+    <rect x="438" y="140" width="66" height="302" rx="8" stroke="#2DD4BF" stroke-width="0.9" fill="#2DD4BF" fill-opacity="0.04" stroke-opacity="0.38"/>
+    <rect x="440" y="456" width="62" height="24" rx="6" stroke="#2DD4BF" stroke-width="1.1" fill="#2DD4BF" fill-opacity="0.14"/>
+    <rect x="520" y="140" width="82" height="302" rx="8" stroke="#A78BFA" stroke-width="0.9" fill="#A78BFA" fill-opacity="0.04" stroke-opacity="0.38"/>
+    <rect x="522" y="456" width="78" height="24" rx="6" stroke="#A78BFA" stroke-width="1.1" fill="#A78BFA" fill-opacity="0.14"/>
+    <line x1="249" y1="290" x2="263" y2="290" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="347" y1="290" x2="361" y2="290" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="423" y1="290" x2="437" y2="290" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="505" y1="290" x2="519" y2="290" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="235.97" y1="179.07" x2="210.03" y2="179.07" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="210.23" y1="213.2" x2="235.77" y2="213.2" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="219.77" y1="230.27" x2="226.23" y2="230.27" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="235.36" y1="247.33" x2="210.64" y2="247.33" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="227.79" y1="264.4" x2="218.21" y2="264.4" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="211.24" y1="281.47" x2="234.76" y2="281.47" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="216.74" y1="298.53" x2="229.26" y2="298.53" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="233.98" y1="315.6" x2="212.02" y2="315.6" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="230.64" y1="332.67" x2="215.36" y2="332.67" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="212.98" y1="349.73" x2="233.02" y2="349.73" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="214.1" y1="366.8" x2="231.9" y2="366.8" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="231.9" y1="383.87" x2="214.1" y2="383.87" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="233.02" y1="400.93" x2="212.98" y2="400.93" stroke="#CBD5E1" stroke-width="1.1" stroke-opacity="0.55" stroke-linecap="round"/>
+    <polyline points="223,162 228.9,167.33 233.52,172.67 235.84,178 235.36,183.33 232.19,188.67 227.02,194 220.97,199.33 215.36,204.67 211.42,210 210,215.33 211.42,220.67 215.36,226 220.97,231.33 227.02,236.67 232.19,242 235.36,247.33 235.84,252.67 233.52,258 228.9,263.33 223,268.67 217.1,274 212.48,279.33 210.16,284.67 210.64,290 213.81,295.33 218.98,300.67 225.03,306 230.64,311.33 234.58,316.67 236,322 234.58,327.33 230.64,332.67 225.03,338 218.98,343.33 213.81,348.67 210.64,354 210.16,359.33 212.48,364.67 217.1,370 223,375.33 228.9,380.67 233.52,386 235.84,391.33 235.36,396.67 232.19,402 227.02,407.33 220.97,412.67 215.36,418" stroke="#38BDF8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="223,162 217.1,167.33 212.48,172.67 210.16,178 210.64,183.33 213.81,188.67 218.98,194 225.03,199.33 230.64,204.67 234.58,210 236,215.33 234.58,220.67 230.64,226 225.03,231.33 218.98,236.67 213.81,242 210.64,247.33 210.16,252.67 212.48,258 217.1,263.33 223,268.67 228.9,274 233.52,279.33 235.84,284.67 235.36,290 232.19,295.33 227.02,300.67 220.97,306 215.36,311.33 211.42,316.67 210,322 211.42,327.33 215.36,332.67 220.97,338 227.02,343.33 232.19,348.67 235.36,354 235.84,359.33 233.52,364.67 228.9,370 223,375.33 217.1,380.67 212.48,386 210.16,391.33 210.64,396.67 213.81,402 218.98,407.33 225.03,412.67 230.64,418" stroke="#A78BFA" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 282 152 C 285.67 154.67, 298 156.67, 304 168 C 310 179.33, 317.33 208, 318 220 C 318.67 232, 312 228, 308 240 C 304 252, 295 280, 294 292 C 293 304, 298 300, 302 312 C 306 324, 317 352, 318 364 C 319 376, 310 374.33, 308 384 C 306 393.67, 306.33 415.67, 306 422" stroke="#38BDF8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="304" cy="184" rx="23" ry="18" stroke="#A78BFA" stroke-width="1.8" fill="none" opacity="0.48"/>
+    <circle cx="304" cy="184" r="16.5" stroke="#FBBF24" stroke-width="2" fill="#FBBF24" fill-opacity="0.3"/>
+    <line x1="290" y1="184" x2="318" y2="184" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="304" y1="170" x2="304" y2="198" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <path d="M 286 175 Q 304 183 322 177" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 286 187 Q 304 195 322 189" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="285" cy="192" rx="5.2" ry="7.6" stroke="#34D399" stroke-width="1.6" fill="#34D399" fill-opacity="0.45" transform="rotate(-18 285 192)"/>
+    <ellipse cx="308" cy="256" rx="23" ry="18" stroke="#A78BFA" stroke-width="1.8" fill="none" opacity="0.48"/>
+    <circle cx="308" cy="256" r="16.5" stroke="#FBBF24" stroke-width="2" fill="#FBBF24" fill-opacity="0.3"/>
+    <line x1="294" y1="256" x2="322" y2="256" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="308" y1="242" x2="308" y2="270" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <path d="M 290 247 Q 308 255 326 249" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 290 259 Q 308 267 326 261" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="289" cy="264" rx="5.2" ry="7.6" stroke="#34D399" stroke-width="1.6" fill="#34D399" fill-opacity="0.45" transform="rotate(-18 289 264)"/>
+    <ellipse cx="302" cy="328" rx="23" ry="18" stroke="#A78BFA" stroke-width="1.8" fill="none" opacity="0.48"/>
+    <circle cx="302" cy="328" r="16.5" stroke="#FBBF24" stroke-width="2" fill="#FBBF24" fill-opacity="0.3"/>
+    <line x1="288" y1="328" x2="316" y2="328" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="302" y1="314" x2="302" y2="342" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <path d="M 284 319 Q 302 327 320 321" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 284 331 Q 302 339 320 333" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="283" cy="336" rx="5.2" ry="7.6" stroke="#34D399" stroke-width="1.6" fill="#34D399" fill-opacity="0.45" transform="rotate(-18 283 336)"/>
+    <ellipse cx="308" cy="400" rx="23" ry="18" stroke="#A78BFA" stroke-width="1.8" fill="none" opacity="0.48"/>
+    <circle cx="308" cy="400" r="16.5" stroke="#FBBF24" stroke-width="2" fill="#FBBF24" fill-opacity="0.3"/>
+    <line x1="294" y1="400" x2="322" y2="400" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="308" y1="386" x2="308" y2="414" stroke="#FB923C" stroke-width="0.9" stroke-opacity="0.6" stroke-linecap="round"/>
+    <path d="M 290 391 Q 308 399 326 393" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 290 403 Q 308 411 326 405" stroke="#38BDF8" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="289" cy="408" rx="5.2" ry="7.6" stroke="#34D399" stroke-width="1.6" fill="#34D399" fill-opacity="0.45" transform="rotate(-18 289 408)"/>
+    <circle cx="373" cy="166" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 366.0 166.0 Q 373.0 170.0 380.0 165.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="388.5" cy="166" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 381.5 166.0 Q 388.5 170.0 395.5 165.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="404" cy="166" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 397.0 166.0 Q 404.0 170.0 411.0 165.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 172.0 Q 392 184.0 415 188.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="379" cy="194" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 372.0 194.0 Q 379.0 198.0 386.0 193.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="394.5" cy="194" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 387.5 194.0 Q 394.5 198.0 401.5 193.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="410" cy="194" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 403.0 194.0 Q 410.0 198.0 417.0 193.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 200.0 Q 392 212.0 415 216.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="373" cy="222" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 366.0 222.0 Q 373.0 226.0 380.0 221.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="388.5" cy="222" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 381.5 222.0 Q 388.5 226.0 395.5 221.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="404" cy="222" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 397.0 222.0 Q 404.0 226.0 411.0 221.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 228.0 Q 392 240.0 415 244.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="379" cy="250" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 372.0 250.0 Q 379.0 254.0 386.0 249.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="394.5" cy="250" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 387.5 250.0 Q 394.5 254.0 401.5 249.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="410" cy="250" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 403.0 250.0 Q 410.0 254.0 417.0 249.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 256.0 Q 392 268.0 415 272.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="373" cy="278" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 366.0 278.0 Q 373.0 282.0 380.0 277.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="388.5" cy="278" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 381.5 278.0 Q 388.5 282.0 395.5 277.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="404" cy="278" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 397.0 278.0 Q 404.0 282.0 411.0 277.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 284.0 Q 392 296.0 415 300.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="379" cy="306" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 372.0 306.0 Q 379.0 310.0 386.0 305.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="394.5" cy="306" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 387.5 306.0 Q 394.5 310.0 401.5 305.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="410" cy="306" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 403.0 306.0 Q 410.0 310.0 417.0 305.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 312.0 Q 392 324.0 415 328.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="373" cy="334" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 366.0 334.0 Q 373.0 338.0 380.0 333.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="388.5" cy="334" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 381.5 334.0 Q 388.5 338.0 395.5 333.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="404" cy="334" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 397.0 334.0 Q 404.0 338.0 411.0 333.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 340.0 Q 392 352.0 415 356.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="379" cy="362" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 372.0 362.0 Q 379.0 366.0 386.0 361.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="394.5" cy="362" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 387.5 362.0 Q 394.5 366.0 401.5 361.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="410" cy="362" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 403.0 362.0 Q 410.0 366.0 417.0 361.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 369 368.0 Q 392 380.0 415 384.0" stroke="#38BDF8" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <circle cx="373" cy="390" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 366.0 390.0 Q 373.0 394.0 380.0 389.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="388.5" cy="390" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 381.5 390.0 Q 388.5 394.0 395.5 389.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="404" cy="390" r="7.8" stroke="#FB923C" stroke-width="1.3" fill="#FBBF24" fill-opacity="0.28"/>
+    <path d="M 397.0 390.0 Q 404.0 394.0 411.0 389.0" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 474 156 C 473 160.33, 468 173.33, 468 182 C 468 190.67, 474 199.33, 474 208 C 474 216.67, 468 225.33, 468 234 C 468 242.67, 474 251.33, 474 260 C 474 268.67, 468 277.33, 468 286 C 468 294.67, 474 303.33, 474 312 C 474 320.67, 468 329.33, 468 338 C 468 346.67, 474 355.33, 474 364 C 474 372.67, 468 381.33, 468 390 C 468 398.67, 473 411.67, 474 416" stroke="#F472B6" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <path d="M 471.0 168.0 C 439.0 154.0, 439.0 198.0, 471.0 184.0" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 172.0 C 503.0 156.0, 503.0 196.0, 471.0 188.0" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 204.0 C 439.0 190.0, 439.0 234.0, 471.0 220.0" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 208.0 C 503.0 192.0, 503.0 232.0, 471.0 224.0" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 240.0 C 439.0 226.0, 439.0 270.0, 471.0 256.0" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 244.0 C 503.0 228.0, 503.0 268.0, 471.0 260.0" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 276.0 C 439.0 262.0, 439.0 306.0, 471.0 292.0" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 280.0 C 503.0 264.0, 503.0 304.0, 471.0 296.0" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 312.0 C 439.0 298.0, 439.0 342.0, 471.0 328.0" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 316.0 C 503.0 300.0, 503.0 340.0, 471.0 332.0" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 348.0 C 439.0 334.0, 439.0 378.0, 471.0 364.0" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 352.0 C 503.0 336.0, 503.0 376.0, 471.0 368.0" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 384.0 C 439.0 370.0, 439.0 414.0, 471.0 400.0" stroke="#2DD4BF" stroke-width="2.2" fill="#2DD4BF" fill-opacity="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 471.0 388.0 C 503.0 372.0, 503.0 412.0, 471.0 404.0" stroke="#38BDF8" stroke-width="2.2" fill="#38BDF8" fill-opacity="0.12" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="546" cy="224" rx="14.5" ry="62" stroke="#A78BFA" stroke-width="2.3" fill="#A78BFA" fill-opacity="0.22" transform="rotate(-13 546 224)"/>
+    <ellipse cx="544" cy="360" rx="15" ry="68" stroke="#A78BFA" stroke-width="2.3" fill="#A78BFA" fill-opacity="0.22" transform="rotate(12 544 360)"/>
+    <line x1="531" y1="192" x2="547" y2="190" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="535.18" y1="214" x2="551.18" y2="212" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="539.36" y1="236" x2="555.36" y2="234" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="543.16" y1="256" x2="559.16" y2="254" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="542" y1="322" x2="560" y2="324" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="537.92" y1="346" x2="555.92" y2="348" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="533.84" y1="370" x2="551.84" y2="372" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="529.76" y1="394" x2="547.76" y2="396" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <ellipse cx="533" cy="166" rx="11" ry="5.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.45" transform="rotate(-13 533 166)"/>
+    <ellipse cx="531" cy="424" rx="11.5" ry="5.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.45" transform="rotate(12 531 424)"/>
+    <ellipse cx="576" cy="224" rx="14.5" ry="62" stroke="#A78BFA" stroke-width="2.3" fill="#A78BFA" fill-opacity="0.22" transform="rotate(13 576 224)"/>
+    <ellipse cx="578" cy="360" rx="15" ry="68" stroke="#A78BFA" stroke-width="2.3" fill="#A78BFA" fill-opacity="0.22" transform="rotate(-12 578 360)"/>
+    <line x1="575" y1="192" x2="591" y2="194" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="570.82" y1="214" x2="586.82" y2="216" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="566.64" y1="236" x2="582.64" y2="238" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="562.84" y1="256" x2="578.84" y2="258" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="562" y1="322" x2="580" y2="320" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="566.08" y1="346" x2="584.08" y2="344" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="570.16" y1="370" x2="588.16" y2="368" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <line x1="574.24" y1="394" x2="592.24" y2="392" stroke="#F1F5F9" stroke-width="1.6" stroke-opacity="0.34" stroke-linecap="round"/>
+    <ellipse cx="589" cy="166" rx="11" ry="5.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.45" transform="rotate(13 589 166)"/>
+    <ellipse cx="591" cy="424" rx="11.5" ry="5.2" stroke="#A3E635" stroke-width="1.8" fill="#A3E635" fill-opacity="0.45" transform="rotate(-12 591 424)"/>
+    <ellipse cx="561" cy="290" rx="21" ry="12.5" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.4"/>
+    <line x1="539" y1="281" x2="539" y2="299" stroke="#FDE047" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="583" y1="281" x2="583" y2="299" stroke="#FDE047" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="216" y1="518" x2="586" y2="518" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_emerald)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="223" y="471.5" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.6px" style="font-size:9.6px">2 nm</text>
+    <text x="223" y="494" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">DNA</text>
+    <text x="305" y="471.5" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.6px" style="font-size:9.6px">11 nm</text>
+    <text x="305" y="494" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">Nucleosome</text>
+    <text x="392" y="471.5" class="sym" text-anchor="middle" fill="#FB923C" font-size="9.6px" style="font-size:9.6px">30 nm</text>
+    <text x="392" y="494" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">Solenoid</text>
+    <text x="471" y="471.5" class="sym" text-anchor="middle" fill="#2DD4BF" font-size="9.6px" style="font-size:9.6px">300 nm</text>
+    <text x="471" y="494" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">Loops</text>
+    <text x="561" y="471.5" class="sym" text-anchor="middle" fill="#A78BFA" font-size="9.6px" style="font-size:9.6px">1400 nm</text>
+    <text x="561" y="494" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.6px" style="font-size:8.6px">Metaphase</text>
+    <text x="305" y="435" class="tick" text-anchor="middle" fill="#94A3B8" font-size="7.6px" style="font-size:7.6px">~146 bp/bead</text>
+    <text x="392" y="435" class="tick" text-anchor="middle" fill="#94A3B8" font-size="7.6px" style="font-size:7.6px">6 / turn</text>
+    <text x="471" y="430" class="tick" text-anchor="middle" fill="#F472B6" font-size="8px" style="font-size:8px">Scaffold</text>
+    <text x="400" y="536" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.6px" style="font-size:9.6px">Increasing chromatin condensation (~10,000× compaction of ~2 m human DNA)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="214,206 197.1,182 188,182"/>
+    <circle id="dot_01" class="pin" cx="214" cy="206" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="182" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="182">1</text></g>
+    <polyline class="leader" points="294,256 206,256 188,256"/>
+    <circle id="dot_02" class="pin" cx="294" cy="256" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="256" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="256">2</text></g>
+    <polyline class="leader" points="282,336 206,332 188,332"/>
+    <circle id="dot_03" class="pin" cx="282" cy="336" r="3.6" fill="#34D399"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="332" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="332">3</text></g>
+    <polyline class="leader" points="314,372 206,408 188,408"/>
+    <circle id="dot_04" class="pin" cx="314" cy="372" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="408" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="408">4</text></g>
+    <line class="leader" x1="392" y1="146" x2="342" y2="96"/>
+    <circle id="dot_05" class="pin" cx="392" cy="146" r="3.6" fill="#FB923C"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="279.75" cy="88" r="8" stroke="#FB923C"/><text class="pin-num" x="279.75" y="88">5</text></g>
+    <line class="leader" x1="471" y1="146" x2="506" y2="96"/>
+    <circle id="dot_06" class="pin" cx="471" cy="146" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="439.99" cy="88" r="8" stroke="#2DD4BF"/><text class="pin-num" x="439.99" y="88">6</text></g>
+    <line class="leader" x1="596" y1="166" x2="612" y2="164"/>
+    <circle id="dot_07" class="pin" cx="596" cy="166" r="3.6" fill="#A3E635"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="164" r="8" stroke="#A3E635"/><text class="pin-num" x="620" y="164">7</text></g>
+    <polyline class="leader" points="591,224 604.65,234 612,234"/>
+    <circle id="dot_08" class="pin" cx="591" cy="224" r="3.6" fill="#A78BFA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="234" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="234">8</text></g>
+    <polyline class="leader" points="583,290 601.85,294 612,294"/>
+    <circle id="dot_09" class="pin" cx="583" cy="290" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="294" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="294">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="186" text-anchor="end" fill="#FFFFFF">DNA helix (2 nm)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="260" text-anchor="end" fill="#FFFFFF">Histone octamer</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="336" text-anchor="end" fill="#FFFFFF">H1 linker histone</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="412" text-anchor="end" fill="#FFFFFF">Linker DNA</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="342" y="92" text-anchor="middle" fill="#FFFFFF">30 nm solenoid</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="506" y="92" text-anchor="middle" fill="#FFFFFF">Looped domains</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="168" text-anchor="start" fill="#FFFFFF">Telomere cap</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="238" text-anchor="start" fill="#FFFFFF">Sister chromatid</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="298" text-anchor="start" fill="#FFFFFF">Centromere</text>
+  </g>
+</svg>

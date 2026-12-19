@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-109" data-subject="Biology" data-topic="b_biotech">
+  <title id="svg_title">Agarose Gel Electrophoresis</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Agarose Gel Electrophoresis. Sorting negatively charged DNA fragments by length in an electric field Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F1F5F9"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-109 · b_biotech</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Agarose Gel Electrophoresis</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Sorting negatively charged DNA fragments by length in an electric field</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Biotechnology · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="352" y="78" width="96" height="30" rx="7" stroke="#FBBF24" stroke-width="1.9" fill="#FBBF24" fill-opacity="0.18"/>
+    <polyline points="352,93 266,93 266,134" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="448,93 586,93 586,492 552,492" stroke="#F87171" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="226" y="118" width="344" height="396" rx="16" stroke="#CBD5E1" stroke-width="2.1" fill="#60A5FA" fill-opacity="0.07"/>
+    <line x1="250" y1="138" x2="550" y2="138" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="250" cy="138" r="9.5" stroke="#38BDF8" stroke-width="1.6" fill="#0B1220" fill-opacity="0.9"/>
+    <circle cx="550" cy="138" r="9.5" stroke="#38BDF8" stroke-width="1.6" fill="#0B1220" fill-opacity="0.9"/>
+    <line x1="250" y1="492" x2="550" y2="492" stroke="#F87171" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="250" cy="492" r="9.5" stroke="#F87171" stroke-width="1.6" fill="#0B1220" fill-opacity="0.9"/>
+    <circle cx="550" cy="492" r="9.5" stroke="#F87171" stroke-width="1.6" fill="#0B1220" fill-opacity="0.9"/>
+    <rect x="256" y="166" width="288" height="306" rx="8" stroke="#38BDF8" stroke-width="1.7" fill="#A78BFA" fill-opacity="0.14"/>
+    <rect x="287" y="188" width="42" height="272" rx="2" stroke="#FFFFFF" stroke-width="0.5" fill="#FFFFFF" fill-opacity="0.02" stroke-opacity="0.18"/>
+    <rect x="289" y="188" width="38" height="12" rx="2" stroke="#F1F5F9" stroke-width="1.4" fill="#0B1220" fill-opacity="0.88"/>
+    <rect x="355" y="188" width="42" height="272" rx="2" stroke="#FFFFFF" stroke-width="0.5" fill="#FFFFFF" fill-opacity="0.02" stroke-opacity="0.18"/>
+    <rect x="357" y="188" width="38" height="12" rx="2" stroke="#F1F5F9" stroke-width="1.4" fill="#0B1220" fill-opacity="0.88"/>
+    <rect x="423" y="188" width="42" height="272" rx="2" stroke="#FFFFFF" stroke-width="0.5" fill="#FFFFFF" fill-opacity="0.02" stroke-opacity="0.18"/>
+    <rect x="425" y="188" width="38" height="12" rx="2" stroke="#F1F5F9" stroke-width="1.4" fill="#0B1220" fill-opacity="0.88"/>
+    <rect x="485" y="188" width="42" height="272" rx="2" stroke="#FFFFFF" stroke-width="0.5" fill="#FFFFFF" fill-opacity="0.02" stroke-opacity="0.18"/>
+    <rect x="487" y="188" width="38" height="12" rx="2" stroke="#F1F5F9" stroke-width="1.4" fill="#0B1220" fill-opacity="0.88"/>
+    <polygon points="528,148 535,151 517,187 514,186" stroke="#FDE047" stroke-width="1.2" fill="#FDE047" fill-opacity="0.25" stroke-linejoin="round"/>
+    <rect x="291" y="223" width="34" height="10" rx="3" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="292" y="225.6" width="32" height="4.8" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#FBBF24" fill-opacity="0.92"/>
+    <rect x="291" y="250.74" width="34" height="10" rx="3" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="292" y="253.34" width="32" height="4.8" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#FBBF24" fill-opacity="0.92"/>
+    <rect x="291" y="289.33" width="34" height="11" rx="3" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="292" y="291.93" width="32" height="5.8" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#FBBF24" fill-opacity="0.92"/>
+    <rect x="291" y="339.08" width="34" height="10" rx="3" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="292" y="341.68" width="32" height="4.8" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#FBBF24" fill-opacity="0.92"/>
+    <rect x="291" y="378.17" width="34" height="10" rx="3" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="292" y="380.77" width="32" height="4.8" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#FBBF24" fill-opacity="0.92"/>
+    <rect x="291" y="445" width="34" height="10" rx="3" stroke="none" stroke-width="0" fill="#FBBF24" fill-opacity="0.26"/>
+    <rect x="292" y="447.6" width="32" height="4.8" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#FBBF24" fill-opacity="0.92"/>
+    <rect x="359" y="222.8" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.26"/>
+    <rect x="360" y="225.4" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#34D399" fill-opacity="0.92"/>
+    <rect x="359" y="289.63" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.26"/>
+    <rect x="360" y="292.23" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#34D399" fill-opacity="0.92"/>
+    <rect x="359" y="377.97" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.26"/>
+    <rect x="360" y="380.57" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#34D399" fill-opacity="0.92"/>
+    <rect x="427" y="250.54" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.26"/>
+    <rect x="428" y="253.14" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#38BDF8" fill-opacity="0.92"/>
+    <rect x="427" y="338.88" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.26"/>
+    <rect x="428" y="341.48" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#38BDF8" fill-opacity="0.92"/>
+    <rect x="489" y="222.8" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.26"/>
+    <rect x="490" y="225.4" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#34D399" fill-opacity="0.92"/>
+    <rect x="489" y="289.63" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.26"/>
+    <rect x="490" y="292.23" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#34D399" fill-opacity="0.92"/>
+    <rect x="489" y="377.97" width="34" height="10.4" rx="3" stroke="none" stroke-width="0" fill="#34D399" fill-opacity="0.26"/>
+    <rect x="490" y="380.57" width="32" height="5.2" rx="2.2" stroke="#FFFFFF" stroke-width="0.5" fill="#34D399" fill-opacity="0.92"/>
+    <line x1="242" y1="214" x2="242" y2="448" stroke="#F1F5F9" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_ink)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="97" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">DC 100 V</text>
+    <text x="400" y="157" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8px" style="font-size:8px">TAE / TBE running buffer</text>
+    <text x="250" y="141.5" class="sym" text-anchor="middle" fill="#38BDF8" font-size="13px" style="font-size:13px">−</text>
+    <text x="550" y="141.5" class="sym" text-anchor="middle" fill="#38BDF8" font-size="13px" style="font-size:13px">−</text>
+    <text x="250" y="495.5" class="sym" text-anchor="middle" fill="#F87171" font-size="12.5px" style="font-size:12.5px">+</text>
+    <text x="550" y="495.5" class="sym" text-anchor="middle" fill="#F87171" font-size="12.5px" style="font-size:12.5px">+</text>
+    <text x="308" y="181" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.8px" style="font-size:9.8px">L</text>
+    <text x="376" y="181" class="sym" text-anchor="middle" fill="#34D399" font-size="9.8px" style="font-size:9.8px">S1</text>
+    <text x="444" y="181" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.8px" style="font-size:9.8px">S2</text>
+    <text x="506" y="181" class="sym" text-anchor="middle" fill="#34D399" font-size="9.8px" style="font-size:9.8px">S3</text>
+    <text x="308" y="222" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.4px" style="font-size:7.4px">1000 bp</text>
+    <text x="308" y="249.74" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.4px" style="font-size:7.4px">750</text>
+    <text x="308" y="288.83" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.4px" style="font-size:7.4px">500</text>
+    <text x="308" y="338.08" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.4px" style="font-size:7.4px">300</text>
+    <text x="308" y="377.17" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.4px" style="font-size:7.4px">200</text>
+    <text x="308" y="444" class="tick" text-anchor="middle" fill="#FBBF24" font-size="7.4px" style="font-size:7.4px">100</text>
+    <text x="237" y="378" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" transform="rotate(-90 237 378)" style="font-size:8px">Migration (− → +)</text>
+    <text x="400" y="534" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.4px" style="font-size:9.4px">UV-stained fluorescent bands · Profile S3 matches S1 (DNA fingerprinting)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="241,138 206,134 188,134"/>
+    <circle id="dot_01" class="pin" cx="241" cy="138" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="134" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="134">1</text></g>
+    <polyline class="leader" points="292,228 206,224 188,224"/>
+    <circle id="dot_02" class="pin" cx="292" cy="228" r="3.6" fill="#FBBF24"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="224" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="224">2</text></g>
+    <polyline class="leader" points="292,294.83 206,300 188,300"/>
+    <circle id="dot_03" class="pin" cx="292" cy="294.83" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="300" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="300">3</text></g>
+    <polyline class="leader" points="292,450 206,446 188,446"/>
+    <circle id="dot_04" class="pin" cx="292" cy="450" r="3.6" fill="#FBBF24"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="446" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="446">4</text></g>
+    <polyline class="leader" points="448,93 594,89 612,89"/>
+    <circle id="dot_05" class="pin" cx="448" cy="93" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="89" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="89">5</text></g>
+    <polyline class="leader" points="525,194 594,190 612,190"/>
+    <circle id="dot_06" class="pin" cx="525" cy="194" r="3.6" fill="#F1F5F9"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="190" r="8" stroke="#F1F5F9"/><text class="pin-num" x="620" y="190">6</text></g>
+    <polyline class="leader" points="544,286 594,282 612,282"/>
+    <circle id="dot_07" class="pin" cx="544" cy="286" r="3.6" fill="#A78BFA"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="282" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="282">7</text></g>
+    <polyline class="leader" points="522,383.17 594,379 612,379"/>
+    <circle id="dot_08" class="pin" cx="522" cy="383.17" r="3.6" fill="#34D399"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="379" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="379">8</text></g>
+    <polyline class="leader" points="559,492 594,488 612,488"/>
+    <circle id="dot_09" class="pin" cx="559" cy="492" r="3.6" fill="#F87171"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="488" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="488">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="138" text-anchor="end" fill="#FFFFFF">Cathode (− electrode)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="228" text-anchor="end" fill="#FFFFFF">Large slow fragment</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="304" text-anchor="end" fill="#FFFFFF">DNA size ladder</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="450" text-anchor="end" fill="#FFFFFF">Small fast fragment</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="93" text-anchor="start" fill="#FFFFFF">DC power supply</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="194" text-anchor="start" fill="#FFFFFF">Sample loading wells</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="286" text-anchor="start" fill="#FFFFFF">Agarose gel matrix</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="383" text-anchor="start" fill="#FFFFFF">Matching DNA band</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="492" text-anchor="start" fill="#FFFFFF">Anode (+ electrode)</text>
+  </g>
+</svg>

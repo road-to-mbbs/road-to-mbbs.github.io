@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-116" data-subject="Chemistry" data-topic="c_fund">
+  <title id="svg_title">Mass Spectrometer (Isotope Separation)</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Mass Spectrometer (Isotope Separation). Dempster design separating positive ions by mass-to-charge ratio (m/z) Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_dim" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#94A3B8"/></marker>
+    <marker id="arr_ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F1F5F9"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-116 · c_fund</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Mass Spectrometer (Isotope Separation)</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Dempster design separating positive ions by mass-to-charge ratio (m/z)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Fundamental Concepts of Chemistry · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 388 134 A 192 192 0 0 1 580 326 L 492 326 A 104 104 0 0 0 388 222 Z" stroke="#F1F5F9" stroke-width="2" fill="#38BDF8" fill-opacity="0.05" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="206" y="134" width="182" height="88" rx="8" stroke="#F1F5F9" stroke-width="2" fill="#38BDF8" fill-opacity="0.04"/>
+    <rect x="208" y="142" width="54" height="72" rx="5" stroke="#FB923C" stroke-width="1.6" fill="#FB923C" fill-opacity="0.14"/>
+    <polyline points="215,226 221,220 227,226 233,220 239,226 245,220 251,226" stroke="#F87171" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="267" cy="171" r="2.3" stroke="#FBBF24" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.6"/>
+    <circle cx="273" cy="182" r="2.3" stroke="#FBBF24" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.6"/>
+    <circle cx="279" cy="175" r="2.3" stroke="#FBBF24" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.6"/>
+    <rect x="282" y="142" width="62" height="72" rx="4" stroke="#38BDF8" stroke-width="1.5" fill="#38BDF8" fill-opacity="0.11" stroke-dasharray="4,3"/>
+    <path d="M 300 134 L 304 123 L 309 130 L 314 121 L 319 130 L 324 123 L 328 134" stroke="#FDE047" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="306" y1="138" x2="306" y2="206" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="3,2" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="314" y1="138" x2="314" y2="206" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="3,2" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="322" y1="138" x2="322" y2="206" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="3,2" stroke-linecap="round" marker-end="url(#arr_yellow)"/>
+    <line x1="298" y1="210" x2="330" y2="210" stroke="#34D399" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="328" cy="174" r="3" stroke="#38BDF8" stroke-width="1.1" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="336" cy="180" r="3" stroke="#38BDF8" stroke-width="1.1" fill="#38BDF8" fill-opacity="0.45"/>
+    <circle cx="344" cy="177" r="3" stroke="#38BDF8" stroke-width="1.1" fill="#38BDF8" fill-opacity="0.45"/>
+    <line x1="354" y1="141" x2="354" y2="169" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="354" y1="187" x2="354" y2="215" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="368" y1="141" x2="368" y2="169" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="368" y1="187" x2="368" y2="215" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="382" y1="141" x2="382" y2="169" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="382" y1="187" x2="382" y2="215" stroke="#FBBF24" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="348" y1="178" x2="392" y2="178" stroke="#F1F5F9" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_ink)"/>
+    <path d="M 433.24 144.55 A 187 187 0 0 1 567.76 274.46 L 492.78 295.96 A 109 109 0 0 0 414.37 220.24 Z" stroke="#A78BFA" stroke-width="2" fill="#A78BFA" fill-opacity="0.17" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="492.72" y1="265.72" x2="498.72" y2="271.72" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="498.72" y1="265.72" x2="492.72" y2="271.72" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="517.44" y1="252.58" x2="523.44" y2="258.58" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="523.44" y1="252.58" x2="517.44" y2="258.58" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="539.52" y1="240.84" x2="545.52" y2="246.84" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="545.52" y1="240.84" x2="539.52" y2="246.84" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="469.75" y1="235.24" x2="475.75" y2="241.24" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="475.75" y1="235.24" x2="469.75" y2="241.24" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="489.2" y1="215.1" x2="495.2" y2="221.1" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="495.2" y1="215.1" x2="489.2" y2="221.1" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="506.57" y1="197.12" x2="512.57" y2="203.12" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="512.57" y1="197.12" x2="506.57" y2="203.12" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="438.48" y1="213.35" x2="444.48" y2="219.35" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="444.48" y1="213.35" x2="438.48" y2="219.35" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="450.76" y1="188.18" x2="456.76" y2="194.18" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="456.76" y1="188.18" x2="450.76" y2="194.18" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="461.71" y1="165.71" x2="467.71" y2="171.71" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <line x1="467.71" y1="165.71" x2="461.71" y2="171.71" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round"/>
+    <path d="M 388 178 L 391.16 178.04 L 394.31 178.17 L 397.46 178.38 L 400.61 178.68 L 403.74 179.05 L 406.87 179.52 L 409.98 180.06 L 413.07 180.69 L 416.15 181.41 L 419.2 182.2 L 422.24 183.08 L 425.25 184.03 L 428.23 185.07 L 431.18 186.19 L 434.11 187.38 L 437 188.65 L 439.85 190 L 442.67 191.43 L 445.45 192.93 L 448.19 194.5 L 450.88 196.15 L 453.53 197.87 L 456.13 199.66 L 458.68 201.51 L 461.19 203.44 L 463.64 205.43 L 466.03 207.49 L 468.38 209.61 L 470.66 211.79 L 472.88 214.03 L 475.05 216.33 L 477.15 218.69 L 479.18 221.1 L 481.15 223.57 L 483.06 226.09 L 484.9 228.66 L 486.66 231.27 L 488.36 233.94 L 489.98 236.64 L 491.54 239.39 L 493.01 242.18 L 494.42 245.01 L 495.74 247.88 L 496.99 250.78 L 498.16 253.71 L 499.25 256.68 L 500.27 259.67 L 501.2 262.68 L 502.05 265.72 L 502.82 268.79 L 503.51 271.87 L 504.11 274.97 L 504.63 278.08 L 505.07 281.21 L 505.42 284.35 L 505.69 287.49 L 505.88 290.65 L 505.98 293.8 L 506 296.96 L 505.93 300.12" stroke="#34D399" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 388 178 L 391.96 178.05 L 395.92 178.21 L 399.87 178.48 L 403.81 178.85 L 407.74 179.32 L 411.66 179.9 L 415.56 180.59 L 419.44 181.38 L 423.3 182.27 L 427.14 183.27 L 430.94 184.37 L 434.72 185.57 L 438.46 186.87 L 442.16 188.27 L 445.83 189.77 L 449.45 191.36 L 453.03 193.05 L 456.57 194.84 L 460.05 196.72 L 463.49 198.7 L 466.87 200.76 L 470.19 202.92 L 473.45 205.16 L 476.66 207.49 L 479.79 209.91 L 482.87 212.4 L 485.87 214.98 L 488.81 217.64 L 491.67 220.38 L 494.46 223.19 L 497.18 226.08 L 499.81 229.03 L 502.36 232.06 L 504.84 235.15 L 507.23 238.31 L 509.53 241.53 L 511.75 244.82 L 513.87 248.16 L 515.91 251.55 L 517.86 255 L 519.71 258.5 L 521.47 262.05 L 523.13 265.65 L 524.7 269.28 L 526.17 272.96 L 527.54 276.68 L 528.81 280.43 L 529.98 284.21 L 531.05 288.03 L 532.01 291.87 L 532.87 295.73 L 533.63 299.62 L 534.28 303.53 L 534.83 307.45 L 535.28 311.39 L 535.62 315.33 L 535.85 319.29 L 535.97 323.24 L 536 327.21 L 535.91 331.17" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 388 178 L 392.76 178.06 L 397.52 178.25 L 402.28 178.57 L 407.02 179.02 L 411.75 179.59 L 416.46 180.29 L 421.15 181.11 L 425.82 182.06 L 430.46 183.14 L 435.07 184.34 L 439.65 185.66 L 444.19 187.1 L 448.68 188.66 L 453.14 190.35 L 457.55 192.15 L 461.91 194.07 L 466.22 196.11 L 470.47 198.26 L 474.66 200.52 L 478.79 202.89 L 482.85 205.38 L 486.85 207.97 L 490.77 210.67 L 494.63 213.47 L 498.4 216.37 L 502.1 219.38 L 505.71 222.48 L 509.24 225.68 L 512.69 228.97 L 516.04 232.35 L 519.31 235.82 L 522.47 239.38 L 525.55 243.02 L 528.52 246.74 L 531.39 250.54 L 534.16 254.41 L 536.83 258.36 L 539.39 262.38 L 541.84 266.46 L 544.18 270.61 L 546.41 274.82 L 548.53 279.09 L 550.53 283.41 L 552.41 287.79 L 554.18 292.21 L 555.82 296.68 L 557.35 301.19 L 558.76 305.74 L 560.04 310.33 L 561.2 314.95 L 562.24 319.6 L 563.15 324.28" stroke="#F87171" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="492" y1="330" x2="526" y2="330" stroke="#F1F5F9" stroke-width="3" stroke-linecap="round"/>
+    <line x1="546" y1="330" x2="580" y2="330" stroke="#F1F5F9" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="522,354 550,354 544,386 528,386" stroke="#38BDF8" stroke-width="2" fill="#38BDF8" fill-opacity="0.22" stroke-linejoin="round"/>
+    <line x1="536" y1="332" x2="536" y2="352" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <line x1="536" y1="386" x2="536" y2="412" stroke="#F472B6" stroke-width="2" stroke-linecap="round"/>
+    <rect x="488" y="412" width="96" height="46" rx="8" stroke="#F472B6" stroke-width="1.8" fill="#F472B6" fill-opacity="0.15"/>
+    <line x1="488" y1="435" x2="444" y2="435" stroke="#F472B6" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_pink)"/>
+    <line x1="320" y1="222" x2="320" y2="250" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3,2" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <rect x="468" y="480" width="128" height="44" rx="8" stroke="#A78BFA" stroke-width="1.3" fill="#A78BFA" fill-opacity="0.12"/>
+    <rect x="206" y="344" width="236" height="186" rx="10" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="252" y="380" width="168" height="114" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="259.64" y1="494" x2="259.64" y2="380" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="297.82" y1="494" x2="297.82" y2="380" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="336" y1="494" x2="336" y2="380" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="374.18" y1="494" x2="374.18" y2="380" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="412.36" y1="494" x2="412.36" y2="380" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="494" x2="420" y2="494" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="441.22" x2="420" y2="441.22" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="388.44" x2="420" y2="388.44" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="252" y1="494" x2="430" y2="494" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="252" y1="494" x2="252" y2="370" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="259.64" y1="491" x2="259.64" y2="498" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="297.82" y1="491" x2="297.82" y2="498" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="336" y1="491" x2="336" y2="498" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="374.18" y1="491" x2="374.18" y2="498" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="412.36" y1="491" x2="412.36" y2="498" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="494" x2="255" y2="494" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="441.22" x2="255" y2="441.22" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="248" y1="388.44" x2="255" y2="388.44" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="291.32" y="398.03" width="13" height="95.97" rx="1.5" stroke="#34D399" stroke-width="1.4" fill="#34D399" fill-opacity="0.55"/>
+    <rect x="329.5" y="491.36" width="13" height="2.64" rx="1.5" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.55"/>
+    <rect x="367.68" y="484.69" width="13" height="9.31" rx="1.5" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.55"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="235" y="166" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.8px" style="font-size:8.8px">Sample</text>
+    <text x="235" y="179" class="sym" text-anchor="middle" fill="#FB923C" font-size="9.8px" style="font-size:9.8px">Vapor</text>
+    <text x="235" y="196" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8px" style="font-size:8px">(low P)</text>
+    <text x="314" y="114" class="tick" text-anchor="middle" fill="#FDE047" font-size="8.6px" style="font-size:8.6px">Filament (−)</text>
+    <text x="294" y="157" class="sym" text-anchor="middle" fill="#FDE047" font-size="9.2px" style="font-size:9.2px">e⁻</text>
+    <text x="328" y="176.3" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.2px" style="font-size:7.2px">+</text>
+    <text x="336" y="182.3" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.2px" style="font-size:7.2px">+</text>
+    <text x="344" y="179.3" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="7.2px" style="font-size:7.2px">+</text>
+    <text x="368" y="126" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.5px" style="font-size:8.5px">−V (500–2000 V)</text>
+    <text x="535" y="160" class="sym" text-anchor="middle" fill="#A78BFA" font-size="10.8px" style="font-size:10.8px">B ⊗</text>
+    <text x="505" y="319" class="tick" text-anchor="middle" fill="#34D399" font-size="8.4px" style="font-size:8.4px">²⁰Ne⁺</text>
+    <text x="536" y="319" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.4px" style="font-size:8.4px">²¹Ne⁺</text>
+    <text x="566" y="319" class="tick" text-anchor="middle" fill="#F87171" font-size="8.4px" style="font-size:8.4px">²²Ne⁺</text>
+    <text x="536" y="429" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">Electrometer</text>
+    <text x="536" y="445" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Amplifies ion current</text>
+    <text x="320" y="263" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.4px" style="font-size:8.4px">Vacuum pump</text>
+    <text x="320" y="274" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8px" style="font-size:8px">10⁻⁶ – 10⁻⁷ torr</text>
+    <text x="532" y="496" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">r = (1/B)√(2mV/e)</text>
+    <text x="532" y="512" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Higher m/z → larger r</text>
+    <text x="324" y="364" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Mass Spectrum of Neon (Ne)</text>
+    <text x="297.82" y="511" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">20</text>
+    <text x="336" y="511" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">21</text>
+    <text x="374.18" y="511" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">22</text>
+    <text x="244" y="497.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="244" y="444.72" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">50</text>
+    <text x="244" y="391.94" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">100</text>
+    <text x="336" y="521" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9.2px" style="font-size:9.2px">Mass-to-charge ratio (m/z)</text>
+    <text x="219" y="437" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="9px" transform="rotate(-90 219 437)" style="font-size:9px">Abund. (%)</text>
+    <text x="297.82" y="393.03" class="tick" text-anchor="middle" fill="#34D399" font-size="8.2px" style="font-size:8.2px">90.9%</text>
+    <text x="336" y="486.36" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.2px" style="font-size:8.2px">0.26%</text>
+    <text x="374.18" y="479.69" class="tick" text-anchor="middle" fill="#F87171" font-size="8.2px" style="font-size:8.2px">8.8%</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="222,166 199.9,142 188,142"/>
+    <circle id="dot_01" class="pin" cx="222" cy="166" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="142" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="142">1</text></g>
+    <polyline class="leader" points="294,184 206,208 188,208"/>
+    <circle id="dot_02" class="pin" cx="294" cy="184" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="208" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="208">2</text></g>
+    <polyline class="leader" points="368,212 206,278 188,278"/>
+    <circle id="dot_03" class="pin" cx="368" cy="212" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="278" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="278">3</text></g>
+    <polyline class="leader" points="220,438 199.2,434 188,434"/>
+    <circle id="dot_04" class="pin" cx="220" cy="438" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="434" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="434">4</text></g>
+    <polyline class="leader" points="514,198 594,140 612,140"/>
+    <circle id="dot_05" class="pin" cx="514" cy="198" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="140" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="140">5</text></g>
+    <polyline class="leader" points="560,276 594,220 612,220"/>
+    <circle id="dot_06" class="pin" cx="560" cy="276" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="220" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="220">6</text></g>
+    <polyline class="leader" points="504,298 594,296 612,296"/>
+    <circle id="dot_07" class="pin" cx="504" cy="298" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="296" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="296">7</text></g>
+    <polyline class="leader" points="548,370 594,368 612,368"/>
+    <circle id="dot_08" class="pin" cx="548" cy="370" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="368" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="368">8</text></g>
+    <polyline class="leader" points="582,436 601.5,434 612,434"/>
+    <circle id="dot_09" class="pin" cx="582" cy="436" r="3.6" fill="#38BDF8"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="434" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="434">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="146" text-anchor="end" fill="#FFFFFF">Vaporization oven</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="212" text-anchor="end" fill="#FFFFFF">Ionization chamber</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="282" text-anchor="end" fill="#FFFFFF">Accelerating plates</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="438" text-anchor="end" fill="#FFFFFF">Neon mass spectrum</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="144" text-anchor="start" fill="#FFFFFF">Electromagnet sector</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="224" text-anchor="start" fill="#FFFFFF">Heaviest m/z beam</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="300" text-anchor="start" fill="#FFFFFF">Lightest m/z beam</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="372" text-anchor="start" fill="#FFFFFF">Ion collector cup</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="438" text-anchor="start" fill="#FFFFFF">Electrometer unit</text>
+  </g>
+</svg>

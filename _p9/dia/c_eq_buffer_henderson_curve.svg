@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-136" data-subject="Chemistry" data-topic="c_eq">
+  <title id="svg_title">Acidic Buffer Region &amp; Capacity Zone</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Acidic Buffer Region &amp; Capacity Zone. CH₃COOH / CH₃COO⁻ Henderson-Hasselbalch curve (optimal zone pKₐ ± 1) Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#60A5FA"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-136 · c_eq</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Acidic Buffer Region &amp; Capacity Zone</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">CH₃COOH / CH₃COO⁻ Henderson-Hasselbalch curve (optimal zone pKₐ ± 1)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Chemical Equilibrium · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="258" y="116" width="322" height="286" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="258" y1="402" x2="258" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="285.64" y1="402" x2="285.64" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="333.94" y1="402" x2="333.94" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="409.89" y1="402" x2="409.89" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="485.83" y1="402" x2="485.83" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="534.13" y1="402" x2="534.13" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="561.77" y1="402" x2="561.77" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="402" x2="580" y2="402" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="344.13" x2="580" y2="344.13" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="310.88" x2="580" y2="310.88" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="277.62" x2="580" y2="277.62" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="202.47" x2="580" y2="202.47" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="135.95" x2="580" y2="135.95" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="258" y1="402" x2="590" y2="402" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="258" y1="402" x2="258" y2="106" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="258" y1="399" x2="258" y2="406" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="285.64" y1="399" x2="285.64" y2="406" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="333.94" y1="399" x2="333.94" y2="406" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="409.89" y1="399" x2="409.89" y2="406" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="485.83" y1="399" x2="485.83" y2="406" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="534.13" y1="399" x2="534.13" y2="406" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="561.77" y1="399" x2="561.77" y2="406" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="254" y1="402" x2="261" y2="402" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="254" y1="344.13" x2="261" y2="344.13" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="254" y1="310.88" x2="261" y2="310.88" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="254" y1="277.62" x2="261" y2="277.62" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="254" y1="202.47" x2="261" y2="202.47" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="254" y1="135.95" x2="261" y2="135.95" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="258" y="277.47" width="322" height="66.51" stroke="#34D399" stroke-width="0.9" fill="#34D399" fill-opacity="0.14" stroke-dasharray="3,2"/>
+    <rect x="285.62" y="277.47" width="248.54" height="66.51" stroke="#34D399" stroke-width="1.1" fill="#34D399" fill-opacity="0.12"/>
+    <line x1="258" y1="310.72" x2="580" y2="310.72" stroke="#FBBF24" stroke-width="1.4" stroke-dasharray="5,3" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="285.62" y1="343.98" x2="285.62" y2="402" stroke="#34D399" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7" stroke-linecap="round"/>
+    <line x1="534.16" y1="277.47" x2="534.16" y2="402" stroke="#34D399" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.7" stroke-linecap="round"/>
+    <line x1="409.89" y1="310.72" x2="409.89" y2="402" stroke="#FBBF24" stroke-width="1.2" stroke-dasharray="3,3" stroke-opacity="0.85" stroke-linecap="round"/>
+    <path d="M 258 372.89 L 261.04 367.49 L 264.08 362.66 L 267.11 358.58 L 270.15 355.16 L 273.19 352.26 L 276.23 349.75 L 279.26 347.54 L 282.3 345.58 L 285.34 343.8 L 288.38 342.18 L 291.42 340.68 L 294.45 339.3 L 297.49 338.01 L 300.53 336.79 L 303.57 335.64 L 306.6 334.55 L 309.64 333.52 L 312.68 332.53 L 315.72 331.58 L 318.75 330.67 L 321.79 329.79 L 324.83 328.94 L 327.87 328.11 L 330.91 327.31 L 333.94 326.54 L 336.98 325.78 L 340.02 325.04 L 343.06 324.32 L 346.09 323.61 L 349.13 322.92 L 352.17 322.24 L 355.21 321.58 L 358.25 320.92 L 361.28 320.27 L 364.32 319.63 L 367.36 319 L 370.4 318.38 L 373.43 317.77 L 376.47 317.16 L 379.51 316.56 L 382.55 315.96 L 385.58 315.36 L 388.62 314.77 L 391.66 314.19 L 394.7 313.6 L 397.74 313.02 L 400.77 312.44 L 403.81 311.86 L 406.85 311.28 L 409.89 310.71 L 412.92 310.13 L 415.96 309.55 L 419 308.97 L 422.04 308.39 L 425.08 307.81 L 428.11 307.23 L 431.15 306.64 L 434.19 306.05 L 437.23 305.45 L 440.26 304.85 L 443.3 304.25 L 446.34 303.64 L 449.38 303.02 L 452.42 302.4 L 455.45 301.77 L 458.49 301.13 L 461.53 300.48 L 464.57 299.83 L 467.6 299.16 L 470.64 298.48 L 473.68 297.78 L 476.72 297.07 L 479.75 296.35 L 482.79 295.61 L 485.83 294.85 L 488.87 294.07 L 491.91 293.26 L 494.94 292.43 L 497.98 291.58 L 501.02 290.69 L 504.06 289.77 L 507.09 288.81 L 510.13 287.81 L 513.17 286.77 L 516.21 285.66 L 519.25 284.5 L 522.28 283.26 L 525.32 281.94 L 528.36 280.52 L 531.4 278.98 L 534.43 277.3 L 537.47 275.44 L 540.51 273.36 L 543.55 270.98 L 546.58 268.19 L 549.62 264.82 L 550.84 263.23 L 552.05 261.47 L 552.66 260.51 L 553.27 259.49 L 554.48 257.2 L 555.7 254.51 L 556.91 251.23 L 558.13 247.01 L 558.74 244.35 L 559.34 241.1 L 560.56 231.04 L 561.77 178.46 L 562.99 125.96" stroke="#38BDF8" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="285.62" cy="343.98" r="3.6" stroke="#FFFFFF" stroke-width="1" fill="#34D399"/>
+    <circle cx="534.16" cy="277.47" r="3.6" stroke="#FFFFFF" stroke-width="1" fill="#34D399"/>
+    <circle cx="409.89" cy="310.72" r="6.2" stroke="#FDE047" stroke-width="1.6" fill="none" opacity="0.75"/>
+    <circle cx="409.89" cy="310.72" r="4.4" stroke="#FFFFFF" stroke-width="1.2" fill="#FBBF24"/>
+    <circle cx="561.77" cy="178.46" r="4" stroke="#FFFFFF" stroke-width="1.1" fill="#F87171"/>
+    <rect x="268" y="128" width="192" height="46" rx="8" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.12"/>
+    <rect x="200" y="456" width="400" height="84" rx="10" stroke="#34D399" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <rect x="212" y="488" width="134" height="40" rx="7" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.14"/>
+    <rect x="359" y="488" width="82" height="40" rx="7" stroke="#34D399" stroke-width="1.5" fill="#34D399" fill-opacity="0.16"/>
+    <rect x="454" y="488" width="134" height="40" rx="7" stroke="#60A5FA" stroke-width="1.4" fill="#60A5FA" fill-opacity="0.14"/>
+    <line x1="358" y1="508" x2="347" y2="508" stroke="#F87171" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="442" y1="508" x2="453" y2="508" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_blue)"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="258" y="419" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="285.64" y="419" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0.09</text>
+    <text x="333.94" y="419" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0.25</text>
+    <text x="409.89" y="419" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0.50</text>
+    <text x="485.83" y="419" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0.75</text>
+    <text x="534.13" y="419" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0.91</text>
+    <text x="561.77" y="419" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">1.0</text>
+    <text x="250" y="405.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">2</text>
+    <text x="250" y="347.63" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">3.74</text>
+    <text x="250" y="314.38" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">4.74</text>
+    <text x="250" y="281.12" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">5.74</text>
+    <text x="250" y="205.97" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">8</text>
+    <text x="250" y="139.45" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">10</text>
+    <text x="419" y="438" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">Equivalents of OH⁻ added  (f = n_OH⁻ / n_HA)</text>
+    <text x="214" y="259" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" transform="rotate(-90 214 259)" style="font-size:12px">Solution pH</text>
+    <text x="343.06" y="333.49" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8px" style="font-size:8px">[HA] &gt; [A⁻]</text>
+    <text x="473.68" y="288.27" class="tick" text-anchor="middle" fill="#34D399" font-size="8px" style="font-size:8px">[A⁻] &gt; [HA]</text>
+    <text x="409.89" y="298.72" class="sym" text-anchor="middle" fill="#FDE047" font-size="8.2px" style="font-size:8.2px">[A⁻] = [HA]</text>
+    <text x="364" y="145" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">pH = pKₐ + log₁₀([A⁻]/[HA])</text>
+    <text x="364" y="161" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">Effective ratio:  1:10  to  10:1</text>
+    <text x="400" y="476" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Neutralization Mechanism (Resisting pH Shift)</text>
+    <text x="279" y="502" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">CH₃COO⁻ + H⁺</text>
+    <text x="279" y="518" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">→ CH₃COOH</text>
+    <text x="400" y="502" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">HA ⇌ A⁻</text>
+    <text x="400" y="518" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">pH ≈ 4.74</text>
+    <text x="521" y="502" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="11.5px" style="font-size:11.5px">CH₃COOH + OH⁻</text>
+    <text x="521" y="518" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10px" style="font-size:10px">→ CH₃COO⁻ + H₂O</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="270,150 206,146 188,146"/>
+    <circle id="dot_01" class="pin" cx="270" cy="150" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="146" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="146">1</text></g>
+    <polyline class="leader" points="258,277.47 206,274 188,274"/>
+    <circle id="dot_02" class="pin" cx="258" cy="277.47" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="274" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="274">2</text></g>
+    <polyline class="leader" points="258,343.98 206,350 188,350"/>
+    <circle id="dot_03" class="pin" cx="258" cy="343.98" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="350" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="350">3</text></g>
+    <polyline class="leader" points="214,508 197.1,504 188,504"/>
+    <circle id="dot_04" class="pin" cx="214" cy="508" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="504" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="504">4</text></g>
+    <polyline class="leader" points="561.77,178.46 594.42,174 612,174"/>
+    <circle id="dot_05" class="pin" cx="561.77" cy="178.46" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="174" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="174">5</text></g>
+    <polyline class="leader" points="534.16,277.47 594,242 612,242"/>
+    <circle id="dot_06" class="pin" cx="534.16" cy="277.47" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="242" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="242">6</text></g>
+    <polyline class="leader" points="576,294.09 599.4,300 612,300"/>
+    <circle id="dot_07" class="pin" cx="576" cy="294.09" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="300" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="300">7</text></g>
+    <polyline class="leader" points="409.89,310.72 594,356 612,356"/>
+    <circle id="dot_08" class="pin" cx="409.89" cy="310.72" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="356" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="356">8</text></g>
+    <polyline class="leader" points="586,508 602.9,504 612,504"/>
+    <circle id="dot_09" class="pin" cx="586" cy="508" r="3.6" fill="#38BDF8"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="504" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="504">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="150" text-anchor="end" fill="#FFFFFF">Henderson equation</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="278" text-anchor="end" fill="#FFFFFF">Upper limit (pKₐ + 1)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="354" text-anchor="end" fill="#FFFFFF">Lower limit (pKₐ − 1)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="508" text-anchor="end" fill="#FFFFFF">A⁻ neutralizes H⁺</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="178" text-anchor="start" fill="#FFFFFF">Buffer failure jump</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="246" text-anchor="start" fill="#FFFFFF">10:1 ratio (f = 0.91)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="304" text-anchor="start" fill="#FFFFFF">Optimal zone (pKₐ±1)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="360" text-anchor="start" fill="#FFFFFF">Max capacity center</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="508" text-anchor="start" fill="#FFFFFF">HA neutralizes OH⁻</text>
+  </g>
+</svg>

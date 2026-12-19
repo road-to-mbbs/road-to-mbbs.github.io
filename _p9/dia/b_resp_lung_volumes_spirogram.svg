@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-053" data-subject="Biology" data-topic="b_resp">
+  <title id="svg_title">Spirogram: Lung Volumes &amp; Capacities</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Spirogram: Lung Volumes &amp; Capacities. Standard adult lung volume trace (0–6 L) showing 4 volumes &amp; 4 capacities Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_s_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_s_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_s_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_s_emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#34D399"/></marker>
+    <marker id="arr_muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#CBD5E1"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-053 · b_resp</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Spirogram: Lung Volumes &amp; Capacities</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Standard adult lung volume trace (0–6 L) showing 4 volumes &amp; 4 capacities</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Respiration · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="246" y="116" width="272" height="376" stroke="none" stroke-width="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    <line x1="246" y1="492" x2="246" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="300.4" y1="492" x2="300.4" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="354.8" y1="492" x2="354.8" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="409.2" y1="492" x2="409.2" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="463.6" y1="492" x2="463.6" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="518" y1="492" x2="518" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="492" x2="518" y2="492" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="429.33" x2="518" y2="429.33" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="366.67" x2="518" y2="366.67" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="304" x2="518" y2="304" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="241.33" x2="518" y2="241.33" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="178.67" x2="518" y2="178.67" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="116" x2="518" y2="116" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="3,4" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="246" y1="492" x2="528" y2="492" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="246" y1="492" x2="246" y2="106" stroke="#CBD5E1" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_muted)"/>
+    <line x1="246" y1="489" x2="246" y2="496" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="300.4" y1="489" x2="300.4" y2="496" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="354.8" y1="489" x2="354.8" y2="496" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="409.2" y1="489" x2="409.2" y2="496" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="463.6" y1="489" x2="463.6" y2="496" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="518" y1="489" x2="518" y2="496" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="242" y1="492" x2="249" y2="492" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="242" y1="429.33" x2="249" y2="429.33" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="242" y1="366.67" x2="249" y2="366.67" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="242" y1="304" x2="249" y2="304" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="242" y1="241.33" x2="249" y2="241.33" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="242" y1="178.67" x2="249" y2="178.67" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="242" y1="116" x2="249" y2="116" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="246" y="416.8" width="272" height="75.2" stroke="none" stroke-width="1.8" fill="#F87171" fill-opacity="0.14"/>
+    <line x1="246" y1="416.8" x2="518" y2="416.8" stroke="#F87171" stroke-width="0.9" stroke-dasharray="4,3" stroke-opacity="0.55" stroke-linecap="round"/>
+    <rect x="246" y="347.87" width="272" height="68.93" stroke="none" stroke-width="1.8" fill="#FBBF24" fill-opacity="0.08"/>
+    <line x1="246" y1="347.87" x2="518" y2="347.87" stroke="#FBBF24" stroke-width="0.9" stroke-dasharray="4,3" stroke-opacity="0.55" stroke-linecap="round"/>
+    <rect x="246" y="316.53" width="272" height="31.33" stroke="none" stroke-width="1.8" fill="#34D399" fill-opacity="0.14"/>
+    <line x1="246" y1="316.53" x2="518" y2="316.53" stroke="#34D399" stroke-width="0.9" stroke-dasharray="4,3" stroke-opacity="0.55" stroke-linecap="round"/>
+    <rect x="246" y="128.53" width="272" height="188" stroke="none" stroke-width="1.8" fill="#38BDF8" fill-opacity="0.06"/>
+    <line x1="246" y1="128.53" x2="518" y2="128.53" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="4,3" stroke-opacity="0.55" stroke-linecap="round"/>
+    <line x1="254" y1="492" x2="282" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="272" y1="492" x2="300" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="290" y1="492" x2="318" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="308" y1="492" x2="336" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="326" y1="492" x2="354" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="344" y1="492" x2="372" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="362" y1="492" x2="390" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="380" y1="492" x2="408" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="398" y1="492" x2="426" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="416" y1="492" x2="444" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="434" y1="492" x2="462" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="452" y1="492" x2="480" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="470" y1="492" x2="498" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="488" y1="492" x2="516" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <line x1="506" y1="492" x2="518" y2="416.8" stroke="#F87171" stroke-width="0.7" stroke-opacity="0.22" stroke-linecap="round"/>
+    <path d="M 246 347.87 L 247.05 347.66 L 248.09 347.06 L 249.14 346.07 L 250.18 344.72 L 251.23 343.05 L 252.28 341.1 L 253.32 338.92 L 254.37 336.56 L 255.42 334.09 L 256.46 331.57 L 257.51 329.07 L 258.55 326.64 L 259.6 324.37 L 260.65 322.29 L 261.69 320.47 L 262.74 318.96 L 263.78 317.79 L 264.83 316.99 L 265.88 316.58 L 266.92 316.58 L 267.97 316.99 L 269.02 317.79 L 270.06 318.96 L 271.11 320.47 L 272.15 322.29 L 273.2 324.37 L 274.25 326.64 L 275.29 329.07 L 276.34 331.57 L 277.38 334.09 L 278.43 336.56 L 279.48 338.92 L 280.52 341.1 L 281.57 343.05 L 282.62 344.72 L 283.66 346.07 L 284.71 347.06 L 285.75 347.66 L 286.8 347.87 L 287.85 347.66 L 288.89 347.06 L 289.94 346.07 L 290.98 344.72 L 292.03 343.05 L 293.08 341.1 L 294.12 338.92 L 295.17 336.56 L 296.22 334.09 L 297.26 331.57 L 298.31 329.07 L 299.35 326.64 L 300.4 324.37 L 301.45 322.29 L 302.49 320.47 L 303.54 318.96 L 304.58 317.79 L 305.63 316.99 L 306.68 316.58 L 307.72 316.58 L 308.77 316.99 L 309.82 317.79 L 310.86 318.96 L 311.91 320.47 L 312.95 322.29 L 314 324.37 L 315.05 326.64 L 316.09 329.07 L 317.14 331.57 L 318.18 334.09 L 319.23 336.56 L 320.28 338.92 L 321.32 341.1 L 322.37 343.05 L 323.42 344.72 L 324.46 346.07 L 325.51 347.06 L 326.55 347.66 L 327.6 347.87 L 328.65 347.51 L 329.69 346.45 L 330.74 344.68 L 331.78 342.22 L 332.83 339.09 L 333.88 335.31 L 334.92 330.89 L 335.97 325.87 L 337.02 320.29 L 338.06 314.17 L 339.11 307.56 L 340.15 300.5 L 341.2 293.03 L 342.25 285.21 L 343.29 277.09 L 344.34 268.71 L 345.38 260.14 L 346.43 251.42 L 347.48 242.62 L 348.52 233.78 L 349.57 224.98 L 350.62 216.26 L 351.66 207.69 L 352.71 199.31 L 353.75 191.19 L 354.8 183.37 L 355.85 175.9 L 356.89 168.84 L 357.94 162.23 L 358.98 156.11 L 360.03 150.53 L 361.08 145.51 L 362.12 141.09 L 363.17 137.31 L 364.22 134.18 L 365.26 131.72 L 366.31 129.95 L 367.35 128.89 L 368.4 128.53 L 369.45 128.86 L 370.49 129.83 L 371.54 131.45 L 372.58 133.7 L 373.63 136.58 L 374.68 140.07 L 375.72 144.16 L 376.77 148.82 L 377.82 154.05 L 378.86 159.81 L 379.91 166.07 L 380.95 172.82 L 382 180.02 L 383.05 187.63 L 384.09 195.63 L 385.14 203.98 L 386.18 212.63 L 387.23 221.56 L 388.28 230.71 L 389.32 240.06 L 390.37 249.55 L 391.42 259.14 L 392.46 268.8 L 393.51 278.47 L 394.55 288.12 L 395.6 297.7 L 396.65 307.16 L 397.69 316.47 L 398.74 325.58 L 399.78 334.46 L 400.83 343.05 L 401.88 351.33 L 402.92 359.25 L 403.97 366.79 L 405.02 373.9 L 406.06 380.55 L 407.11 386.72 L 408.15 392.37 L 409.2 397.49 L 410.25 402.04 L 411.29 406.01 L 412.34 409.38 L 413.38 412.14 L 414.43 414.26 L 415.48 415.75 L 416.52 416.59 L 417.57 416.78 L 418.62 416.06 L 419.66 414.34 L 420.71 411.67 L 421.75 408.13 L 422.8 403.82 L 423.85 398.88 L 424.89 393.44 L 425.94 387.67 L 426.98 381.74 L 428.03 375.83 L 429.08 370.11 L 430.12 364.76 L 431.17 359.93 L 432.22 355.76 L 433.26 352.39 L 434.31 349.9 L 435.35 348.38 L 436.4 347.87 L 437.45 347.66 L 438.49 347.06 L 439.54 346.07 L 440.58 344.72 L 441.63 343.05 L 442.68 341.1 L 443.72 338.92 L 444.77 336.56 L 445.82 334.09 L 446.86 331.57 L 447.91 329.07 L 448.95 326.64 L 450 324.37 L 451.05 322.29 L 452.09 320.47 L 453.14 318.96 L 454.18 317.79 L 455.23 316.99 L 456.28 316.58 L 457.32 316.58 L 458.37 316.99 L 459.42 317.79 L 460.46 318.96 L 461.51 320.47 L 462.55 322.29 L 463.6 324.37 L 464.65 326.64 L 465.69 329.07 L 466.74 331.57 L 467.78 334.09 L 468.83 336.56 L 469.88 338.92 L 470.92 341.1 L 471.97 343.05 L 473.02 344.72 L 474.06 346.07 L 475.11 347.06 L 476.15 347.66 L 477.2 347.87 L 478.25 347.66 L 479.29 347.06 L 480.34 346.07 L 481.38 344.72 L 482.43 343.05 L 483.48 341.1 L 484.52 338.92 L 485.57 336.56 L 486.62 334.09 L 487.66 331.57 L 488.71 329.07 L 489.75 326.64 L 490.8 324.37 L 491.85 322.29 L 492.89 320.47 L 493.94 318.96 L 494.98 317.79 L 496.03 316.99 L 497.08 316.58 L 498.12 316.58 L 499.17 316.99 L 500.22 317.79 L 501.26 318.96 L 502.31 320.47 L 503.35 322.29 L 504.4 324.37 L 505.45 326.64 L 506.49 329.07 L 507.54 331.57 L 508.58 334.09 L 509.63 336.56 L 510.68 338.92 L 511.72 341.1 L 512.77 343.05 L 513.82 344.72 L 514.86 346.07 L 515.91 347.06 L 516.95 347.66 L 518 347.87" stroke="#34D399" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="368.4" y1="314.53" x2="368.4" y2="130.53" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_cyan)" marker-start="url(#arr_s_cyan)"/>
+    <line x1="286.8" y1="345.87" x2="286.8" y2="318.53" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_emerald)" marker-start="url(#arr_s_emerald)"/>
+    <line x1="417.36" y1="414.8" x2="417.36" y2="349.87" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_amber)" marker-start="url(#arr_s_amber)"/>
+    <line x1="305.84" y1="490" x2="305.84" y2="418.8" stroke="#F87171" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_coral)" marker-start="url(#arr_s_coral)"/>
+    <circle cx="368.4" cy="128.53" r="4" stroke="#38BDF8" stroke-width="1.6" fill="#FFFFFF"/>
+    <circle cx="417.36" cy="416.8" r="4" stroke="#FBBF24" stroke-width="1.6" fill="#FFFFFF"/>
+    <line x1="537" y1="128.53" x2="542" y2="128.53" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="542" y1="128.53" x2="542" y2="416.8" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="537" y1="416.8" x2="542" y2="416.8" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="563" y1="128.53" x2="568" y2="128.53" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="568" y1="128.53" x2="568" y2="347.87" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="563" y1="347.87" x2="568" y2="347.87" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="563" y1="347.87" x2="568" y2="347.87" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="568" y1="347.87" x2="568" y2="492" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="563" y1="492" x2="568" y2="492" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="589" y1="128.53" x2="594" y2="128.53" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="594" y1="128.53" x2="594" y2="492" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="589" y1="492" x2="594" y2="492" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="246" y="509" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="300.4" y="509" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">2</text>
+    <text x="354.8" y="509" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">4</text>
+    <text x="409.2" y="509" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">6</text>
+    <text x="463.6" y="509" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">8</text>
+    <text x="518" y="509" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">10</text>
+    <text x="238" y="495.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">0</text>
+    <text x="238" y="432.83" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">1</text>
+    <text x="238" y="370.17" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">2</text>
+    <text x="238" y="307.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">3</text>
+    <text x="238" y="244.83" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">4</text>
+    <text x="238" y="182.17" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">5</text>
+    <text x="238" y="119.5" class="tick" text-anchor="end" fill="#CBD5E1" font-size="10.2px" style="font-size:10.2px">6</text>
+    <text x="382" y="528" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">Time (respiratory cycles)</text>
+    <text x="202" y="304" class="axis-label" text-anchor="middle" fill="#F1F5F9" font-size="12px" transform="rotate(-90 202 304)" style="font-size:12px">Lung volume (Litres)</text>
+    <text x="422.8" y="458.4" class="tick" text-anchor="middle" fill="#F87171" font-size="9px" style="font-size:9px">Cannot be exhaled</text>
+    <text x="388.4" y="226.03" class="sym" text-anchor="middle" fill="#38BDF8" font-size="9.8px" style="font-size:9.8px">3.0 L</text>
+    <text x="305.8" y="335.7" class="sym" text-anchor="middle" fill="#34D399" font-size="9.8px" style="font-size:9.8px">0.5 L</text>
+    <text x="437.36" y="385.83" class="sym" text-anchor="middle" fill="#FBBF24" font-size="9.8px" style="font-size:9.8px">1.1 L</text>
+    <text x="305.84" y="457.9" class="sym" text-anchor="middle" fill="#F87171" font-size="9.8px" style="font-size:9.8px">1.2 L</text>
+    <text x="535" y="272.67" class="tick" text-anchor="middle" fill="#34D399" font-size="8.4px" transform="rotate(-90 535 272.67)" style="font-size:8.4px">4.6 L</text>
+    <text x="561" y="238.2" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.4px" transform="rotate(-90 561 238.2)" style="font-size:8.4px">3.5 L</text>
+    <text x="561" y="419.93" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.4px" transform="rotate(-90 561 419.93)" style="font-size:8.4px">2.3 L</text>
+    <text x="587" y="310.27" class="tick" text-anchor="middle" fill="#A78BFA" font-size="8.4px" transform="rotate(-90 587 310.27)" style="font-size:8.4px">5.8 L</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="368.4,216.27 206,194 188,194"/>
+    <circle id="dot_01" class="pin" cx="368.4" cy="216.27" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="194" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="194">1</text></g>
+    <polyline class="leader" points="266.4,332.2 206,318 188,318"/>
+    <circle id="dot_02" class="pin" cx="266.4" cy="332.2" r="3.6" fill="#34D399"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="318" r="8" stroke="#34D399"/><text class="pin-num" x="180" y="318">2</text></g>
+    <polyline class="leader" points="417.36,382.33 206,392 188,392"/>
+    <circle id="dot_03" class="pin" cx="417.36" cy="382.33" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="392" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="392">3</text></g>
+    <polyline class="leader" points="278.64,454.4 206,464 188,464"/>
+    <circle id="dot_04" class="pin" cx="278.64" cy="454.4" r="3.6" fill="#F87171"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="464" r="8" stroke="#F87171"/><text class="pin-num" x="180" y="464">4</text></g>
+    <polyline class="leader" points="594,147.33 605.7,134 612,134"/>
+    <circle id="dot_05" class="pin" cx="594" cy="147.33" r="3.6" fill="#A78BFA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="134" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="134">5</text></g>
+    <polyline class="leader" points="568,247.6 596.6,236 612,236"/>
+    <circle id="dot_06" class="pin" cx="568" cy="247.6" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="236" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="236">6</text></g>
+    <polyline class="leader" points="542,360.4 594,340 612,340"/>
+    <circle id="dot_07" class="pin" cx="542" cy="360.4" r="3.6" fill="#34D399"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="340" r="8" stroke="#34D399"/><text class="pin-num" x="620" y="340">7</text></g>
+    <polyline class="leader" points="568,429.33 596.6,442 612,442"/>
+    <circle id="dot_08" class="pin" cx="568" cy="429.33" r="3.6" fill="#FBBF24"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="442" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="442">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="198" text-anchor="end" fill="#FFFFFF">Inspiratory reserve</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="322" text-anchor="end" fill="#FFFFFF">Tidal volume (TV)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="396" text-anchor="end" fill="#FFFFFF">Expiratory reserve</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="468" text-anchor="end" fill="#FFFFFF">Residual volume (RV)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="138" text-anchor="start" fill="#FFFFFF">Total lung capacity</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="240" text-anchor="start" fill="#FFFFFF">Inspiratory capacity</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="344" text-anchor="start" fill="#FFFFFF">Vital capacity (VC)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="446" text-anchor="start" font-size="10.8px" fill="#FFFFFF" style="font-size:10.8px">Functional residual cap.</text>
+  </g>
+</svg>

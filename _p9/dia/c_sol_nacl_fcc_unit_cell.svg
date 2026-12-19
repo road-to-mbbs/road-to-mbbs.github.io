@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-130" data-subject="Chemistry" data-topic="c_sol">
+  <title id="svg_title">NaCl Face-Centered Cubic Unit Cell</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: NaCl Face-Centered Cubic Unit Cell. Interpenetrating FCC lattice: 4 Na⁺ + 4 Cl⁻ ions per unit cell (a = 5.63 Å) Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+    <marker id="arr_s_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+    <radialGradient id="cl_sphere" cx="35%" cy="32%" r="65%"><stop offset="0%" stop-color="#A7F3D0"/><stop offset="48%" stop-color="#34D399"/><stop offset="100%" stop-color="#065F46"/></radialGradient><radialGradient id="na_sphere" cx="35%" cy="32%" r="65%"><stop offset="0%" stop-color="#FEF08A"/><stop offset="48%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#92400E"/></radialGradient>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-130 · c_sol</text>
+    <text class="title" x="400" y="29" text-anchor="middle">NaCl Face-Centered Cubic Unit Cell</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Interpenetrating FCC lattice: 4 Na⁺ + 4 Cl⁻ ions per unit cell (a = 5.63 Å)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Solids · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <line x1="346.59" y1="349.18" x2="555.11" y2="382.29" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="346.59" y1="349.18" x2="244.89" y2="417.07" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="346.59" y1="349.18" x2="346.59" y2="129.82" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="346.59" y1="239.5" x2="555.11" y2="272.61" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="346.59" y1="239.5" x2="244.89" y2="307.39" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="295.74" y1="383.12" x2="295.74" y2="163.76" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="346.59" y1="129.82" x2="555.11" y2="162.93" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="346.59" y1="129.82" x2="244.89" y2="197.71" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="244.89" y1="417.07" x2="244.89" y2="197.71" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="295.74" y1="383.12" x2="504.26" y2="416.24" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="450.85" y1="365.74" x2="349.15" y2="433.62" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="450.85" y1="365.74" x2="450.85" y2="146.38" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="295.74" y1="273.44" x2="504.26" y2="306.56" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="450.85" y1="256.06" x2="349.15" y2="323.94" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="400" y1="399.68" x2="400" y2="180.32" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="295.74" y1="163.76" x2="504.26" y2="196.88" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="450.85" y1="146.38" x2="349.15" y2="214.26" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="349.15" y1="433.62" x2="349.15" y2="214.26" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="244.89" y1="417.07" x2="453.41" y2="450.18" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="555.11" y1="382.29" x2="453.41" y2="450.18" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="555.11" y1="382.29" x2="555.11" y2="162.93" stroke="#F1F5F9" stroke-width="2" stroke-opacity="0.82" stroke-linecap="round"/>
+    <line x1="244.89" y1="307.39" x2="453.41" y2="340.5" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="555.11" y1="272.61" x2="453.41" y2="340.5" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="504.26" y1="416.24" x2="504.26" y2="196.88" stroke="#94A3B8" stroke-width="0.85" stroke-opacity="0.28" stroke-linecap="round"/>
+    <line x1="244.89" y1="197.71" x2="453.41" y2="230.82" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="555.11" y1="162.93" x2="453.41" y2="230.82" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="453.41" y1="450.18" x2="453.41" y2="230.82" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="400" y1="290" x2="295.74" y2="273.44" stroke="#38BDF8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="400" y1="290" x2="504.26" y2="306.56" stroke="#38BDF8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="400" y1="290" x2="450.85" y2="256.06" stroke="#38BDF8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="400" y1="290" x2="349.15" y2="323.94" stroke="#38BDF8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="400" y1="290" x2="400" y2="399.68" stroke="#38BDF8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="400" y1="290" x2="400" y2="180.32" stroke="#38BDF8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+    <line x1="295.74" y1="273.44" x2="450.85" y2="256.06" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="295.74" y1="273.44" x2="349.15" y2="323.94" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="295.74" y1="273.44" x2="400" y2="399.68" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="295.74" y1="273.44" x2="400" y2="180.32" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.26" y1="306.56" x2="450.85" y2="256.06" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.26" y1="306.56" x2="349.15" y2="323.94" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.26" y1="306.56" x2="400" y2="399.68" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="504.26" y1="306.56" x2="400" y2="180.32" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="450.85" y1="256.06" x2="400" y2="399.68" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="450.85" y1="256.06" x2="400" y2="180.32" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="349.15" y1="323.94" x2="400" y2="399.68" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <line x1="349.15" y1="323.94" x2="400" y2="180.32" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.42" stroke-linecap="round"/>
+    <circle cx="453.41" cy="230.82" r="12.68" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.62"/>
+    <circle cx="453.41" cy="340.5" r="8.47" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.66"/>
+    <circle cx="349.15" cy="214.26" r="8.52" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.67"/>
+    <circle cx="453.41" cy="450.18" r="13.27" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.7"/>
+    <circle cx="349.15" cy="323.94" r="13.35" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.71"/>
+    <circle cx="244.89" cy="197.71" r="13.43" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.72"/>
+    <circle cx="504.26" cy="196.88" r="8.78" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.72"/>
+    <circle cx="349.15" cy="433.62" r="8.9" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.75"/>
+    <circle cx="244.89" cy="307.39" r="8.96" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.76"/>
+    <circle cx="504.26" cy="306.56" r="13.74" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.76"/>
+    <circle cx="400" cy="180.32" r="13.82" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.77"/>
+    <circle cx="244.89" cy="417.07" r="14.01" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.8"/>
+    <circle cx="504.26" cy="416.24" r="9.16" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.8"/>
+    <circle cx="400" cy="290" r="9.21" stroke="#FDE047" stroke-width="2.1" fill="url(#na_sphere)" fill-opacity="0.81"/>
+    <circle cx="400" cy="290" r="13.21" stroke="#38BDF8" stroke-width="1.4" fill="none" stroke-dasharray="2,2"/>
+    <circle cx="295.74" cy="163.76" r="9.26" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.82"/>
+    <circle cx="555.11" cy="162.93" r="14.21" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.82"/>
+    <circle cx="400" cy="399.68" r="14.41" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.85"/>
+    <circle cx="295.74" cy="273.44" r="14.49" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.86"/>
+    <circle cx="555.11" cy="272.61" r="9.47" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.86"/>
+    <circle cx="450.85" cy="146.38" r="9.52" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.87"/>
+    <circle cx="295.74" cy="383.12" r="9.65" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.9"/>
+    <circle cx="555.11" cy="382.29" r="14.8" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.9"/>
+    <circle cx="450.85" cy="256.06" r="14.88" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.91"/>
+    <circle cx="346.59" cy="129.82" r="14.96" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="0.92"/>
+    <circle cx="450.85" cy="365.74" r="9.9" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.95"/>
+    <circle cx="346.59" cy="239.5" r="9.95" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)" fill-opacity="0.96"/>
+    <circle cx="346.59" cy="349.18" r="15.54" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)" fill-opacity="1"/>
+    <line x1="346.59" y1="375.18" x2="555.11" y2="408.29" stroke="#FDE047" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr_yellow)" marker-start="url(#arr_s_yellow)"/>
+    <circle cx="280" cy="96" r="9" stroke="#34D399" stroke-width="1.1" fill="url(#cl_sphere)"/>
+    <circle cx="442" cy="96" r="6.2" stroke="#FBBF24" stroke-width="1" fill="url(#na_sphere)"/>
+    <rect x="204" y="492" width="392" height="48" rx="9" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="446.85" y="406.74" class="sym" text-anchor="middle" fill="#FDE047" font-size="10.4px" style="font-size:10.4px">a = 5.63 Å</text>
+    <text x="296" y="100" class="tick" text-anchor="start" fill="#34D399" font-size="9.6px" style="font-size:9.6px">Cl⁻ (1.81 Å · FCC)</text>
+    <text x="456" y="100" class="tick" text-anchor="start" fill="#FBBF24" font-size="9.6px" style="font-size:9.6px">Na⁺ (0.95 Å · voids)</text>
+    <text x="400" y="512" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9.8px" style="font-size:9.8px">Cl⁻:  8(1/8) + 6(1/2) = 4     ·     Na⁺:  12(1/4) + 1 = 4</text>
+    <text x="400" y="530" class="tick" text-anchor="middle" fill="#38BDF8" font-size="8.8px" style="font-size:8.8px">Z = 4 NaCl formula units / cell   ·   r⁺/r⁻ = 0.525 (octahedral)</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="334.59,129.82 206,174 188,174"/>
+    <circle id="dot_01" class="pin" cx="334.59" cy="129.82" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="174" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="174">1</text></g>
+    <polyline class="leader" points="337.59,239.5 206,252 188,252"/>
+    <circle id="dot_02" class="pin" cx="337.59" cy="239.5" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="252" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="252">2</text></g>
+    <polyline class="leader" points="284.74,273.44 206,332 188,332"/>
+    <circle id="dot_03" class="pin" cx="284.74" cy="273.44" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="332" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="332">3</text></g>
+    <polyline class="leader" points="452.13,396.7 206,440 188,440"/>
+    <circle id="dot_04" class="pin" cx="452.13" cy="396.7" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="440" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="440">4</text></g>
+    <polyline class="leader" points="504.26,196.88 594,156 612,156"/>
+    <circle id="dot_05" class="pin" cx="504.26" cy="196.88" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="156" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="156">5</text></g>
+    <polyline class="leader" points="410,286 594,244 612,244"/>
+    <circle id="dot_06" class="pin" cx="410" cy="286" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="244" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="244">6</text></g>
+    <polyline class="leader" points="452.13,298.28 594,328 612,328"/>
+    <circle id="dot_07" class="pin" cx="452.13" cy="298.28" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="328" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="328">7</text></g>
+    <polyline class="leader" points="592,516 605,512 612,512"/>
+    <circle id="dot_08" class="pin" cx="592" cy="516" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="512" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="512">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="178" text-anchor="end" fill="#FFFFFF">Corner Cl⁻ (×1/8)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="256" text-anchor="end" fill="#FFFFFF" font-size="11.6px" style="font-size:11.6px">Edge-center Na⁺ (×1/4)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="336" text-anchor="end" fill="#FFFFFF">Face-center Cl⁻ (×1/2)</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="444" text-anchor="end" fill="#FFFFFF">Edge length (5.63 Å)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="160" text-anchor="start" fill="#FFFFFF">FCC cube wireframe</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="248" text-anchor="start" fill="#FFFFFF">Body-center Na⁺ (×1)</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="332" text-anchor="start" fill="#FFFFFF">6:6 octahedral bonds</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="516" text-anchor="start" fill="#FFFFFF">4 NaCl units (Z = 4)</text>
+  </g>
+</svg>

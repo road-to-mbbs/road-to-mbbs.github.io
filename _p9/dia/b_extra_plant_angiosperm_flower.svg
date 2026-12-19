@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-112" data-subject="Biology" data-topic="b_extra_plant">
+  <title id="svg_title">Angiosperm Flower &amp; Ovule LS</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Angiosperm Flower &amp; Ovule LS. Longitudinal section showing floral whorls &amp; double fertilization path Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_yellow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FDE047"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="126.8" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="83.4" y="30" text-anchor="middle">BIOLOGY · BRIDGE</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-112 · b_extra_plant</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Angiosperm Flower &amp; Ovule LS</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Longitudinal section showing floral whorls &amp; double fertilization path</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · FSc Bridge: Kingdom Plantae · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <path d="M 400.0 404 C 314.0 312, 276.0 166, 342.0 106 C 382.0 96, 396.0 150, 400.0 214 Z" stroke="#F472B6" stroke-width="1.2" fill="#F472B6" fill-opacity="0.08" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+    <path d="M 400.0 404 C 486.0 312, 524.0 166, 458.0 106 C 418.0 96, 404.0 150, 400.0 214 Z" stroke="#F472B6" stroke-width="1.2" fill="#F472B6" fill-opacity="0.08" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+    <path d="M 362.0 418 C 256.0 382, 196.0 248, 232.0 150 C 264.0 118, 316.0 168, 354.0 316 Z" stroke="#F472B6" stroke-width="2.3" fill="#F472B6" fill-opacity="0.19" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 356.0 388 Q 298.8 321.0 290.7 277" stroke="#F472B6" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+    <path d="M 356.0 388 Q 292.4 309.0 275.1 249" stroke="#F472B6" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+    <path d="M 356.0 388 Q 286.0 297.0 259.5 221" stroke="#F472B6" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+    <path d="M 438.0 418 C 544.0 382, 604.0 248, 568.0 150 C 536.0 118, 484.0 168, 446.0 316 Z" stroke="#F472B6" stroke-width="2.3" fill="#F472B6" fill-opacity="0.19" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 444.0 388 Q 501.2 321.0 509.3 277" stroke="#F472B6" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+    <path d="M 444.0 388 Q 507.6 309.0 524.9 249" stroke="#F472B6" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+    <path d="M 444.0 388 Q 514.0 297.0 540.5 221" stroke="#F472B6" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+    <rect x="388" y="456" width="24" height="70" rx="4" stroke="#34D399" stroke-width="2.2" fill="#34D399" fill-opacity="0.22"/>
+    <path d="M 344.0 414 Q 354.0 458 388.0 462 L 412.0 462 Q 446.0 458 456.0 414 Q 400.0 428 344.0 414 Z" stroke="#A3E635" stroke-width="2.2" fill="#34D399" fill-opacity="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 350.0 424 Q 288.0 414 236.0 448 Q 286.0 466 358.0 444 Z" stroke="#A3E635" stroke-width="2.1" fill="#A3E635" fill-opacity="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 352.0 434 Q 294.0 434 246.0 446" stroke="#34D399" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 450.0 424 Q 512.0 414 564.0 448 Q 514.0 466 442.0 444 Z" stroke="#A3E635" stroke-width="2.1" fill="#A3E635" fill-opacity="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 448.0 434 Q 506.0 434 554.0 446" stroke="#34D399" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M 358.0 412 Q 292.0 286 282.0 224" stroke="#FBBF24" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="276" cy="220" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(-18 276 220)"/>
+    <ellipse cx="288" cy="220" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(-18 288 220)"/>
+    <circle cx="271" cy="210" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="282" cy="206" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="293" cy="211" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <path d="M 368.0 408 Q 322.0 274 316.0 198" stroke="#FBBF24" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="310" cy="194" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(-18 310 194)"/>
+    <ellipse cx="322" cy="194" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(-18 322 194)"/>
+    <circle cx="305" cy="184" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="316" cy="180" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="327" cy="185" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <path d="M 432.0 408 Q 486.0 278 492.0 200" stroke="#FBBF24" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="486" cy="196" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(18 486 196)"/>
+    <ellipse cx="498" cy="196" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(18 498 196)"/>
+    <circle cx="481" cy="186" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="492" cy="182" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="503" cy="187" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <path d="M 442.0 412 Q 514.0 290 524.0 228" stroke="#FBBF24" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="518" cy="224" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(18 518 224)"/>
+    <ellipse cx="530" cy="224" rx="6.8" ry="12.5" stroke="#FBBF24" stroke-width="1.8" fill="#FDE047" fill-opacity="0.38" transform="rotate(18 530 224)"/>
+    <circle cx="513" cy="214" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="524" cy="210" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <circle cx="535" cy="215" r="1.8" stroke="none" stroke-width="0" fill="#FDE047" fill-opacity="0.88"/>
+    <path d="M 324 180 Q 352 136 382 146" stroke="#FDE047" stroke-width="1.5" fill="none" stroke-dasharray="3,2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_yellow)"/>
+    <path d="M 372.0 156 C 368.0 142, 390.0 140, 400.0 148 C 410.0 140, 432.0 142, 428.0 156 C 424.0 166, 414.0 170, 414.0 184 L 414.0 292 C 450.0 314, 454.0 388, 426.0 418 L 374.0 418 C 346.0 388, 350.0 314, 386.0 292 L 386.0 184 C 386.0 170, 376.0 166, 372.0 156 Z" stroke="#2DD4BF" stroke-width="2.4" fill="#2DD4BF" fill-opacity="0.18" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="400" cy="360" rx="32" ry="49" stroke="#38BDF8" stroke-width="1.3" fill="#0B1220" fill-opacity="0.68"/>
+    <path d="M 394.0 393 A 22 31 0 1 1 406.0 393" stroke="#A78BFA" stroke-width="2.3" fill="#A78BFA" fill-opacity="0.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="400" cy="362" rx="15" ry="24" stroke="#A78BFA" stroke-width="1.2" fill="#A78BFA" fill-opacity="0.14" stroke-dasharray="3,2"/>
+    <circle cx="395" cy="344" r="2.2" stroke="none" stroke-width="0" fill="#60A5FA" fill-opacity="0.9"/>
+    <circle cx="400" cy="342" r="2.2" stroke="none" stroke-width="0" fill="#60A5FA" fill-opacity="0.9"/>
+    <circle cx="405" cy="344" r="2.2" stroke="none" stroke-width="0" fill="#60A5FA" fill-opacity="0.9"/>
+    <circle cx="396.4" cy="361" r="3.1" stroke="#FDE047" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.95"/>
+    <circle cx="403.6" cy="361" r="3.1" stroke="#FDE047" stroke-width="0.9" fill="#FBBF24" fill-opacity="0.95"/>
+    <circle cx="394.8" cy="378" r="2" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.8"/>
+    <circle cx="405.2" cy="378" r="2" stroke="none" stroke-width="0" fill="#38BDF8" fill-opacity="0.8"/>
+    <circle cx="400" cy="376" r="3.4" stroke="#FFFFFF" stroke-width="0.9" fill="#34D399" fill-opacity="0.95"/>
+    <circle cx="392" cy="145" r="4" stroke="#FBBF24" stroke-width="1.3" fill="#FDE047" fill-opacity="0.9"/>
+    <circle cx="405" cy="145" r="4.4" stroke="#FBBF24" stroke-width="1.3" fill="#FDE047" fill-opacity="0.9"/>
+    <path d="M 405.0 149 L 405.0 302 C 428.0 322, 432.0 388, 402.0 400 L 400.0 384" stroke="#FDE047" stroke-width="2.2" fill="none" stroke-dasharray="4,2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="405" cy="258" r="2.6" stroke="none" stroke-width="0" fill="#F87171"/>
+    <circle cx="405" cy="270" r="2.6" stroke="none" stroke-width="0" fill="#F87171"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="446" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="7.8px" style="font-size:7.8px">Receptacle</text>
+    <text x="419" y="502" class="tick" text-anchor="start" fill="#34D399" font-size="8.8px" style="font-size:8.8px">Pedicel</text>
+    <text x="400" y="546" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="9.2px" style="font-size:9.2px">Double fertilization: sperm + egg → 2n zygote  ·  sperm + 2 polar nuclei → 3n endosperm</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="240,184 206,162 188,162"/>
+    <circle id="dot_01" class="pin" cx="240" cy="184" r="3.6" fill="#F472B6"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="162" r="8" stroke="#F472B6"/><text class="pin-num" x="180" y="162">1</text></g>
+    <polyline class="leader" points="271,220 206,220 188,220"/>
+    <circle id="dot_02" class="pin" cx="271" cy="220" r="3.6" fill="#FDE047"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="220" r="8" stroke="#FDE047"/><text class="pin-num" x="180" y="220">2</text></g>
+    <polyline class="leader" points="296,298 206,294 188,294"/>
+    <circle id="dot_03" class="pin" cx="296" cy="298" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="294" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="294">3</text></g>
+    <polyline class="leader" points="355,366 206,366 188,366"/>
+    <circle id="dot_04" class="pin" cx="355" cy="366" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="366" r="8" stroke="#2DD4BF"/><text class="pin-num" x="180" y="366">4</text></g>
+    <polyline class="leader" points="244,446 206,442 188,442"/>
+    <circle id="dot_05" class="pin" cx="244" cy="446" r="3.6" fill="#A3E635"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="442" r="8" stroke="#A3E635"/><text class="pin-num" x="180" y="442">5</text></g>
+    <polyline class="leader" points="428,152 594,148 612,148"/>
+    <circle id="dot_06" class="pin" cx="428" cy="152" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="148" r="8" stroke="#2DD4BF"/><text class="pin-num" x="620" y="148">6</text></g>
+    <polyline class="leader" points="414,224 594,220 612,220"/>
+    <circle id="dot_07" class="pin" cx="414" cy="224" r="3.6" fill="#2DD4BF"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="220" r="8" stroke="#2DD4BF"/><text class="pin-num" x="620" y="220">7</text></g>
+    <polyline class="leader" points="408,270 594,282 612,282"/>
+    <circle id="dot_08" class="pin" cx="408" cy="270" r="3.6" fill="#FDE047"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="282" r="8" stroke="#FDE047"/><text class="pin-num" x="620" y="282">8</text></g>
+    <polyline class="leader" points="421,362 594,364 612,364"/>
+    <circle id="dot_09" class="pin" cx="421" cy="362" r="3.6" fill="#A78BFA"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="364" r="8" stroke="#A78BFA"/><text class="pin-num" x="620" y="364">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="166" text-anchor="end" fill="#FFFFFF">Petal (corolla)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="224" text-anchor="end" fill="#FFFFFF">Anther</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="298" text-anchor="end" fill="#FFFFFF">Filament</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="370" text-anchor="end" fill="#FFFFFF">Ovary</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="446" text-anchor="end" fill="#FFFFFF">Sepal (calyx)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="152" text-anchor="start" fill="#FFFFFF">Stigma</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="224" text-anchor="start" fill="#FFFFFF">Style</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="286" text-anchor="start" fill="#FFFFFF">Pollen tube</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="368" text-anchor="start" fill="#FFFFFF">Ovule (embryo sac)</text>
+  </g>
+</svg>

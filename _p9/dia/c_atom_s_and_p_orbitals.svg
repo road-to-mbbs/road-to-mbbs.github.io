@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-119" data-subject="Chemistry" data-topic="c_atom">
+  <title id="svg_title">Shapes of 1s, 2s and Three 2p Orbitals</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Shapes of 1s, 2s and Three 2p Orbitals. Spherical s orbitals (l = 0) and orthogonal dumbbell 2p orbitals (l = 1) Contains 9 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #38BDF8; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_dim" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#94A3B8"/></marker>
+    <radialGradient id="s1_grad" cx="38%" cy="35%" r="65%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/><stop offset="70%" stop-color="#38BDF8" stop-opacity="0.20"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0.06"/></radialGradient><radialGradient id="s2_out" cx="38%" cy="35%" r="65%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/><stop offset="75%" stop-color="#38BDF8" stop-opacity="0.17"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0.05"/></radialGradient><radialGradient id="s2_in" cx="38%" cy="35%" r="65%"><stop offset="0%" stop-color="#F87171" stop-opacity="0.62"/><stop offset="100%" stop-color="#F87171" stop-opacity="0.18"/></radialGradient>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="79.2" height="21" rx="10.5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="59.6" y="30" text-anchor="middle">CHEMISTRY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-119 · c_atom</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Shapes of 1s, 2s and Three 2p Orbitals</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Spherical s orbitals (l = 0) and orthogonal dumbbell 2p orbitals (l = 1)</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Chemistry · Atomic Structure · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="198" y="86" width="404" height="198" rx="11" stroke="#38BDF8" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="250.64" y1="186" x2="362" y2="186" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="304" y1="239.36" x2="304" y2="128" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="333.09" y1="164.86" x2="274.91" y2="207.14" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <circle cx="304" cy="186" r="44" stroke="#38BDF8" stroke-width="2" fill="url(#s1_grad)"/>
+    <ellipse cx="304" cy="186" rx="44" ry="13" stroke="#38BDF8" stroke-width="1" fill="none" stroke-dasharray="3,3" opacity="0.55"/>
+    <circle cx="304" cy="186" r="2.6" stroke="none" stroke-width="0" fill="#FFFFFF"/>
+    <line x1="429.44" y1="186" x2="560" y2="186" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="492" y1="248.56" x2="492" y2="118" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="526.11" y1="161.22" x2="457.89" y2="210.78" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <circle cx="492" cy="186" r="58" stroke="#38BDF8" stroke-width="2" fill="url(#s2_out)"/>
+    <ellipse cx="492" cy="186" rx="58" ry="16" stroke="#38BDF8" stroke-width="0.9" fill="none" stroke-dasharray="3,3" opacity="0.4"/>
+    <circle cx="492" cy="186" r="31" stroke="#FBBF24" stroke-width="1.8" fill="none" stroke-dasharray="4,3"/>
+    <circle cx="492" cy="186" r="19" stroke="#F87171" stroke-width="1.6" fill="url(#s2_in)"/>
+    <circle cx="492" cy="186" r="2.4" stroke="none" stroke-width="0" fill="#FFFFFF"/>
+    <rect x="198" y="304" width="404" height="236" rx="11" stroke="#A78BFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.04" stroke-opacity="0.45"/>
+    <line x1="220.16" y1="424" x2="320" y2="424" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="268" y1="471.84" x2="268" y2="372" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="294.08" y1="405.05" x2="241.92" y2="442.95" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <polygon points="252,400 284,376 284,448 252,472" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.1" stroke-linejoin="round" stroke-dasharray="3,3"/>
+    <path d="M 268 424 L 268.03 424.8 L 268.15 425.9 L 268.37 427.14 L 268.71 428.47 L 269.16 429.85 L 269.74 431.26 L 270.45 432.67 L 271.28 434.08 L 272.23 435.46 L 273.3 436.79 L 274.49 438.07 L 275.78 439.27 L 277.18 440.4 L 278.68 441.42 L 280.26 442.35 L 281.92 443.15 L 283.64 443.84 L 285.42 444.39 L 287.24 444.81 L 289.09 445.09 L 290.96 445.23 L 292.84 445.21 L 294.71 445.05 L 296.55 444.75 L 298.37 444.29 L 300.14 443.69 L 301.84 442.95 L 303.48 442.08 L 305.03 441.07 L 306.49 439.94 L 307.85 438.7 L 309.09 437.35 L 310.21 435.9 L 311.19 434.37 L 312.04 432.76 L 312.74 431.09 L 313.29 429.36 L 313.68 427.6 L 313.92 425.8 L 314 424 L 313.92 422.2 L 313.68 420.4 L 313.29 418.64 L 312.74 416.91 L 312.04 415.24 L 311.19 413.63 L 310.21 412.1 L 309.09 410.65 L 307.85 409.3 L 306.49 408.06 L 305.03 406.93 L 303.48 405.92 L 301.84 405.05 L 300.14 404.31 L 298.37 403.71 L 296.55 403.25 L 294.71 402.95 L 292.84 402.79 L 290.96 402.77 L 289.09 402.91 L 287.24 403.19 L 285.42 403.61 L 283.64 404.16 L 281.92 404.85 L 280.26 405.65 L 278.68 406.58 L 277.18 407.6 L 275.78 408.73 L 274.49 409.93 L 273.3 411.21 L 272.23 412.54 L 271.28 413.92 L 270.45 415.33 L 269.74 416.74 L 269.16 418.15 L 268.71 419.53 L 268.37 420.86 L 268.15 422.1 L 268.03 423.2 L 268 424 Z" stroke="#38BDF8" stroke-width="2" fill="#38BDF8" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 268 424 L 267.97 423.2 L 267.85 422.1 L 267.63 420.86 L 267.29 419.53 L 266.84 418.15 L 266.26 416.74 L 265.55 415.33 L 264.72 413.92 L 263.77 412.54 L 262.7 411.21 L 261.51 409.93 L 260.22 408.73 L 258.82 407.6 L 257.32 406.58 L 255.74 405.65 L 254.08 404.85 L 252.36 404.16 L 250.58 403.61 L 248.76 403.19 L 246.91 402.91 L 245.04 402.77 L 243.16 402.79 L 241.29 402.95 L 239.45 403.25 L 237.63 403.71 L 235.86 404.31 L 234.16 405.05 L 232.52 405.92 L 230.97 406.93 L 229.51 408.06 L 228.15 409.3 L 226.91 410.65 L 225.79 412.1 L 224.81 413.63 L 223.96 415.24 L 223.26 416.91 L 222.71 418.64 L 222.32 420.4 L 222.08 422.2 L 222 424 L 222.08 425.8 L 222.32 427.6 L 222.71 429.36 L 223.26 431.09 L 223.96 432.76 L 224.81 434.37 L 225.79 435.9 L 226.91 437.35 L 228.15 438.7 L 229.51 439.94 L 230.97 441.07 L 232.52 442.08 L 234.16 442.95 L 235.86 443.69 L 237.63 444.29 L 239.45 444.75 L 241.29 445.05 L 243.16 445.21 L 245.04 445.23 L 246.91 445.09 L 248.76 444.81 L 250.58 444.39 L 252.36 443.84 L 254.08 443.15 L 255.74 442.35 L 257.32 441.42 L 258.82 440.4 L 260.22 439.27 L 261.51 438.07 L 262.7 436.79 L 263.77 435.46 L 264.72 434.08 L 265.55 432.67 L 266.26 431.26 L 266.84 429.85 L 267.29 428.47 L 267.63 427.14 L 267.85 425.9 L 267.97 424.8 L 268 424 Z" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="268" cy="424" r="2.8" stroke="none" stroke-width="0" fill="#FFFFFF"/>
+    <line x1="352.16" y1="424" x2="452" y2="424" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="400" y1="471.84" x2="400" y2="372" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="426.08" y1="405.05" x2="373.92" y2="442.95" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <polygon points="368,390 432,390 432,458 368,458" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.1" stroke-linejoin="round" stroke-dasharray="3,3"/>
+    <path d="M 400 424 L 399.51 423.38 L 398.79 422.58 L 397.9 421.73 L 396.87 420.87 L 395.72 420.04 L 394.45 419.26 L 393.08 418.54 L 391.61 417.91 L 390.07 417.36 L 388.45 416.92 L 386.78 416.6 L 385.06 416.39 L 383.31 416.3 L 381.53 416.35 L 379.75 416.53 L 377.97 416.84 L 376.22 417.29 L 374.49 417.88 L 372.81 418.59 L 371.18 419.44 L 369.62 420.4 L 368.14 421.49 L 366.76 422.69 L 365.47 424 L 364.3 425.4 L 363.24 426.89 L 362.32 428.46 L 361.52 430.09 L 360.87 431.78 L 360.37 433.52 L 360.01 435.28 L 359.8 437.06 L 359.75 438.85 L 359.86 440.63 L 360.11 442.39 L 360.52 444.12 L 361.08 445.8 L 361.78 447.42 L 362.62 448.98 L 363.59 450.45 L 364.69 451.83 L 365.91 453.11 L 367.24 454.28 L 368.67 455.33 L 370.19 456.25 L 371.78 457.04 L 373.44 457.69 L 375.16 458.19 L 376.92 458.55 L 378.7 458.75 L 380.51 458.81 L 382.31 458.71 L 384.11 458.46 L 385.89 458.06 L 387.63 457.52 L 389.33 456.84 L 390.97 456.02 L 392.54 455.07 L 394.03 454 L 395.44 452.82 L 396.74 451.53 L 397.94 450.15 L 399.03 448.69 L 400 447.16 L 400.85 445.57 L 401.57 443.93 L 402.16 442.26 L 402.62 440.56 L 402.96 438.86 L 403.16 437.17 L 403.24 435.5 L 403.2 433.86 L 403.05 432.27 L 402.79 430.75 L 402.44 429.3 L 402.01 427.94 L 401.51 426.7 L 400.98 425.59 L 400.44 424.65 L 400 424 Z" stroke="#38BDF8" stroke-width="2" fill="#38BDF8" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 424 L 400.49 424.62 L 401.21 425.42 L 402.1 426.27 L 403.13 427.13 L 404.28 427.96 L 405.55 428.74 L 406.92 429.46 L 408.39 430.09 L 409.93 430.64 L 411.55 431.08 L 413.22 431.4 L 414.94 431.61 L 416.69 431.7 L 418.47 431.65 L 420.25 431.47 L 422.03 431.16 L 423.78 430.71 L 425.51 430.12 L 427.19 429.41 L 428.82 428.56 L 430.38 427.6 L 431.86 426.51 L 433.24 425.31 L 434.53 424 L 435.7 422.6 L 436.76 421.11 L 437.68 419.54 L 438.48 417.91 L 439.13 416.22 L 439.63 414.48 L 439.99 412.72 L 440.2 410.94 L 440.25 409.15 L 440.14 407.37 L 439.89 405.61 L 439.48 403.88 L 438.92 402.2 L 438.22 400.58 L 437.38 399.02 L 436.41 397.55 L 435.31 396.17 L 434.09 394.89 L 432.76 393.72 L 431.33 392.67 L 429.81 391.75 L 428.22 390.96 L 426.56 390.31 L 424.84 389.81 L 423.08 389.45 L 421.3 389.25 L 419.49 389.19 L 417.69 389.29 L 415.89 389.54 L 414.11 389.94 L 412.37 390.48 L 410.67 391.16 L 409.03 391.98 L 407.46 392.93 L 405.97 394 L 404.56 395.18 L 403.26 396.47 L 402.06 397.85 L 400.97 399.31 L 400 400.84 L 399.15 402.43 L 398.43 404.07 L 397.84 405.74 L 397.38 407.44 L 397.04 409.14 L 396.84 410.83 L 396.76 412.5 L 396.8 414.14 L 396.95 415.73 L 397.21 417.25 L 397.56 418.7 L 397.99 420.06 L 398.49 421.3 L 399.02 422.41 L 399.56 423.35 L 400 424 Z" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="400" cy="424" r="2.8" stroke="none" stroke-width="0" fill="#FFFFFF"/>
+    <line x1="484.16" y1="424" x2="584" y2="424" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="532" y1="471.84" x2="532" y2="372" stroke="#94A3B8" stroke-width="1.1" stroke-opacity="0.7" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <line x1="558.08" y1="405.05" x2="505.92" y2="442.95" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.6" stroke-linecap="round" marker-end="url(#arr_dim)"/>
+    <polygon points="496,434 520,412 568,412 544,434" stroke="#FBBF24" stroke-width="1.1" fill="#FBBF24" fill-opacity="0.1" stroke-linejoin="round" stroke-dasharray="3,3"/>
+    <path d="M 532 424 L 532.82 423.97 L 533.95 423.85 L 535.21 423.62 L 536.57 423.28 L 537.98 422.81 L 539.42 422.22 L 540.86 421.5 L 542.3 420.65 L 543.71 419.68 L 545.07 418.59 L 546.37 417.37 L 547.61 416.05 L 548.75 414.62 L 549.8 413.09 L 550.74 411.48 L 551.57 409.78 L 552.27 408.02 L 552.84 406.2 L 553.26 404.34 L 553.55 402.45 L 553.69 400.54 L 553.67 398.62 L 553.51 396.71 L 553.2 394.83 L 552.73 392.97 L 552.12 391.17 L 551.37 389.42 L 550.47 387.75 L 549.44 386.16 L 548.29 384.67 L 547.02 383.29 L 545.64 382.02 L 544.16 380.88 L 542.59 379.87 L 540.95 379.01 L 539.24 378.29 L 537.48 377.73 L 535.67 377.33 L 533.84 377.08 L 532 377 L 530.16 377.08 L 528.33 377.33 L 526.52 377.73 L 524.76 378.29 L 523.05 379.01 L 521.41 379.87 L 519.84 380.88 L 518.36 382.02 L 516.98 383.29 L 515.71 384.67 L 514.56 386.16 L 513.53 387.75 L 512.63 389.42 L 511.88 391.17 L 511.27 392.97 L 510.8 394.83 L 510.49 396.71 L 510.33 398.62 L 510.31 400.54 L 510.45 402.45 L 510.74 404.34 L 511.16 406.2 L 511.73 408.02 L 512.43 409.78 L 513.26 411.48 L 514.2 413.09 L 515.25 414.62 L 516.39 416.05 L 517.63 417.37 L 518.93 418.59 L 520.29 419.68 L 521.7 420.65 L 523.14 421.5 L 524.58 422.22 L 526.02 422.81 L 527.43 423.28 L 528.79 423.62 L 530.05 423.85 L 531.18 423.97 L 532 424 Z" stroke="#38BDF8" stroke-width="2" fill="#38BDF8" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 532 424 L 531.18 424.03 L 530.05 424.15 L 528.79 424.38 L 527.43 424.72 L 526.02 425.19 L 524.58 425.78 L 523.14 426.5 L 521.7 427.35 L 520.29 428.32 L 518.93 429.41 L 517.63 430.63 L 516.39 431.95 L 515.25 433.38 L 514.2 434.91 L 513.26 436.52 L 512.43 438.22 L 511.73 439.98 L 511.16 441.8 L 510.74 443.66 L 510.45 445.55 L 510.31 447.46 L 510.33 449.38 L 510.49 451.29 L 510.8 453.17 L 511.27 455.03 L 511.88 456.83 L 512.63 458.58 L 513.53 460.25 L 514.56 461.84 L 515.71 463.33 L 516.98 464.71 L 518.36 465.98 L 519.84 467.12 L 521.41 468.13 L 523.05 468.99 L 524.76 469.71 L 526.52 470.27 L 528.33 470.67 L 530.16 470.92 L 532 471 L 533.84 470.92 L 535.67 470.67 L 537.48 470.27 L 539.24 469.71 L 540.95 468.99 L 542.59 468.13 L 544.16 467.12 L 545.64 465.98 L 547.02 464.71 L 548.29 463.33 L 549.44 461.84 L 550.47 460.25 L 551.37 458.58 L 552.12 456.83 L 552.73 455.03 L 553.2 453.17 L 553.51 451.29 L 553.67 449.38 L 553.69 447.46 L 553.55 445.55 L 553.26 443.66 L 552.84 441.8 L 552.27 439.98 L 551.57 438.22 L 550.74 436.52 L 549.8 434.91 L 548.75 433.38 L 547.61 431.95 L 546.37 430.63 L 545.07 429.41 L 543.71 428.32 L 542.3 427.35 L 540.86 426.5 L 539.42 425.78 L 537.98 425.19 L 536.57 424.72 L 535.21 424.38 L 533.95 424.15 L 532.82 424.03 L 532 424 Z" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="532" cy="424" r="2.8" stroke="none" stroke-width="0" fill="#FFFFFF"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="400" y="106" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">s Orbitals  (l = 0, m = 0 — Spherically Symmetric)</text>
+    <text x="369" y="189" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">x</text>
+    <text x="310" y="130" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">z</text>
+    <text x="268.91" y="214.14" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">y</text>
+    <text x="321" y="170" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="13px" style="font-size:13px">+</text>
+    <text x="304" y="262" class="sym" text-anchor="middle" fill="#38BDF8" font-size="12.2px" style="font-size:12.2px">1s</text>
+    <text x="304" y="276" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.8px" style="font-size:8.8px">0 radial nodes</text>
+    <text x="567" y="189" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">x</text>
+    <text x="498" y="120" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">z</text>
+    <text x="451.89" y="217.78" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">y</text>
+    <text x="528" y="160" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.6px" style="font-size:12.6px">+</text>
+    <text x="483" y="180" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12px" style="font-size:12px">−</text>
+    <text x="492" y="266" class="sym" text-anchor="middle" fill="#38BDF8" font-size="11.4px" style="font-size:11.4px">2s  (cross-section)</text>
+    <text x="492" y="279" class="tick" text-anchor="middle" fill="#FBBF24" font-size="8.6px" style="font-size:8.6px">1 radial node at 2a₀</text>
+    <text x="400" y="324" class="sym" text-anchor="middle" fill="#CBD5E1" font-size="12px" style="font-size:12px">Three Degenerate 2p Orbitals  (l = 1, m = −1, 0, +1)</text>
+    <text x="327" y="427" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">x</text>
+    <text x="274" y="374" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">z</text>
+    <text x="235.92" y="449.95" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">y</text>
+    <text x="294.68" y="428" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.5px" style="font-size:12.5px">+</text>
+    <text x="241.32" y="428" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.5px" style="font-size:12.5px">−</text>
+    <text x="268" y="498" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">2pₓ</text>
+    <text x="268" y="512" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">nodal plane: yz</text>
+    <text x="459" y="427" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">x</text>
+    <text x="406" y="374" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">z</text>
+    <text x="367.92" y="449.95" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">y</text>
+    <text x="378.88" y="443.34" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.5px" style="font-size:12.5px">+</text>
+    <text x="421.12" y="412.66" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.5px" style="font-size:12.5px">−</text>
+    <text x="400" y="498" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">2pᵧ</text>
+    <text x="400" y="512" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">nodal plane: xz</text>
+    <text x="591" y="427" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">x</text>
+    <text x="538" y="374" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">z</text>
+    <text x="499.92" y="449.95" class="tick" text-anchor="middle" fill="#94A3B8" font-size="8.6px" style="font-size:8.6px">y</text>
+    <text x="532" y="400.74" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.5px" style="font-size:12.5px">+</text>
+    <text x="532" y="455.26" class="sym" text-anchor="middle" fill="#FFFFFF" font-size="12.5px" style="font-size:12.5px">−</text>
+    <text x="532" y="498" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="12px" style="font-size:12px">2pz</text>
+    <text x="532" y="512" class="tick" text-anchor="middle" fill="#CBD5E1" font-size="8.4px" style="font-size:8.4px">nodal plane: xy</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="270,158 206,134 188,134"/>
+    <circle id="dot_01" class="pin" cx="270" cy="158" r="3.6" fill="#38BDF8"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="134" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="134">1</text></g>
+    <polyline class="leader" points="290,200 206,210 188,210"/>
+    <circle id="dot_02" class="pin" cx="290" cy="200" r="3.6" fill="#38BDF8"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="210" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="210">2</text></g>
+    <polyline class="leader" points="238,414 205.5,362 188,362"/>
+    <circle id="dot_03" class="pin" cx="238" cy="414" r="3.6" fill="#38BDF8"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="362" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="362">3</text></g>
+    <polyline class="leader" points="260,462 206,444 188,444"/>
+    <circle id="dot_04" class="pin" cx="260" cy="462" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="444" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="444">4</text></g>
+    <polyline class="leader" points="372,452 206,510 188,510"/>
+    <circle id="dot_05" class="pin" cx="372" cy="452" r="3.6" fill="#38BDF8"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="510" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="510">5</text></g>
+    <polyline class="leader" points="540,154 594,134 612,134"/>
+    <circle id="dot_06" class="pin" cx="540" cy="154" r="3.6" fill="#38BDF8"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="134" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="134">6</text></g>
+    <polyline class="leader" points="522,192 594,210 612,210"/>
+    <circle id="dot_07" class="pin" cx="522" cy="192" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="210" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="210">7</text></g>
+    <polyline class="leader" points="532,384 594,372 612,372"/>
+    <circle id="dot_08" class="pin" cx="532" cy="384" r="3.6" fill="#38BDF8"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="372" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="372">8</text></g>
+    <polyline class="leader" points="532,458 594,462 612,462"/>
+    <circle id="dot_09" class="pin" cx="532" cy="458" r="3.6" fill="#38BDF8"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="462" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="462">9</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="138" text-anchor="end" fill="#FFFFFF">1s orbital (l = 0)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="214" text-anchor="end" fill="#FFFFFF" font-size="11.1px" style="font-size:11.1px">Wavefunction phase (+)</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="366" text-anchor="end" fill="#FFFFFF">2pₓ dumbbell lobe</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="448" text-anchor="end" fill="#FFFFFF">yz nodal plane</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="514" text-anchor="end" fill="#FFFFFF">2pᵧ orbital (y-axis)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="138" text-anchor="start" fill="#FFFFFF">2s outer lobe</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="214" text-anchor="start" fill="#FFFFFF">Spherical radial node</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="376" text-anchor="start" fill="#FFFFFF">2pz orbital (z-axis)</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="466" text-anchor="start" fill="#FFFFFF">Opposite phase (−)</text>
+  </g>
+</svg>

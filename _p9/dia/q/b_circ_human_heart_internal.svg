@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-056" data-subject="Biology" data-topic="b_circ">
+  <title id="svg_title">Human Heart Internal Anatomy</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Human Heart Internal Anatomy. Anterior 4-chamber cutaway, great vessels, valves &amp; blood flow Contains 10 hideable quiz labels.</desc>
+  <defs>
+    <style>.quiz-label{display:none!important}
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #34D399; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#60A5FA"/></marker>
+    <marker id="arr_coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F87171"/></marker>
+    <marker id="arr_cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#38BDF8"/></marker>
+    <marker id="arr_ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F1F5F9"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">BIOLOGY</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-056 · b_circ</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Human Heart Internal Anatomy</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Anterior 4-chamber cutaway, great vessels, valves &amp; blood flow</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Biology · Circulation · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <rect x="404" y="486" width="30" height="50" rx="6" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.16"/>
+    <line x1="419" y1="506" x2="419" y2="530" stroke="#F87171" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="308" y="434" width="28" height="102" rx="6" stroke="#60A5FA" stroke-width="2" fill="#60A5FA" fill-opacity="0.22"/>
+    <line x1="322" y1="518" x2="322" y2="478" stroke="#60A5FA" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_blue)"/>
+    <rect x="304" y="114" width="34" height="128" rx="8" stroke="#60A5FA" stroke-width="2.1" fill="#60A5FA" fill-opacity="0.24"/>
+    <line x1="321" y1="134" x2="321" y2="180" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_blue)"/>
+    <rect x="254" y="198" width="72" height="24" rx="8" stroke="#60A5FA" stroke-width="1.8" fill="#60A5FA" fill-opacity="0.2"/>
+    <line x1="284" y1="210" x2="260" y2="210" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_blue)"/>
+    <path d="M 500 242 L 552 232 L 556 250 L 502 258 Z" stroke="#F87171" stroke-width="1.9" fill="#F87171" fill-opacity="0.24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 502 270 L 554 268 L 554 286 L 500 288 Z" stroke="#F87171" stroke-width="1.9" fill="#F87171" fill-opacity="0.24" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="544" y1="242" x2="516" y2="248" stroke="#F87171" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <line x1="544" y1="278" x2="516" y2="278" stroke="#F87171" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr_coral)"/>
+    <rect x="384" y="92" width="15" height="42" rx="5" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.24"/>
+    <rect x="412" y="92" width="15" height="42" rx="5" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.24"/>
+    <rect x="438" y="92" width="15" height="42" rx="5" stroke="#F87171" stroke-width="1.8" fill="#F87171" fill-opacity="0.24"/>
+    <path d="M 392 262 C 370 198, 366 130, 416 124 C 466 118, 488 158, 486 218 L 454 218 C 454 176, 442 154, 418 156 C 398 158, 404 198, 420 258 Z" stroke="#F87171" stroke-width="2.2" fill="#F87171" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 392 166 Q 416 134 454 152" stroke="#F87171" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_coral)"/>
+    <path d="M 308 226 C 293.67 233.33, 281 242.67, 274 258 C 267 273.33, 264.33 295.67, 266 318 C 267.67 340.33, 272.33 367.33, 284 392 C 295.67 416.67, 314.33 445.33, 336 466 C 357.67 486.67, 394.67 507, 414 516 C 433.33 525, 439 525.67, 452 520 C 465 514.33, 479.33 500.67, 492 482 C 504.67 463.33, 521 434, 528 408 C 535 382, 535.67 352, 534 326 C 532.33 300, 526.33 270, 518 252 C 509.67 234, 497 224.33, 484 218 C 471 211.67, 460.67 214.67, 440 214 C 419.33 213.33, 382 212, 360 214 C 338 216, 322.33 218.67, 308 226 Z" stroke="#F472B6" stroke-width="2.5" fill="#F87171" fill-opacity="0.16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 506 302 C 513.33 305, 525.33 318, 528 336 C 530.67 354, 529 386.33, 522 410 C 515 433.67, 498.67 460.67, 486 478 C 473.33 495.33, 458.33 509, 446 514 C 433.67 519, 419.33 514.33, 412 508 C 404.67 501.67, 398.33 480.33, 402 476 C 405.67 471.67, 423.33 487.33, 434 482 C 444.67 476.67, 457.67 460.33, 466 444 C 474.33 427.67, 481 405, 484 384 C 487 363, 480.33 331.67, 484 318 C 487.67 304.33, 498.67 299, 506 302 Z" stroke="#F87171" stroke-width="1.4" fill="#F87171" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 286 266 C 290.67 254.33, 300.33 237.33, 312 232 C 323.67 226.67, 345.67 228.33, 356 234 C 366.33 239.67, 371.67 252.33, 374 266 C 376.33 279.67, 380.33 306.67, 370 316 C 359.67 325.33, 326.33 324.33, 312 322 C 297.67 319.67, 288.33 311.33, 284 302 C 279.67 292.67, 281.33 277.67, 286 266 Z" stroke="#60A5FA" stroke-width="2" fill="#60A5FA" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 290 336 C 300.33 325.67, 350 323, 366 332 C 382 341, 381.67 367.33, 386 390 C 390.33 412.67, 399 458.67, 392 468 C 385 477.33, 358.67 458.33, 344 446 C 329.33 433.67, 313 412.33, 304 394 C 295 375.67, 279.67 346.33, 290 336 Z" stroke="#60A5FA" stroke-width="2" fill="#60A5FA" fill-opacity="0.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 426 234 C 436 227.33, 462.67 224.67, 476 228 C 489.33 231.33, 501.33 242.33, 506 254 C 510.67 265.67, 509.33 288, 504 298 C 498.67 308, 487.33 312, 474 314 C 460.67 316, 433.67 317.67, 424 310 C 414.33 302.33, 415.67 280.67, 416 268 C 416.33 255.33, 416 240.67, 426 234 Z" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 424 326 C 436 317, 472 312, 482 322 C 492 332, 487 365.67, 484 386 C 481 406.33, 472.33 429, 464 444 C 455.67 459, 442.33 476.33, 434 476 C 425.67 475.67, 418 458.67, 414 442 C 410 425.33, 408.33 395.33, 410 376 C 411.67 356.67, 412 335, 424 326 Z" stroke="#F87171" stroke-width="2" fill="#F87171" fill-opacity="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 346 342 C 344 276, 356 218, 396 196 L 528 190 L 530 218 L 414 222 C 386 232, 376 280, 378 342 Z" stroke="#60A5FA" stroke-width="2.1" fill="#60A5FA" fill-opacity="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="460" y1="205" x2="514" y2="204" stroke="#60A5FA" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_blue)"/>
+    <polygon points="304,324 324,344 328,324" stroke="#FDE047" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.65" stroke-linejoin="round"/>
+    <polygon points="330,324 344,346 350,324" stroke="#FDE047" stroke-width="1.4" fill="#FBBF24" fill-opacity="0.65" stroke-linejoin="round"/>
+    <line x1="324" y1="344" x2="318" y2="386" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+    <line x1="344" y1="346" x2="354" y2="392" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+    <polygon points="434,312 448,338 454,312" stroke="#FDE047" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.65" stroke-linejoin="round"/>
+    <polygon points="456,312 468,338 478,312" stroke="#FDE047" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.65" stroke-linejoin="round"/>
+    <line x1="448" y1="338" x2="434" y2="392" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+    <line x1="468" y1="338" x2="466" y2="396" stroke="#F1F5F9" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+    <path d="M 352 310 Q 362 320 374 310" stroke="#A3E635" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 412 296 Q 422 306 432 296" stroke="#A3E635" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="326" y1="272" x2="332" y2="314" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round" marker-end="url(#arr_cyan)"/>
+    <path d="M 336 404 Q 358 424 362 346" stroke="#38BDF8" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_cyan)"/>
+    <line x1="464" y1="266" x2="458" y2="304" stroke="#F1F5F9" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_ink)"/>
+    <path d="M 446 416 Q 430 428 424 334" stroke="#F1F5F9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_ink)"/>
+    <circle cx="312" cy="548" r="4.5" stroke="none" stroke-width="1.8" fill="#60A5FA"/>
+    <circle cx="422" cy="548" r="4.5" stroke="none" stroke-width="1.8" fill="#F87171"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="552" y="224" class="tick" text-anchor="middle" fill="#F87171" font-size="8.6px" style="font-size:8.6px">Pulm. v.</text>
+    <text x="401" y="412" class="tick" text-anchor="middle" fill="#F1F5F9" font-size="8.4px" transform="rotate(-86 401 412)" style="font-size:8.4px">Septum</text>
+    <text x="392" y="304" class="tick" text-anchor="middle" fill="#A3E635" font-size="8.2px" style="font-size:8.2px">SL</text>
+    <text x="322" y="552" class="tick" text-anchor="start" fill="#60A5FA" font-size="9.4px" style="font-size:9.4px">Deoxygenated</text>
+    <text x="432" y="552" class="tick" text-anchor="start" fill="#F87171" font-size="9.4px" style="font-size:9.4px">Oxygenated</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="306,156 206,124 188,124"/>
+    <circle id="dot_01" class="pin" cx="306" cy="156" r="3.6" fill="#60A5FA"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="124" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="124">1</text></g>
+    <polyline class="leader" points="304,272 206,220 188,220"/>
+    <circle id="dot_02" class="pin" cx="304" cy="272" r="3.6" fill="#60A5FA"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="220" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="220">2</text></g>
+    <polyline class="leader" points="320,336 206,314 188,314"/>
+    <circle id="dot_03" class="pin" cx="320" cy="336" r="3.6" fill="#FBBF24"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="314" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="314">3</text></g>
+    <polyline class="leader" points="326,406 206,404 188,404"/>
+    <circle id="dot_04" class="pin" cx="326" cy="406" r="3.6" fill="#60A5FA"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="404" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="404">4</text></g>
+    <polyline class="leader" points="308,496 206,492 188,492"/>
+    <circle id="dot_05" class="pin" cx="308" cy="496" r="3.6" fill="#60A5FA"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="180" cy="492" r="8" stroke="#60A5FA"/><text class="pin-num" x="180" y="492">5</text></g>
+    <polyline class="leader" points="460,146 594,120 612,120"/>
+    <circle id="dot_06" class="pin" cx="460" cy="146" r="3.6" fill="#F87171"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="120" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="120">6</text></g>
+    <polyline class="leader" points="526,204 594,202 612,202"/>
+    <circle id="dot_07" class="pin" cx="526" cy="204" r="3.6" fill="#60A5FA"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="202" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="202">7</text></g>
+    <polyline class="leader" points="494,272 594,282 612,282"/>
+    <circle id="dot_08" class="pin" cx="494" cy="272" r="3.6" fill="#F87171"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="282" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="282">8</text></g>
+    <polyline class="leader" points="468,330 594,364 612,364"/>
+    <circle id="dot_09" class="pin" cx="468" cy="330" r="3.6" fill="#FBBF24"/>
+    <g id="pin_09" class="pin-group"><circle class="pin-badge" cx="620" cy="364" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="364">9</text></g>
+    <polyline class="leader" points="492,424 594,456 612,456"/>
+    <circle id="dot_10" class="pin" cx="492" cy="424" r="3.6" fill="#F87171"/>
+    <g id="pin_10" class="pin-group"><circle class="pin-badge" cx="620" cy="456" r="8" stroke="#F87171"/><text class="pin-num" x="620" y="456">10</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="128" text-anchor="end" fill="#FFFFFF">Superior vena cava</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="224" text-anchor="end" fill="#FFFFFF">Right atrium</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="318" text-anchor="end" fill="#FFFFFF">Tricuspid valve</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="408" text-anchor="end" fill="#FFFFFF">Right ventricle</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="168" y="496" text-anchor="end" fill="#FFFFFF">Inferior vena cava</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="124" text-anchor="start" fill="#FFFFFF">Aortic arch</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="206" text-anchor="start" fill="#FFFFFF">Pulmonary artery</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="286" text-anchor="start" fill="#FFFFFF">Left atrium</text>
+    <text id="lbl_09" class="quiz-label" data-num="9" x="632" y="368" text-anchor="start" fill="#FFFFFF">Bicuspid (mitral) valve</text>
+    <text id="lbl_10" class="quiz-label" data-num="10" x="632" y="460" text-anchor="start" fill="#FFFFFF">Left ventricle (thick)</text>
+  </g>
+</svg>

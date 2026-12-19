@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="svg_title svg_desc" data-id="SVG-194" data-subject="Physics" data-topic="p_rot">
+  <title id="svg_title">Geostationary Satellite Orbit</title>
+  <desc id="svg_desc">Original dark-theme labelled MDCAT diagram: Geostationary Satellite Orbit. Equatorial 24-hour orbit with 3 satellites spaced 120° for global link Contains 8 hideable quiz labels.</desc>
+  <defs>
+    <style>
+      .title { font-weight: 700; font-size: 17.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .subtitle { font-weight: 400; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .badge-txt { font-weight: 700; font-size: 9.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: 0.6px; fill: #FBBF24; }
+      .footer { font-weight: 400; font-size: 10.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #94A3B8; }
+      .note { font-weight: 500; font-size: 11px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .axis-label { font-weight: 600; font-size: 12px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #E2E8F0; }
+      .tick { font-weight: 400; font-size: 10.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #CBD5E1; }
+      .sym { font-weight: 700; font-size: 11.5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .quiz-label { font-weight: 600; font-size: 11.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; }
+      .leader { stroke: #94A3B8; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pin { stroke: #0F172A; stroke-width: 1.3; }
+      .pin-badge { fill: #0F172A; fill-opacity: 0.78; stroke-width: 1.35; }
+      .pin-num { font-weight: 700; font-size: 9.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <marker id="arr_amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#FBBF24"/></marker>
+    <marker id="arr_lime" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#A3E635"/></marker>
+    <marker id="arr_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+    <marker id="arr_s_pink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 z" fill="#F472B6"/></marker>
+  </defs>
+  <g id="layer_chrome">
+    <rect x="20" y="16" width="72" height="21" rx="10.5" fill="#FBBF24" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+    <text class="badge-txt" x="56" y="30" text-anchor="middle">PHYSICS</text>
+    <text class="tick" x="780" y="30" text-anchor="end">SVG-194 · p_rot</text>
+    <text class="title" x="400" y="29" text-anchor="middle">Geostationary Satellite Orbit</text>
+    <text class="subtitle" x="400" y="48" text-anchor="middle">Equatorial 24-hour orbit with 3 satellites spaced 120° for global link</text>
+    <line x1="20" y1="57" x2="780" y2="57" stroke="#64748B" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="20" y1="567" x2="780" y2="567" stroke="#64748B" stroke-opacity="0.3" stroke-width="1"/>
+    <text class="footer" x="400" y="584" text-anchor="middle">Physics · Rotational and Circular Motion · Quiz mode hides numbered labels</text>
+  </g>
+  <g id="layer_diagram">
+    <circle cx="216" cy="118" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="242" cy="166" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="566" cy="128" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="582" cy="210" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="222" cy="468" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="576" cy="462" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="310" cy="108" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="496" cy="488" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="206" cy="250" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="590" cy="344" r="1.4" stroke="none" stroke-width="0" fill="#F1F5F9" fill-opacity="0.45"/>
+    <circle cx="400" cy="306" r="176" stroke="#FBBF24" stroke-width="7" fill="none" opacity="0.12"/>
+    <circle cx="400" cy="306" r="176" stroke="#FBBF24" stroke-width="2.4" fill="#FBBF24" fill-opacity="0.03"/>
+    <polygon points="400,130 355.6,293.98 400,306 444.4,293.98" stroke="#34D399" stroke-width="0.95" fill="#34D399" fill-opacity="0.11" stroke-linejoin="round" stroke-dasharray="4,3" stroke-opacity="0.65"/>
+    <polygon points="247.58,394 411.79,350.46 400,306 367.39,273.56" stroke="#38BDF8" stroke-width="0.95" fill="#38BDF8" fill-opacity="0.11" stroke-linejoin="round" stroke-dasharray="4,3" stroke-opacity="0.65"/>
+    <polygon points="552.42,394 432.61,273.56 400,306 388.21,350.46" stroke="#2DD4BF" stroke-width="0.95" fill="#2DD4BF" fill-opacity="0.11" stroke-linejoin="round" stroke-dasharray="4,3" stroke-opacity="0.65"/>
+    <polygon points="400,130 247.58,394 552.42,394" stroke="#94A3B8" stroke-width="0.85" fill="none" stroke-linejoin="round" stroke-dasharray="3,5" opacity="0.4"/>
+    <polygon points="400,306 400,212 391.81,212.36 383.68,213.43 375.67,215.2 367.85,217.67 360.27,220.81 353,224.59 346.08,229 339.58,233.99 333.53,239.53 327.99,245.58 323,252.08 318.59,259 314.81,266.27 311.67,273.85 309.2,281.67 307.43,289.68 306.36,297.81 306,306 306.36,314.19 307.43,322.32 309.2,330.33 311.67,338.15 314.81,345.73 318.59,353" stroke="none" stroke-width="0" fill="#A78BFA" fill-opacity="0.06" stroke-linejoin="round"/>
+    <polyline points="400,212 391.81,212.36 383.68,213.43 375.67,215.2 367.85,217.67 360.27,220.81 353,224.59 346.08,229 339.58,233.99 333.53,239.53 327.99,245.58 323,252.08 318.59,259 314.81,266.27 311.67,273.85 309.2,281.67 307.43,289.68 306.36,297.81 306,306 306.36,314.19 307.43,322.32 309.2,330.33 311.67,338.15 314.81,345.73 318.59,353" stroke="#A78BFA" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="400" cy="306" r="74" stroke="#38BDF8" stroke-width="1.7" fill="none" stroke-dasharray="5,4"/>
+    <circle cx="458.31" cy="351.56" r="3.8" stroke="#F1F5F9" stroke-width="1" fill="#38BDF8"/>
+    <circle cx="400" cy="306" r="51" stroke="#38BDF8" stroke-width="1" fill="#38BDF8" fill-opacity="0.09" opacity="0.55"/>
+    <circle cx="400" cy="306" r="46" stroke="#60A5FA" stroke-width="2.2" fill="#60A5FA" fill-opacity="0.3"/>
+    <path d="M 382 284 C 383 280, 390.33 273.67, 396 274 C 401.67 274.33, 413.67 281.67, 416 286 C 418.33 290.33, 414.33 298, 410 300 C 405.67 302, 394.67 300.67, 390 298 C 385.33 295.33, 381 288, 382 284 Z" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 372 310 C 374 307.67, 384.67 310.33, 388 314 C 391.33 317.67, 394 329.67, 392 332 C 390 334.33, 379.33 331.67, 376 328 C 372.67 324.33, 370 312.33, 372 310 Z" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 414 312 C 417.17 308.33, 428.67 305.67, 431 308 C 433.33 310.33, 431.17 322.33, 428 326 C 424.83 329.67, 414.33 332.33, 412 330 C 409.67 327.67, 410.83 315.67, 414 312 Z" stroke="#34D399" stroke-width="1" fill="#34D399" fill-opacity="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="400" cy="306" r="3" stroke="#F1F5F9" stroke-width="1" fill="#FFFFFF"/>
+    <polyline points="378.15,279.95 375.58,282.34 373.27,284.98 371.25,287.85 369.54,290.9 368.14,294.12 367.09,297.46 366.39,300.89 366.04,304.38 366.05,307.89 366.43,311.37 367.16,314.8 368.24,318.13 369.66,321.34 371.4,324.38 373.44,327.23 375.77,329.85 378.35,332.22 381.17,334.31 384.18,336.1 387.36,337.56 390.68,338.7" stroke="#A3E635" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="390.68" y1="338.7" x2="394.1" y2="339.48" stroke="#A3E635" stroke-width="2" stroke-linecap="round" marker-end="url(#arr_lime)"/>
+    <line x1="400" y1="306" x2="442.02" y2="287.29" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="444.02" y1="286.29" x2="558.78" y2="235.41" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr_pink)" marker-start="url(#arr_s_pink)"/>
+    <line x1="382" y1="130" x2="328" y2="130" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr_amber)"/>
+    <polygon points="395.5,139 395.5,159 404.5,159 404.5,139" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.45" stroke-linejoin="round"/>
+    <polygon points="395.5,121 395.5,101 404.5,101 404.5,121" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.45" stroke-linejoin="round"/>
+    <polygon points="392.5,137.5 392.5,122.5 407.5,122.5 407.5,137.5" stroke="#FBBF24" stroke-width="1.6" fill="#FBBF24" fill-opacity="0.55" stroke-linejoin="round"/>
+    <circle cx="400" cy="130" r="2.5" stroke="#FFFFFF" stroke-width="0.9" fill="#FFFFFF"/>
+    <polygon points="257.62,393.4 274.94,383.4 270.44,375.6 253.12,385.6" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.45" stroke-linejoin="round"/>
+    <polygon points="242.04,402.4 224.71,412.4 220.21,404.6 237.54,394.6" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.45" stroke-linejoin="round"/>
+    <polygon points="257.82,396.75 244.83,404.25 237.33,391.25 250.32,383.75" stroke="#FBBF24" stroke-width="1.6" fill="#FBBF24" fill-opacity="0.55" stroke-linejoin="round"/>
+    <circle cx="247.58" cy="394" r="2.5" stroke="#FFFFFF" stroke-width="0.9" fill="#FFFFFF"/>
+    <polygon points="546.88,385.6 529.56,375.6 525.06,383.4 542.38,393.4" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.45" stroke-linejoin="round"/>
+    <polygon points="562.46,394.6 579.79,404.6 575.29,412.4 557.96,402.4" stroke="#38BDF8" stroke-width="1.3" fill="#38BDF8" fill-opacity="0.45" stroke-linejoin="round"/>
+    <polygon points="549.68,383.75 562.67,391.25 555.17,404.25 542.18,396.75" stroke="#FBBF24" stroke-width="1.6" fill="#FBBF24" fill-opacity="0.55" stroke-linejoin="round"/>
+    <circle cx="552.42" cy="394" r="2.5" stroke="#FFFFFF" stroke-width="0.9" fill="#FFFFFF"/>
+    <rect x="176" y="513.5" width="448" height="25" rx="12.5" stroke="#94A3B8" stroke-width="1.05" fill="#FFFFFF" fill-opacity="0.06" stroke-opacity="0.5"/>
+  </g>
+  <g id="layer_annotations">
+    <text x="328" y="254" class="sym" text-anchor="middle" fill="#A78BFA" font-size="10.2px" style="font-size:10.2px">120°</text>
+    <text x="408" y="309" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.8px" style="font-size:8.8px">N</text>
+    <text x="424" y="291" class="tick" text-anchor="middle" fill="#FFFFFF" font-size="8.6px" style="font-size:8.6px">R_E</text>
+    <text x="512" y="250" class="sym" text-anchor="middle" fill="#F472B6" font-size="9.4px" transform="rotate(-24 512 250)" style="font-size:9.4px">h ≈ 36,000 km</text>
+    <text x="354" y="120" class="tick" text-anchor="middle" fill="#FBBF24" font-size="9px" style="font-size:9px">v ≈ 3.07 km s⁻¹</text>
+    <text x="400" y="111" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9px" style="font-size:9px">SAT-1</text>
+    <text x="233.58" y="418" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9px" style="font-size:9px">SAT-2</text>
+    <text x="566.42" y="418" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="9px" style="font-size:9px">SAT-3</text>
+    <text x="400" y="96" class="tick" text-anchor="middle" fill="#94A3B8" font-size="9.4px" style="font-size:9.4px">Polar View Above Equator (not to scale)</text>
+    <text x="400" y="529.61" class="sym" text-anchor="middle" fill="#F1F5F9" font-size="10.3px" style="font-size:10.3px">r ≈ 4.23 × 10⁷ m   ·   h ≈ 35,786 km   ·   T = 24 h   ·   120° = full equator</text>
+  </g>
+  <g id="layer_leaders">
+    <polyline class="leader" points="280.32,177.52 206,174 188,174"/>
+    <circle id="dot_01" class="pin" cx="280.32" cy="177.52" r="3.6" fill="#FBBF24"/>
+    <g id="pin_01" class="pin-group"><circle class="pin-badge" cx="180" cy="174" r="8" stroke="#FBBF24"/><text class="pin-num" x="180" y="174">1</text></g>
+    <polyline class="leader" points="318,268 206,246 188,246"/>
+    <circle id="dot_02" class="pin" cx="318" cy="268" r="3.6" fill="#A78BFA"/>
+    <g id="pin_02" class="pin-group"><circle class="pin-badge" cx="180" cy="246" r="8" stroke="#A78BFA"/><text class="pin-num" x="180" y="246">2</text></g>
+    <polyline class="leader" points="366,318 206,322 188,322"/>
+    <circle id="dot_03" class="pin" cx="366" cy="318" r="3.6" fill="#A3E635"/>
+    <g id="pin_03" class="pin-group"><circle class="pin-badge" cx="180" cy="322" r="8" stroke="#A3E635"/><text class="pin-num" x="180" y="322">3</text></g>
+    <polyline class="leader" points="293.58,382 206,408 188,408"/>
+    <circle id="dot_04" class="pin" cx="293.58" cy="382" r="3.6" fill="#38BDF8"/>
+    <g id="pin_04" class="pin-group"><circle class="pin-badge" cx="180" cy="408" r="8" stroke="#38BDF8"/><text class="pin-num" x="180" y="408">4</text></g>
+    <polyline class="leader" points="424,130 594,130 612,130"/>
+    <circle id="dot_05" class="pin" cx="424" cy="130" r="3.6" fill="#FBBF24"/>
+    <g id="pin_05" class="pin-group"><circle class="pin-badge" cx="620" cy="130" r="8" stroke="#FBBF24"/><text class="pin-num" x="620" y="130">5</text></g>
+    <polyline class="leader" points="514,255 594,228 612,228"/>
+    <circle id="dot_06" class="pin" cx="514" cy="255" r="3.6" fill="#F472B6"/>
+    <g id="pin_06" class="pin-group"><circle class="pin-badge" cx="620" cy="228" r="8" stroke="#F472B6"/><text class="pin-num" x="620" y="228">6</text></g>
+    <polyline class="leader" points="461.31,351.56 594,340 612,340"/>
+    <circle id="dot_07" class="pin" cx="461.31" cy="351.56" r="3.6" fill="#38BDF8"/>
+    <g id="pin_07" class="pin-group"><circle class="pin-badge" cx="620" cy="340" r="8" stroke="#38BDF8"/><text class="pin-num" x="620" y="340">7</text></g>
+    <polyline class="leader" points="428,340 594,420 612,420"/>
+    <circle id="dot_08" class="pin" cx="428" cy="340" r="3.6" fill="#60A5FA"/>
+    <g id="pin_08" class="pin-group"><circle class="pin-badge" cx="620" cy="420" r="8" stroke="#60A5FA"/><text class="pin-num" x="620" y="420">8</text></g>
+  </g>
+  <g id="layer_labels">
+    <text id="lbl_01" class="quiz-label" data-num="1" x="168" y="178" text-anchor="end" fill="#FFFFFF">GEO ring (T = 24 h)</text>
+    <text id="lbl_02" class="quiz-label" data-num="2" x="168" y="250" text-anchor="end" fill="#FFFFFF">120° angular spacing</text>
+    <text id="lbl_03" class="quiz-label" data-num="3" x="168" y="326" text-anchor="end" fill="#FFFFFF">West → East spin</text>
+    <text id="lbl_04" class="quiz-label" data-num="4" x="168" y="412" text-anchor="end" fill="#FFFFFF" font-size="11.6px" style="font-size:11.6px">Coverage cone (&gt;120°)</text>
+    <text id="lbl_05" class="quiz-label" data-num="5" x="632" y="134" text-anchor="start" fill="#FFFFFF">Satellite (SAT-1)</text>
+    <text id="lbl_06" class="quiz-label" data-num="6" x="632" y="232" text-anchor="start" fill="#FFFFFF" font-size="11.6px" style="font-size:11.6px">Altitude h ≈ 36,000 km</text>
+    <text id="lbl_07" class="quiz-label" data-num="7" x="632" y="344" text-anchor="start" fill="#FFFFFF">Inner LEO (7.9 km s⁻¹)</text>
+    <text id="lbl_08" class="quiz-label" data-num="8" x="632" y="424" text-anchor="start" fill="#FFFFFF" font-size="11.6px" style="font-size:11.6px">Earth (R_E = 6,400 km)</text>
+  </g>
+</svg>
