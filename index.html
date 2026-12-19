@@ -1611,7 +1611,10 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
    5. A personal deal from the Instagram chat (13.14): the link carries ?deal=CODE. The phone asks GET /deal for its real
       days, passes and deadline and shows it like the owner's offer (whichever gives more days). Once a pass is waiting
       or open (adapter waitTid() / tid()), POST /deal/use ties the code to that Transaction ID; the days arrive through
-      the same "bonus" as item 3. */
+      the same "bonus" as item 3.
+      19 Dec 2026 (Checkout 2.0): a deal link opened on Home (slot #s9 on screen, so never over a first-visit screen) by
+      a phone with no pass open or waiting goes straight to the passes page with the deal's longest pass picked, once per
+      opening of the link. */
 (function () {
   const C = () => window.SELL9 || null;
   const get = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
@@ -1761,9 +1764,20 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
     if (el.dataset.h !== html) { el.dataset.h = html; el.innerHTML = html; }
   }
   // ---------------------------------------------------------------- 5. the chat's deal
+  let dealFresh = false;
   function dealTake() {
     let code = ''; try { code = (new URLSearchParams(location.search).get('deal') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 12); } catch (e) { }
     if (code && (get('sl9_deal') || {}).code !== code) put('sl9_deal', { code, at: Date.now() });
+    if (code) dealFresh = true;
+  }
+  // the link from the chat is an ask to buy: open the passes on the deal's pass, once
+  function dealOpen() {
+    if (!dealFresh) return;
+    const c = C(), o = dealOffer();
+    if (!c || !o || !o.best) return;
+    dealFresh = false;                       // one try per opening of the link, never later in the visit
+    if (!document.getElementById('s9')) return;
+    try { if (c.active() || c.waiting()) return; c.openPasses(o.best.id); } catch (e) { }
   }
   function dealLook() {
     const d = get('sl9_deal'), b = base(); if (!d || !b) return;
@@ -1775,9 +1789,10 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
         const cur = get('sl9_deal'); if (!cur || cur.code !== d.code) return;
         if (!o || !o.ok) { if (o && o.error) put('sl9_deal', null); draw(); return; }
         cur.info = { app: o.app, days: +o.days || 0, months: o.months || [], until: +o.until || 0, used: !!o.used };
-        put('sl9_deal', cur); draw();
+        put('sl9_deal', cur); draw(); dealOpen();
       }).catch(() => { });
     }
+    if (d.info) dealOpen();
     dealUse();
   }
   function dealUse() {
@@ -5930,8 +5945,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":601,"p_work":524,"p_rot":60,"p_fluid":48,"p_wave":815,"p_thermo":8,"p_estat":296,"p_curr":851,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":241,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":872,"l_prob":1932,"c_thermo":1564,"c_elec":21,"e_punct":1046,"e_vocab":105,"e_tense":1269,"e_prep":78,"e_agree":1301,"e_correct":761,"l_deduct":1533,"l_crit":42,"b_inher":1572,"b_evo":32,"b_mol":1388,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":266,"p_elec":82};
-EXAM.qWritten = 9198; EXAM.qGen = 18307; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
+EXAM.genCount = {"p_vec":5,"p_force":595,"p_work":523,"p_rot":60,"p_fluid":48,"p_wave":788,"p_thermo":8,"p_estat":305,"p_curr":841,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":239,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":885,"l_prob":1901,"c_thermo":1594,"c_elec":21,"e_punct":1097,"e_vocab":105,"e_tense":1269,"e_prep":78,"e_agree":1307,"e_correct":779,"l_deduct":1424,"l_crit":42,"b_inher":1538,"b_evo":32,"b_mol":1451,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":261,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18270; EXAM.qPast = 4464; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
