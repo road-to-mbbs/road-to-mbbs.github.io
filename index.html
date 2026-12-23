@@ -230,11 +230,11 @@ header .ib.rf.spin svg{animation:rfspin .8s linear infinite}@keyframes rfspin{to
 /* Road to MBBS 4: premium notes, diagrams, the sidebar (v4.js) */
 .n4h .row.g{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.st4{color:var(--pri);letter-spacing:1px;font-size:.72rem}.st4 i{color:rgba(var(--pri-rgb),.25);font-style:normal}
 .n4top{border:1px solid}.ov4{font-size:1rem;line-height:1.55;margin:8px 0}.tools4{display:flex;flex-wrap:wrap;gap:8px}.tools4 .on4{background:rgba(45,212,191,.2)}
-.n4s h3{color:#2dd4bf}.n4l{margin:0;padding-left:18px}.n4l li{margin:7px 0;line-height:1.5;border-radius:8px;padding:2px 4px;transition:background .2s}
+.n4s h3{color:var(--pri)}.n4l{margin:0;padding-left:18px}.n4l li{margin:7px 0;line-height:1.5;border-radius:8px;padding:2px 4px;transition:background .2s}
 .n4l li.hl4{background:rgba(var(--pri-rgb),.22);box-shadow:inset 3px 0 0 var(--pri)}
 .k4{color:var(--pri-h);font-weight:700}.cover4 .k4{color:transparent;background:rgba(45,212,191,.22);border-radius:6px;padding:0 4px;cursor:pointer;user-select:none;border-bottom:2px dashed #2dd4bf}
 .cover4 .k4.rv4{color:var(--pri-h);background:rgba(var(--pri-rgb),.15);border-bottom-color:transparent}
-.tbw4{overflow-x:auto}.tb4{width:100%;border-collapse:collapse;font-size:.86rem}.tb4 th{background:rgba(45,212,191,.14);color:#87ecdc;text-align:left;padding:8px 8px}.tb4 td{padding:7px 8px;border-top:1px solid rgba(var(--tx-rgb),.07);vertical-align:top}.tb4 td.n{color:#ffb4ad;font-weight:700}.tb4 td.y{color:#7fe3a9}
+.tbw4{overflow-x:auto}.tb4{width:100%;border-collapse:collapse;font-size:.86rem}.tb4 th{background:rgba(45,212,191,.14);color:var(--pri-h);text-align:left;padding:8px 8px}.tb4 td{padding:7px 8px;border-top:1px solid rgba(var(--tx-rgb),.07);vertical-align:top}.tb4 td.n{color:#ffb4ad;font-weight:700}.tb4 td.y{color:#7fe3a9}
 .d4{width:100%;height:auto;display:block;margin:6px 0}.dg4 .blur4{filter:blur(6px);pointer-events:none}
 .mn4 .mnr4{padding:8px 0;border-top:1px solid rgba(var(--tx-rgb),.06)}.mn4 .mnr4 b{color:var(--pri-h);display:block}.tr4{border:1px solid rgba(var(--err-rgb),.35);background:linear-gradient(160deg,rgba(var(--err-rgb),.1),transparent 70%)}
 .ol4 ol{padding-left:20px;margin:0}.ol4 li{margin:6px 0;line-height:1.45}.lock4{border:1px solid rgba(var(--pri-rgb),.5)}
@@ -247,7 +247,7 @@ header .ib.rf.spin svg{animation:rfspin .8s linear infinite}@keyframes rfspin{to
 .pred4 .big4{font-size:3.4rem;font-weight:800;color:var(--pri-h)}.pred4 .big4 small{font-size:1rem;color:var(--fg2)}
 .pt4{display:grid;grid-template-columns:repeat(18,1fr);gap:2px;margin:8px 0}.pt4 i{font-style:normal;background:rgba(45,212,191,.14);border-radius:4px;font-size:.6rem;text-align:center;padding:2px 0;font-weight:700;line-height:1.1}.pt4 i small{display:block;font-size:.45rem;opacity:.7;font-weight:500}
 .ibx4{border:1px solid rgba(var(--pri-rgb),.45)}.ibrow4{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px dashed rgba(var(--pri-rgb),.55);border-radius:14px;padding:10px 12px;margin:8px 0 4px}.ibrow4 .mono{font-weight:700;letter-spacing:.04em;word-break:break-all}
-.save4{display:block;color:#7fe3a9;font-weight:700;font-size:.76rem;margin-top:4px}.proof4{background:rgba(var(--ok-rgb),.1);border:1px solid rgba(var(--ok-rgb),.35);border-radius:14px;padding:10px 12px;margin:0 0 12px;font-size:.88rem}
+.save4{display:block;color:var(--ok);font-weight:700;font-size:.76rem;margin-top:4px}.proof4{background:rgba(var(--ok-rgb),.1);border:1px solid rgba(var(--ok-rgb),.35);border-radius:14px;padding:10px 12px;margin:0 0 12px;font-size:.88rem}
 /* the sidebar */
 .mb4{margin-right:4px}.sb4bg{position:fixed;inset:0;background:rgba(var(--tx-rgb),.55);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
 .sb4{position:fixed;top:0;left:0;bottom:0;width:min(84vw,330px);background:linear-gradient(180deg,#0b1f22,#060c0d);border-right:1px solid rgba(45,212,191,.25);transform:translateX(-102%);transition:transform .28s cubic-bezier(.2,.8,.2,1);z-index:61;overflow-y:auto;padding:18px 12px calc(18px + env(safe-area-inset-bottom))}
@@ -693,6 +693,12 @@ main.enter,main{animation:in7 .2s ease both}
 .ring4{background:conic-gradient(var(--pri) calc(var(--p)*1%),var(--subtle) 0)}.ring4::before{background:var(--surface)}.ring4 b{color:var(--tx)}
 .ring:before{background:var(--surface)}
 .xhero{background:var(--surface);border:1px solid var(--pro-bd);box-shadow:var(--sh-card);color:var(--tx)}
+
+/* 8.1 / 4.19 (23 Dec 2026): words nobody could read, found by tests/contrast.cjs. An old ".big span" rule greyed the words
+   of every large button with an icon; the numbers on the dark top card sat on a light tile; white on bright teal in dark */
+.btn7 .emo7w,.btn .emo7w,.b8 .emo7w{color:inherit}
+.hh7 .stats7>div{background:rgba(255,255,255,.10)}
+#b9 .go{color:var(--on-pri,#fff)}
 </style>
 <script>try{var t=localStorage.getItem('theme7');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <script>/* Arriving from the old address (roadtokakul.github.io/mbbs/, until Dec 2026). That page sends this phone's saved
@@ -2311,7 +2317,8 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
   function ink(el) {
     try {
       const m = /rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(getComputedStyle(el).backgroundColor); if (!m) return;
-      const l = (0.299 * m[1] + 0.587 * m[2] + 0.114 * m[3]) / 255, c = l > 0.6 ? '#111' : '#fff';
+      const f = x => { x /= 255; return x <= .03928 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); };
+      const l = .2126 * f(m[1]) + .7152 * f(m[2]) + .0722 * f(m[3]), c = l > 0.2 ? '#111' : '#fff';   // whichever reads better (white on teal was 2:1)
       if (el.style.color !== c) el.style.color = c;
     } catch (e) { }
   }
@@ -6200,8 +6207,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":606,"p_work":522,"p_rot":60,"p_fluid":48,"p_wave":826,"p_thermo":8,"p_estat":301,"p_curr":845,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":244,"c_gas":241,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":864,"l_prob":1901,"c_thermo":1604,"c_elec":21,"e_punct":1055,"e_vocab":105,"e_tense":1255,"e_prep":78,"e_agree":1293,"e_correct":754,"l_deduct":1462,"l_crit":42,"b_inher":1548,"b_evo":32,"b_mol":1430,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":261,"p_elec":82};
-EXAM.qWritten = 9198; EXAM.qGen = 18243; EXAM.qPast = 4436; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240; EXAM.fl10 = "f78752b966"; EXAM.fl10n = 323; EXAM.fl10ch = 64; EXAM.fl10lo = 326;
+EXAM.genCount = {"p_vec":5,"p_force":593,"p_work":533,"p_rot":60,"p_fluid":48,"p_wave":817,"p_thermo":8,"p_estat":289,"p_curr":835,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":243,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":850,"l_prob":1872,"c_thermo":1575,"c_elec":21,"e_punct":1078,"e_vocab":105,"e_tense":1259,"e_prep":78,"e_agree":1305,"e_correct":783,"l_deduct":1490,"l_crit":42,"b_inher":1597,"b_evo":32,"b_mol":1409,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":259,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18260; EXAM.qPast = 4436; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240; EXAM.fl10 = "6a2c1787e5"; EXAM.fl10n = 361; EXAM.fl10ch = 64; EXAM.fl10lo = 326;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
