@@ -978,6 +978,94 @@ main.enter,main{animation:in7 .2s ease both}
       .catch(() => { SRC9.tried = Date.now(); ls.set('src9', SRC9); });   // an older backend: again in 12 hours
   }
 
+  /* v6 (backend 13.91, Dec 2026): what a student sends goes to our own backend, and an answer comes back to this phone.
+     window.log9(o) takes one thing the app has to say ({kind, plan, note, name, course}: question, qreport, report, push,
+     story, event) and sends everything of the next 4 seconds in ONE call (POST /log). The Google Form that took these had
+     grown too long for the studio to read. log9 answers true when it took the thing; payments and chat are not its
+     business (false: the app sends them as before). What could not be delivered goes to window.log9back(o), the app's
+     old way. Notes: GET /notes when the app opens or comes back - the team's private answer to this one student. */
+  const LOG9 = /^(question|qreport|report|push|story|event)$/;
+  let logQ = [], logT = 0;
+  window.log9 = o => {
+    if (!o || !LOG9.test(o.kind || '')) return false;
+    logQ.push({ kind: o.kind, plan: String(o.plan || ''), note: String(o.note || ''), name: String(o.name || ''), course: String(o.course || '') });
+    if (!logT) logT = setTimeout(() => sendLog(), 4000);
+    return true;
+  };
+  function sendLog(leaving) {
+    clearTimeout(logT); logT = 0;
+    const c = C(), a = api(); let dev = ''; try { dev = ((c && c.me()) || {}).dev || ''; } catch (e) { }
+    if (!logQ.length) return;
+    // not delivered: a count goes the old way; a student's own words are kept on the phone and sent again at the next opening
+    const items = logQ.splice(0, 25), back = () => items.forEach(o => {
+      if (o.kind !== 'event' && (o.x = (o.x || 0) + 1) < 5) { const k = ls.get('log9q') || []; k.push(o); ls.set('log9q', k.slice(-20)); return; }
+      try { if (window.log9back) window.log9back(o); } catch (e) { } });
+    if (!a || !dev) {                                          // the backend's address comes with the live pack
+      if (!leaving && (sendLog.n = (sendLog.n || 0) + 1) < 5) { logQ = items.concat(logQ); logT = setTimeout(() => sendLog(), 4000); } else back();
+      return;
+    }
+    const body = JSON.stringify({ app: c.app, dev, items });
+    if (leaving && navigator.sendBeacon) { try { if (navigator.sendBeacon(a + '/log', body)) return; } catch (e) { } }
+    fetch(a + '/log', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: body.length < 60000 })
+      .then(r => { if (!r.ok) back(); }).catch(back);
+    if (logQ.length) logT = setTimeout(() => sendLog(), 500);
+  }
+
+  /* The same steps in every app, once a day per phone: came (the page was on screen), in (past the "open in Chrome" or
+     install screen), start (picked a course, board or job, or answered something). Until now Road to Kakul and Road to
+     MBBS counted only phones that had started and Sarkari every phone, even behind that screen, so nobody could see where
+     students stop. BOARD9.started() says whether this phone has started; BOARD9.hello() tells the backend it is here. */
+  const stepDay = () => new Date(Date.now() + 5 * 3600e3).toISOString().slice(0, 10);
+  let stepsDone = '';
+  function steps() {
+    const c = C(), d = stepDay(); if (!c || document.hidden || stepsDone === d) return;
+    let st = ls.get('step9') || {}; if (st.d !== d) st = { d };
+    const mark = (k, note) => { if (st[k]) return; st[k] = 1; ls.set('step9', st); window.log9({ kind: 'event', plan: (c.app === 'rtk' ? '' : c.app + '_') + k, note });
+      if (k !== 'came' && c.hello) try { c.hello(); } catch (e) { } };
+    const gate = document.getElementById('gate');
+    mark('came', gate ? 'gate:' + (window.gateVia || '') : 'page'); if (gate) return;
+    mark('in', 'page');
+    let on = false; try { on = !!(c.started && c.started()); } catch (e) { }
+    if (on) { mark('start', 'page'); stepsDone = d; }
+  }
+
+  let noteAt = 0;
+  function notes(gap) {
+    const c = C(), a = api(); if (!c || !a || Date.now() - noteAt < gap) return;
+    let dev = ''; try { dev = (c.me() || {}).dev || ''; } catch (e) { } if (!dev) return;
+    noteAt = Date.now();
+    fetch(a + '/notes?app=' + c.app + '&dev=' + encodeURIComponent(dev), { cache: 'no-store' }).then(r => r.json())
+      .then(o => { if (o && o.ok && (o.items || []).length) showNote(o.items); }).catch(() => { });
+  }
+  function showNote(items) {
+    const n = items[0]; if (!n || document.getElementById('n9')) return;
+    if (document.getElementById('gate')) { noteAt = 0; return; }        // the "open in Chrome" screen comes first
+    style();
+    let ur = false; try { ur = document.documentElement.dir === 'rtl' || document.documentElement.lang === 'ur' || window.PAY9.lang() === 'ur'; } catch (e) { }
+    const T = ur ? { k: 'یہ صرف آپ کو نظر آ رہا ہے', h: 'ٹیم کا پیغام', y: 'آپ نے لکھا تھا: ', r: 'جواب دیں', s: 'بھیجیں', ok: 'ٹھیک ہے', p: 'اپنا جواب لکھیں' }
+      : { k: 'ONLY YOU SEE THIS', h: 'A note from the team', y: 'You wrote: ', r: 'Reply', s: 'Send', ok: 'OK', p: 'Write your reply' };
+    const c = C(), el = document.createElement('div'); el.id = 'n9'; if (ur) el.dir = 'rtl'; el.className = 'notr'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', T.h);
+    el.innerHTML = '<div class="bx"><small>' + T.k + '</small><h3>' + T.h + '</h3>' + (n.q ? '<p class="q">' + T.y + '<bdi>“' + esc(n.q) + '”</bdi></p>' : '')
+      + '<p class="tx" dir="auto">' + esc(n.text).replace(/\n/g, '<br>') + '</p><div class="rp" hidden><textarea rows="3" maxlength="400" aria-label="' + T.p + '" placeholder="' + T.p + '"></textarea></div>'
+      + '<div class="bt"><button type="button" class="gh" data-n9="reply">' + T.r + '</button><button type="button" class="ok" data-n9="ok">' + T.ok + '</button></div></div>';
+    document.body.appendChild(el);
+    const ok = el.querySelector('.ok'); let dev = ''; try { dev = (c.me() || {}).dev || ''; } catch (e) { }
+    // a filled button gets the text colour that can be read on it
+    try { const m = getComputedStyle(ok).backgroundColor.match(/[\d.]+/g).map(Number), l = v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }; ok.style.color = .2126 * l(m[0]) + .7152 * l(m[1]) + .0722 * l(m[2]) > .3 ? '#10151d' : '#fff'; } catch (e) { }
+    const done = () => { fetch(api() + '/notes/seen', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ app: c.app, dev, id: n.id }) }).catch(() => { });
+      el.remove(); if (items.length > 1) setTimeout(() => showNote(items.slice(1)), 400); };
+    el.addEventListener('click', e => {
+      const b = e.target.closest('[data-n9]'); if (!b) return; e.stopPropagation();
+      const rp = el.querySelector('.rp'), ta = el.querySelector('textarea');
+      if (b.dataset.n9 === 'reply') {
+        if (rp.hidden) { rp.hidden = false; b.textContent = T.s; ta.focus(); return; }
+        const t = ta.value.trim(); if (t.length < 2) { ta.focus(); return; }
+        window.log9({ kind: 'question', plan: 'Reply to the team', note: t }); sendLog();
+      }
+      done();
+    });
+  }
+
   const css = `.b9{--b9fg:var(--fg,var(--ink,#1b2420));--b9mu:var(--mute,#6b7a72);--b9ln:var(--line,rgba(127,127,127,.18));--b9ac:var(--ac,#2a9d5c);--b9ac2:var(--ac2,var(--ac,#2a9d5c));--b9tint:var(--acx,var(--acs,rgba(127,127,127,.12)));--b9gold:var(--gold,#c99a2e);--b9ok:var(--green,var(--good,var(--ac,#2a9d5c)));
 margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,#fff);color:var(--b9fg);border:1px solid var(--b9ln);box-shadow:var(--sh,0 4px 14px rgba(0,0,0,.08));font-size:14px}
 .b9 *{box-sizing:border-box}.b9 .h{padding:14px 16px 8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -1001,7 +1089,14 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
 .a9 .it img{width:72px;height:96px;object-fit:cover;border-radius:8px;flex:none;background:rgba(127,127,127,.2)}.a9 .it div{flex:1;min-width:0;font-size:13px;line-height:1.4}
 .a9 .it b{display:block;font-size:14px}.a9 .st{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:8px;font-size:11px;font-weight:800}
 .a9 .op{background:var(--green,var(--good,#16a34a));color:#fff}.a9 .ur{background:var(--red,var(--bad,#e5484d));color:#fff;animation:b9p 1.6s infinite}.a9 .cl{background:#888;color:#fff}.a9 .it.x{opacity:.5}
-.a9 .ft{padding:6px 14px 12px;font-size:11px;color:var(--mute,inherit)}`;
+.a9 .ft{padding:6px 14px 12px;font-size:11px;color:var(--mute,inherit)}
+#n9{position:fixed;inset:0;z-index:9000;display:flex;align-items:flex-end;justify-content:center;background:rgba(4,8,14,.6);padding:14px;font-size:15px}
+#n9 .bx{width:100%;max-width:520px;max-height:86vh;overflow:auto;background:var(--card,#fff);color:var(--fg,var(--ink,var(--tx,#1b2420)));border:1px solid var(--line,rgba(127,127,127,.25));border-radius:18px;padding:18px 18px 16px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+#n9 small{display:block;font-size:11px;letter-spacing:.08em;font-weight:700;opacity:.75}#n9 h3{margin:4px 0 10px;font-size:20px}#n9 p{margin:0 0 12px;line-height:1.5}
+#n9 .q{opacity:.8;font-size:13px;border-inline-start:3px solid var(--ac,#2a9d5c);padding-inline-start:10px}#n9 .tx{overflow-wrap:anywhere}#n9 h3,#n9 p,#n9 small{text-align:start}
+#n9 textarea{width:100%;box-sizing:border-box;border-radius:12px;border:1px solid var(--line,rgba(127,127,127,.35));background:transparent;color:inherit;font:inherit;font-size:16px;padding:10px;margin-bottom:12px}
+#n9 .bt{display:flex;gap:10px}#n9 button{flex:1;min-height:46px;border-radius:12px;font:inherit;font-weight:700;cursor:pointer}
+#n9 .ok{background:var(--ac,#2a9d5c);border:0}#n9 .gh{background:transparent;color:inherit;border:1px solid var(--line,rgba(127,127,127,.4))}`;
 
   function style() { if (document.getElementById('b9css')) return; const s = document.createElement('style'); s.id = 'b9css'; s.textContent = css; document.head.appendChild(s); }
   const api = () => { const c = C(); const a = c && (typeof c.api === 'function' ? c.api() : c.api); return a ? String(a).replace(/\/+$/, '') : ''; };
@@ -1156,6 +1251,10 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
   new MutationObserver(watch).observe(document.documentElement, { childList: true, subtree: true });
   setTimeout(() => { send(); sendSrc(); if (document.getElementById('b9')) load(0); watch(); }, 3000);
   setTimeout(sendSrc, 20000);   // the backend address can arrive with the live pack
+  setTimeout(steps, 2600); setInterval(steps, 5000);
+  setTimeout(() => notes(0), 3500);
+  setTimeout(() => { const k = ls.get('log9q'); if (k && k.length) { ls.set('log9q', []); logQ = k.concat(logQ); sendLog(); } }, 9000);
+  setTimeout(() => notes(60e3), 21000);
   // every 4 s: note a new answer, send it when due, and redraw this phone's own row (nothing is fetched here)
   let lastN = -1;
   setInterval(() => {
@@ -1166,7 +1265,7 @@ margin:14px 0;border-radius:var(--r,18px);overflow:hidden;background:var(--card,
     if (!onScreen()) return;
     if (changed) fill(); else { const f = document.querySelector('#b9 .ft'); if (f && B && B.live) fill(); }
   }, 4000);
-  document.addEventListener('visibilitychange', () => { if (document.hidden) send(true); else setTimeout(() => { changedAt = Date.now(); if (onScreen()) load(5 * 60e3); watch(); }, 800); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { send(true); sendLog(true); } else setTimeout(() => { notes(10 * 60e3); changedAt = Date.now(); if (onScreen()) load(5 * 60e3); watch(); }, 800); });
   window.board9Fill = fill;
 })();
 </script>
@@ -6207,8 +6306,8 @@ const GEN = (() => {
   return G;
 })();
 
-EXAM.genCount = {"p_vec":5,"p_force":593,"p_work":533,"p_rot":60,"p_fluid":48,"p_wave":817,"p_thermo":8,"p_estat":289,"p_curr":835,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":243,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":850,"l_prob":1872,"c_thermo":1575,"c_elec":21,"e_punct":1078,"e_vocab":105,"e_tense":1259,"e_prep":78,"e_agree":1305,"e_correct":783,"l_deduct":1490,"l_crit":42,"b_inher":1597,"b_evo":32,"b_mol":1409,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":259,"p_elec":82};
-EXAM.qWritten = 9198; EXAM.qGen = 18260; EXAM.qPast = 4436; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240; EXAM.fl10 = "6a2c1787e5"; EXAM.fl10n = 361; EXAM.fl10ch = 64; EXAM.fl10lo = 326;
+EXAM.genCount = {"p_vec":5,"p_force":583,"p_work":526,"p_rot":60,"p_fluid":48,"p_wave":826,"p_thermo":8,"p_estat":301,"p_curr":850,"p_emi":48,"p_ac":5,"p_modern":5,"p_nuc":100,"p_atom":4,"c_fund":242,"c_gas":235,"c_eq":132,"c_kin":42,"c_atom":52,"l_series":837,"l_prob":1890,"c_thermo":1612,"c_elec":21,"e_punct":1081,"e_vocab":105,"e_tense":1257,"e_prep":78,"e_agree":1302,"e_correct":750,"l_deduct":1481,"l_crit":42,"b_inher":1604,"b_evo":32,"b_mol":1444,"b_repro":108,"b_cell":84,"b_circ":105,"b_resp":57,"b_energy":8,"p_emag":260,"p_elec":82};
+EXAM.qWritten = 9198; EXAM.qGen = 18312; EXAM.qPast = 4436; EXAM.pastPapers = 36; EXAM.qFloor = 31000; EXAM.moreV = "955e16e39e"; EXAM.v9 = "50e03b3000"; EXAM.dia9n = 240; EXAM.fl10 = "6a2c1787e5"; EXAM.fl10n = 361; EXAM.fl10ch = 64; EXAM.fl10lo = 326;
 'use strict';
 /* =====================================================================
    The exam engine — Road to MBBS first, Road to CSS next, from the same file.
@@ -6272,11 +6371,15 @@ function apiCall(path, body) {
   const o = body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : {};
   return fetch(CFG.api.replace(/\/+$/, '') + path, o).then(r => r.json());
 }
+// 8.2: questions, reports and counts go to our own backend (log9 in web/board.js); the Google Form keeps the payments' second
+// copy, and takes a count only when the backend did not
+window.log9back = o => formLog(Object.assign({}, o, { _form: 1 }));
 function formLog(o) {
+  if (!o._form && window.log9 && window.log9(Object.assign({ name: S.name || '', course: EXAM.key }, o))) return;
   const P = PAY(); if (!P.logUrl) return;
   try {
     const f = new URLSearchParams(), map = P.logMap || {}, mapped = Object.keys(map).length > 0;
-    const data = Object.assign({ kind: '', plan: '', tid: '', id: S.dev, name: S.name || '', course: EXAM.key, at: new Date().toISOString(), note: '' }, o);
+    const data = Object.assign({ kind: '', plan: '', tid: '', id: S.dev, name: S.name || '', course: EXAM.key, at: new Date().toISOString(), note: '' }, o); delete data._form; delete data.x;
     Object.keys(data).forEach(k => { if (mapped && !map[k]) return; f.append(map[k] || k, String(data[k])); });
     fetch(P.logUrl, { method: 'POST', mode: 'no-cors', body: f }).catch(() => { });
   } catch (e) { }
@@ -6918,7 +7021,7 @@ ACT.keepPro2 = () => { closeModal(); ACT.keepPro(); };
 /* ---------- start ---------- */
 function boot() {
   if (S.v < 2) { S = Object.assign(defState(), S, { v: 2 }); save(); }
-  render(); loadExtra(); loadCfg().then(() => { if (S.onboard) track('open'); passCheck(); waitCheck(true); });
+  render(); loadExtra(); loadCfg().then(() => { track(S.onboard ? 'open' : 'ob_view'); passCheck(); waitCheck(true); });
   setTimeout(trialEnd, 2500); setInterval(() => { if (!document.hidden) { trialEnd(); passCheck(); waitCheck(); } }, 60000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { setTimeout(trialEnd, 1000); setTimeout(() => waitCheck(), 1500); } });
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
@@ -8524,6 +8627,7 @@ window.PAY9 = {             // 7.9 Checkout 2.0: how you pay, the amount, the or
 window.BOARD9 = {
   app: EXAM.key, pack: EXAM.packUrl, api: () => (apiOn() ? CFG.api : ''),
   me: () => { const d = S.days[today()] || {}; return { dev: S.dev, name: S.name || '', tier: payActive() ? tierNow() : 0, inst: installedMB() ? 1 : 0, n: d.q || 0, ok: d.c || 0 }; },
+  started: () => !!S.onboard, hello: () => hello6(),
   setName: n => { S.name = n; saveNow(); }
 };
 { const _home9 = V.home; V.home = p => {
