@@ -1,10 +1,10 @@
-const C = "9.3.0-mbbs-my1l4o6y", HOME = new URL('./', location).pathname;
-const FILES = ['./', 'fonts/plex-sans.woff2', 'fonts/plex-mono-500.woff2', 'fonts/plex-mono-600.woff2', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'manifest.webmanifest'].concat(["past.json"]);
-const KEEP = ["?v=955e16e39e","?v=50e03b3000","?v=6a2c1787e5"];      // files named by a hash that did not change
+const C = "9.4.0-mbbs-my1qr0st", HOME = new URL('./', location).pathname;
+const FILES = ['./', 'fonts/plex-sans.woff2', 'fonts/plex-mono-500.woff2', 'fonts/plex-mono-600.woff2', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'manifest.webmanifest'].concat(["past.bin?v=5daa267cfb"]);
+const KEEP = ["?v=955e16e39e","?v=50e03b3000","?v=6a2c1787e5","?v=5daa267cfb"];      // files named by a hash that did not change
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(C), old = (await caches.keys()).filter(k => k !== C && k.includes("-mbbs-"));
   for (const k of old) { const o = await caches.open(k); for (const r of await o.keys()) if (/\/fonts\//.test(r.url) || KEEP.some(f => r.url.endsWith(f))) { const x = await o.match(r); if (x) await c.put(r, x); } }
-  const miss = []; for (const f of FILES) if (!(await c.match(f))) miss.push(old.length && (f === './' || f === 'past.json') ? new Request(f, { cache: 'no-cache' }) : f);
+  const miss = []; for (const f of FILES) if (!(await c.match(f))) miss.push(old.length && f === './' ? new Request(f, { cache: 'no-cache' }) : f);
   await c.addAll(miss);
   self.skipWaiting();
 })()));
