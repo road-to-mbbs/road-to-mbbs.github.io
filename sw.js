@@ -1,4 +1,4 @@
-const C = "9.1.1-mbbs-my12fhbi", HOME = new URL('./', location).pathname;
+const C = "9.2.0-mbbs-my13ifrk", HOME = new URL('./', location).pathname;
 const FILES = ['./', 'fonts/plex-sans.woff2', 'fonts/plex-mono-500.woff2', 'fonts/plex-mono-600.woff2', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'manifest.webmanifest'].concat(["past.json"]);
 const KEEP = ["?v=955e16e39e","?v=50e03b3000","?v=6a2c1787e5"];      // files named by a hash that did not change
 self.addEventListener('install', e => e.waitUntil((async () => {
@@ -9,7 +9,7 @@ self.addEventListener('install', e => e.waitUntil((async () => {
   self.skipWaiting();
 })()));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
-self.addEventListener('fetch', e => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || !u.pathname.startsWith(HOME) || /[?&]fresh=/.test(u.search)) return;
+self.addEventListener('fetch', e => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || !u.pathname.startsWith(HOME) || /[?&]fresh=/.test(u.search) || /\/pdf\//.test(u.pathname)) return;
   const nav = e.request.mode === 'navigate', home = nav && (u.pathname === HOME || u.pathname === HOME + 'index.html');
   // the search pages, the adverts and "fresh" come from the internet; the kept copy only when there is none
   if ((nav && !home) || /notice/.test(u.pathname) || e.request.cache === 'no-store') {
