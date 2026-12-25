@@ -1,9 +1,9 @@
-const C = "9.5.1-mbbs-my2t0wji", HOME = new URL('./', location).pathname;
+const C = "10.0.0-mbbs-my2tzu2z", HOME = new URL('./', location).pathname;
 const FILES = ['./', 'fonts/plex-sans.woff2', 'fonts/plex-mono-500.woff2', 'fonts/plex-mono-600.woff2', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'manifest.webmanifest'].concat(["past.bin?v=5daa267cfb"]);
 const KEEP = ["?v=955e16e39e","?v=50e03b3000","?v=6a2c1787e5","?v=5daa267cfb"];      // files named by a hash that did not change
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(C), old = (await caches.keys()).filter(k => k !== C && k.includes("-mbbs-"));
-  for (const k of old) { const o = await caches.open(k); for (const r of await o.keys()) if (/\/fonts\//.test(r.url) || KEEP.some(f => r.url.endsWith(f))) { const x = await o.match(r); if (x) await c.put(r, x); } }
+  for (const k of old) { const o = await caches.open(k); for (const r of await o.keys()) if (/\/(fonts|t)\//.test(r.url) || KEEP.some(f => r.url.endsWith(f))) { const x = await o.match(r); if (x) await c.put(r, x); } }
   const miss = []; for (const f of FILES) if (!(await c.match(f))) miss.push(old.length && f === './' ? new Request(f, { cache: 'no-cache' }) : f);
   await c.addAll(miss);
   self.skipWaiting();
@@ -16,7 +16,7 @@ self.addEventListener('fetch', e => { const u = new URL(e.request.url); if (e.re
     e.respondWith(fetch(e.request).then(r => { if (r.ok && e.request.cache !== 'no-store') { const k = r.clone(); caches.open(C).then(c => c.put(e.request, k)); } return r; }).catch(() => caches.match(e.request).then(r => r || caches.match('./')))); return; }
   const key = home ? './' : e.request;
   e.respondWith(caches.open(C).then(c => c.match(key).then(hit => {
-    if (hit && (/[?&]v=/.test(u.search) || /\/fonts\//.test(u.pathname))) return hit;      // named by its hash, or a font: it never changes
+    if (hit && (/[?&]v=/.test(u.search) || /\/(fonts|t)\//.test(u.pathname))) return hit;      // named by its hash, or a font: it never changes
     const net = fetch(e.request).then(r => { if (r.ok) c.put(key, r.clone()); return r; }).catch(() => hit || c.match('./'));
     return hit || net;
   }))); });
