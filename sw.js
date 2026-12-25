@@ -1,4 +1,4 @@
-const C = "9.5.0-mbbs-my2qt7p0", HOME = new URL('./', location).pathname;
+const C = "9.5.1-mbbs-my2t0wji", HOME = new URL('./', location).pathname;
 const FILES = ['./', 'fonts/plex-sans.woff2', 'fonts/plex-mono-500.woff2', 'fonts/plex-mono-600.woff2', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'manifest.webmanifest'].concat(["past.bin?v=5daa267cfb"]);
 const KEEP = ["?v=955e16e39e","?v=50e03b3000","?v=6a2c1787e5","?v=5daa267cfb"];      // files named by a hash that did not change
 self.addEventListener('install', e => e.waitUntil((async () => {
