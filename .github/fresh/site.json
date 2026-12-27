@@ -1,0 +1,50 @@
+{
+ "data": "https://roadtokakul.github.io/fresh.json",
+ "app": "mbbs",
+ "name": "Road to MBBS",
+ "url": "https://road-to-mbbs.github.io/",
+ "look": "topics/index.html",
+ "jobs": false,
+ "practise": "Practise MCQs, free to start",
+ "tryPage": "past/uhs2026.html",
+ "advertsName": "Open admission notices",
+ "advertsTitle": "MBBS, BDS and MDCAT notices in Pakistan, {month}: last dates",
+ "advertsDesc": "{n} open official notices for MDCAT, MBBS and BDS admissions, with last date, who can apply and the test.",
+ "advertsIntro": "Read from the official websites of PMDC and the medical universities every few hours.",
+ "newsTitle": "MDCAT, MBBS admission and FSc board exam news",
+ "newsDesc": "MDCAT dates, MBBS and BDS admission, FSc (class 11 and 12) date sheets and results from the boards, each with its source.",
+ "newsIntro": "MDCAT, medical admission and FSc board exams: dates and results on the day they are announced, each with its source.",
+ "guides": [],
+ "topics": [
+  {
+   "re": "inter|hssc|fsc|11th|12th|first.year|1st year|second.year|2nd year|class 1[12]|board",
+   "n": "FSc Biology, Chemistry and Physics: every chapter with MCQs",
+   "u": "topics/index.html",
+   "q": 0
+  },
+  {
+   "re": "nums",
+   "n": "NUMS MDCAT 2025 paper",
+   "u": "past/nums2025.html",
+   "q": 1
+  },
+  {
+   "re": "mdcat|pmdc|pm&dc|uhs|mbbs|bds",
+   "n": "UHS MDCAT 2026 paper with the official key",
+   "u": "past/uhs2026.html",
+   "q": 1
+  },
+  {
+   "re": "mdcat|pmdc|pm&dc|uhs|mbbs|bds|admission|merit",
+   "n": "Closing merit of the medical colleges",
+   "u": "merit/index.html",
+   "q": 0
+  },
+  {
+   "re": "mdcat|uhs|nums|szabmu|etea|kmu",
+   "n": "All real MDCAT past papers",
+   "u": "past/index.html",
+   "q": 0
+  }
+ ]
+}

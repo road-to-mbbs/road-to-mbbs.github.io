@@ -1,0 +1,18 @@
+{
+ "adverts": {},
+ "news": {},
+ "pages": {
+  "adverts/index.html": {
+   "h": "d37eab6d9ae3",
+   "d": "2026-12-27"
+  },
+  "news/index.html": {
+   "h": "ab94a243d0c4",
+   "d": "2026-12-27"
+  },
+  "news/feed.xml": {
+   "h": "6158700e9caf",
+   "d": "2026-12-27"
+  }
+ }
+}
