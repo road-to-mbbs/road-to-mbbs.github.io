@@ -18,6 +18,12 @@
  "topics": [
   {
    "re": "inter|hssc|fsc|11th|12th|first.year|1st year|second.year|2nd year|class 1[12]|board",
+   "n": "FSc 2027: smart syllabus, pairing scheme and solved papers",
+   "u": "fsc/index.html",
+   "q": 0
+  },
+  {
+   "re": "inter|hssc|fsc|11th|12th|first.year|1st year|second.year|2nd year|class 1[12]|board",
    "n": "FSc Biology, Chemistry and Physics: every chapter with MCQs",
    "u": "topics/index.html",
    "q": 0
