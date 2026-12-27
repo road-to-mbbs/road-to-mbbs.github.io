@@ -1,6 +1,6 @@
-const C = "10.2.1-mbbs-my4yx35r", HOME = new URL('./', location).pathname;
-const FILES = ['./', 'fonts/plex-sans.woff2', 'fonts/plex-mono-500.woff2', 'fonts/plex-mono-600.woff2', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'manifest.webmanifest'].concat(["past.bin?v=5daa267cfb"]);
-const KEEP = ["?v=955e16e39e","?v=50e03b3000","?v=6a2c1787e5","?v=5daa267cfb"];      // files named by a hash that did not change
+const C = "10.3.0-mbbs-my5m7t4p", HOME = new URL('./', location).pathname;
+const FILES = ['./', 'fonts/plex-sans.woff2', 'fonts/plex-mono-500.woff2', 'fonts/plex-mono-600.woff2', 'icon.svg', 'apple-touch-icon.png', 'icon-192.png', 'manifest.webmanifest'].concat(["past.bin?v=c22b8c7019"]);
+const KEEP = ["?v=955e16e39e","?v=50e03b3000","?v=6a2c1787e5","?v=c22b8c7019"];      // files named by a hash that did not change
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(C), old = (await caches.keys()).filter(k => k !== C && k.includes("-mbbs-"));
   for (const k of old) { const o = await caches.open(k); for (const r of await o.keys()) if (/\/(fonts|t)\//.test(r.url) || KEEP.some(f => r.url.endsWith(f))) { const x = await o.match(r); if (x) await c.put(r, x); } }
