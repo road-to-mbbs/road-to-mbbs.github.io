@@ -17,23 +17,70 @@
    "rel": "adverts/md-ms-and-diploma-programs-university-of-health-sciences-lahore-21.html"
   }
  },
- "news": {},
+ "news": {
+  "n4": {
+   "id": "n4",
+   "t": "PMDC mental health screening for medical colleges 2027",
+   "slug": "pmdc-mental-health-screening-for-medical-colleges-2027",
+   "s": "The Pakistan Medical and Dental Council has ordered mental health screening and counselling services in medical and dental colleges. The new rules apply to students and faculty members ahead of the new academic session.",
+   "day": "2027-01-02",
+   "upd": "",
+   "kind": "policy",
+   "facts": [
+    [
+     "Compliance deadline",
+     "January 5, 2027"
+    ],
+    [
+     "Assessment tools",
+     "GHQ, PHQ-9 and HADS"
+    ]
+   ],
+   "pts": [
+    "Medical and dental colleges must carry out assessments during admission and every year after that.",
+    "Institutions need to set up counselling sections and appoint focal persons.",
+    "Students who need extra help will get a referral to psychiatric departments.",
+    "The council took this step following suicide reports from the previous year."
+   ],
+   "todo": [
+    "Check with your medical or dental college about the new mental health screening process.",
+    "Expect to complete assessments using tools like GHQ, PHQ-9, or HADS at admission or during the year.",
+    "Reach out to your institution's newly appointed focal person or counselling section if you need support."
+   ],
+   "src": [
+    {
+     "n": "APP",
+     "u": "https://www.app.com.pk/national/pmdc-orders-mental-health-screening-in-medical-colleges/"
+    },
+    {
+     "n": "24 News",
+     "u": "https://www.24newshd.tv/02-Jan-2027/pmdc-makes-mental-health-screening-mandatory-medical-students"
+    }
+   ],
+   "rel": "news/pmdc-mental-health-screening-for-medical-colleges-2027.html"
+  }
+ },
  "pages": {
   "adverts/index.html": {
-   "h": "b1934d2d9523",
-   "d": "2027-01-02"
+   "h": "150fb36639ef",
+   "d": "2027-01-03"
   },
   "news/index.html": {
-   "h": "63bbc72e63da",
-   "d": "2027-01-02"
+   "h": "9c1fe414cec1",
+   "d": "2027-01-03"
   },
   "news/feed.xml": {
-   "h": "6158700e9caf",
-   "d": "2026-12-27"
+   "h": "4e07432a7e63",
+   "d": "2027-01-03"
   },
   "adverts/md-ms-and-diploma-programs-university-of-health-sciences-lahore-21.html": {
-   "h": "0a4546b26a62",
-   "d": "2027-01-02"
+   "h": "523854571257",
+   "d": "2027-01-03"
+  },
+  "news/pmdc-mental-health-screening-for-medical-colleges-2027.html": {
+   "h": "84f7ff66198a",
+   "d": "2027-01-03"
   }
- }
+ },
+ "entry": {}
 }

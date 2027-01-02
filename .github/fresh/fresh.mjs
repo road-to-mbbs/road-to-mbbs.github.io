@@ -7,6 +7,9 @@
 //   adverts/<name>-<id>.html · adverts/index.html · news/<name>.html · news/index.html · news/feed.xml · sitemap-fresh.xml
 // Only facts from that file are written. A page keeps its address for good (.github/fresh/data.json); an advert that was taken down
 // (off) loses its page; a closed one stays and says so. A page is written only when its words change, so its date is true.
+// 3 Jan 2027: a site can hold a page of its own for an entry that comes back every year (Road to Kakul: join/technical-cadet-course.html; site.json
+// `entries` {key: {u, n}}). An advert with that key (e) gets no thin page: the line between <!--OPEN:key--> and <!--/OPEN--> on the entry's page, and on
+// join/index.html (OPEN:all), says that it is open and until when. When it closes, the page's own words come back.
 // Usage: node .github/fresh/fresh.mjs   (FRESH_DATA=file.json, FRESH_ROOT=dir, FRESH_TODAY=2026-12-27 for tests)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -79,7 +82,7 @@ function tries(u, n = 5) {
 }
 
 const DB = fs.existsSync(DATA) ? JSON.parse(fs.readFileSync(DATA, 'utf8')) : {};
-DB.adverts ||= {}; DB.news ||= {}; DB.pages ||= {};
+DB.adverts ||= {}; DB.news ||= {}; DB.pages ||= {}; DB.entry ||= {};
 const used = new Set([...Object.values(DB.adverts), ...Object.values(DB.news)].map(x => x.rel));
 const own = (dir, name, id) => { let r = `${dir}/${slug(name) || 'notice'}${id ? '-' + id : ''}.html`, k = 2; while (used.has(r)) r = `${dir}/${slug(name)}-${id || ''}${k++}.html`; used.add(r); return r; };
 
@@ -102,6 +105,7 @@ function take(got) {
     for (const [k, n] of [['posts', 60], ['age', 80], ['edu', 160], ['bps', 40], ['fee', 80], ['dom', 90], ['apply', 120], ['src', 40]]) if (a[k]) x[k] = line(a[k], n);
     if (web(a.img)) x.img = web(a.img);
     if (web(a.url)) x.url = web(a.url);
+    const en = (C.entries || {})[String(a.e || '')]; if (en) { x.e = String(a.e); x.rel = en.u; DB.adverts[id] = x; continue; }
     if (!x.org || !(x.last || x.edu || x.posts)) { if (!old) continue; }      // too little to be worth a page
     x.rel = old ? old.rel : own('adverts', x.t + (x.org ? ' ' + x.org : ''), id);
     DB.adverts[id] = x;
@@ -159,11 +163,13 @@ function story(x) {
       author: { '@type': 'Organization', name: C.name, url: C.url }, publisher: { '@type': 'Organization', name: C.name, logo: { '@type': 'ImageObject', url: C.url + 'icon-512.png' } } }) })];
 }
 
+// 3 Jan 2027: `now` of an entry in site.json = a registration we checked by hand ({t, org, opens, last, edu, age, url}). It stands on the page even when the studio's list does not have it yet.
+const known = () => Object.entries(C.entries || {}).filter(([k, e]) => e.now && e.now.opens <= today && today <= e.now.last && !Object.values(DB.adverts).some(x => x.e === k && !closed(x))).map(([k, e]) => ({ id: 0, e: k, rel: e.u, day: e.now.opens, ...e.now }));
 function hubs() {
   const month = new Date(today + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-  const all = Object.values(DB.adverts), open = all.filter(x => !closed(x)).sort((a, b) => (a.last || '9').localeCompare(b.last || '9') || b.id - a.id);
+  const all = Object.values(DB.adverts), open = [...all.filter(x => !closed(x)), ...known()].sort((a, b) => (a.last || '9').localeCompare(b.last || '9') || b.id - a.id);
   const shut = all.filter(closed).sort((a, b) => (b.last || b.day).localeCompare(a.last || a.day)).slice(0, 60);
-  const row = x => `<a class="it16" href="${esc(x.rel.split('/')[1])}"><b>${esc(x.t)}</b><small>${esc([x.org, x.posts && 'Posts: ' + x.posts, x.edu].filter(Boolean).join(' · '))}</small>${badge(x)}</a>`;
+  const row = x => `<a class="it16" href="${esc(x.e ? '../' + x.rel : x.rel.split('/')[1])}"><b>${esc(x.t)}</b><small>${esc([x.org, x.posts && 'Posts: ' + x.posts, x.edu].filter(Boolean).join(' · '))}</small>${badge(x)}</a>`;
   const news = Object.values(DB.news).sort((a, b) => b.day.localeCompare(a.day) || b.id.localeCompare(a.id));
   const nrow = (x, up = '') => `<a class="it16" href="${up}${esc(x.rel.split('/')[1])}"><b>${esc(x.t)}</b><small>${esc(says(x.day))}</small></a>`;
   return [
@@ -173,15 +179,30 @@ function hubs() {
         (shut.length ? '<h2>Closed</h2>' + shut.map(row).join('') : '') + (news.length ? '<h2>Exam news</h2>' + news.slice(0, 6).map(x => nrow(x, '../news/')).join('') : '') + cta('advert', '', C.practise) })],
     ['news/index.html', page({ rel: 'news/index.html', title: C.newsTitle, desc: cut(C.newsDesc), head: crumbs([[C.name, C.url], ['Exam news', C.url + 'news/']]),
       body: nav('Exam news') + `<h1>${esc(C.newsTitle)}</h1><p class="sub">${esc(C.newsIntro)}</p>` + (news.length ? news.slice(0, 80).map(x => nrow(x)).join('') : '<p>Nothing new today. Date sheets, results and registrations stand here the same day they are announced.</p>') +
-        (open.length ? `<h2>${esc(C.advertsName)}</h2>` + open.slice(0, 5).map(x => row(x).replace('href="', 'href="../adverts/')).join('') : '') + cta('news', '', C.practise) })],
+        (open.length ? `<h2>${esc(C.advertsName)}</h2>` + open.slice(0, 5).map(x => (x.e ? row(x) : row(x).replace('href="', 'href="../adverts/'))).join('') : '') + cta('news', '', C.practise) })],
     ['news/feed.xml', `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(C.name)}: exam news</title><link>${C.url}news/</link><description>${esc(C.newsDesc)}</description>` +
       news.slice(0, 20).map(x => `<item><title>${esc(x.t)}</title><link>${esc(C.url + x.rel)}</link><guid>${esc(C.url + x.rel)}</guid><pubDate>${new Date(x.day + 'T03:00:00Z').toUTCString()}</pubDate><description>${esc(x.s)}</description></item>`).join('') + '</channel></rss>']];
+}
+
+// ---- the entries' own pages: what is open today
+const box = x => { const d = x.last ? left(x.last) : null, w = d == null ? 'Registration is open' : d === 0 ? 'Registration closes today' : `Registration is open: ${d} day${d > 1 ? 's' : ''} left`;
+  return `<div class="op55"><b class="s${d != null && d <= 7 ? ' u' : ''}">${esc(w)}</b><p><b>${esc(x.t)}</b>${x.opens ? `, open since ${esc(says(x.opens))}` : ''}${x.last ? `. Last date: <b>${esc(says(x.last))}</b>` : ''}.</p>` +
+    `${x.edu || x.age ? `<p>${esc([x.edu, x.age].filter(Boolean).join('. '))}.</p>` : ''}<p>Register${x.url ? ` on <a href="${esc(x.url)}" rel="nofollow noopener">${esc(x.url.replace(/^https:\/\/(www\.)?|\/$/g, ''))}</a>` : ' on the official website'} and read the full notice there: it decides.</p></div>`; };
+function entries() {
+  const out = [], open = [...Object.values(DB.adverts).filter(x => x.e && !closed(x)), ...known()].sort((a, b) => (a.last || '9').localeCompare(b.last || '9'));
+  const put = (rel, key, html) => { const f = path.join(ROOT, rel); if (!fs.existsSync(f)) return; const h = fs.readFileSync(f, 'utf8'), m = h.match(new RegExp(`<!--OPEN:${key}-->([\\s\\S]*?)<!--/OPEN-->`)); if (!m) return;
+    const d = DB.entry[key] ||= {}; if (!/class="op55"/.test(m[1])) d.own = m[1];                       // the page's own words, from the build
+    const want = html || (key === 'all' ? C.entriesOwn : ((C.entries || {})[key] || {}).own) || d.own || m[1]; if (want !== m[1]) { fs.writeFileSync(f, h.replace(m[0], () => `<!--OPEN:${key}-->${want}<!--/OPEN-->`)); wrote++; }
+    const k = html ? open.map(x => x.e + x.last).join() + key : ''; if (d.k !== k) { d.k = k; d.d = today; } if (html) out.push([rel, d.d]); };
+  for (const [k, e] of Object.entries(C.entries || {})) put(e.u, k, open.filter(x => x.e === k).map(box).join(''));
+  if (C.entries) put('join/index.html', 'all', open.map(x => box(x).replace('<p><b>' + esc(x.t) + '</b>', `<p><b><a href="${esc(x.rel.split('/')[1])}">${esc(x.t)}</a></b>`)).join(''));
+  return out;
 }
 
 take(await load());
 const keepNews = Object.values(DB.news).sort((a, b) => b.day.localeCompare(a.day)).slice(0, 600);
 DB.news = Object.fromEntries(keepNews.map(x => [x.id, x]));
-const made = [...Object.values(DB.adverts).map(advert), ...Object.values(DB.news).map(story), ...hubs()];
+const made = [...Object.values(DB.adverts).filter(x => !x.e).map(advert), ...Object.values(DB.news).map(story), ...hubs()];
 const now = new Set(made.map(m => m[0]));
 let wrote = 0;
 for (const [rel, html] of made) {
@@ -189,8 +210,10 @@ for (const [rel, html] of made) {
   if (!p || p.h !== h) DB.pages[rel] = { h, d: today };
   if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== html) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); wrote++; }
 }
+const opened = entries();
 for (const rel of Object.keys(DB.pages)) if (!now.has(rel)) { delete DB.pages[rel]; fs.rmSync(path.join(ROOT, rel), { force: true }); wrote++; }
 const urls = made.filter(m => m[0].endsWith('.html')).map(([rel]) => `<url><loc>${esc(C.url + rel.replace(/index\.html$/, ''))}</loc><lastmod>${DB.pages[rel].d}</lastmod></url>`);
+urls.push(...opened.map(([rel, d]) => `<url><loc>${esc(C.url + rel.replace(/index\.html$/, ''))}</loc><lastmod>${d}</lastmod></url>`));
 fs.writeFileSync(path.join(ROOT, 'sitemap-fresh.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
 fs.writeFileSync(DATA, JSON.stringify(DB, null, 1));
 console.log(`fresh: ${Object.keys(DB.adverts).length} adverts, ${Object.keys(DB.news).length} news, ${wrote} files written`);
